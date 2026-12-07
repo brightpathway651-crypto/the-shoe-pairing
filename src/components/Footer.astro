@@ -1,0 +1,60 @@
+---
+// Footer: brand, the main guides (same links as the header) and this locale's utility pages (legal, contact).
+// Group headings come from locale labels (footerNavLabel / footerLegalLabel); English falls back to "Guides" / "Legal",
+// any other language shows the lists unlabeled rather than leaking English.
+import {routeFor,type PageEntry} from '../lib/runtime';
+import type {SiteConfig,Facts} from '../lib/types';
+import {applyTokens} from '../lib/facts.mjs';
+import {resolveDesign} from '../lib/design.mjs';
+import {pageLabel} from '../lib/labels.mjs';
+import {siteTree} from '../lib/nav.mjs';
+interface Props {site:SiteConfig;pages?:PageEntry[];locale?:string;facts?:Facts}
+const {site,pages=[],locale=site.defaultLocale,facts={}}=Astro.props;
+const language=site.i18n.locales.find(l=>l.code===locale);
+const english=locale.toLowerCase().startsWith('en');
+const navLabel=language?.footerNavLabel??(english?'Guides':null);
+const legalLabel=language?.footerLegalLabel??(english?'Legal':null);
+const label=(p:PageEntry)=>p.data.path==='/'?(language?.home||site.name):applyTokens(pageLabel(p.data,site),facts,site,`${locale} ${p.data.path} title`);
+// Every page is reachable from the footer, not only the header's few; a very large site is capped and relies on parents.
+const order=(a:PageEntry,b:PageEntry)=>a.data.navOrder-b.data.navOrder||a.data.path.localeCompare(b.data.path);
+const guides=pages.filter(p=>p.data.locale===locale&&p.data.role!=='utility').sort(order).slice(0,40);
+const utility=(code:string)=>pages.filter(p=>p.data.locale===code&&p.data.role==='utility').sort(order);
+// A partly translated language keeps the legal and contact pages reachable: the default-language ones, marked as such.
+const legal=utility(locale).length?utility(locale):utility(site.defaultLocale);
+// Footer columns follow the topical map too: one column per pillar that has spokes, the other pages together.
+const tree=siteTree(pages.filter(p=>p.data.locale===locale));
+const clusters=tree.pillars.filter((x:any)=>x.children.length);
+const others=tree.mapped?[...(tree.home?[tree.home]:[]),...tree.pillars.filter((x:any)=>!x.children.length).map((x:any)=>x.page),...tree.loose]:guides;
+const mark=site.organization?.logoMark;
+const onDark=(site.organization as any)?.logoOnDark;
+const style=resolveDesign(site).footer?.style||'ink';
+---
+<footer data-style={style}>
+  <div class="wrap grid">
+    <div class="brand-col">{onDark?<img class="logo" src={onDark.src} width={onDark.width} height={onDark.height} alt={site.name}/>:<strong class="name">{mark&&<img src={mark.src} width={mark.width} height={mark.height} alt=""/>}{site.name}</strong>}</div>
+    {clusters.map((c:any)=><nav class="cluster" aria-label={label(c.page)}><h2><a href={routeFor(c.page.data.path,locale,site)}>{label(c.page)}</a></h2><ul>{c.children.map((p:PageEntry)=><li><a href={routeFor(p.data.path,locale,site)}>{label(p)}</a></li>)}</ul></nav>)}
+    {others.length>1&&<nav aria-label={navLabel||language?.navLabel||'Primary'}>{navLabel&&<h2>{navLabel}</h2>}<ul class={others.length>8?'two':undefined}>{others.map((p:PageEntry)=><li><a href={routeFor(p.data.path,locale,site)}>{label(p)}</a></li>)}</ul></nav>}
+    {legal.length>0&&<nav aria-label={legalLabel||'Legal'}>{legalLabel&&<h2>{legalLabel}</h2>}<ul>{legal.map(p=><li><a href={routeFor(p.data.path,p.data.locale,site)} lang={p.data.locale===locale?undefined:p.data.locale} hreflang={p.data.locale===locale?undefined:p.data.locale}>{label(p)}</a></li>)}</ul></nav>}
+  </div>
+</footer>
+<style>
+footer{margin-block-start:var(--space-section);padding:3rem 0 2.5rem;background:var(--heading);color:white}
+.grid{display:grid;gap:2rem 3rem;grid-template-columns:1fr}
+@media(min-width:48rem){.grid{grid-template-columns:1.2fr 1fr 1fr}.grid:has(ul.two){grid-template-columns:1fr 2fr 1fr}}
+.name{display:inline-flex;align-items:center;gap:.65rem;font-size:1.15rem}
+.name img{width:2.4rem;height:auto}
+h2{margin:0 0 .75rem;font-size:.8rem;letter-spacing:var(--label-space,.12em);text-transform:var(--label-case,uppercase);color:#ffffffa6;font-weight:800}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:.15rem}
+ul.two{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.5rem}
+nav a{display:inline-block;padding-block:.35rem;color:white;text-decoration:none;opacity:.92}
+nav a:hover{text-decoration:underline;opacity:1}
+nav a:focus-visible{outline-color:white}
+/* brand footer (Design Profile footer.style): the site's brand band; the light logo (organization.logoOnDark) */
+footer[data-style=brand]{background:var(--band-brand,var(--accent));color:var(--on-brand,#fff)}
+footer[data-style=brand] :is(nav a,h2){color:var(--on-brand,#fff)}
+.logo{height:var(--logo-h,2rem);width:auto;display:block}
+nav a{min-height:2.75rem;display:inline-flex;align-items:center}
+/* one column per cluster: let the grid decide how many fit */
+@media(min-width:48rem){.grid:has(.cluster){grid-template-columns:repeat(auto-fit,minmax(12.5rem,1fr))}.grid:has(.cluster) ul.two{grid-template-columns:minmax(0,1fr)}.grid:has(.cluster)>.brand-col{grid-column:1/-1}.grid:has(.cluster){align-items:start}}
+.cluster h2 a{color:inherit;opacity:1;font-size:inherit}
+</style>

@@ -1,0 +1,54 @@
+{
+  "slots": {
+    "phone": {
+      "width": [
+        200,
+        264
+      ]
+    }
+  },
+  "pictures": [
+    {
+      "file": "phone-result.svg",
+      "id": "phone-result",
+      "slot": "phone",
+      "kind": "illustration",
+      "widths": [
+        320,
+        520
+      ],
+      "use": "hero",
+      "alt": {
+        "en": "Phone showing the calculator result: four pots with their weekly water and a Calculate button"
+      }
+    },
+    {
+      "file": "phone-empty.svg",
+      "id": "phone-empty",
+      "slot": "phone",
+      "kind": "illustration",
+      "widths": [
+        320,
+        520
+      ],
+      "use": "section",
+      "alt": {
+        "en": "Phone showing the empty calculator with the pot size field and the Calculate button"
+      }
+    },
+    {
+      "file": "phone-dark.svg",
+      "id": "phone-dark",
+      "slot": "phone",
+      "kind": "illustration",
+      "widths": [
+        320,
+        520
+      ],
+      "use": "section",
+      "alt": {
+        "en": "Phone in dark mode showing three saved pots with their watering days"
+      }
+    }
+  ]
+}

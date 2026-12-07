@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "sections": [
+    {
+      "heading": "What the framework enforces",
+      "composition": "evidence"
+    },
+    {
+      "heading": "Use it for any site type",
+      "composition": "prose"
+    }
+  ]
+}

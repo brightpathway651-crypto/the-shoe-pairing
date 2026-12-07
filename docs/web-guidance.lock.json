@@ -1,0 +1,29 @@
+{
+  "repo": "GoogleChrome/modern-web-guidance",
+  "root": "skills/modern-web-guidance/guides",
+  "reviewed": "2026-12-02",
+  "guides": {
+    "visual-design/improve-text-layout-and-legibility.md": "5d259bcf1315e247c6eafd025228eaa6960ffd52",
+    "visual-design/visually-stable-font-fallbacks.md": "62523adf2e28608750f25be820dd5c54edfdd45c",
+    "visual-design/typography.md": "80ba1267aa3ebaefcdf6ec71c7f42d8bb34b45f0",
+    "visual-design/color.md": "8ada8bd8fdb92623602c4bcd3ef4c88fec3fcfef",
+    "visual-design/contrast-color.md": "f58f80b0b4f50add1e99cb452222dad031413727",
+    "ui-behaviors/cross-document-transitions.md": "fe30d7c87d746667a8473843599d72a74ee4ffa8",
+    "ui-behaviors/scroll-entry-exit-effects.md": "1d323045be8e2e5275c3da181afce6ae2684bede",
+    "user-experience/content-first-noise-reduction.md": "57dc0343fe5031aa731499ca65dd137bad23be05",
+    "ui-components/card.md": "81fb9732532c56f07b289dddd9a0b9e327e5d1ea",
+    "ui-components/accordion.md": "bb969b7abd1c0d9ea7aa15a5b01bad76246e19b5",
+    "ui-components/breadcrumbs.md": "9d6bb15fc9e92d1ebca17fe67badfae281e90c6b",
+    "ui-components/navbar.md": "381dfb29616c76809440064b64d23f712f40e7dc",
+    "ui-atoms/icons.md": "19c357184f0e126ece3a59a7b011936389f3a362",
+    "css/css-layout.md": "b85ad03bcf16321e932c2f1988129aa24efd4fc8",
+    "css/responsive-design.md": "201139cc40609b700871e99b5611dd7a3f7ca56d",
+    "css/size-aware-styling.md": "5085d5554327e241bdb9029d68c8dc0b4049ed33",
+    "css/content-based-styling.md": "2841d56ce04bccff4a55c117a946816322e52086",
+    "css/fluid-scaling.md": "df1a371cd57fb6ff0357db3ba2beb80cbf864624",
+    "performance/performance.md": "59151f969379bca9f4bc173ee35cb4d2d8c4f43b",
+    "performance/optimize-image-priority.md": "c07bf3f6f949b4621431a264a5442a16c93e6149",
+    "performance/optimize-preload-priority.md": "cf317756974879972d98fd5a2c3f5415ecdd4b1c",
+    "accessibility/accessibility.md": "00cb44a2b73a9f808a97e60abfff858cd82543d8"
+  }
+}

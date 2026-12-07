@@ -1,0 +1,427 @@
+﻿---
+// The document body: optional table of contents + the content split at each H2 into sections whose look comes from the
+// page's section plan (composition). Wording is never changed — only wrapped. Compositions follow the designer
+// skill's catalogue: calm body sections, depth only where it carries meaning, and a volume check before any
+// multi-item treatment (a 2-item "card grid" or a 1-step "steps" list stays plain).
+import {splitSections,faqEntries,jsonLd,explicitHeadingIds,tocEntries,wordCount,weightOf,fitsComposition,faqToDetails,wrapTables,groupSubsections,groupFigures,addCardTiles,accentHeading,autoCompose,autoIcons,subIcons,introPanels,headingIcon,unlinkUntranslated} from '../lib/sections.mjs';
+import {resolveDesign,pageLayoutFor} from '../lib/design.mjs';
+import {heroPictureId} from '../lib/bands.mjs';
+import {hideOpenNotes,planBands,renderBand,autoAccent,accentH2,splitIntro,extractClosing,blocks,headingText,headingId,hasFigure,iconHints} from '../lib/compose.mjs';
+import {activeImage,pictureTag} from '../lib/images.mjs';
+import Hero from './Hero.astro';
+import {iconSvg} from '../lib/icons.mjs';
+import {applyImages} from '../lib/images.mjs';
+import {applyTokens} from '../lib/facts.mjs';
+import {activeSite,activePages,routeFor} from '../lib/runtime';
+import AdSlot from './AdSlot.astro';
+import {loadMonetization,slotsAfter,pageTakesAds} from '../lib/monetization.mjs';
+const {plan,facts={},page}=Astro.props;
+// The hero is rendered here (not by the route) because the band layout can move the intro's first paragraph into it.
+const site=activeSite();
+const design=resolveDesign(site);const layout=pageLayoutFor(page,design);
+const where=`${page?.locale} ${page?.path} body`;
+const anchored=explicitHeadingIds(applyImages(applyTokens(hideOpenNotes(await Astro.slots.render('default')),facts,site,where),site,page?.locale,where));
+if(anchored.problems.length)throw Error(`${page?.locale} ${page?.path}: `+anchored.problems.join('; '));
+const all=await activePages();
+const source=page.locale===site.defaultLocale?null:all.find(p=>p.data.locale===site.defaultLocale&&p.data.translationKey===page.translationKey);
+const found=source?iconHints(source.body):[];
+const routes=new Set(all.map(p=>routeFor(p.data.path,p.data.locale,site)));
+const body=site.i18n.scope==='full'?anchored.html:unlinkUntranslated(anchored.html,{locale:page.locale,defaultLocale:site.defaultLocale,routes});
+const {intro,chunks,problems}=splitSections(body,plan);
+// only when the translation has the same sections as its source
+const hints=found.length===chunks.length?found:[];
+if(problems.length)throw Error('Section plan must match ordered H2 headings and supported compositions:\n- '+problems.join('\n- '));
+// FAQPage is derived only from visible Q&A in sections the design plan marks `faq` (from the original, un-wrapped markup).
+const faq=chunks.flatMap((chunk,i)=>plan.sections[i]?.composition==='faq'?faqEntries(chunk):[]);
+// a page that carries its own FAQPage (structuredData) never gets a second one
+const ownFaq=(page.structuredData||[]).some((n:any)=>[].concat(n['@type']).includes('FAQPage' as never));
+const faqSchema=faq.length&&!ownFaq?{'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(q=>({'@type':'Question',name:q.question,acceptedAnswer:{'@type':'Answer',text:q.answer}}))}:null;
+const sections=chunks.map((chunk,i)=>{
+  const auto=plan.status==='missing';const composition=plan.sections[i]?.composition||(auto?autoCompose(chunk):'prose');const fit=fitsComposition(composition,chunk);
+  const eyebrow=plan.sections[i]?.eyebrow;const esc=(s:string)=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  let html=groupFigures(wrapTables(composition==='faq'&&fit?faqToDetails(chunk):composition==='prose'?groupSubsections(chunk,{listsInGrid:auto}):chunk));
+  html=accentHeading(html,plan.sections[i]?.accent);
+  if(design.components.cardIcon!=='none'&&(composition==='cards'||/class="subs" data-layout="grid"/.test(html)))html=addCardTiles(html,plan.sections[i]?.icons||(auto?(composition==='cards'?autoIcons(hints[i]||chunk):subIcons(hints[i]||chunk)):[]),iconSvg,{items:composition==='cards'||!auto});
+  if(design.components.sectionMark==='icon'&&(layout==='landing'&&composition!=='prose'))html=`<span class="sec-mark" aria-hidden="true">${iconSvg(headingIcon(hints[i]||chunk))}</span>`+html;
+  return{composition,fit,weight:weightOf(wordCount(chunk)),html:(eyebrow?`<p class="sec-eyebrow">${esc(eyebrow)}</p>`:'')+html};
+});
+const closing=(site.i18n.locales.find(l=>l.code===page?.locale) as any)?.closing;
+// ---------------- band layout (Design Profile layout.page "bands"): section library from src/lib/compose.mjs ----------------
+const bandsMode=layout==='bands';
+let heroLead:string|null=null,heroPanel='',heroPicture:string|null=null,closingLine:string|null=null,bands:any[]=[];
+if(bandsMode){
+  const slotOpts={locale:page.locale,defaultLocale:site.defaultLocale,slots:design.pictures.slots};
+  const heroId=heroPictureId(page,design);const heroImg=heroId?activeImage(site,heroId):null;
+  if(heroId&&!heroImg)throw Error(`hero picture "${heroId}" is not an active image in projects/${site.key}/images/manifest.json`);
+  if(heroImg)heroPicture=pictureTag(heroImg,{...slotOpts,eager:true});
+  const intro2=splitIntro(intro,{lead:design.heroLead==='intro'});heroLead=intro2.lead;heroPanel=intro2.panel;
+  const work=[...chunks];
+  if(design.sections.closing==='content'&&page?.role!=='utility'&&work.length){const r=extractClosing(work[work.length-1]);work[work.length-1]=r.chunk;closingLine=r.closing}
+  // section pictures: the site's pool, minus the hero picture, rotated per page so neighbouring pages differ
+  const pool=design.pictures.pool.filter((id:string)=>id!==heroId).map((id:string)=>{const im=activeImage(site,id);if(!im)throw Error(`pictures.sections id "${id}" is not an active image`);return im});
+  let turn=[...String(page.path)].reduce((n,c)=>n+c.charCodeAt(0),0);let mediaN=0;
+  const specs=planBands(work,{plan,pictures:pool.length,every:design.pictures.every});
+  bands=work.map((chunk,i)=>{
+    const spec=specs[i];const h2=(blocks(chunk)[0]?.html)||'';
+    const accent=plan.sections?.[i]?.accent||(design.sections.accent==='auto'?autoAccent(headingText(h2)):null);
+    const c=accentH2(chunk,accent);
+    const picture=spec.composition==='media'&&!hasFigure(c)&&pool.length?pictureTag(pool[turn++%pool.length],slotOpts):null;
+    const other=design.sections.mediaStart==='end'?'start':'end';const side=spec.composition==='media'?(mediaN++%2===0?design.sections.mediaStart:other):undefined;
+    const id=headingId(h2);
+    return{...spec,id,weight:weightOf(wordCount(chunk)),html:renderBand(c,spec,{svg:iconSvg,sections:design.sections,picture,side,hint:hints[i],icon:plan.sections?.[i]?.icons?.[0]})};
+  });
+}
+const toc=tocEntries(chunks);
+const language=site.i18n.locales.find(l=>l.code===page?.locale);
+const tocLabel=language?.tocLabel||'On this page';
+const showToc=toc.length>=4;
+// A7: configured ad slots between sections, never next to a call-to-action band, never on legal/utility pages.
+const mon=loadMonetization(site as any);const adsOn=!!mon.ads&&pageTakesAds(page);
+const laid:any[]=bandsMode?bands:sections;
+const adsAfter=(i:number)=>!adsOn?[]:slotsAfter(mon,i,laid.length).filter(()=>laid[i]?.composition!=='cta'&&laid[i+1]?.composition!=='cta');
+const adLabel=(language as any)?.adLabel||'Advertisement';
+---
+<Hero page={page} site={site} facts={facts} lead={heroLead} panel={heroPanel} picture={heroPicture}/>
+{bandsMode?<div class="bands" data-layout="bands" data-align={design.sections.align} data-steps={design.sections.steps} data-cards={design.sections.cards}>
+  {bands.map((s,i)=><><section class="band" data-band={s.band} data-composition={s.composition} data-weight={s.weight} aria-labelledby={s.id}><div class="band-in" set:html={s.html}/></section>{adsAfter(i).map((slot:any)=><AdSlot slot={slot} network={mon.ads!.network} client={mon.ads!.client} label={adLabel}/>)}</>)}
+  {closingLine&&<div class="band band-close" data-band={bands.at(-1)?.band||'white'}><div class="band-in"><p class="b-closing" set:html={closingLine}/></div></div>}
+  {!closingLine&&closing&&page?.role!=='utility'&&<div class="band band-close" data-band={bands.at(-1)?.band||'white'}><div class="band-in"><p class="b-closing">{closing.title} <a href="#content">{closing.label}</a></p></div></div>}
+  {faqSchema&&<script type="application/ld+json" set:html={jsonLd(faqSchema)}/>}
+</div>:
+<div class="doc" data-toc={showToc&&layout==='article'?'yes':'no'} data-layout={layout} data-header={layout==='landing'?'centered':design.components.sectionHeader} data-card={design.components.card} data-alt={design.alternate?'yes':'no'}>
+  {showToc&&<details class="toc"><summary>{tocLabel}</summary><ol>{toc.map(t=><li><a href={`#${t.id}`}>{t.text}</a></li>)}</ol></details>}
+  <article class="prose">
+    {intro&&<div class="lede-block" set:html={introPanels(groupFigures(wrapTables(intro)))}/>}
+    {sections.map((s,i)=><><section data-composition={s.composition} data-weight={s.weight} data-fit={s.fit?'yes':'no'} set:html={s.html}/>{adsAfter(i).map((slot:any)=><AdSlot slot={slot} network={mon.ads!.network} client={mon.ads!.client} label={adLabel}/>)}</>)}
+    {closing&&page?.role!=='utility'&&<aside class="closing"><p>{closing.title}</p><a href="#content">{closing.label}</a></aside>}
+    {faqSchema&&<script type="application/ld+json" set:html={jsonLd(faqSchema)}/>}
+  </article>
+</div>}
+<style is:global>
+/* ---------- layout: content column + sticky table of contents ---------- */
+.doc{width:min(calc(100% - 2rem),var(--max));margin-inline:auto;padding-block:var(--space-section);display:grid;gap:1.5rem;grid-template-columns:minmax(0,1fr)}
+.doc[data-toc=no]{max-width:52rem}
+@media(min-width:64rem){.doc[data-toc=yes]{grid-template-columns:15.5rem minmax(0,1fr);gap:3rem}}
+@media(max-width:42rem){.doc{width:min(calc(100% - 1.25rem),var(--max))}}
+.toc{align-self:start;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:.25rem}
+.toc summary{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:2.75rem;padding:.4rem .85rem;font-weight:800;color:var(--heading);cursor:pointer;list-style:none;border-radius:calc(var(--radius) - 4px)}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:"";width:1rem;height:1rem;background:currentColor;-webkit-mask:var(--chev) center/contain no-repeat;mask:var(--chev) center/contain no-repeat;transition:transform .2s}
+.toc[open] summary::after{transform:rotate(180deg)}
+.toc ol{list-style:none;margin:0;padding:.25rem .5rem .6rem;display:grid;gap:.1rem;counter-reset:toc}
+.toc li{counter-increment:toc}
+.toc a{display:grid;grid-template-columns:1.5rem 1fr;gap:.4rem;padding:.4rem .5rem;border-radius:.5rem;color:var(--body);text-decoration:none;font-size:.93rem;line-height:1.35}
+.toc a::before{content:counter(toc);color:var(--accent);font-weight:800;font-variant-numeric:tabular-nums}
+.toc a:hover{background:var(--accent-soft);color:var(--heading)}
+@media(min-width:64rem){.toc{position:sticky;inset-block-start:calc(var(--header-h) + 1rem);max-height:calc(100vh - var(--header-h) - 2rem);overflow:auto}.toc summary{cursor:default}.toc summary::after{display:none}}
+:root{--chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");--arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E")}
+[id]{scroll-margin-block-start:calc(var(--header-h) + 1rem)}
+
+/* ---------- reading experience ---------- */
+.prose{min-width:0}
+.prose p,.prose li{max-width:none}
+.lede-block{margin-block-end:.5rem;padding-block-end:1.25rem}
+.lede-block>p:first-child{font-size:1.18em;line-height:1.6;color:var(--heading)}
+.prose a{text-decoration-thickness:1px;text-underline-offset:.22em}.prose a:hover{text-decoration-thickness:2px}
+.prose strong{color:var(--heading)}
+.prose ul,.prose ol{padding-inline-start:1.3rem}.prose li{margin-block:.35rem}.prose li::marker{color:var(--accent);font-weight:700}
+.prose h3{color:var(--heading);font-size:1.25rem;line-height:1.3;margin:1.8rem 0 .5rem;display:flex;align-items:baseline;gap:.6rem}
+.prose h3::before{content:"";flex:none;width:.55rem;height:.55rem;border-radius:.15rem;background:var(--accent);transform:translateY(-.08em) rotate(45deg)}
+.qa summary h3{display:block}.qa summary h3::before{display:none}
+/* hierarchy: sections are numbered when the page has a table of contents (same numbers); the opening sentence of a
+   section leads; sub-headings group their content into blocks so level 3 reads as a second tier */
+.prose{counter-reset:sec}
+.prose>section{counter-increment:sec}
+.doc[data-toc=yes] .prose>section:not([data-composition=cta]):not([data-composition=evidence])>h2::before{content:counter(sec,decimal-leading-zero);display:flex;align-items:center;width:fit-content;height:auto;padding:.2rem .65rem;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-size:.8rem;font-weight:800;letter-spacing:.08em;font-variant-numeric:tabular-nums;margin-block-end:.7rem}
+.prose>section:not([data-composition=cta])>h2+p{font-size:1.06em;line-height:1.65;color:var(--heading)}
+.subs{display:grid;gap:0;margin-block-start:.5rem}
+.sub>:first-child{margin-block-start:0}.sub>:last-child{margin-block-end:0}
+.subs[data-layout=stack] .sub{padding-block:1.25rem;border-block-start:1px solid var(--line)}
+.subs[data-layout=stack] .sub:first-child{border-block-start:0}
+.subs[data-layout=grid]{grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.subs[data-layout=grid] .sub{padding:1.15rem 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.subs[data-layout=grid] .sub h3{margin-block-start:0;font-size:1.1rem}
+/* images: registered screenshots/photos; phone captures stay narrow, two or more sit side by side */
+.shot{margin:1.5rem 0;max-width:100%}
+.shot img{display:block;width:100%;height:auto;border-radius:calc(var(--radius) - 4px);border:1px solid var(--line);box-shadow:var(--shadow);background:var(--tint)}
+.shot[data-orientation=portrait]{max-width:min(100%,19rem)}
+.shot[data-orientation=landscape]{max-width:min(100%,40rem)}
+.shot figcaption{margin-block-start:.6rem;font-size:.88rem;line-height:1.45;color:var(--body);padding-inline-start:.75rem;border-inline-start:3px solid var(--accent-soft)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:1.25rem;align-items:start;margin-block:1.5rem}
+.shots>.shot{margin:0;max-width:none}
+@media(max-width:42rem){.shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}.shots[data-count="3"]>.shot:last-child{grid-column:1 / -1;max-width:min(100%,16rem);justify-self:center}.shot[data-orientation=portrait]{margin-inline:auto}}
+
+/* ---------- sections: calm by default, spacing follows how much each one holds ---------- */
+.prose>section{--pad:2.25rem;padding-block:var(--pad);border-block-start:1px solid var(--line)}
+.prose>section:first-child,.lede-block+section{border-block-start:0}
+.prose>section[data-weight=short]{--pad:1.4rem}
+.prose>section[data-weight=long]{--pad:3rem}
+.prose h2{color:var(--heading);font-size:var(--h2-d);line-height:1.15;letter-spacing:-.02em;margin:0 0 1rem}
+.prose h2::before{content:"";display:block;width:2.5rem;height:.3rem;border-radius:99px;background:var(--accent);margin-block-end:.7rem}
+
+/* panels: sections that carry structure (table, cards, steps, FAQ) sit on a tinted surface so the page alternates open
+   reading and framed blocks; plain prose stays open. Section eyebrow (author-supplied in the section plan) is a small pill. */
+.prose>section:is([data-composition=table],[data-composition=faq][data-fit=yes],[data-composition=cards][data-fit=yes],[data-composition=steps][data-fit=yes]){background:var(--tint);border:1px solid var(--line);border-radius:calc(var(--radius) + 4px);padding:clamp(1.25rem,3vw,2rem);margin-block:1.5rem}
+.prose>section:is([data-composition=cards],[data-composition=steps])[data-fit=yes]>:is(h2,.sec-eyebrow){text-align:center}
+.prose>section:is([data-composition=cards],[data-composition=steps])[data-fit=yes]>h2::before{margin-inline:auto}
+.prose>section:is([data-composition=cards],[data-composition=steps])[data-fit=yes]>h2+p{text-align:center;max-width:46rem;margin-inline:auto}
+.sec-eyebrow{display:inline-block;margin:0 0 .7rem;padding:.25rem .75rem;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-size:.74rem;font-weight:800;letter-spacing:var(--label-space,.1em);text-transform:var(--label-case,uppercase)}
+.prose>section>.sec-eyebrow+h2::before{display:none}
+.prose>section>.sec-eyebrow{display:table}
+.prose>section:is([data-composition=cards],[data-composition=steps])[data-fit=yes]>.sec-eyebrow{margin-inline:auto}
+.prose>section:is([data-composition=table],[data-composition=faq],[data-composition=cards],[data-composition=steps])+section{border-block-start:0}
+/* tables: key facts / comparisons as an elevated card, header tinted dark, zebra rows */
+.table-scroll{max-width:100%;overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);margin-block:1.25rem;-webkit-overflow-scrolling:touch}
+.table-scroll:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.prose table{width:100%;border-collapse:separate;border-spacing:0;margin:0}
+.prose th,.prose td{padding:.8rem 1rem;border-block-end:1px solid var(--line);text-align:start;vertical-align:top;overflow-wrap:anywhere}
+.prose thead th{background:var(--heading);color:white;font-weight:750;white-space:nowrap}
+.prose tbody tr:nth-child(even) td{background:var(--tint)}
+.prose tbody td:first-child{font-weight:650;color:var(--heading)}
+.prose tbody tr:last-child td{border-block-end:0}
+@media(max-width:42rem){.prose th,.prose td{padding:.65rem .8rem}.prose table{min-width:34rem}}
+
+/* steps (>=3): numbered cards */
+[data-composition=steps][data-fit=yes] ol{list-style:none;padding:0;counter-reset:step}
+[data-composition=steps][data-fit=yes] li{counter-increment:step;position:relative;margin-block:.75rem;padding:1rem 1.1rem 1rem 3.6rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+[data-composition=steps][data-fit=yes] li::before{content:counter(step);position:absolute;inset-inline-start:1rem;inset-block-start:.95rem;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.95rem}
+[dir=rtl] [data-composition=steps][data-fit=yes] li{padding:1rem 3.6rem 1rem 1.1rem}
+
+/* cards (>=3): responsive grid */
+[data-composition=cards][data-fit=yes] ul{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;list-style:none;padding:0}
+[data-composition=cards][data-fit=yes] ul:has(>li:nth-child(4):last-child){--cols:2}
+[data-composition=cards][data-fit=yes] li{flex:1 1 max(min(15rem,100%),calc((100% - (var(--cols) - 1) * 1rem) / var(--cols)));max-width:calc((100% - (var(--cols) - 1) * 1rem) / var(--cols));margin:0;padding:1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* evidence: a calm callout that keeps claim and source together */
+.prose>section[data-composition=evidence]{margin-block:1.25rem;padding:1.5rem 1.6rem;background:var(--tint);border:1px solid color-mix(in srgb,var(--accent) 22%,transparent);border-inline-start:.35rem solid var(--accent);border-radius:var(--radius)}
+.prose>section[data-composition=evidence] h2::before{display:none}
+
+/* cta: the page's second (and last) loud moment */
+.prose>section[data-composition=cta]{margin-block:1.5rem;padding:2.5rem 2rem;text-align:center;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));border:0;border-radius:var(--radius);box-shadow:var(--shadow)}
+.prose>section[data-composition=cta] :is(h2,h3,p,li,strong){color:#fff}
+.prose>section[data-composition=cta] a{color:#fff;font-weight:700}
+.prose>section[data-composition=cta] h2::before{margin-inline:auto;background:#fff}
+
+/* faq: native accordions */
+.qa{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin-block:.6rem}
+.qa summary{position:relative;display:block;padding:.9rem 3rem .9rem 1.1rem;cursor:pointer;list-style:none;border-radius:var(--radius)}
+[dir=rtl] .qa summary{padding:.9rem 1.1rem .9rem 3rem}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary h3{margin:0;font-size:1.05rem;line-height:1.4}
+.qa summary::after{content:"";position:absolute;inset-inline-end:1.1rem;inset-block-start:50%;width:1rem;height:1rem;margin-block-start:-.5rem;background:var(--accent);-webkit-mask:var(--chev) center/contain no-repeat;mask:var(--chev) center/contain no-repeat;transition:transform .2s}
+.qa[open] summary::after{transform:rotate(180deg)}
+.qa[open] summary{border-end-start-radius:0;border-end-end-radius:0}
+.qa-body{padding:.1rem 1.1rem 1rem}.qa-body>:first-child{margin-block-start:0}.qa-body>:last-child{margin-block-end:0}
+@media(max-width:47.99rem){[data-composition=cards][data-fit=yes] li{max-width:100%}}
+@media(max-width:64rem){.prose h2{font-size:var(--h2-t)}body{font-size:var(--p-t)}}
+@media(max-width:42rem){.prose h2{font-size:var(--h2-m)}body{font-size:var(--p-m)}.prose>section{--pad:1.75rem}.prose>section[data-weight=short]{--pad:1.1rem}.prose>section[data-composition=cta]{padding:2rem 1.25rem}}
+@media(prefers-reduced-motion:reduce){.toc summary::after,.qa summary::after{transition:none}}
+
+/* ================= A6 design system: per-site variants (Design Profile components, layout, rhythm) ================= */
+.prose h2,.prose h3{font-family:var(--font-heading);font-weight:var(--heading-weight)}
+.prose h2 .accent{color:var(--accent)}
+/* centred section header: label pill, heading (accent word), first sentence as a short lede */
+.doc[data-header=centered] .prose>section:not([data-composition=evidence])>:is(h2,.sec-eyebrow){text-align:center;margin-inline:auto}
+.doc[data-header=centered] .prose>section:not([data-composition=evidence])>.sec-eyebrow{display:table}
+.doc[data-header=centered] .prose>section:not([data-composition=evidence])>h2{max-width:30ch}
+.doc[data-header=centered] .prose>section:not([data-composition=evidence])>h2::before{margin-inline:auto}
+.doc[data-header=centered] .prose>section:not([data-composition=evidence],[data-composition=prose])>h2+p{text-align:center;max-width:44rem;margin-inline:auto;color:var(--body)}
+/* landing pages: full-width bands, wide grids, reading text kept to a readable measure */
+.doc[data-layout=landing]{max-width:var(--max)}
+.doc[data-layout=landing] .lede-block{max-width:46rem;width:100%;margin-inline:auto}
+.doc[data-layout=landing] .toc{position:static;max-height:none;max-width:40rem;margin-inline:auto;width:100%}
+.doc[data-layout=landing] .prose>section{border-block-start:0;padding-block:var(--space-section)}
+.doc[data-layout=landing] .prose>section[data-composition=prose]>:is(p,ul,ol,.subs[data-layout=stack],.shot,.table-scroll){max-width:46rem;margin-inline:auto}
+.doc[data-layout=landing] .prose>section:is([data-composition=table],[data-composition=faq],[data-composition=cards],[data-composition=steps]){background:none;border:0;border-radius:0;margin-block:0;padding-inline:0}
+.doc[data-layout=landing] .prose>section[data-composition=faq]>:not(h2,.sec-eyebrow,p:first-of-type){max-width:52rem;margin-inline:auto}
+/* alternating bands: every second section sits on the tint, edge to edge */
+.doc[data-alt=yes] .prose>section:nth-of-type(even):not([data-composition=cta],[data-composition=evidence]){background:var(--tint);box-shadow:0 0 0 100vmax var(--tint);clip-path:inset(0 -100vmax)}
+/* card tiles and card styles (shadow, ring, filled) */
+.tile{display:grid;place-items:center;width:2.75rem;height:2.75rem;margin-block-end:.9rem;border-radius:calc(var(--radius) * .7);background:var(--grad);color:#fff;font-family:var(--font-heading);font-weight:800;font-size:.85rem;letter-spacing:.02em;box-shadow:var(--shadow-accent)}
+[data-composition=cards][data-fit=yes] li.has-tile{padding:1.4rem}
+[data-composition=cards][data-fit=yes] li.has-tile>strong:first-of-type{display:block;font-family:var(--font-heading);font-size:1.12rem;margin-block-end:.35rem}
+.subs[data-layout=grid] .sub.has-tile{padding:1.4rem}
+.doc[data-card=ring] :is([data-composition=cards][data-fit=yes] li,.subs[data-layout=grid] .sub){box-shadow:none;border:1px solid color-mix(in srgb,var(--accent) 22%,var(--line))}
+.doc[data-card=filled] :is([data-composition=cards][data-fit=yes] li,.subs[data-layout=grid] .sub){box-shadow:none;border-color:transparent;background:var(--accent-soft)}
+.doc[data-card=shadow] :is([data-composition=cards][data-fit=yes] li,.subs[data-layout=grid] .sub){border-color:color-mix(in srgb,var(--line) 60%,transparent);transition:transform .15s,box-shadow .15s}
+.doc[data-card=shadow] :is([data-composition=cards][data-fit=yes] li,.subs[data-layout=grid] .sub):hover{transform:translateY(-2px);box-shadow:var(--shadow-accent)}
+/* steps: a numbered row on wide screens (up to 5 steps), gradient badges, a thin connector */
+[data-composition=steps][data-fit=yes] li::before{background:var(--grad);box-shadow:var(--shadow-accent);border-radius:calc(var(--radius) * .55);width:2.2rem;height:2.2rem}
+@media(min-width:64rem){
+  .doc[data-layout=landing] [data-composition=steps][data-fit=yes] ol:not(:has(>li:nth-child(6))){display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:1rem;position:relative}
+  .doc[data-layout=landing] [data-composition=steps][data-fit=yes] ol:not(:has(>li:nth-child(6)))::before{content:"";position:absolute;inset-inline:6%;inset-block-start:2.35rem;height:2px;background:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .doc[data-layout=landing] [data-composition=steps][data-fit=yes] ol:not(:has(>li:nth-child(6)))>li{margin:0;padding:4.2rem 1.2rem 1.3rem;position:relative}
+  .doc[data-layout=landing] [data-composition=steps][data-fit=yes] ol:not(:has(>li:nth-child(6)))>li::before{inset-inline-start:1.2rem;inset-block-start:1.2rem}
+}
+/* buttons inside content follow the site's button shape */
+.prose>section[data-composition=cta]{background:var(--grad);border-radius:calc(var(--radius) + 6px)}
+/* landing: the contents list is a small pill, not a box in the middle of the page */
+.doc[data-layout=landing] .toc{width:fit-content;min-width:min(100%,16rem);border-radius:calc(var(--radius) + 4px)}
+.doc[data-layout=landing] .toc:not([open]){border-radius:999px}
+/* landing: reading sections are editorial two-column (heading beside its text) on wide screens */
+@media(min-width:64rem){
+  .doc[data-layout=landing] .prose>section[data-composition=prose]:not(:has(.subs[data-layout=grid])){display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr);column-gap:3.5rem;align-content:start}
+  .doc[data-layout=landing] .prose>section[data-composition=prose]:not(:has(.subs[data-layout=grid]))>*{grid-column:2;margin-inline:0;max-width:44rem}
+  .doc[data-layout=landing] .prose>section[data-composition=prose]:not(:has(.subs[data-layout=grid]))>:is(h2,.sec-eyebrow){grid-column:1;grid-row:1 / span 60;align-self:start;position:sticky;inset-block-start:calc(var(--header-h) + 1.5rem);text-align:start;margin:0}
+  .doc[data-layout=landing] .prose>section[data-composition=prose]:not(:has(.subs[data-layout=grid]))>h2::before{margin-inline:0}
+}
+.doc[data-layout=landing] .prose>section:not([data-composition=prose])>:is(p,h2+p){max-width:46rem;margin-inline:auto;text-align:center}
+.doc[data-layout=landing] .prose>section[data-composition=table] .table-scroll{max-width:56rem;margin-inline:auto}
+.doc[data-layout=landing] .prose>section[data-composition=steps][data-fit=yes] ol{max-width:100%}
+/* opening block: label + list pairs as two panels */
+.io{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin-block:1.5rem 0;text-align:start}
+.io-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;box-shadow:var(--shadow)}
+.io-card>p{margin:0 0 .4rem;font-weight:700;color:var(--heading)}
+.io-card ul{margin:0;padding-inline-start:1.1rem}
+/* landing contents: centred jump links in one wrapping row */
+.doc[data-layout=landing] .toc{width:100%;max-width:60rem;background:none;border:0;box-shadow:none;border-radius:0;padding:0;text-align:center}
+.doc[data-layout=landing] .toc summary{justify-content:center;font-size:.9rem;min-height:2.75rem}
+.doc[data-layout=landing] .toc ol{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;padding:.25rem 0}
+.doc[data-layout=landing] .toc a{display:inline-flex;align-items:center;min-height:2.25rem;padding:.35rem .9rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;font-size:.87rem;text-align:start}
+.doc[data-layout=landing] .toc a::before{display:none}
+.sec-mark{display:grid;place-items:center;width:3rem;height:3rem;margin:0 auto .9rem;border-radius:var(--radius);background:var(--accent-soft);color:var(--accent)}
+.prose>section:has(>.sec-mark)>h2::before{display:none!important}
+/* closing call to action: the page ends on the brand, not on the last FAQ line */
+.closing{margin-block:var(--space-section) 0;padding:clamp(2rem,5vw,3.25rem) 1.25rem;border-radius:calc(var(--radius) + 4px);background:var(--accent);color:#fff;text-align:center}
+.closing p{margin:0 0 1.1rem;font-family:var(--font-heading);font-weight:var(--heading-weight);font-size:var(--h2-d);line-height:1.25;text-wrap:balance}
+.prose .closing a{display:inline-flex;align-items:center;min-height:3rem;padding:.6rem 1.6rem;border-radius:var(--btn-radius);background:#fff;color:var(--accent);font-weight:700;text-decoration:none}
+.closing :focus-visible{outline-color:#fff}
+/* long reading sections: the first paragraph carries the point */
+.doc[data-layout=landing] .prose>section[data-composition=prose]>h2+p{font-size:1.18em;line-height:1.6}
+/* landing contents: one swipeable row instead of a wall of links */
+.doc[data-layout=landing] .toc{max-width:100%;min-width:0}
+.doc[data-layout=landing] .toc ol{flex-wrap:nowrap;justify-content:safe center;overflow-x:auto;scroll-snap-type:x proximity;padding-block:.25rem .6rem}
+.doc[data-layout=landing] .toc li{flex:none;margin:0;scroll-snap-align:start}
+@media (pointer:coarse){.doc[data-layout=landing] .toc a{min-height:2.75rem}}
+/* ================= band layout (Design Profile layout.page "bands"; markup from src/lib/compose.mjs) =================
+   Full-width colour bands that alternate (never two neighbours alike), each with its own composition. Every colour,
+   radius, shadow and size is a site token (src/lib/bands.mjs). */
+.band{background:var(--band-white);padding-block:var(--band-space-m)}
+@media(min-width:48rem){.band{padding-block:var(--band-space-d)}}
+.band[data-band=tint]{background:var(--band-tint)}.band[data-band=page]{background:var(--band-page)}
+.band[data-band=ink]{background:var(--band-ink);color:var(--on-ink)}.band[data-band=brand]{background:var(--band-brand);color:var(--on-brand)}
+.band-in{width:min(calc(100% - 2.5rem),var(--max));margin-inline:auto}
+.band:is([data-composition=figures],[data-composition=cases],[data-composition=table]) .band-in{max-width:62rem}
+.band:is([data-composition=statement],[data-composition=evidence],[data-composition=cta],[data-composition=prose]) .band-in{max-width:48rem}
+.band h2{font-family:var(--font-heading);font-weight:var(--heading-weight);font-size:clamp(var(--h2-m),1rem + 2.2vw,var(--h2-d));line-height:1.2;letter-spacing:var(--tracking);color:var(--heading);margin:0;text-wrap:balance}
+.band h2 .accent{color:var(--accent)}
+.band h3{font-family:var(--font-heading);font-size:clamp(var(--h3-m),.9rem + .4vw,var(--h3-d));font-weight:var(--h3-weight);line-height:1.35;color:var(--heading);margin:0 0 .5rem}
+.band strong{font-weight:var(--strong-weight);color:var(--heading)}
+.band p{margin:0 0 1rem}.band-in>:last-child,.band-in>div>:last-child{margin-block-end:0}
+.band a{color:var(--accent);text-underline-offset:.2em;font-weight:500}
+.band[data-band=ink] :is(h2,h3,strong){color:#fff}.band[data-band=ink] h2 .accent{color:var(--brand-soft)}.band[data-band=ink] a{color:#fff}
+.band[data-band=ink] :focus-visible{outline-color:#fff}
+/* section header: icon mark, heading (accent words), the opening sentence as lead */
+.bands[data-align=center] .band:not([data-composition=split],[data-composition=media],[data-composition=reading]) :is(.b-head,.b-notes){text-align:center;max-width:48rem;margin-inline:auto}
+.bands[data-align=center] .band :is(.b-head,.b-notes) :is([data-long],[data-long] *){text-align:start}.b-notes[data-long]{max-width:46rem}
+.b-lead{margin-block-start:1.1rem;font-size:clamp(var(--lead-m),.9rem + .45vw,var(--lead-d));line-height:1.6;color:var(--body)}.b-lead p{margin:0}
+.band[data-band=ink] .b-lead{color:var(--on-ink)}
+.b-tile{display:inline-grid;place-items:center;flex:none;width:3.25rem;height:3.25rem;border-radius:var(--r-card);background:var(--band-brand);color:var(--on-brand)}
+.b-tile svg{width:1.5rem;height:1.5rem}
+.b-head>.b-tile{background:var(--secondary-soft,var(--band-tint));color:var(--secondary,var(--accent));margin-block-end:1.1rem}
+.band[data-band=tint] .b-head>.b-tile{background:var(--band-white)}
+.band[data-band=ink] .b-tile{background:color-mix(in srgb,var(--brand-soft) 16%,transparent);color:var(--brand-soft)}
+.b-notes{margin-block-start:1.5rem}.b-notes+:is(.b-steps,.b-cards,.b-groups,.b-table,.b-qa){margin-block-start:2rem}
+/* lists keep list semantics (role=list) with a brand dot */
+.band :is(.b-card,.b-split-body,.b-media-text,.b-reading-body,.b-q,.b-body,.b-notes,.b-statement) ul,.intro-panel ul{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.55rem}
+.band :is(.b-card,.b-split-body,.b-media-text,.b-reading-body,.b-q,.b-body,.b-notes,.b-statement) ul>li,.intro-panel ul>li{position:relative;padding-inline-start:1.3rem;margin:0}
+.band :is(.b-card,.b-split-body,.b-media-text,.b-reading-body,.b-q,.b-body,.b-notes,.b-statement) ul>li::before,.intro-panel ul>li::before{content:"";position:absolute;inset-inline-start:0;inset-block-start:.65em;width:.5rem;height:.5rem;border-radius:50%;background:var(--secondary,var(--accent))}
+.band :is(.b-card,.b-split-body,.b-media-text,.b-reading-body,.b-q,.b-body) ol{padding-inline-start:1.3rem}.band ol>li::marker{color:var(--secondary,var(--accent));font-weight:700}
+/* code and formula blocks use the site's ink, not a highlighter theme's own grey */
+.band pre{background-color:var(--band-ink)!important;border-radius:var(--r-card);padding:1.1rem 1.25rem}
+/* links on tinted grounds are a shade darker than the accent, so they stay above 4.5:1 */
+.bands .band:not(.band-close):is([data-band=tint],[data-band=page]) a:not([class]),.hero-panel a:not([class]),.intro-panel a:not([class]){color:color-mix(in srgb,var(--accent) 84%,#000)}
+/* card surfaces */
+:is(.b-steps>li,.b-cards>li,.b-card,.b-q){background:var(--band-white);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--sh-rest);padding:clamp(1.25rem,2.5vw,1.75rem);margin:0;text-align:start}
+/* step row: large numbers joined by a line; stacked on phones */
+.b-steps{list-style:none;margin:2.75rem 0 0;padding:0;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));counter-reset:b;position:relative}
+@media(min-width:64rem){.b-steps:has(>li:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))}}
+.b-steps>li{counter-increment:b;position:relative}
+.b-steps>li::before{content:counter(b);display:block;font-family:var(--font-heading);font-weight:var(--heading-weight);font-size:3.25rem;line-height:1;color:var(--secondary,var(--accent));margin-block-end:.9rem;font-variant-numeric:tabular-nums}
+@media(min-width:64rem){.bands[data-steps=row] .b-steps::before{content:"";position:absolute;inset-inline:3rem;inset-block-start:3.4rem;height:2px;background:color-mix(in srgb,var(--secondary,var(--accent)) 30%,transparent)}}
+.bands[data-steps=cards] .b-steps>li{padding-inline-start:4.25rem}
+.bands[data-steps=cards] .b-steps>li::before{position:absolute;inset-inline-start:1.25rem;inset-block-start:1.4rem;width:2.2rem;height:2.2rem;border-radius:50%;display:grid;place-items:center;font-size:1rem;background:var(--secondary,var(--accent));color:#fff;margin:0}
+.b-steps>li>strong:first-child,.b-cards>li>div>strong:first-child{display:block;font-family:var(--font-heading);font-size:clamp(var(--h3-m),.9rem + .4vw,var(--h3-d));line-height:1.35;margin-block-end:.35rem}
+/* feature cards with icon tiles */
+.b-cards{list-style:none;margin:2.75rem 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem}
+.b-cards>li{flex:1 1 17rem;max-width:23rem}.b-cards>li>.b-tile{margin-block-end:1.1rem}.b-cards>li>div>:last-child{margin-block-end:0}
+.bands[data-cards=side] .b-cards>li{display:flex;gap:1rem;align-items:flex-start;max-width:30rem}.bands[data-cards=side] .b-cards>li>.b-tile{margin:0}
+/* groups (sub-headings as cards, device icons from their words) */
+.b-groups{display:grid;gap:1.25rem;margin-block-start:2.75rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))}
+.b-groups[data-wide=yes]{grid-template-columns:minmax(0,1fr);max-width:52rem;margin-inline:auto}
+.b-card-head{display:flex;align-items:center;gap:.9rem;margin-block-end:1rem}.b-card-head h3{margin:0}.b-card>:last-child{margin-block-end:0}
+/* figures and cases tables: raised, header cells kept, scroll inside the card if ever too wide */
+.b-table{margin-block-start:2.25rem;background:var(--band-white);border-radius:var(--r-panel);box-shadow:var(--sh-raised);overflow-x:auto}
+.b-table:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.b-table table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;overflow-wrap:break-word}
+.b-table th{background:var(--band-ink);color:#fff;font-weight:600;text-align:start;padding:.9rem clamp(.7rem,2vw,1.5rem)}
+.b-table td{padding:.9rem clamp(.7rem,2vw,1.5rem);border-block-start:1px solid var(--line);vertical-align:top;color:var(--body)}
+.b-table td:first-child{font-weight:600;color:var(--heading)}
+.b-table[data-kind=figures] td:last-child{font-family:var(--font-heading);font-size:clamp(1rem,.8rem + 1.1vw,1.5rem);font-weight:700;color:var(--secondary,var(--accent));white-space:nowrap}
+@media(max-width:40rem){
+  .b-table[data-kind=cases]{background:none;box-shadow:none;border-radius:0;overflow:visible}
+  .b-table[data-kind=cases] :is(table,tbody,tr,td){display:block}
+  .b-table[data-kind=cases] thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .b-table[data-kind=cases] tr{background:var(--band-white);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--sh-rest);padding:1rem 1.1rem;margin-block-end:.9rem}
+  .b-table[data-kind=cases] td{border:0;padding:.25rem 0}
+  .b-table[data-kind=cases] td[data-label]:not(:first-child)::before{content:attr(data-label);display:block;font-size:.8rem;font-weight:600;color:var(--body)}
+  .b-table[data-kind=figures] table{font-size:.9rem}
+}
+/* split panel: brand (or ink) side with the heading, the text on white */
+.b-split{display:flex;flex-wrap:wrap;border-radius:var(--r-panel);overflow:hidden;box-shadow:var(--sh-raised);background:var(--band-white);text-align:start}
+.b-split-side{flex:1 1 17rem;background:var(--band-brand);color:var(--on-brand);padding:clamp(1.75rem,4vw,3rem);display:flex;flex-direction:column;justify-content:center;gap:1.25rem}
+.b-split[data-variant=ink] .b-split-side{background:var(--band-ink)}
+.band .b-split-side h2{color:var(--on-brand)}.band .b-split-side h2 .accent{color:var(--brand-soft)}
+.b-split-side .b-tile{background:color-mix(in srgb,var(--on-brand) 16%,transparent);color:var(--on-brand)}
+.b-split-body{flex:2 1 24rem;min-width:0;padding:clamp(1.75rem,4vw,3rem)}
+/* picture and text, sides alternating down the page */
+.b-media{display:flex;flex-wrap:wrap;gap:2.5rem 4rem;align-items:center;text-align:start}
+.b-media[data-side=start]{flex-direction:row-reverse}
+.b-media-text{flex:1 1 24rem;min-width:0}.b-media-text>h2{margin-block:1.25rem 1.5rem}.b-media-text>h2:first-child{margin-block-start:0}
+.b-media-pic{flex:0 1 auto;margin-inline:auto}.b-pic{margin:0}.b-media-pic .shot{margin:0}
+/* wide screens: the picture keeps its column beside long text and stays in view while the text scrolls */
+@media(min-width:64rem){.b-media{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}.b-media[data-side=start]{grid-template-columns:auto minmax(0,1fr)}.b-media[data-side=start]>.b-media-pic{order:-1}.b-media:has(.b-media-text :is(h3,table,.b-table)){align-items:start}.b-media:has(.b-media-text :is(h3,table,.b-table))>.b-media-pic{position:sticky;inset-block-start:calc(var(--header-h) + 2rem)}.b-media-pic{max-width:22rem}}
+.pic{display:block;height:auto;max-width:100%;margin-inline:auto}
+/* reading block: heading beside a narrow column */
+.b-reading{display:grid;gap:1.25rem 4rem;grid-template-columns:minmax(0,1fr);text-align:start}
+.b-reading-head h2{margin-block-start:1rem}.b-reading-head h2:first-child{margin:0}
+@media(min-width:64rem){.b-reading{grid-template-columns:minmax(0,19rem) minmax(0,44rem);justify-content:center}.b-reading-head{position:sticky;inset-block-start:calc(var(--header-h) + 2rem);align-self:start}}
+.b-statement{margin-block-start:1.4rem}.b-body{margin-block-start:1.5rem}
+.band[data-composition=statement] .band-in{text-align:center}
+/* visible questions: real h3 headings in a grid, nothing hidden */
+.b-qa{display:grid;gap:1rem;margin-block-start:2.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr))}
+.band .b-q h3{font-size:clamp(1rem,.95rem + .2vw,1.1rem);line-height:1.4}.b-q>:last-child{margin-block-end:0}
+.bands .qa{text-align:start}
+/* closing block: the page's own last line on the brand colour */
+.band.band-close{padding-block-start:0}.band:has(+.band-close){padding-block-end:clamp(1.5rem,4vw,3rem)}
+.b-closing{margin:0;background:var(--band-brand);color:var(--on-brand);border-radius:var(--r-panel);padding:clamp(2rem,5vw,3.5rem) 1.5rem;text-align:center;font-family:var(--font-heading);font-weight:var(--heading-weight);font-size:clamp(1.3rem,1rem + 1.3vw,2rem);line-height:1.35;text-wrap:balance}
+.band .b-closing a{color:var(--on-brand);text-decoration-thickness:2px;font-weight:inherit}.b-closing :focus-visible{outline-color:var(--on-brand)}
+/* intro panel (inside the hero): paragraphs one side, label + list pairs the other */
+/* the card after the hero: calm text on top, each list as its own tinted box with check marks, short facts as pills */
+.intro-panel{display:grid;gap:1.25rem;max-width:60rem;margin-inline:auto;background:var(--band-white);color:var(--body);border-radius:var(--r-panel);box-shadow:var(--sh-raised);padding:clamp(1.25rem,3vw,2rem);text-align:start}
+.intro-panel p{margin:0 0 .6rem}.intro-panel :is(.ip-text,.ip-box)>:last-child{margin-block-end:0}.intro-panel strong{color:var(--heading);font-weight:var(--strong-weight)}
+.ip-text{font-size:1.0625rem;line-height:1.7}
+.ip-boxes{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+.ip-box{background:var(--band-tint,var(--accent-soft));border-radius:var(--r-card);padding:1.1rem 1.25rem}
+.ip-box>p:first-child{font-weight:700;color:var(--heading);margin-block-end:.75rem}
+.intro-panel .ip-box ul{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.intro-panel .ip-box ul>li{position:relative;padding-inline-start:1.9rem;margin:0;line-height:1.5}
+.intro-panel .ip-box ul>li::before{content:"";position:absolute;inset-inline-start:0;inset-block-start:.12em;width:1.25rem;height:1.25rem;border-radius:50%;background:var(--secondary,var(--accent));-webkit-mask:none;mask:none}
+.intro-panel .ip-box ul>li::after{content:"";position:absolute;inset-inline-start:.42rem;inset-block-start:.32em;width:.3rem;height:.6rem;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.intro-panel .ip-facts{list-style:none;margin:0;padding:1rem 0 0;border-block-start:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.5rem}
+.intro-panel .ip-facts>li::before{content:none}
+.intro-panel .ip-facts>li{position:static;margin:0;padding:.4rem .85rem;border-radius:999px;background:var(--secondary-soft,var(--accent-soft));color:var(--heading);font-size:.9rem;font-weight:600;line-height:1.35}
+/* phones: the same content in less scrolling (tighter bands, cards and pictures) */
+@media(max-width:42rem){
+  .bands .band{padding-block:2.25rem}
+  .bands :is(.b-steps>li,.b-cards>li,.b-card,.b-q){padding:1rem 1.1rem}
+  .bands :is(.b-steps,.b-cards,.b-groups){gap:.75rem;margin-block-start:1.5rem}
+  .bands .b-steps>li::before{font-size:2.25rem;margin-block-end:.4rem}
+  .bands .b-cards>li>.b-tile{width:2.5rem;height:2.5rem;margin-block-end:.6rem}
+  .bands .b-head>.b-tile,.bands .sec-mark{display:none}
+  .bands :is(.b-table,.b-notes+*){margin-block-start:1.25rem}
+  .bands .pic[data-slot=landscape]{width:min(100%,16rem)}
+  .bands .b-split-side{padding-block:1rem}
+}
+@media (forced-colors:active){:is(.b-steps>li,.b-cards>li,.b-card,.b-q,.b-split,.b-table,.b-closing,.intro-panel){border:1px solid CanvasText}}
+</style>

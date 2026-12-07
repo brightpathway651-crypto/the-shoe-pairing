@@ -1,0 +1,46 @@
+{
+  "schema": "niche-pack/1",
+  "name": "local-services",
+  "description": "Physical or service-area businesses: trades, clinics, legal, home services.",
+  "voice_file": "voice-local-services.md",
+  "page_types": {
+    "service-page": {
+      "attributes": [
+        "service scope",
+        "service area",
+        "price range or how pricing works",
+        "process",
+        "licensing/insurance",
+        "reviews",
+        "contact/NAP"
+      ]
+    },
+    "location-page": {
+      "attributes": [
+        "unique local detail",
+        "service area map",
+        "local proof",
+        "NAP"
+      ]
+    }
+  },
+  "volatile_shapes": [
+    {
+      "name": "phone",
+      "regex": "(?:\\+?\\d{1,3}[\\s.-]?)?\\(?\\d{3}\\)?[\\s.-]?\\d{3}[\\s.-]?\\d{4}\\b",
+      "why": "NAP must be identical everywhere; one owner."
+    },
+    {
+      "name": "hours",
+      "regex": "\\b\\d{1,2}(?::\\d\\d)?\\s?(?:am|pm)\\s?[-–]\\s?\\d{1,2}(?::\\d\\d)?\\s?(?:am|pm)\\b",
+      "why": "Opening hours change."
+    }
+  ],
+  "trust_evidence": [
+    "license number",
+    "real reviews",
+    "real address",
+    "photos of real jobs"
+  ],
+  "collectors": []
+}

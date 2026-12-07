@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "status": "current",
+  "site": "example",
+  "pages": [
+    {
+      "translationKey": "home",
+      "path": "/",
+      "locale": "ar",
+      "role": "hub",
+      "parent": null,
+      "canonicalQuery": "إطار أسترو نظيف",
+      "contentFile": "src/content/pages/example/ar/home.md"
+    },
+    {
+      "translationKey": "home",
+      "path": "/",
+      "locale": "en",
+      "role": "hub",
+      "parent": null,
+      "canonicalQuery": "clean astro framework",
+      "contentFile": "src/content/pages/example/en/home.md"
+    },
+    {
+      "translationKey": "home",
+      "path": "/",
+      "locale": "es",
+      "role": "hub",
+      "parent": null,
+      "canonicalQuery": "marco astro limpio",
+      "contentFile": "src/content/pages/example/es/home.md"
+    },
+    {
+      "translationKey": "about",
+      "path": "/about/",
+      "locale": "en",
+      "role": "utility",
+      "parent": null,
+      "canonicalQuery": "framework architecture",
+      "contentFile": "src/content/pages/example/en/about.md"
+    },
+    {
+      "translationKey": "about",
+      "path": "/acerca/",
+      "locale": "es",
+      "role": "utility",
+      "parent": null,
+      "canonicalQuery": "arquitectura del marco astro",
+      "contentFile": "src/content/pages/example/es/about.md"
+    },
+    {
+      "translationKey": "about",
+      "path": "/البنية/",
+      "locale": "ar",
+      "role": "utility",
+      "parent": null,
+      "canonicalQuery": "بنية إطار أسترو",
+      "contentFile": "src/content/pages/example/ar/about.md"
+    }
+  ]
+}

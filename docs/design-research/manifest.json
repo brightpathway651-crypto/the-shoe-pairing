@@ -1,0 +1,3091 @@
+{
+ "sources": [
+  {
+   "id": "skills/chrome-extensions/SKILL.md",
+   "url": "skills/chrome-extensions/SKILL.md",
+   "bytes": 26273,
+   "rules": 7,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/api-calling.md",
+   "url": "skills/chrome-extensions/references/extensions/api-calling.md",
+   "bytes": 2188,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/auth-identity.md",
+   "url": "skills/chrome-extensions/references/extensions/auth-identity.md",
+   "bytes": 4030,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/content-scripts.md",
+   "url": "skills/chrome-extensions/references/extensions/content-scripts.md",
+   "bytes": 3496,
+   "rules": 5,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/context-menus.md",
+   "url": "skills/chrome-extensions/references/extensions/context-menus.md",
+   "bytes": 1844,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/csp-sandbox.md",
+   "url": "skills/chrome-extensions/references/extensions/csp-sandbox.md",
+   "bytes": 4786,
+   "rules": 5,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/declarative-net-request.md",
+   "url": "skills/chrome-extensions/references/extensions/declarative-net-request.md",
+   "bytes": 2794,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/devtools.md",
+   "url": "skills/chrome-extensions/references/extensions/devtools.md",
+   "bytes": 2875,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/icons.md",
+   "url": "skills/chrome-extensions/references/extensions/icons.md",
+   "bytes": 2755,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/media-capture.md",
+   "url": "skills/chrome-extensions/references/extensions/media-capture.md",
+   "bytes": 4779,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/message-passing.md",
+   "url": "skills/chrome-extensions/references/extensions/message-passing.md",
+   "bytes": 4188,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/omnibox.md",
+   "url": "skills/chrome-extensions/references/extensions/omnibox.md",
+   "bytes": 1813,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/permissions.md",
+   "url": "skills/chrome-extensions/references/extensions/permissions.md",
+   "bytes": 4607,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/popup-ui.md",
+   "url": "skills/chrome-extensions/references/extensions/popup-ui.md",
+   "bytes": 2372,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/prompt-api.md",
+   "url": "skills/chrome-extensions/references/extensions/prompt-api.md",
+   "bytes": 3815,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/service-worker.md",
+   "url": "skills/chrome-extensions/references/extensions/service-worker.md",
+   "bytes": 4557,
+   "rules": 5,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/side-panel.md",
+   "url": "skills/chrome-extensions/references/extensions/side-panel.md",
+   "bytes": 4460,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/storage.md",
+   "url": "skills/chrome-extensions/references/extensions/storage.md",
+   "bytes": 1963,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/tab-management.md",
+   "url": "skills/chrome-extensions/references/extensions/tab-management.md",
+   "bytes": 3748,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/extensions/user-scripts.md",
+   "url": "skills/chrome-extensions/references/extensions/user-scripts.md",
+   "bytes": 9354,
+   "rules": 5,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/webstore/chromewebstore-template.md",
+   "url": "skills/chrome-extensions/references/webstore/chromewebstore-template.md",
+   "bytes": 5730,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/webstore/privacy-policy.md",
+   "url": "skills/chrome-extensions/references/webstore/privacy-policy.md",
+   "bytes": 4225,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/webstore/review-checklist.md",
+   "url": "skills/chrome-extensions/references/webstore/review-checklist.md",
+   "bytes": 6984,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/chrome-extensions/references/webstore/store-listing.md",
+   "url": "skills/chrome-extensions/references/webstore/store-listing.md",
+   "bytes": 7991,
+   "rules": 15,
+   "inCompactFile": false
+  },
+  {
+   "id": "skills/modern-web-guidance/SKILL.md",
+   "url": "skills/modern-web-guidance/SKILL.md",
+   "bytes": 8874,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "accessibility/accessibility.md",
+   "url": "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+   "bytes": 51649,
+   "rules": 69,
+   "inCompactFile": true
+  },
+  {
+   "id": "accessibility/accessible-error-announcement.md",
+   "url": "skills/modern-web-guidance/guides/accessibility/accessible-error-announcement.md",
+   "bytes": 13642,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "accessibility/accessible-generated-content.md",
+   "url": "skills/modern-web-guidance/guides/accessibility/accessible-generated-content.md",
+   "bytes": 2201,
+   "rules": 5,
+   "inCompactFile": true
+  },
+  {
+   "id": "accessibility/respect-os-text-scale.md",
+   "url": "skills/modern-web-guidance/guides/accessibility/respect-os-text-scale.md",
+   "bytes": 7218,
+   "rules": 8,
+   "inCompactFile": true
+  },
+  {
+   "id": "built-in-ai/language-detection.md",
+   "url": "skills/modern-web-guidance/guides/built-in-ai/language-detection.md",
+   "bytes": 6807,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "built-in-ai/language-model.md",
+   "url": "skills/modern-web-guidance/guides/built-in-ai/language-model.md",
+   "bytes": 22607,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "built-in-ai/prompt-api.md",
+   "url": "skills/modern-web-guidance/guides/built-in-ai/prompt-api.md",
+   "bytes": 22607,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "built-in-ai/summarizer.md",
+   "url": "skills/modern-web-guidance/guides/built-in-ai/summarizer.md",
+   "bytes": 9566,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "built-in-ai/translator.md",
+   "url": "skills/modern-web-guidance/guides/built-in-ai/translator.md",
+   "bytes": 11338,
+   "rules": 4,
+   "inCompactFile": false
+  },
+  {
+   "id": "css/animate-to-intrinsic-sizes.md",
+   "url": "skills/modern-web-guidance/guides/css/animate-to-intrinsic-sizes.md",
+   "bytes": 5803,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "css/atrule-support-conditionals.md",
+   "url": "skills/modern-web-guidance/guides/css/atrule-support-conditionals.md",
+   "bytes": 5771,
+   "rules": 4,
+   "inCompactFile": false
+  },
+  {
+   "id": "css/calculate-with-intrinsic-sizes.md",
+   "url": "skills/modern-web-guidance/guides/css/calculate-with-intrinsic-sizes.md",
+   "bytes": 10665,
+   "rules": 8,
+   "inCompactFile": false
+  },
+  {
+   "id": "css/child-state-based-styling.md",
+   "url": "skills/modern-web-guidance/guides/css/child-state-based-styling.md",
+   "bytes": 4967,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "css/content-based-styling.md",
+   "url": "skills/modern-web-guidance/guides/css/content-based-styling.md",
+   "bytes": 5341,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "css/css-layout.md",
+   "url": "skills/modern-web-guidance/guides/css/css-layout.md",
+   "bytes": 21756,
+   "rules": 52,
+   "inCompactFile": true
+  },
+  {
+   "id": "css/css.md",
+   "url": "skills/modern-web-guidance/guides/css/css.md",
+   "bytes": 12538,
+   "rules": 22,
+   "inCompactFile": true
+  },
+  {
+   "id": "css/design-token-reactivity.md",
+   "url": "skills/modern-web-guidance/guides/css/design-token-reactivity.md",
+   "bytes": 5918,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "css/dynamic-sibling-styling.md",
+   "url": "skills/modern-web-guidance/guides/css/dynamic-sibling-styling.md",
+   "bytes": 3689,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "css/fluid-scaling.md",
+   "url": "skills/modern-web-guidance/guides/css/fluid-scaling.md",
+   "bytes": 3317,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "css/individual-transform-properties.md",
+   "url": "skills/modern-web-guidance/guides/css/individual-transform-properties.md",
+   "bytes": 3693,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "css/overflow-clipping-control.md",
+   "url": "skills/modern-web-guidance/guides/css/overflow-clipping-control.md",
+   "bytes": 8248,
+   "rules": 7,
+   "inCompactFile": true
+  },
+  {
+   "id": "css/reduce-style-repetition.md",
+   "url": "skills/modern-web-guidance/guides/css/reduce-style-repetition.md",
+   "bytes": 4011,
+   "rules": 5,
+   "inCompactFile": false
+  },
+  {
+   "id": "css/responsive-design.md",
+   "url": "skills/modern-web-guidance/guides/css/responsive-design.md",
+   "bytes": 1885,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "css/selector-atrule-combinations.md",
+   "url": "skills/modern-web-guidance/guides/css/selector-atrule-combinations.md",
+   "bytes": 3648,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "css/size-aware-styling.md",
+   "url": "skills/modern-web-guidance/guides/css/size-aware-styling.md",
+   "bytes": 2993,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "css/style-parent-with-has.md",
+   "url": "skills/modern-web-guidance/guides/css/style-parent-with-has.md",
+   "bytes": 13958,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "css/usage-aware-component-variations.md",
+   "url": "skills/modern-web-guidance/guides/css/usage-aware-component-variations.md",
+   "bytes": 5240,
+   "rules": 4,
+   "inCompactFile": false
+  },
+  {
+   "id": "forms/animated-select-picker.md",
+   "url": "skills/modern-web-guidance/guides/forms/animated-select-picker.md",
+   "bytes": 8738,
+   "rules": 7,
+   "inCompactFile": true
+  },
+  {
+   "id": "forms/autofill-address-form.md",
+   "url": "skills/modern-web-guidance/guides/forms/autofill-address-form.md",
+   "bytes": 5007,
+   "rules": 5,
+   "inCompactFile": false
+  },
+  {
+   "id": "forms/autofill-highlight-inputs.md",
+   "url": "skills/modern-web-guidance/guides/forms/autofill-highlight-inputs.md",
+   "bytes": 3628,
+   "rules": 5,
+   "inCompactFile": true
+  },
+  {
+   "id": "forms/autofill-payment-form.md",
+   "url": "skills/modern-web-guidance/guides/forms/autofill-payment-form.md",
+   "bytes": 9966,
+   "rules": 9,
+   "inCompactFile": false
+  },
+  {
+   "id": "forms/autofill-sign-in-form.md",
+   "url": "skills/modern-web-guidance/guides/forms/autofill-sign-in-form.md",
+   "bytes": 10751,
+   "rules": 10,
+   "inCompactFile": false
+  },
+  {
+   "id": "forms/autofill-sign-up-form.md",
+   "url": "skills/modern-web-guidance/guides/forms/autofill-sign-up-form.md",
+   "bytes": 11849,
+   "rules": 11,
+   "inCompactFile": false
+  },
+  {
+   "id": "forms/brand-consistent-forms.md",
+   "url": "skills/modern-web-guidance/guides/forms/brand-consistent-forms.md",
+   "bytes": 8562,
+   "rules": 6,
+   "inCompactFile": true
+  },
+  {
+   "id": "forms/branded-select-styling.md",
+   "url": "skills/modern-web-guidance/guides/forms/branded-select-styling.md",
+   "bytes": 5785,
+   "rules": 7,
+   "inCompactFile": false
+  },
+  {
+   "id": "forms/custom-select-picker-layouts.md",
+   "url": "skills/modern-web-guidance/guides/forms/custom-select-picker-layouts.md",
+   "bytes": 7998,
+   "rules": 6,
+   "inCompactFile": true
+  },
+  {
+   "id": "forms/form-fields-automatically-fit-contents.md",
+   "url": "skills/modern-web-guidance/guides/forms/form-fields-automatically-fit-contents.md",
+   "bytes": 6042,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "forms/forms.md",
+   "url": "skills/modern-web-guidance/guides/forms/forms.md",
+   "bytes": 19380,
+   "rules": 91,
+   "inCompactFile": true
+  },
+  {
+   "id": "forms/ime-safe-enter-submit.md",
+   "url": "skills/modern-web-guidance/guides/forms/ime-safe-enter-submit.md",
+   "bytes": 6440,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "forms/required-field-feedback.md",
+   "url": "skills/modern-web-guidance/guides/forms/required-field-feedback.md",
+   "bytes": 14249,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "forms/rich-media-picker.md",
+   "url": "skills/modern-web-guidance/guides/forms/rich-media-picker.md",
+   "bytes": 10724,
+   "rules": 9,
+   "inCompactFile": false
+  },
+  {
+   "id": "forms/select-menu-interaction.md",
+   "url": "skills/modern-web-guidance/guides/forms/select-menu-interaction.md",
+   "bytes": 13179,
+   "rules": 0,
+   "inCompactFile": true
+  },
+  {
+   "id": "forms/slider.md",
+   "url": "skills/modern-web-guidance/guides/forms/slider.md",
+   "bytes": 6883,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "forms/sms-otp-form.md",
+   "url": "skills/modern-web-guidance/guides/forms/sms-otp-form.md",
+   "bytes": 12806,
+   "rules": 6,
+   "inCompactFile": false
+  },
+  {
+   "id": "forms/switch.md",
+   "url": "skills/modern-web-guidance/guides/forms/switch.md",
+   "bytes": 2689,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "forms/validate-input-after-interaction.md",
+   "url": "skills/modern-web-guidance/guides/forms/validate-input-after-interaction.md",
+   "bytes": 17621,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "html/accessible-web-components.md",
+   "url": "skills/modern-web-guidance/guides/html/accessible-web-components.md",
+   "bytes": 5235,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "html/custom-elements.md",
+   "url": "skills/modern-web-guidance/guides/html/custom-elements.md",
+   "bytes": 12474,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "html/form-associated-custom-elements.md",
+   "url": "skills/modern-web-guidance/guides/html/form-associated-custom-elements.md",
+   "bytes": 5006,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "html/html.md",
+   "url": "skills/modern-web-guidance/guides/html/html.md",
+   "bytes": 21310,
+   "rules": 80,
+   "inCompactFile": false
+  },
+  {
+   "id": "html/prerendering-custom-elements.md",
+   "url": "skills/modern-web-guidance/guides/html/prerendering-custom-elements.md",
+   "bytes": 3671,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "html/shadow-dom.md",
+   "url": "skills/modern-web-guidance/guides/html/shadow-dom.md",
+   "bytes": 3922,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "html/styling-web-components.md",
+   "url": "skills/modern-web-guidance/guides/html/styling-web-components.md",
+   "bytes": 8875,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "html/web-components.md",
+   "url": "skills/modern-web-guidance/guides/html/web-components.md",
+   "bytes": 6784,
+   "rules": 6,
+   "inCompactFile": false
+  },
+  {
+   "id": "js/calculate-event-differentials.md",
+   "url": "skills/modern-web-guidance/guides/js/calculate-event-differentials.md",
+   "bytes": 8459,
+   "rules": 14,
+   "inCompactFile": false
+  },
+  {
+   "id": "js/capture-location-agnostic-data.md",
+   "url": "skills/modern-web-guidance/guides/js/capture-location-agnostic-data.md",
+   "bytes": 9874,
+   "rules": 14,
+   "inCompactFile": false
+  },
+  {
+   "id": "js/coordinate-global-events.md",
+   "url": "skills/modern-web-guidance/guides/js/coordinate-global-events.md",
+   "bytes": 4045,
+   "rules": 9,
+   "inCompactFile": false
+  },
+  {
+   "id": "js/js.md",
+   "url": "skills/modern-web-guidance/guides/js/js.md",
+   "bytes": 30368,
+   "rules": 42,
+   "inCompactFile": false
+  },
+  {
+   "id": "js/sort-high-precision-timestamps.md",
+   "url": "skills/modern-web-guidance/guides/js/sort-high-precision-timestamps.md",
+   "bytes": 6703,
+   "rules": 4,
+   "inCompactFile": false
+  },
+  {
+   "id": "js/support-global-calendar-systems.md",
+   "url": "skills/modern-web-guidance/guides/js/support-global-calendar-systems.md",
+   "bytes": 5988,
+   "rules": 11,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/batch-analytics-events.md",
+   "url": "skills/modern-web-guidance/guides/performance/batch-analytics-events.md",
+   "bytes": 6594,
+   "rules": 6,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/break-up-long-tasks.md",
+   "url": "skills/modern-web-guidance/guides/performance/break-up-long-tasks.md",
+   "bytes": 3186,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/calculate-total-foreground-time.md",
+   "url": "skills/modern-web-guidance/guides/performance/calculate-total-foreground-time.md",
+   "bytes": 2978,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/conditional-async-dependencies.md",
+   "url": "skills/modern-web-guidance/guides/performance/conditional-async-dependencies.md",
+   "bytes": 5407,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/custom-ml-model-inference.md",
+   "url": "skills/modern-web-guidance/guides/performance/custom-ml-model-inference.md",
+   "bytes": 19780,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/data-parallel-computation.md",
+   "url": "skills/modern-web-guidance/guides/performance/data-parallel-computation.md",
+   "bytes": 19268,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/defer-rendering-heavy-content.md",
+   "url": "skills/modern-web-guidance/guides/performance/defer-rendering-heavy-content.md",
+   "bytes": 6416,
+   "rules": 11,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/defer-work-until-scroll-ends.md",
+   "url": "skills/modern-web-guidance/guides/performance/defer-work-until-scroll-ends.md",
+   "bytes": 3361,
+   "rules": 5,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/deliver-optimized-decorative-images.md",
+   "url": "skills/modern-web-guidance/guides/performance/deliver-optimized-decorative-images.md",
+   "bytes": 2918,
+   "rules": 0,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/deprioritize-background-fetches.md",
+   "url": "skills/modern-web-guidance/guides/performance/deprioritize-background-fetches.md",
+   "bytes": 1870,
+   "rules": 5,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/detect-initial-visibility-state.md",
+   "url": "skills/modern-web-guidance/guides/performance/detect-initial-visibility-state.md",
+   "bytes": 4675,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/efficient-background-processing.md",
+   "url": "skills/modern-web-guidance/guides/performance/efficient-background-processing.md",
+   "bytes": 5141,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/faster-spa-view-transitions.md",
+   "url": "skills/modern-web-guidance/guides/performance/faster-spa-view-transitions.md",
+   "bytes": 3731,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/flicker-free-client-side-ab-testing.md",
+   "url": "skills/modern-web-guidance/guides/performance/flicker-free-client-side-ab-testing.md",
+   "bytes": 8667,
+   "rules": 10,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/full-session-analytics.md",
+   "url": "skills/modern-web-guidance/guides/performance/full-session-analytics.md",
+   "bytes": 5838,
+   "rules": 6,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/identify-heavy-scripts.md",
+   "url": "skills/modern-web-guidance/guides/performance/identify-heavy-scripts.md",
+   "bytes": 4333,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/identify-inp-causes.md",
+   "url": "skills/modern-web-guidance/guides/performance/identify-inp-causes.md",
+   "bytes": 8912,
+   "rules": 5,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/improve-next-page-load-performance.md",
+   "url": "skills/modern-web-guidance/guides/performance/improve-next-page-load-performance.md",
+   "bytes": 7641,
+   "rules": 5,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/interaction-paint-timing.md",
+   "url": "skills/modern-web-guidance/guides/performance/interaction-paint-timing.md",
+   "bytes": 11506,
+   "rules": 7,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/interactions-in-complex-layouts.md",
+   "url": "skills/modern-web-guidance/guides/performance/interactions-in-complex-layouts.md",
+   "bytes": 3428,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/large-scene-rendering.md",
+   "url": "skills/modern-web-guidance/guides/performance/large-scene-rendering.md",
+   "bytes": 23077,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/lazy-load-video-and-audio.md",
+   "url": "skills/modern-web-guidance/guides/performance/lazy-load-video-and-audio.md",
+   "bytes": 9783,
+   "rules": 9,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/optimize-image-priority.md",
+   "url": "skills/modern-web-guidance/guides/performance/optimize-image-priority.md",
+   "bytes": 4592,
+   "rules": 8,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/optimize-preload-priority.md",
+   "url": "skills/modern-web-guidance/guides/performance/optimize-preload-priority.md",
+   "bytes": 3357,
+   "rules": 8,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/optimize-script-priority.md",
+   "url": "skills/modern-web-guidance/guides/performance/optimize-script-priority.md",
+   "bytes": 2650,
+   "rules": 5,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/out-of-order-html-streaming.md",
+   "url": "skills/modern-web-guidance/guides/performance/out-of-order-html-streaming.md",
+   "bytes": 12520,
+   "rules": 8,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/performance.md",
+   "url": "skills/modern-web-guidance/guides/performance/performance.md",
+   "bytes": 21115,
+   "rules": 54,
+   "inCompactFile": true
+  },
+  {
+   "id": "performance/resolution-optimized-pseudo-elements.md",
+   "url": "skills/modern-web-guidance/guides/performance/resolution-optimized-pseudo-elements.md",
+   "bytes": 2378,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "performance/schedule-tasks-by-priority.md",
+   "url": "skills/modern-web-guidance/guides/performance/schedule-tasks-by-priority.md",
+   "bytes": 3860,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "privacy/privacy.md",
+   "url": "skills/modern-web-guidance/guides/privacy/privacy.md",
+   "bytes": 11211,
+   "rules": 40,
+   "inCompactFile": false
+  },
+  {
+   "id": "pwa/install-web-app.md",
+   "url": "skills/modern-web-guidance/guides/pwa/install-web-app.md",
+   "bytes": 15335,
+   "rules": 7,
+   "inCompactFile": false
+  },
+  {
+   "id": "pwa/migrate-web-app-origin.md",
+   "url": "skills/modern-web-guidance/guides/pwa/migrate-web-app-origin.md",
+   "bytes": 3700,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/client-side-encryption.md",
+   "url": "skills/modern-web-guidance/guides/security/client-side-encryption.md",
+   "bytes": 15159,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/digital-signatures.md",
+   "url": "skills/modern-web-guidance/guides/security/digital-signatures.md",
+   "bytes": 10170,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/local-network-access.md",
+   "url": "skills/modern-web-guidance/guides/security/local-network-access.md",
+   "bytes": 12608,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/passkey-authentication.md",
+   "url": "skills/modern-web-guidance/guides/security/passkey-authentication.md",
+   "bytes": 12033,
+   "rules": 6,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/passkey-conditional-create.md",
+   "url": "skills/modern-web-guidance/guides/security/passkey-conditional-create.md",
+   "bytes": 8040,
+   "rules": 7,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/passkey-management.md",
+   "url": "skills/modern-web-guidance/guides/security/passkey-management.md",
+   "bytes": 17757,
+   "rules": 9,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/passkey-reauthentication.md",
+   "url": "skills/modern-web-guidance/guides/security/passkey-reauthentication.md",
+   "bytes": 6510,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/passkey-registration.md",
+   "url": "skills/modern-web-guidance/guides/security/passkey-registration.md",
+   "bytes": 10583,
+   "rules": 5,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/passkeys.md",
+   "url": "skills/modern-web-guidance/guides/security/passkeys.md",
+   "bytes": 4959,
+   "rules": 4,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/quick-sign-ins.md",
+   "url": "skills/modern-web-guidance/guides/security/quick-sign-ins.md",
+   "bytes": 17874,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/restrict-outbound-connections.md",
+   "url": "skills/modern-web-guidance/guides/security/restrict-outbound-connections.md",
+   "bytes": 13533,
+   "rules": 6,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/sanitize-untrusted-html.md",
+   "url": "skills/modern-web-guidance/guides/security/sanitize-untrusted-html.md",
+   "bytes": 5745,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/secure-external-subresources.md",
+   "url": "skills/modern-web-guidance/guides/security/secure-external-subresources.md",
+   "bytes": 14835,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/security.md",
+   "url": "skills/modern-web-guidance/guides/security/security.md",
+   "bytes": 33417,
+   "rules": 52,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/trusted-types.md",
+   "url": "skills/modern-web-guidance/guides/security/trusted-types.md",
+   "bytes": 7431,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/validate-origins.md",
+   "url": "skills/modern-web-guidance/guides/security/validate-origins.md",
+   "bytes": 13006,
+   "rules": 6,
+   "inCompactFile": false
+  },
+  {
+   "id": "security/verify-email-ownership.md",
+   "url": "skills/modern-web-guidance/guides/security/verify-email-ownership.md",
+   "bytes": 14862,
+   "rules": 11,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-atoms/carousel-slide-effects.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/carousel-slide-effects.md",
+   "bytes": 10352,
+   "rules": 10,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-atoms/component-specific-light-dark-theme.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/component-specific-light-dark-theme.md",
+   "bytes": 9733,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-atoms/icons.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/icons.md",
+   "bytes": 18341,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-atoms/position-aware-tooltips.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/position-aware-tooltips.md",
+   "bytes": 8997,
+   "rules": 6,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-atoms/pull-to-reveal.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/pull-to-reveal.md",
+   "bytes": 5136,
+   "rules": 7,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-atoms/responsive-table.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/responsive-table.md",
+   "bytes": 4556,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-atoms/scroll-position-aware-elements.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/scroll-position-aware-elements.md",
+   "bytes": 4349,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-atoms/scroll-progress-indicator.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/scroll-progress-indicator.md",
+   "bytes": 6770,
+   "rules": 9,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-atoms/scrollability-affordance-hints.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/scrollability-affordance-hints.md",
+   "bytes": 12224,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-atoms/shrinking-header-on-scroll.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/shrinking-header-on-scroll.md",
+   "bytes": 7179,
+   "rules": 10,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-atoms/single-line-overflow.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/single-line-overflow.md",
+   "bytes": 16464,
+   "rules": 10,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-atoms/state-aware-sticky-headers.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/state-aware-sticky-headers.md",
+   "bytes": 6885,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-atoms/viewport-aware-dropdowns.md",
+   "url": "skills/modern-web-guidance/guides/ui-atoms/viewport-aware-dropdowns.md",
+   "bytes": 10724,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/2d-panning.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/2d-panning.md",
+   "bytes": 9419,
+   "rules": 3,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/anchor-positioning-tab-underline.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/anchor-positioning-tab-underline.md",
+   "bytes": 4080,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/animate-element-entry-exit.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/animate-element-entry-exit.md",
+   "bytes": 7838,
+   "rules": 6,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/animate-to-from-top-layer.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+   "bytes": 11481,
+   "rules": 7,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/carousel-snap-highlights.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/carousel-snap-highlights.md",
+   "bytes": 7676,
+   "rules": 2,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/consistent-cross-document-transitions.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/consistent-cross-document-transitions.md",
+   "bytes": 14266,
+   "rules": 11,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/cross-document-transitions.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/cross-document-transitions.md",
+   "bytes": 4555,
+   "rules": 0,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/custom-button-actions.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/custom-button-actions.md",
+   "bytes": 8607,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/declarative-dialog-popover-control.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/declarative-dialog-popover-control.md",
+   "bytes": 8942,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/directional-navigation-transitions.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/directional-navigation-transitions.md",
+   "bytes": 5225,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/drag-and-drop.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/drag-and-drop.md",
+   "bytes": 17165,
+   "rules": 6,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/drag.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/drag.md",
+   "bytes": 7029,
+   "rules": 7,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/dynamic-sibling-animations.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/dynamic-sibling-animations.md",
+   "bytes": 4725,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/dynamic-sort.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/dynamic-sort.md",
+   "bytes": 7149,
+   "rules": 10,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/group-element-transitions.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/group-element-transitions.md",
+   "bytes": 6365,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/highlight-text-ranges.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/highlight-text-ranges.md",
+   "bytes": 6523,
+   "rules": 4,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/interactive-content-reveal.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/interactive-content-reveal.md",
+   "bytes": 5846,
+   "rules": 4,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/interest-triggered-action-previews.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/interest-triggered-action-previews.md",
+   "bytes": 5775,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/interest-triggered-tooltips.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/interest-triggered-tooltips.md",
+   "bytes": 21171,
+   "rules": 8,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/light-dismiss-a-dialog.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/light-dismiss-a-dialog.md",
+   "bytes": 4244,
+   "rules": 7,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/motion.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+   "bytes": 7785,
+   "rules": 9,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/move-dom-element-without-losing-state.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/move-dom-element-without-losing-state.md",
+   "bytes": 3851,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/parallax-scroll-effects.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/parallax-scroll-effects.md",
+   "bytes": 9747,
+   "rules": 13,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/persistent-top-layer-ui.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/persistent-top-layer-ui.md",
+   "bytes": 2345,
+   "rules": 0,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/physics-based-easing.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/physics-based-easing.md",
+   "bytes": 5954,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/platform-controls-dismiss-dialog.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/platform-controls-dismiss-dialog.md",
+   "bytes": 3474,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/prevent-page-scroll-under-modal-dialog.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/prevent-page-scroll-under-modal-dialog.md",
+   "bytes": 5087,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/same-document-transitions.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/same-document-transitions.md",
+   "bytes": 8485,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/scoped-component-transitions.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/scoped-component-transitions.md",
+   "bytes": 12014,
+   "rules": 8,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/scroll-completion-effects.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/scroll-completion-effects.md",
+   "bytes": 7624,
+   "rules": 5,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/scroll-entry-exit-effects.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/scroll-entry-exit-effects.md",
+   "bytes": 10053,
+   "rules": 12,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/scroll-snap-realtime-feedback.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/scroll-snap-realtime-feedback.md",
+   "bytes": 10987,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/scroll-snap-state-sync.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/scroll-snap-state-sync.md",
+   "bytes": 5544,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/scroll-target-on-load.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load.md",
+   "bytes": 5947,
+   "rules": 8,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/scrollytelling.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/scrollytelling.md",
+   "bytes": 9011,
+   "rules": 9,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/search-hidden-content.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/search-hidden-content.md",
+   "bytes": 6967,
+   "rules": 7,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/sortable-table.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/sortable-table.md",
+   "bytes": 9011,
+   "rules": 18,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/spatial-navigation.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/spatial-navigation.md",
+   "bytes": 6933,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-behaviors/swipe-to-remove.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/swipe-to-remove.md",
+   "bytes": 34684,
+   "rules": 7,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-behaviors/swipe-to-reveal.md",
+   "url": "skills/modern-web-guidance/guides/ui-behaviors/swipe-to-reveal.md",
+   "bytes": 14509,
+   "rules": 4,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-components/accordion.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/accordion.md",
+   "bytes": 15088,
+   "rules": 9,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/app-menus.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/app-menus.md",
+   "bytes": 16809,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/breadcrumbs.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/breadcrumbs.md",
+   "bytes": 12634,
+   "rules": 5,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/card.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/card.md",
+   "bytes": 8413,
+   "rules": 9,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/carousel.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/carousel.md",
+   "bytes": 19827,
+   "rules": 6,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-components/checkbox.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/checkbox.md",
+   "bytes": 5870,
+   "rules": 9,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/context-menu.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/context-menu.md",
+   "bytes": 11757,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/copy-button.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/copy-button.md",
+   "bytes": 15744,
+   "rules": 8,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/dark-mode-toggle.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/dark-mode-toggle.md",
+   "bytes": 9378,
+   "rules": 10,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/dialog.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/dialog.md",
+   "bytes": 13246,
+   "rules": 36,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-components/hovercard.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/hovercard.md",
+   "bytes": 22438,
+   "rules": 8,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/menu.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/menu.md",
+   "bytes": 32318,
+   "rules": 6,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/navbar.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/navbar.md",
+   "bytes": 18894,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/navigation-drawer.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/navigation-drawer.md",
+   "bytes": 20802,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/persistent-app-tours.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/persistent-app-tours.md",
+   "bytes": 12076,
+   "rules": 5,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-components/persistent-toast-notifications.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+   "bytes": 14657,
+   "rules": 19,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/progress-ring.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/progress-ring.md",
+   "bytes": 7212,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/progress.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/progress.md",
+   "bytes": 10861,
+   "rules": 13,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/scrollspy.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/scrollspy.md",
+   "bytes": 7034,
+   "rules": 6,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/spinner.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/spinner.md",
+   "bytes": 6025,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/stack-drill-down.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/stack-drill-down.md",
+   "bytes": 37268,
+   "rules": 15,
+   "inCompactFile": false
+  },
+  {
+   "id": "ui-components/tabs.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/tabs.md",
+   "bytes": 22166,
+   "rules": 21,
+   "inCompactFile": true
+  },
+  {
+   "id": "ui-components/toolbar.md",
+   "url": "skills/modern-web-guidance/guides/ui-components/toolbar.md",
+   "bytes": 22845,
+   "rules": 11,
+   "inCompactFile": false
+  },
+  {
+   "id": "user-experience/content-first-noise-reduction.md",
+   "url": "skills/modern-web-guidance/guides/user-experience/content-first-noise-reduction.md",
+   "bytes": 9018,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "user-experience/form-factor-adaptation.md",
+   "url": "skills/modern-web-guidance/guides/user-experience/form-factor-adaptation.md",
+   "bytes": 7704,
+   "rules": 7,
+   "inCompactFile": true
+  },
+  {
+   "id": "user-experience/natural-interactions.md",
+   "url": "skills/modern-web-guidance/guides/user-experience/natural-interactions.md",
+   "bytes": 10524,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/adapt-scrollbar-to-contrast-preferences.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/adapt-scrollbar-to-contrast-preferences.md",
+   "bytes": 3993,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/apply-webgl-shaders.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/apply-webgl-shaders.md",
+   "bytes": 13434,
+   "rules": 14,
+   "inCompactFile": false
+  },
+  {
+   "id": "visual-design/browser-ui-theming.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/browser-ui-theming.md",
+   "bytes": 4221,
+   "rules": 13,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/color.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/color.md",
+   "bytes": 4841,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/complex-shapes.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/complex-shapes.md",
+   "bytes": 3592,
+   "rules": 0,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/contrast-color.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/contrast-color.md",
+   "bytes": 7259,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/custom-text-decorations.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/custom-text-decorations.md",
+   "bytes": 16762,
+   "rules": 6,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/customize-scrollbar-color-and-thickness.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/customize-scrollbar-color-and-thickness.md",
+   "bytes": 3298,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/dark-mode.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/dark-mode.md",
+   "bytes": 17509,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/equal-width-text-lines.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/equal-width-text-lines.md",
+   "bytes": 6539,
+   "rules": 7,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/export-html-media-from-canvas.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/export-html-media-from-canvas.md",
+   "bytes": 17579,
+   "rules": 14,
+   "inCompactFile": false
+  },
+  {
+   "id": "visual-design/expose-canvas-content-to-browser-features.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/expose-canvas-content-to-browser-features.md",
+   "bytes": 20105,
+   "rules": 15,
+   "inCompactFile": false
+  },
+  {
+   "id": "visual-design/improve-text-layout-and-legibility.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/improve-text-layout-and-legibility.md",
+   "bytes": 5207,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/interactive-content-in-3d-scenes.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/interactive-content-in-3d-scenes.md",
+   "bytes": 19597,
+   "rules": 13,
+   "inCompactFile": false
+  },
+  {
+   "id": "visual-design/precise-text-alignment.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/precise-text-alignment.md",
+   "bytes": 4872,
+   "rules": 9,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/shaped-cutouts.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/shaped-cutouts.md",
+   "bytes": 7311,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/teaser.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/teaser.md",
+   "bytes": 6013,
+   "rules": 11,
+   "inCompactFile": false
+  },
+  {
+   "id": "visual-design/typography.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/typography.md",
+   "bytes": 3676,
+   "rules": 14,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/visual-effects.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/visual-effects.md",
+   "bytes": 4901,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/visually-stable-font-fallbacks.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/visually-stable-font-fallbacks.md",
+   "bytes": 2978,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/visually-stable-mixed-fonts.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/visually-stable-mixed-fonts.md",
+   "bytes": 2914,
+   "rules": 3,
+   "inCompactFile": true
+  },
+  {
+   "id": "visual-design/visually-texture-content.md",
+   "url": "skills/modern-web-guidance/guides/visual-design/visually-texture-content.md",
+   "bytes": 3814,
+   "rules": 0,
+   "inCompactFile": true
+  },
+  {
+   "id": "wasm/cpp-on-the-web.md",
+   "url": "skills/modern-web-guidance/guides/wasm/cpp-on-the-web.md",
+   "bytes": 8186,
+   "rules": 12,
+   "inCompactFile": false
+  },
+  {
+   "id": "webmcp/agentic-forms.md",
+   "url": "skills/modern-web-guidance/guides/webmcp/agentic-forms.md",
+   "bytes": 6382,
+   "rules": 1,
+   "inCompactFile": false
+  },
+  {
+   "id": "webmcp/agentic-javascript-tools.md",
+   "url": "skills/modern-web-guidance/guides/webmcp/agentic-javascript-tools.md",
+   "bytes": 28319,
+   "rules": 10,
+   "inCompactFile": false
+  },
+  {
+   "id": "webmcp/webmcp.md",
+   "url": "skills/modern-web-guidance/guides/webmcp/webmcp.md",
+   "bytes": 4367,
+   "rules": 5,
+   "inCompactFile": false
+  },
+  {
+   "id": "web.dev Learn Design: typography (CC BY 4.0)",
+   "url": "https://web.dev/learn/design/typography",
+   "bytes": 135366,
+   "rules": 10,
+   "inCompactFile": true
+  },
+  {
+   "id": "web.dev Learn Design: macro layouts (CC BY 4.0)",
+   "url": "https://web.dev/learn/design/macro-layouts",
+   "bytes": 117536,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "web.dev Learn Design: theming (CC BY 4.0)",
+   "url": "https://web.dev/learn/design/theming",
+   "bytes": 145666,
+   "rules": 2,
+   "inCompactFile": true
+  },
+  {
+   "id": "web.dev Learn Design: icons (CC BY 4.0)",
+   "url": "https://web.dev/learn/design/icons",
+   "bytes": 121856,
+   "rules": 1,
+   "inCompactFile": true
+  },
+  {
+   "id": "web.dev Learn Design: accessibility (CC BY 4.0)",
+   "url": "https://web.dev/learn/design/accessibility",
+   "bytes": 171578,
+   "rules": 7,
+   "inCompactFile": true
+  },
+  {
+   "id": "GOV.UK Design System: layout (OGL)",
+   "url": "https://design-system.service.gov.uk/styles/layout/",
+   "bytes": 117163,
+   "rules": 4,
+   "inCompactFile": true
+  },
+  {
+   "id": "GOV.UK Design System: colour (OGL)",
+   "url": "https://design-system.service.gov.uk/styles/colour/",
+   "bytes": 98503,
+   "rules": 11,
+   "inCompactFile": true
+  },
+  {
+   "id": "GOV.UK Design System: spacing (OGL)",
+   "url": "https://design-system.service.gov.uk/styles/spacing/",
+   "bytes": 69658,
+   "rules": 0,
+   "inCompactFile": true
+  },
+  {
+   "id": "GOV.UK Design System: type scale (OGL)",
+   "url": "https://design-system.service.gov.uk/styles/type-scale/",
+   "bytes": 58295,
+   "rules": 2,
+   "inCompactFile": false
+  }
+ ],
+ "failed": [],
+ "kept": [
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/respect-os-text-scale.md",
+   "rule": "Test responsive layouts with operating system text scaling and browser zoom enabled. Text MUST remain readable and content MUST remain visible without overlap, clipping, or horizontal scrolling."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/single-line-overflow.md",
+   "rule": "DO NOT use a single gradient as the mask. A mask is clipped to the border box by default, so it also hides the element's focus outline, which is outside the box."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/single-line-overflow.md",
+   "rule": "DO NOT rely on `title` alone: it is unreachable from the keyboard and on touch."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/single-line-overflow.md",
+   "rule": "DO NOT use a scroll-state query (`scrollable`) for this: the spec excludes `overflow: hidden` containers, so a browser that matches today may stop."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/single-line-overflow.md",
+   "rule": "Use a tooltip when it would add information beyond the label, or when the full text can be exceedingly long (methods 1 and 2 are less tolerant of extreme variance)"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/single-line-overflow.md",
+   "rule": "Keep the full text in the DOM and only adapt how it renders: the full text is the accessible name, and what find-in-page, copy, and search see."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/custom-text-decorations.md",
+   "rule": "Use a pseudo-element when the line must be a shape `text-decoration` cannot draw, such as a squiggle, and reveal it by clipping. No extra markup is needed, so the link stays a plain `<a>`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/custom-text-decorations.md",
+   "rule": "Keep `auto` for Latin text, and do not declare it: it is the default."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/custom-text-decorations.md",
+   "rule": "Use `all` when the underline sits close enough to the baseline to cross ideographic glyphs, or when mixed-script text must look consistent."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/custom-text-decorations.md",
+   "rule": "Use `none` for a very thick line, or a deliberately decorative one, where gaps would look like breaks."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/equal-width-text-lines.md",
+   "rule": "Keep `line-height` small, `1` or under, otherwise gaps between lines of different font-sizes become unwieldy."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/equal-width-text-lines.md",
+   "rule": "Use `text-fit: grow per-line-all <percentage>` on the heading itself."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/equal-width-text-lines.md",
+   "rule": "Always limit growth or shrinkage with the percentage (e.g. `300%`) as a guardrail."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/equal-width-text-lines.md",
+   "rule": "Apply `white-space: nowrap` to each forced line `<span>`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/equal-width-text-lines.md",
+   "rule": "Use `per-line-all`, not `per-line`. `per-line` skips the last line and any line ending in a forced break, so with one block per line it scales nothing."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/improve-text-layout-and-legibility.md",
+   "rule": "Apply `text-wrap: balance` specifically to short, multi-line elements such as headings (`h1`-`h6`), subheadings, or pullquotes."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/improve-text-layout-and-legibility.md",
+   "rule": "Use `text-wrap: pretty` to enable an optimized algorithm that evaluates the last few lines of a paragraph to find the best break points."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/precise-text-alignment.md",
+   "rule": "DO NOT use it on long-form body text where traditional line-spacing is necessary for readability. It is best suited for headings, buttons, and UI labels."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/precise-text-alignment.md",
+   "rule": "MANDATORY: Apply `text-box-trim: trim-both` (or the `text-box` shorthand) to the element containing the text."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/precise-text-alignment.md",
+   "rule": "MANDATORY: Specify which metrics to use for trimming with `text-box-edge`. For most UI alignment, use `cap alphabetic`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/precise-text-alignment.md",
+   "rule": "DO NOT apply to every element. Use it only where precision alignment is a requirement."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/precise-text-alignment.md",
+   "rule": "DO combine with `line-height` for controlled spacing. Trimming removes the leading before the first and last line of text, but `line-height` still affects the distance between lines in multi-line text."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/typography.md",
+   "rule": "DON'T use `px` for font-size. Prefer `rem` to honor the user's browser font-size preferences (root font size), or `em`/percentages for contextual sizing."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/typography.md",
+   "rule": "Don't use Ornate fonts: Omit cursive typefaces for main reading content."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/typography.md",
+   "rule": "DON'T use `vw` alone for font-size without `clamp()`, as it can scale text too small or too large on extreme screens."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/typography.md",
+   "rule": "Use unitless numbers for `line-height` (e.g., `1.5`) to ensure relative scaling during font-size inheritance."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/typography.md",
+   "rule": "Avoid long lines of text: Cap paragraph blocks to a maximum of 80 characters width."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/visually-stable-font-fallbacks.md",
+   "rule": "Apply the property to the element or a parent container. This ensures that if the primary font fails to load or is in the process of loading, the fallback font is scaled to match the visual size of the primary font."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/visually-stable-mixed-fonts.md",
+   "rule": "MANDATORY: Use a specific numeric aspect-ratio override value for `font-size-adjust` (e.g., `font-size-adjust: 0.5`) to normalize proportions independently when the font proportions to base on are from different themes."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/visually-stable-mixed-fonts.md",
+   "rule": "MANDATORY: Apply `font-size-adjust` to elements where font consistency is critical, such as containers using web fonts or blocks with mixed font families."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/visually-stable-mixed-fonts.md",
+   "rule": "MANDATORY: Use the `from-font` keyword on elements to automatically match font size in nested elements to the proportions of the primary font."
+  },
+  {
+   "source": "https://web.dev/learn/design/typography",
+   "rule": "Don't Do Using ch units for width will cause new lines to wrap at the 66th character at that font size."
+  },
+  {
+   "source": "https://web.dev/learn/design/typography",
+   "rule": "Use a font-display value of swap if you still want the web font to replace the system font whenever the web font finally loads."
+  },
+  {
+   "source": "https://web.dev/learn/design/typography",
+   "rule": "Don't set your line-lengths with a fixed unit like px. Users can scale their font size up and down and your line lengths should adjust accordingly. Use a relative unit like rem or ch."
+  },
+  {
+   "source": "https://web.dev/learn/design/typography",
+   "rule": "Use @font-face to tell browsers where to find your web font files. Use woff2 as your web font format. It's well supported and has the best performance gains."
+  },
+  {
+   "source": "https://web.dev/learn/design/typography",
+   "rule": "Don't Do Combinations and scale"
+  },
+  {
+   "source": "https://design-system.service.gov.uk/styles/colour/",
+   "rule": "Do not copy the specific hexadecimal (hex) colour values. For example, use govuk-functional-colour(\"brand\") rather than #1d70b8."
+  },
+  {
+   "source": "https://design-system.service.gov.uk/styles/colour/",
+   "rule": "You must make sure that the contrast ratio of text and interactive elements in your service meets Web Content Accessibility Guidelines (WCAG 2.2) success criterion 1.4.3 Contrast (minimum) level AA."
+  },
+  {
+   "source": "https://design-system.service.gov.uk/styles/colour/",
+   "rule": "The WCAG 2.2 criterion for Contrast (minimum) is the same as WCAG 2.1.Functional colours"
+  },
+  {
+   "source": "https://design-system.service.gov.uk/styles/colour/",
+   "rule": "Always use the GOV.UK colour palette."
+  },
+  {
+   "source": "https://design-system.service.gov.uk/styles/colour/",
+   "rule": "Use this colour for text on dark backgrounds"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/design-token-reactivity.md",
+   "rule": "Set the higher-order design token as a custom property on a container. This does not need to be a registered custom property."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/design-token-reactivity.md",
+   "rule": "Use the `@container style()` rule to query the value of that custom property."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/design-token-reactivity.md",
+   "rule": "Apply the appropriate styles to a descendant element within the container."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/component-specific-light-dark-theme.md",
+   "rule": "MANDATORY: Do not set `color-scheme` on elements without a background, as that risks mixing background and text color pairs from different color-schemes, resulting in unreadable text."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/dark-mode-toggle.md",
+   "rule": "DO NOT hardcode `color-scheme: light` or `color-scheme: dark` as the root default; the base declaration MUST stay `light dark`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/dark-mode-toggle.md",
+   "rule": "In all cases, the UI MUST support reverting or setting the color scheme to system."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/dark-mode-toggle.md",
+   "rule": "Do NOT add one just because it is a common pattern on developer sites: the developer's interest in this control is not representative of typical users."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/dark-mode-toggle.md",
+   "rule": "CSS MUST NOT depend on JS: if JS never runs, the `<meta>` stays `light dark` and the site follows the system preference \u2014 nothing breaks."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/dark-mode-toggle.md",
+   "rule": "DO NOT use `matchMedia()` to remove the stored value when the system preference changes to match it."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/adapt-scrollbar-to-contrast-preferences.md",
+   "rule": "Do NOT animate or transition `scrollbar-color`. A WebKit bug causes the scrollbar to flicker every time `scrollbar-color` changes."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/adapt-scrollbar-to-contrast-preferences.md",
+   "rule": "Use an `@media (prefers-contrast: more)` block to define dark, distinct colors for the thumb and track."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/browser-ui-theming.md",
+   "rule": "Do not use `<input>` with a `type` of `button`, `submit` or `reset`. Use `<button>` instead and style it as a regular element."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/browser-ui-theming.md",
+   "rule": "DON'T apply `user-select: none` to content text \u2014 breaks copy-paste, translation tools, and AT \"read from here\" gestures. Limit it to chrome (drag handles, toolbars, redundant button labels)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/browser-ui-theming.md",
+   "rule": "Use `scrollbar-color` to customize scrollbar colors \u2014 keep the thumb visibly distinct from the track (contrast \u22653:1)"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/browser-ui-theming.md",
+   "rule": "Use a contrast between adjacent colors of at least `3:1` for non-text content."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/browser-ui-theming.md",
+   "rule": "Do not use `resize: none` on `<textarea>` elements to disable all resizing, without an alternative resizing mechanism, such as using `field-sizing: content;` or providing custom resize buttons."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/color.md",
+   "rule": "Ensure non-text contrast standards: Maintain a minimum contrast ratio of 3:1 for user interface component boundaries and states (WCAG 1.4.11 Non-text Contrast)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/color.md",
+   "rule": "Support light and dark color schemes: Honor `@media (prefers-color-scheme: dark)` and pair it with the `color-scheme` CSS property so form controls, scrollbars, and other UA-rendered surfaces match."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/contrast-color.md",
+   "rule": "MANDATORY: Set the `color` property using the `contrast-color()` function, passing the background color (or its custom property) as the argument."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/contrast-color.md",
+   "rule": "DO NOT: Use `contrast-color()` for `background-color`. It is specifically designed for foreground colors (like text or borders) to contrast against a given background color."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/contrast-color.md",
+   "rule": "DO NOT: Hard-code a separate text color for each interaction state when the background is dynamic. Doing so reintroduces the very mismatch `contrast-color()` exists to prevent."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/contrast-color.md",
+   "rule": "DO: Reference shared background variables inside `contrast-color()` to guarantee synchronization across your application."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/customize-scrollbar-color-and-thickness.md",
+   "rule": "MANDATORY: Use `scrollbar-color` and `scrollbar-width` on the scrollable container."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/dark-mode.md",
+   "rule": "Any JS reading `matchMedia(\"(prefers-color-scheme: dark)\").matches` MUST also handle its `change` event as the system preference can change at any time."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/dark-mode.md",
+   "rule": "Do not reimplement native controls simply to customize their appearance without exhausting the customization hooks modern browsers provide."
+  },
+  {
+   "source": "https://web.dev/learn/design/theming",
+   "rule": "Use the accent-color property in CSS to style checkboxes, radio buttons, and some other form fields."
+  },
+  {
+   "source": "https://web.dev/learn/design/theming",
+   "rule": "Use CSS custom properties to store your color values. Custom properties work like variables in a programming language. You can update the value of a variable without updating its name."
+  },
+  {
+   "source": "https://design-system.service.gov.uk/styles/layout/",
+   "rule": "The default maximum page width is 1020px, but you can make it wider if your content requires it."
+  },
+  {
+   "source": "https://design-system.service.gov.uk/styles/layout/",
+   "rule": "Never make assumptions about what devices people are using. Design for different screen sizes rather than specific devices."
+  },
+  {
+   "source": "https://design-system.service.gov.uk/styles/layout/",
+   "rule": "To set up your layout you will need to create 2 wrappers. The first should have the class govuk-width-container, which sets the maximum width of the content but does not add any vertical margin or padding."
+  },
+  {
+   "source": "https://design-system.service.gov.uk/styles/layout/",
+   "rule": "Use the grid system to lay out the content on your service\u2019s pages."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/content-based-styling.md",
+   "rule": "MANDATORY: You must use the `:has()` selector on the container element to detect the presence of specific child content."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/content-based-styling.md",
+   "rule": "Apply content-based overrides: Target the container with `:has([child-selector])` and apply the new layout styles for when that content is present (e.g., a multi-column grid)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/css-layout.md",
+   "rule": "Don't use `100vw` for full-width layout \u2014 it ignores scrollbar width and causes horizontal overflow. Use `100%`, `100dvw`, or `100svw` instead."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/css-layout.md",
+   "rule": "Do NOT use `overflow: hidden` to mask layout issues \u2014 fix them at the source."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/css-layout.md",
+   "rule": "Don't reach for `justify-self` on flex items \u2014 it only works on grid, block, and absolutely-positioned layouts. Use auto margins instead."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/css-layout.md",
+   "rule": "Use `dvh`/`dvw` for mobile layout containers that must account for browser UI shifting (URL bar collapse/expand)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/css-layout.md",
+   "rule": "Don't use `order` or `flex-direction: *-reverse` to reorder interactive content. They change visual order only; the DOM order still drives sequential focus, so keyboard tab flow won't match what the user sees."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/css.md",
+   "rule": "DO NOT specify nontrivial styling values inline. E.g. `background: transparent` or `padding: 0` is ok, but `background: #f06` or `padding: .3em` are not."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/css.md",
+   "rule": "Do not use logical properties indiscriminately \u2014 ask yourself \"would I want this to flip in RTL?\" \u2014 if the answer is no, use the physical property instead."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/css.md",
+   "rule": "DO NOT nest `:has()` or use pseudo-elements inside it (browser API limitation)"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/css.md",
+   "rule": "Do NOT use this for pseudo-elements, as they are not supported in `:is()` or `:where()`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/css.md",
+   "rule": "DO NOT duplicate CSS rules to provide fallbacks for pseudo-classes that may not be supported \u2014 use `:is()` or `:where()` instead and take advantage of their forgiving parsing rules."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/fluid-scaling.md",
+   "rule": "DON'T make the container smaller when zooming in with the browser. This is to ensure that text can be resized to 200% its default size when zooming in using the browser to adhere to WCAG 1.4.4 Resize Text (Level AA)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/fluid-scaling.md",
+   "rule": "Use container query units (`cqi`, `cqb`, etc.) to set sizes relative to the container's dimensions."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/overflow-clipping-control.md",
+   "rule": "DO apply `overflow: clip` on target elements when utilizing `overflow-clip-margin`, as setting `overflow` strictly to `clip` is mandatory on standard block layout containers to activate custom or inner curved clip margins."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/overflow-clipping-control.md",
+   "rule": "DO NOT apply `overflow: clip` if the container requires programmatic scroll manipulation via JavaScript or serves as the immediate layout context for `position: sticky` elements, as `clip` completely disables scrolling."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/overflow-clipping-control.md",
+   "rule": "DO configure `overflow-clip-margin` with a specified length offset when applying external visual effects (like `filter: drop-shadow()`) to prevent sharp bounding box truncation without altering or expanding layout geometry."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/overflow-clipping-control.md",
+   "rule": "Apply `overflow-clip-margin: content-box` to a parent container with rounded corners and custom padding."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/overflow-clipping-control.md",
+   "rule": "Apply similar rounded corners on inner child media and footer components along the concentric inner content box boundary, solving awkward nesting curves without custom `calc()` logic."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/responsive-design.md",
+   "rule": "Use dynamic viewport units (`dvh`, `dvw`) instead of `vh`/`vw` to prevent layout breakage when mobile browser UI elements (like address bars) appear or disappear."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/responsive-design.md",
+   "rule": "Use `aspect-ratio` for media elements (like `<img>` and `<video>`) to reserve space during loading and prevent Cumulative Layout Shift (CLS)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/responsive-design.md",
+   "rule": "Use `@container` queries to create component-driven responsive layouts that adapt to their parent container's size rather than the viewport. See `size-aware-styling` for more details."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/size-aware-styling.md",
+   "rule": "MANDATORY: You must first tell the browser which element is the container to be measured."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/size-aware-styling.md",
+   "rule": "Use the `@container` rule to apply styles when the container reaches a certain size."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/custom-select-picker-layouts.md",
+   "rule": "DO NOT use `<selectedcontent>` without the `<button>` around it, as the `<selectedcontent>` will just become part of the picker, like any other content element."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/custom-select-picker-layouts.md",
+   "rule": "Ensure that the focus indicator when moving through the options has a contrast of at least 3:1 with the background color or adjacent color."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/custom-select-picker-layouts.md",
+   "rule": "Do NOT use `padding-inline-start` or `padding-block-end` for this, as they will change depending on writing mode, whereas the shape of the checkmark does not."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/custom-select-picker-layouts.md",
+   "rule": "Use standard `value` attributes on options to ensure form submission works exactly as before."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/custom-select-picker-layouts.md",
+   "rule": "Ensure your `<select>` has a `name` attribute and an associated `<label>`. This ensures that even with a custom UI, the component remains accessible to screen readers and works correctly with standard form submissions."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/interactions-in-complex-layouts.md",
+   "rule": "Apply `content-visibility: auto` to large, self-contained containers that represent isolated layout units (e.g., grid columns, board lists)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/interactions-in-complex-layouts.md",
+   "rule": "Ensure that interactions occurring inside the column benefit from the containment."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/responsive-table.md",
+   "rule": "Label Injection: In the stacked layout, the `<thead>` is hidden, and accessible headers are injected into each cell using `::before` pseudo-elements and CSS variables."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/user-experience/form-factor-adaptation.md",
+   "rule": "DO NOT query `height` or `block-size` on an `inline-size` container: it measures only width. Use `container-type: size` only on a container with a definite height."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/user-experience/form-factor-adaptation.md",
+   "rule": "DO NOT truncate headings with `text-overflow: ellipsis`, and do not clip controls with `overflow: hidden` on their parents."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/user-experience/form-factor-adaptation.md",
+   "rule": "DO NOT set `overflow-x: hidden` or `clip` on `html` or `body` to stop the page scrolling sideways: content past the edge is cut off and users can't scroll to it. Make the element that is too wide fit instead."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/user-experience/form-factor-adaptation.md",
+   "rule": "Give every icon-only button an accessible name using `aria-label`, an `<img alt>`, or visually hidden text, and hide decorative icons with `aria-hidden=\"true\"`. For more accessible naming patterns, see `accessibility` ."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/user-experience/form-factor-adaptation.md",
+   "rule": "Use `min-block-size` instead of a fixed `height` on anything that contains text."
+  },
+  {
+   "source": "https://web.dev/learn/design/macro-layouts",
+   "rule": "Do you need a media query?"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/shrinking-header-on-scroll.md",
+   "rule": "The `(animation-range: 0% 100%)` check MUST be included here, to filter out browsers with only partial support."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/shrinking-header-on-scroll.md",
+   "rule": "DO NOT use the `scroll-timeline-polyfill` package for the fallback strategy as it is not feature complete and has a lot of known issues."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/shrinking-header-on-scroll.md",
+   "rule": "If the animation is only considered to be decorative, opt for Progressive Enhancement and DO NOT provide a fallback."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/shrinking-header-on-scroll.md",
+   "rule": "The element that you animate MUST not be `position: static` or `position: relative` when using percentages in the `animation-range`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/shrinking-header-on-scroll.md",
+   "rule": "Apply the animation and scroll timeline: Attach the animation to the header and use the `scroll()` function to link it to the document\u2019s scroll position."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/state-aware-sticky-headers.md",
+   "rule": "Use the `@container scroll-state(...)` query to apply styles when the header is stuck."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/directional-navigation-transitions.md",
+   "rule": "Use the `active-view-transition-type` pseudo-class to target the transition views specifically when the \"forward\" or \"backward\" type is active."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/directional-navigation-transitions.md",
+   "rule": "Always respect user preferences for reduced motion by disabling or simplifying animations."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/spatial-navigation.md",
+   "rule": "Ensure focus visibility and alignment: When focus changes, ensure the newly focused element is scrolled into view (e.g., using `scrollIntoView({ block: 'nearest', inline: 'nearest' })`) so that it remains fully visible."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/app-menus.md",
+   "rule": "Give the trigger with `aria-expanded=\"true\"` a visible active style so users can tell which menu is open or previewed."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/breadcrumbs.md",
+   "rule": "Pair state colors with the shape: hover and current-page styles must use background or text color, not border color. Keep the focus style visually distinct from hover."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/breadcrumbs.md",
+   "rule": "Provide a clear `:focus-visible` outline that has a contrast of at least `3:1` with the background color. For shaped or clipped segments use a negative `outline-offset` or a background/color change, since outlines get clipped."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/breadcrumbs.md",
+   "rule": "Give each `<nav>` a unique label if a page has several landmarks (e.g. \"Breadcrumbs\")."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/breadcrumbs.md",
+   "rule": "Use a negative `outline-offset` for focus, since outside outlines are covered by neighbors."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/context-menu.md",
+   "rule": "Use CSS Anchor Positioning to align the popover to its anchor while also preventing the popover from overflowing."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/menu.md",
+   "rule": "Don't override `focusVisible`. The UA determines whether focus should be visible based on the user's input- do not duplicate or override the expected behavior."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/menu.md",
+   "rule": "Use `popover=\"auto\"` for submenus, placed after the submenu trigger inside the parent's `focusgroup`. Never `popover=\"manual\"`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/menu.md",
+   "rule": "Place each popover immediately after its trigger. Browsers add an implicit `aria-details` relationship only when the popover is not the next sibling, so this placement avoids it without extra attributes."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/navbar.md",
+   "rule": "Use one `<nav>` landmark for narrow and wide layouts. Wrap it in a semantic `<header>` whose `is-wide` class selects the inline layout. The collapsed layout is the default, so it is also what you get without script."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/navigation-drawer.md",
+   "rule": "Apply `aria-modal=\"true\"` while the drawer is open, and remove it when it closes."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/scrollspy.md",
+   "rule": "MANDATORY: For accessibility, the visual state must be mirrored with `aria-current`. While `:target-current` handles the visual aspect, this is not exposed to screen readers."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/scrollspy.md",
+   "rule": "DO use `scroll-target-group: auto` on a dedicated container for navigation links: This ensures the browser knows which links should be tracked."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/scrollspy.md",
+   "rule": "DO ensure targets have unique `id` attributes matching the links' `href` attributes."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/scrollspy.md",
+   "rule": "DO provide enough vertical space for sections: `scroll-target-group` most clearly identifies the visible target when sections are large enough that only one or two are visible at a time."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/sortable-table.md",
+   "rule": "MANDATORY: Put a `<button type=\"button\">` inside each sortable `<th scope=\"col\">`. Do not make the `<th>` itself clickable, and do not use `<a>` or `role=\"button\"`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/sortable-table.md",
+   "rule": "DO NOT re-render the `<tbody>` or `<table>` on sort; it discards focus and state and breaks view transitions."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/sortable-table.md",
+   "rule": "DO NOT change the button's label to describe the action (\"Sort ascending\"). Keep the column name; `aria-sort` conveys state."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/sortable-table.md",
+   "rule": "Set `aria-sort=\"ascending\"` or `aria-sort=\"descending\"` on the `<th>` of the currently sorted column only, and remove it from all other headers. Do not set `aria-sort=\"none\"`, and do not put `aria-sort` on the button."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/sortable-table.md",
+   "rule": "Give the button a minimum 24px target and a `:focus-visible` outline. Make it fill the cell."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/accordion.md",
+   "rule": "Do not wrap every small accordion in a landmark or `region`; that adds navigation noise for screen reader users."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/accordion.md",
+   "rule": "Do not add arrow key navigation, roving `tabindex`, or `Home`/`End` handling."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/accordion.md",
+   "rule": "Place the `button` inside the heading so the heading keeps its semantics, and put the content element immediately after the heading."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/accordion.md",
+   "rule": "Use a custom accordion only when each item is a section of the page that needs its own heading, such as a FAQ or a long reference page where screen reader users move between items by heading."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/accordion.md",
+   "rule": "Ensure that `name` is not used elsewhere on the page unless it is intended to be part of the same exclusive accordion group."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/card.md",
+   "rule": "Keep media, title, supporting content, and actions in meaningful source order; don't use CSS `order` to contradict it (see `css-layout` )."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/card.md",
+   "rule": "Do NOT apply `z-index` to entire containers as that would make them capture pointer events that don't produce any action."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/card.md",
+   "rule": "use `<article>` as the card root, whether or not it links to a destination;"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/card.md",
+   "rule": "keep links and buttons for independent actions as separate native controls;"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/card.md",
+   "rule": "use a radio button or checkbox with an associated `<label>`, or an `option` in a native `<select>`, when the card is a choice."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/hovercard.md",
+   "rule": "DO NOT move focus into the target when interest is shown (no `autofocus`, no `focus()` in an `interest` listener). Interest is triggered by hover or focus alone, so moving focus would fail WCAG 3.2.1 (On Focus)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/hovercard.md",
+   "rule": "DO NOT attach a hint that opens on activation to a control that already uses `aria-expanded` for something else (for example, a menu button). Give that hint its own trigger instead."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/hovercard.md",
+   "rule": "MANDATORY: To ensure the transition is stable and doesn't flicker, the destination page should use `blocking=\"render\"` and `<link rel=\"expect\">` to wait for critical content to be parsed before rendering the first frame."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/hovercard.md",
+   "rule": "Do not add `aria-haspopup` or a live region to any hint."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/hovercard.md",
+   "rule": "Do not override author ARIA: an existing `aria-describedby`, `aria-labelledby`, or `aria-expanded` on the trigger wins."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/tabs.md",
+   "rule": "MANDATORY: Do not indicate the selected tab with color alone (WCAG 1.4.1). Add a shape, such as an underline."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/tabs.md",
+   "rule": "DO NOT use this or the WAI-ARIA tabs pattern for page navigation, even if it is intended to be presented as a tabbed interface."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/tabs.md",
+   "rule": "Do not apply any styling that changes the dimensions of the tab (e.g., `padding`, `border`, `margin`, `font-size`, `font-weight`, etc)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/tabs.md",
+   "rule": "Draw the underline with a border on a pseudo-element. DO NOT use `box-shadow` or a background: forced colors mode removes both, leaving no indicator."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/tabs.md",
+   "rule": "Set `tabindex=0` on the visible tab panel if it contains no focusable elements, and remove it from hidden panels."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/autofill-highlight-inputs.md",
+   "rule": "Do not change layout-affecting properties (`border-width`, `padding`); the state toggles with user activity so that would shift content."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/autofill-highlight-inputs.md",
+   "rule": "Add at least one non-color indicator (e.g. a thicker inset ring). The browser's default highlight is color only."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/autofill-highlight-inputs.md",
+   "rule": "Prefer to keep the browser's background and text color. Users have learned that the default highlight means \"this was autofilled\", and replacing it breaks that association."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/brand-consistent-forms.md",
+   "rule": "DO NOT use a color that is too close to the background color, even though browsers try to guarantee contrast, it's best to provide a color with good base contrast (at least `3:1` with the background color)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/brand-consistent-forms.md",
+   "rule": "DO NOT assume `accent-color` works on all form elements. Currently, it only tints `checkbox`, `radio`, `range`, and `progress` elements."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/brand-consistent-forms.md",
+   "rule": "Apply the `accent-color` property: Add `accent-color` to the element or a container element (like `body` or a specific form) in your CSS."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/brand-consistent-forms.md",
+   "rule": "DO use `accent-color` to easily theme form controls to match your brand."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/brand-consistent-forms.md",
+   "rule": "DO combine `accent-color` with `color-scheme: light dark` to ensure form controls look good in both light and dark themes."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/forms.md",
+   "rule": "DO explicitly set `type=\"button\"` on secondary or helper buttons so they don't default to type=\"submit\"."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/forms.md",
+   "rule": "DON'T use `type=\"button\"` for primary submission buttons."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/forms.md",
+   "rule": "DON'T disable textarea resizing without alternate layout provisions."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/forms.md",
+   "rule": "DON'T auto-submit a form when a user changes `<select>`, radio buttons, or checkbox without an explicit submit action."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/forms.md",
+   "rule": "DO use visible labels and keep critical format instructions (e.g., `3-12 characters`) in the label or persistent helper text; do not rely on `placeholder` alone."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/slider.md",
+   "rule": "Ensure the track color has a contrast of at least `3:1` with the background color."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/slider.md",
+   "rule": "Do not combine WebKit and Firefox pseudo-selectors into a single comma-separated list (e.g. `::-webkit-slider-thumb, ::-moz-range-thumb`); browsers drop the entire rule if an unrecognized vendor pseudo-element is encountered."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/validate-input-after-interaction.md",
+   "rule": "MANDATORY: Rely on standard HTML5 attributes for email fields. The error message is hidden by default and only revealed when the browser determines the user has left the field in an invalid state."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/validate-input-after-interaction.md",
+   "rule": "MANDATORY: Define the complexity rule using a Regex Lookahead pattern in the `pattern` attribute. The rules list is shown above the input to guide the user, and highlighted if there's an error."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/scroll-progress-indicator.md",
+   "rule": "DO include feature detection: Not all browsers support scroll-driven animations. Use `@supports (animation-timeline: scroll())` to check for support and provide a fallback for browsers that don't support it."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/scroll-progress-indicator.md",
+   "rule": "DO keep purely decorative indicators out of assistive technology reading flows: An empty element styled only with CSS needs nothing extra. If the indicator contains text or images, apply `aria-hidden=\"true\"` to it."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/scroll-progress-indicator.md",
+   "rule": "DO respect user preferences: Some users prefer to have less motion on the web. Use the `prefers-reduced-motion` media query to disable or reduce your animations for these users."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/scroll-progress-indicator.md",
+   "rule": "DO use the correct declaration order: When using the `animation` shorthand property, declare `animation-timeline` *after* it to prevent the shorthand from resetting the timeline."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/scroll-progress-indicator.md",
+   "rule": "DO use a CSS `<dashed-ident>` for the name."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/custom-button-actions.md",
+   "rule": "Prefix custom commands: MANDATORY: All custom command names must start with `--` (e.g., `command=\"--my-action\"`)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/checkbox.md",
+   "rule": "DO NOT use `outline: none` or hide focus indicators on checkboxes."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/checkbox.md",
+   "rule": "DO ensure the contrast of focus indicators has a contrast of at least `3:1` with the background color"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/checkbox.md",
+   "rule": "DO ensure the color for the checked and indeterminate state has a contrast of at least `3:1` with the background color"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/checkbox.md",
+   "rule": "DO use `:focus-visible` rather than `:focus` to style focus indicators on custom checkboxes so a distinct outline appears for keyboard navigation without showing on pointer clicks."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/checkbox.md",
+   "rule": "Use `appearance: none` when the design requires control over the checkbox\u2019s"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/copy-button.md",
+   "rule": "Use `type=\"button\"` so the button never submits a form."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/copy-button.md",
+   "rule": "Keep the button's 24\u00d724 px minimum size and its accessible name; a hidden-by-opacity button is still announced by screen readers."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/copy-button.md",
+   "rule": "Keep it visible on `(hover: none)` devices, where there is no hover to reveal it. Lay it out in flow beside the content there so it never covers it."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/copy-button.md",
+   "rule": "Add this only for long prose where users want a floating button on selection. Skip it for code blocks, inline values, and fields."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/copy-button.md",
+   "rule": "Use a `popover=\"manual\"` element (not light-dismissed, so the selection survives) containing a button with `command=\"--copy-selection\" commandfor=\"<container id>\"`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+   "rule": "DO use a container to manage the stacking of multiple toasts. Since popovers in the Top Layer ignore parent z-index, you must position them individually or within a common layout group."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+   "rule": "DO ensure that all toast content remains visible when adjusting text styling and spacing with CSS to adhere to 1.4.12 Text Spacing (Level AA)"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+   "rule": "DON'T surface toasts in scenarios where focus redirection may be used at the same time. The focus redirection may cancel out the toast announcements, resulting in people missing information."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+   "rule": "MANDATORY: Use popover=\"manual\" so the notification stays visible until explicitly closed or timed out by a script."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+   "rule": "DO provide an explicit \"Close\" button within the toast using popovertargetaction=\"hide\"."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/progress-ring.md",
+   "rule": "Use a wrapper to hold both the visual ring and the optional center content. The `<progress>` element remains the semantic source of truth. Use a utility class to visually hide the native progress bar while keeping it accessible."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/progress.md",
+   "rule": "Never disable the indeterminate animation (`animation: none` leaves a zero-width fill in Chromium). For reduced motion, slow it down instead."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/progress.md",
+   "rule": "MANDATORY: Use `appearance: none` to enable custom styling."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/progress.md",
+   "rule": "Do not add fallback text inside `<progress>`: Text inside `<progress>` is ignored by modern browsers and is not used by assistive technologies."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/progress.md",
+   "rule": "Use `max` if a scale different from the default 0-1 scale is needed."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/progress.md",
+   "rule": "Use the appropriate browser-targeted pseudo-element to target the progress bar itself: `::-webkit-progress-value` for WebKit/Blink and `::-moz-progress-bar` for Firefox."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-components/spinner.md",
+   "rule": "Use the native `<progress>` element as both the semantic source of truth and the visual component. Without a `value` attribute, it is implicitly indeterminate."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-image-priority.md",
+   "rule": "MANDATORY: Only use `fetchpriority=\"high\"` on at most 1-2 critical images to avoid network contention and diluting the priority boost."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-image-priority.md",
+   "rule": "MANDATORY: Always apply `fetchpriority=\"high\"` to the LCP image."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-image-priority.md",
+   "rule": "MANDATORY: Use `fetchpriority=\"low\"` for images that are technically \"above the fold\" but initially hidden (e.g., hidden carousel slides, mega menu images)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-image-priority.md",
+   "rule": "MANDATORY: Do not use `fetchpriority=\"low\"` on standard below-the-fold images that are already using `loading=\"lazy\"`. These images should load at normal priority once they enter the viewport."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-image-priority.md",
+   "rule": "DO NOT combine `fetchpriority=\"high\"` with `loading=\"lazy\"`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/carousel-slide-effects.md",
+   "rule": "The `(animation-range: entry)` check MUST be included here, to filter out browsers with only partial support."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/carousel-slide-effects.md",
+   "rule": "Apply the animation and `view-timeline`: Attach the animation to the carousel slides and link it to a `view-timeline` that tracks the element as it scrolls through the container."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/carousel-slide-effects.md",
+   "rule": "DO use a CSS `<dashed-ident>` for the name (e.g. `view-timeline: --my-custom-name`)"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/icons.md",
+   "rule": "Whichever method you choose, make sure that all icons have a contrast of at least 3:1 against their backgrounds in light and dark color schemes. Refer to the Contrast section of `color` for more details."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/parallax-scroll-effects.md",
+   "rule": "Set up the `view-timeline`: To link the animation to the scroll position, create a `view-timeline` on the wrapper element and then apply it to the layers."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/parallax-scroll-effects.md",
+   "rule": "DO give all layers the same start offset, e.g. `entry 25%`"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/parallax-scroll-effects.md",
+   "rule": "DO give all layers a different end offset that uses `sibling-count()` and `sibling-index()` to distribute the offsets, e.g. `exit calc(100% / sibling-count() * sibling-index())`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/parallax-scroll-effects.md",
+   "rule": "Declare the layers: Inside the wrapper, add the individual layers that will move at different speeds."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/parallax-scroll-effects.md",
+   "rule": "Add a translate animation: Define a CSS animation that changes the `transform` property of the layers. For a parallax effect, you'll typically use `translateY` to move the layers vertically."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-completion-effects.md",
+   "rule": "MANDATORY: Await the `Promise` returned directly by `scrollIntoView()`, `scroll()`, `scrollTo()`, or `scrollBy()` rather than guessing scroll durations with `setTimeout()`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-completion-effects.md",
+   "rule": "Apply the post-scroll effect: Toggle the highlight class, start the animation, or move focus after the `await` expression completes."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-completion-effects.md",
+   "rule": "DO: Pass `{ preventScroll: true }` when calling `.focus()` after awaiting a scroll method so the browser does not jump or scroll a second time."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-completion-effects.md",
+   "rule": "DO: Guard post-scroll effects with a request token if rapid user interactions can trigger overlapping smooth scrolls on the same container, since interrupting a smooth scroll resolves (rather than rejects) the previous promise."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-entry-exit-effects.md",
+   "rule": "Give the entry animation an `animation-fill-mode` of `backwards` so that it applies its initial state before the animation starts."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-entry-exit-effects.md",
+   "rule": "Give the exit animation an `animation-fill-mode` of `forwards` so that it maintains its final state after the animation is complete."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-entry-exit-effects.md",
+   "rule": "Limit the animations to the `entry` and `exit` ranges. The `animation-range` property allows you to specify which part of the timeline an animation should run on."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/shaped-cutouts.md",
+   "rule": "Apply the mask to an adjacent element rather than the parent element containing text. This ensures that text doesn't get clipped and remains readable."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/visual-effects.md",
+   "rule": "DON'T* use `in srgb` unless you have a specific reason to do so (e.g. you are building a color picker that needs to interpolate in srgb)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/visual-effects.md",
+   "rule": "Use `in oklab` or `in oklch` to explicitly specify the interpolation color space for gradients or `color-mix()`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/visual-effects.md",
+   "rule": "Use `filter: drop-shadow()` instead of `box-shadow` for non-rectangular shapes or transparent PNGs."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/visual-design/visual-effects.md",
+   "rule": "Use `mix-blend-mode` and `background-blend-mode` for lighting overlays (limit scope with `isolation: isolate`)"
+  },
+  {
+   "source": "https://web.dev/learn/design/icons",
+   "rule": "Use text inside your buttons and links if you want their purpose to be clear. You can use an icon without any text but don't assume that everyone understands the meaning of a particular icon. When in doubt, test with real users."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/css/animate-to-intrinsic-sizes.md",
+   "rule": "Use intrinsic keywords: Change the sizing property to a supported intrinsic keyword\u2014`auto`, `min-content`, `max-content`, `fit-content`, or (for flex-basis) `content`\u2014during an interaction (e.g., `:hover` or a state class)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/animated-select-picker.md",
+   "rule": "DO NOT use ad-hoc scroll locking. Top-layer elements managed by \u2018base-select\u2019 should allow natural backdrop dismiss behaviors."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/animated-select-picker.md",
+   "rule": "DO NOT set `overflow: hidden` on `::picker(select)`. The picker must stay scrollable so that options that don't fit in the available space, for example at high zoom or in a short viewport, can still be reached."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/animated-select-picker.md",
+   "rule": "DO use `@starting-style` when you need animations to trigger exactly when an element transitions from `display: none` to visible."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/forms/animated-select-picker.md",
+   "rule": "DO verify reduced motion preferences. Always wrap animation constraints in a `prefers-reduced-motion` media query to ensure accessible environments for those affected by motion sickness."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/defer-work-until-scroll-ends.md",
+   "rule": "DO NOT bundle layout-dependent dynamic updates inside dynamic visual scroll callbacks."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/defer-work-until-scroll-ends.md",
+   "rule": "DO use `scrollend` instead of debounced `scroll` events when firing layout data beacons or fetching new content dynamically."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/defer-work-until-scroll-ends.md",
+   "rule": "Set Up a Scrollable Container: Create a container with `overflow: auto` or `overflow: scroll`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/defer-work-until-scroll-ends.md",
+   "rule": "DO consider pairing this with `scrollSnapChange` or `scrollSnapChanging` snap interactions if you're building carousels or testimonial galleries slides."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/defer-work-until-scroll-ends.md",
+   "rule": "DO consider that visual viewport zooming and scrolling triggers the `scrollend` event correctly."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/faster-spa-view-transitions.md",
+   "rule": "DO use this strategy for simple applications with a small, predictable number of views (e.g., a 3-to-5 tabbed interface)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/faster-spa-view-transitions.md",
+   "rule": "MANDATORY: If your application is highly dynamic, you MUST implement an eviction strategy (like a Least Recently Used cache) to destroy old views when a memory threshold is reached."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/faster-spa-view-transitions.md",
+   "rule": "Set `content-visibility: hidden` on views that are not currently active."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/scroll-position-aware-elements.md",
+   "rule": "Place the element inside the container and style it. By default, it should be hidden."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/scroll-position-aware-elements.md",
+   "rule": "Use the `@container` rule with the `scroll-state` function. To check if the user has scrolled down, check if the container is scrollable to the top."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/scrollability-affordance-hints.md",
+   "rule": "Set `scroll-padding-inline` (or `scroll-padding-block`) to the fade size if the scroller uses scroll snapping or contains focusable items, so snapped and focused items never stop inside a fade."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-atoms/scrollability-affordance-hints.md",
+   "rule": "MANDATORY: Register `--fade-start` and `--fade-end` with `@property`. Unregistered custom properties do not interpolate, so the fades would jump."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/animate-element-entry-exit.md",
+   "rule": "MANDATORY: Use `transition-behavior: allow-discrete` when transitioning `display`. Without it, the element will instantly disappear during exit."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/animate-element-entry-exit.md",
+   "rule": "MANDATORY: Use `@starting-style` for entry animations. Browsers skip transitions on an element's first style update (initial render or `display: none` change) unless this is provided."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/animate-element-entry-exit.md",
+   "rule": "DO NOT: Rely on `@starting-style` for exit animations; it only defines the *starting* point for an entry transition. Exit animations are defined by the transition to the hidden state."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/animate-element-entry-exit.md",
+   "rule": "DO: Include `overlay` in the `transition` list if animating top-layer elements like `<dialog>` or `popover` to ensure they stay in the top layer during the exit animation."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/animate-element-entry-exit.md",
+   "rule": "DO: Respect user preferences for reduced motion using the `prefers-reduced-motion` media query."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+   "rule": "MANDATORY: Include `overlay` in your `transition` list for any element moving into or out of the top layer."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+   "rule": "MANDATORY: Use `transition-behavior: allow-discrete` when transitioning `display` and `overlay`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+   "rule": "DO NOT: Use `@starting-style` for exit animations; exit animations are defined by the transition to the base (closed) state."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+   "rule": "Use the `@starting-style` at-rule to define the styles an element should transition *from* when it is first rendered or its `display` changes from `none`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+   "rule": "DO: Place the `@starting-style` block inside or after the \"open\" state selector to ensure proper cascading."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/consistent-cross-document-transitions.md",
+   "rule": "DO use `blocking=\"render\"` on `<script>` elements that must execute before the transition animates (e.g., scripts that apply a theme or affect the layout)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/consistent-cross-document-transitions.md",
+   "rule": "DO assign `view-transition-name` via CSS whenever possible. Reserve JavaScript assignment (via `pagereveal`) for cases where the name depends on navigation context."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/consistent-cross-document-transitions.md",
+   "rule": "DO NOT use `<link rel=\"expect\">` to block on elements deep in the page that are not visible in the initial viewport. This delays the transition without visual benefit."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/consistent-cross-document-transitions.md",
+   "rule": "MANDATORY: Opt in to cross-document view transitions with the `@view-transition` CSS at-rule on both pages."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/consistent-cross-document-transitions.md",
+   "rule": "MANDATORY: Both the source and destination pages must include the `@view-transition` at-rule. Without this, no cross-document transition occurs."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/dynamic-sibling-animations.md",
+   "rule": "MANDATORY: Respect user preferences by disabling the animation for users who prefer reduced motion."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/group-element-transitions.md",
+   "rule": "Use the `::view-transition-group()` pseudo-element targeting a `view-transition-class` to apply animation styles to all members of that group."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+   "rule": "Keep the final state: When you turn off an animation, make sure the element still ends in its final state, so content isn't left hidden (for example, at `opacity: 0`) and focus and selection indicators still appear."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+   "rule": "Use View Transitions to animate between complex layout states seamlessly."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+   "rule": "Use Scroll-Driven Animations (`animation-timeline: scroll()`) for non-essential scroll-bound effects instead of JS listeners."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+   "rule": "Use `@media (prefers-reduced-motion: reduce)` when the reduced-motion strategy is to change animation parameters (such as slowing down `animation-duration`)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+   "rule": "Prefer to animate `opacity` and `transform` (including individual transform properties, e.g. `translate` instead of `left/right/top/bottom`) to ensure animations stay on the compositor thread."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/physics-based-easing.md",
+   "rule": "Avoid Opacity for Bounces: Applying bounce easings to `opacity` can cause visually jarring flickering if the value overshoots below 0 or above 1."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/physics-based-easing.md",
+   "rule": "Apply the generated stops to the `transition-timing-function` or `animation-timing-function` property, or through the `transition` or `animation` shorthands."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/prevent-page-scroll-under-modal-dialog.md",
+   "rule": "DO NOT use `overflow: clip` or `overflow: visible` on `dialog::backdrop` or `dialog`. Neither value establishes a scroll container, so `overscroll-behavior` will not apply."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/same-document-transitions.md",
+   "rule": "DO NOT specify too many transitions. Only use shared elements for primary content that the user is actively tracking (e.g., hero images, headings)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/same-document-transitions.md",
+   "rule": "DO NOT transition elements with active animations. View transitions operate on snapshots, so any animations will appear to be paused during the view transition."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/same-document-transitions.md",
+   "rule": "DO remove temporary `view-transition-name` values after the transition finishes to avoid side effects on future transitions."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scoped-component-transitions.md",
+   "rule": "MANDATORY: Preserve keyboard focus when removing a focused element during a transition by shifting focus to an adjacent item or control inside the update callback."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scoped-component-transitions.md",
+   "rule": "MANDATORY: Call `startViewTransition()` on the component root element rather than `document` so external `position: fixed` elements and `[popover]` overlays remain layered on top and the rest of the page stays interactive."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scoped-component-transitions.md",
+   "rule": "MANDATORY: Preserve and move existing DOM nodes (rather than recreating them with `innerHTML`) when using `view-transition-name: match-element`, as `match-element` tracks DOM node identity."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scoped-component-transitions.md",
+   "rule": "DO NOT: Set `view-transition-name: none` on a scope element that clips its overflow (`overflow: hidden`, `scroll`, or `clip`) or changes its own geometry, as opting out of self-participation disables automatic overflow clipping."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scoped-component-transitions.md",
+   "rule": "DO: Attach `transition.ready.catch(() => {})` when rapid interactions can re-trigger `element.startViewTransition()` on the same scope element."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-snap-state-sync.md",
+   "rule": "Use the `scrollsnapchange` event on the scroll container to react when the user finishes scrolling and the browser snaps to a new element, such as highlighting the active link in a table of contents."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load.md",
+   "rule": "DO NOT use this if you need a smooth \"scrolling\" animation on load; this property is discrete and sets the position instantly during the layout phase."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load.md",
+   "rule": "Ensure a scroll container: The target element must be inside a scroll container (an element with overflow that allows scrolling, such as `overflow: auto`). This can be any ancestor element, including the root `<html>` element."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load.md",
+   "rule": "DO use `scroll-initial-target` for \"middle-start\" experiences, such as a calendar starting on the current day or a gallery starting on a specific image."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load.md",
+   "rule": "DO NOT set `scroll-initial-target` on multiple elements within the same scrollable container. If multiple elements specify `scroll-initial-target: nearest`, the browser selects the one that appears first in the DOM tree order."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load.md",
+   "rule": "DO provide dimensions for media. Since the scroll position is calculated during initial layout, ensure images or videos have `aspect-ratio` or fixed `height`/`width` to prevent the target from shifting after the media loads."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/user-experience/content-first-noise-reduction.md",
+   "rule": "Keep every fixed or sticky bar under 12% of the viewport height. Use a single row, and don't stack several sticky bars (announcement, header, and sub-navigation). Move extra items into a popover menu or drawer instead (see below)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/user-experience/content-first-noise-reduction.md",
+   "rule": "DO NOT open newsletter modals, interstitials, or full-screen promos when the page loads. Where possible, remove banners and unrelated content that compete with the main content."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/user-experience/natural-interactions.md",
+   "rule": "Use `:focus-visible` so keyboard users always see a clear focus ring, without showing it on mouse clicks."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/user-experience/natural-interactions.md",
+   "rule": "Use `<button>` for actions and `<a>` with an `href` for navigation. Both receive keyboard focus and activate on <kbd>Enter</kbd>; buttons also activate on <kbd>Space</kbd>."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+   "rule": "Don't trigger context shifts on focus changes: Avoid auto-submitting forms or jumping pages on focus change events alone. (3.2.1 On Focus (Level A), 3.2.2 On Input (Level A))"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+   "rule": "Mandatory - Don't use \"fake\" headings: Never use `<div>` or `<span>` elements to look like headings without standard `<h1>`\u2013`<h6>` elements. (1.3.1 Info and Relationships (Level A))"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+   "rule": "Mandatory - Don't hide interactive elements from screen readers: Do not apply `aria-hidden=\"true\"` to interactive elements that receive focus, or to their parent elements. (4.1.2 Name, Role, Value (Level A))"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+   "rule": "Mandatory - Apply the `alt` attribute to all `<img>` elements: browsers replace the image with the value of this attribute for people who use screen readers. (1.1.1 Non-text Content (Level A))"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+   "rule": "Don't add redundant ARIA roles or properties: Avoid `<ul role=\"list\">`, `<nav role=\"navigation\">`, and `<input required aria-required=\"true\">`. (Best Practice)"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/accessible-generated-content.md",
+   "rule": "DON'T use an empty alt text argument for images \u2014 they're already presentational by default. E.g. this is wrong: `content: url(cloud.svg) / \"\";`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/accessible-generated-content.md",
+   "rule": "DON'T use `content` to convey meaningful text (labels, state, instructions) \u2014 keep that in the DOM (WCAG F87). The alt text argument is harm reduction for cases where decoration accidentally carries meaning, not a license."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/accessible-generated-content.md",
+   "rule": "DON'T use the alt text argument to describe emojis unless the description differs from the official emoji name. E.g. don't do `content: \"\ud83c\udf89\" / \"celebration\";`, but `content: \"\ud83c\udf89\" / \"Yay!\";` is fine."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/accessible-generated-content.md",
+   "rule": "Use the alternative text argument of `content` to provide alt text for screen readers. E.g. `content: url(cloud.svg) / \"Save\";`"
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/accessibility/accessible-generated-content.md",
+   "rule": "Use `content: \"text\" / \"\";` to prevent purely decorative text from being announced to screen readers."
+  },
+  {
+   "source": "https://web.dev/learn/design/accessibility",
+   "rule": "Don't Do If the image is purely presentational, you should still include the alt attribute but you can give it an empty value."
+  },
+  {
+   "source": "https://web.dev/learn/design/accessibility",
+   "rule": "Use headings like <h1>, <h2>, <h3>, etc. sensibly. Screen readers use these headings to generate an outline of your document which can be navigated with keyboard shortcuts."
+  },
+  {
+   "source": "https://web.dev/learn/design/accessibility",
+   "rule": "Don't Do Jake Archibald published an article on writing great alt text."
+  },
+  {
+   "source": "https://web.dev/learn/design/accessibility",
+   "rule": "Make sure your website still makes sense for someone browsing with inverted colors. Watch out for box shadows\u2014these may need adjusting when colors are inverted."
+  },
+  {
+   "source": "https://web.dev/learn/design/accessibility",
+   "rule": "Use landmark elements like <main>, <nav>, <aside>, <header>, and <footer> to structure your page's contents. Screen-reader users can then jump straight to these landmarks."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/defer-rendering-heavy-content.md",
+   "rule": "MANDATORY: Provide an estimated layout structure size using `contain-intrinsic-size` on each element."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/defer-rendering-heavy-content.md",
+   "rule": "MANDATORY: You MUST carefully identify which elements receive `content-visibility: auto`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/defer-rendering-heavy-content.md",
+   "rule": "MANDATORY: Identify heavy sections that are confirmed to be off-screen on initial load."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/defer-rendering-heavy-content.md",
+   "rule": "MANDATORY: Apply `content-visibility: auto` to each of these off-screen elements."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/defer-rendering-heavy-content.md",
+   "rule": "DO NOT apply `content-visibility: auto` to elements inside the initial fold viewport, as this delays critical page rendering."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/identify-heavy-scripts.md",
+   "rule": "DO prefer the Long Animation Frames API over alternatives like the JS Self-Profiling API, which carries higher runtime overhead."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/identify-heavy-scripts.md",
+   "rule": "DO summarize the key information as the Long Animation Frames API contains a lot of detail."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/identify-heavy-scripts.md",
+   "rule": "DO send the required information to an analytics service in production."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/identify-inp-causes.md",
+   "rule": "DO attempt to identify the biggest blocking JavaScript as additional detail, particularly for input delay, and processing duration."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/identify-inp-causes.md",
+   "rule": "DO prefer the Long Animation Frames API for providing this further detail over alternatives like the JS Self-Profiling API, which carries higher runtime overhead."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/identify-inp-causes.md",
+   "rule": "DO beacon back the required information to an analytics service rather than just log it locally."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/identify-inp-causes.md",
+   "rule": "DO use INP subparts initially to identify whether the delay is already running JavaScript (input delay), the event handlers JavaScript for the interaction (processing duration), or the subsequent rendering (presentation delay)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/improve-next-page-load-performance.md",
+   "rule": "DO NOT overuse speculation rules, for example, to speculate every link on the page. Browsers have limits (2 speculations for non-eager speculations). `immediate` should only be used for a very small number of links."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/improve-next-page-load-performance.md",
+   "rule": "DO use speculation rules to prefetch and prerender pages that the user is likely to visit next."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/improve-next-page-load-performance.md",
+   "rule": "DO use speculation rules for static sites, where the content is not likely to change often, and where pages are cheaper to produce\u2014especially if cached at the edge."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/improve-next-page-load-performance.md",
+   "rule": "DO take more care when using speculation rules for dynamic pages, where the content is more likely to change often, may become out of date, and where pages are more expensive to produce."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/improve-next-page-load-performance.md",
+   "rule": "DO prefer document rules over list rules, as they are more flexible, allow the same rule to be shared across multiple pages, and can be used to prefetch and prerender pages that are not known in advance."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-preload-priority.md",
+   "rule": "MANDATORY: Only use `fetchpriority=\"high\"` on at most 1-2 critical image preloads to avoid network contention and diluting the priority boost."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-preload-priority.md",
+   "rule": "MANDATORY: Use `fetchpriority=\"high\"` on Largest Contentful Paint (LCP) images."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-preload-priority.md",
+   "rule": "DO: Limit the total number of preloads on a page to at most 2 images and 2-3 essential fonts to prevent bandwidth contention."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-preload-priority.md",
+   "rule": "DO NOT use the deprecated `importance` attribute. It has been replaced by `fetchpriority`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-preload-priority.md",
+   "rule": "DO use `fetchpriority=\"low\"` for preloads that you want the browser to start early but not at the expense of critical resources (especially non-critical fonts)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-script-priority.md",
+   "rule": "MANDATORY: Only use `fetchpriority=\"high\"` on at most 1-2 critical scripts to avoid network contention and diluting the priority boost."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-script-priority.md",
+   "rule": "DO NOT use `fetchpriority` on every script tag; it should only be used to change the browser's default heuristic when it is known to be sub-optimal."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-script-priority.md",
+   "rule": "DO use `fetchpriority=\"high\"` specifically for `async` scripts that are known to be critical for Interaction to Next Paint (INP)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/optimize-script-priority.md",
+   "rule": "DO deprioritize scripts that are not required for the initial user experience using `fetchpriority=\"low\"`."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/performance.md",
+   "rule": "DON'T omit the `sizes` attribute when using `srcset`: Without `sizes`, the browser assumes `100vw` and downloads the largest available image."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/performance.md",
+   "rule": "DON'T lazy load above-the-fold images: This directly harms LCP. Visible images must use `loading=\"eager\"` (the default)."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/performance.md",
+   "rule": "DON'T delete necessary dimensions: Failing to specify width/height on lazy loaded images causes layout shifts."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/performance.md",
+   "rule": "DON'T preload all fonts: Over-preloading leads to network contention that starves other critical assets."
+  },
+  {
+   "source": "skills/modern-web-guidance/guides/performance/performance.md",
+   "rule": "DON'T use `fetchpriority=\"high\"` on fonts: Fonts are loaded with a high priority by default so there is no need to specify `fetchpriority=\"high\"`."
+  }
+ ]
+}

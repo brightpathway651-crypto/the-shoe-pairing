@@ -1,0 +1,23 @@
+---
+import Sections from '../components/Sections.astro';
+import {loadDesignPlan} from '../lib/site-config.mjs';
+import {loadFacts,localizeFacts,resolvePageData} from '../lib/facts.mjs';
+import {resolveDesign,heroVariantFor} from '../lib/design.mjs';
+import {render} from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {isIndexable} from '../lib/release.mjs';
+import {activePages,activeSite,routeFor} from '../lib/runtime';
+export async function getStaticPaths(){const site=activeSite();return (await activePages()).map(entry=>{const route=routeFor(entry.data.path,entry.data.locale,site);return{params:{path:route==='/'?undefined:route.replace(/^\/+|\/+$/g,'')},props:{entry}}})}
+const {entry}=Astro.props;
+const {Content}=await render(entry);
+const site=activeSite();
+const facts=localizeFacts(loadFacts(site),entry.data.locale);
+const plan=loadDesignPlan(site,entry.data);
+const page={...resolvePageData(entry.data,facts,site),designVariant:heroVariantFor(entry.data,plan,resolveDesign(site))};
+const pages=await activePages();
+// B2: in production only indexable (approved) translations are alternates, so an approved page never points hreflang
+// at a noindex draft; the sitemap uses the same rule.
+const indexable=(p:typeof entry)=>!site.production||isIndexable(site,p.data);
+const alternates=pages.filter(p=>p.data.translationKey===entry.data.translationKey&&indexable(p)).map(p=>({locale:p.data.locale,href:new URL(routeFor(p.data.path,p.data.locale,site),site.origin).href}));
+---
+<BaseLayout page={page} alternates={alternates} facts={facts}><Sections plan={plan} facts={facts} page={page}><Content/></Sections></BaseLayout>

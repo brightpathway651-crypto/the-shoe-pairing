@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "status": "current",
+  "site": "fixtures",
+  "pages": [
+    {
+      "translationKey": "tool",
+      "path": "/",
+      "locale": "en",
+      "role": "hub",
+      "parent": null,
+      "canonicalQuery": "fixture unit converter",
+      "contentFile": "src/content/pages/fixtures/en/tool.md"
+    },
+    {
+      "translationKey": "guides",
+      "path": "/guides/",
+      "locale": "en",
+      "role": "pillar",
+      "parent": "/",
+      "canonicalQuery": "fixture page type guides",
+      "contentFile": "src/content/pages/fixtures/en/guides.md"
+    },
+    {
+      "translationKey": "download",
+      "path": "/guides/download/",
+      "locale": "en",
+      "role": "spoke",
+      "parent": "/guides/",
+      "canonicalQuery": "fixture app download",
+      "contentFile": "src/content/pages/fixtures/en/download.md"
+    },
+    {
+      "translationKey": "local-service",
+      "path": "/guides/local-service/",
+      "locale": "en",
+      "role": "spoke",
+      "parent": "/guides/",
+      "canonicalQuery": "fixture plumber springfield",
+      "contentFile": "src/content/pages/fixtures/en/local-service.md"
+    },
+    {
+      "translationKey": "compare",
+      "path": "/guides/compare/",
+      "locale": "en",
+      "role": "spoke",
+      "parent": "/guides/",
+      "canonicalQuery": "fixture converter comparison",
+      "contentFile": "src/content/pages/fixtures/en/compare.md"
+    },
+    {
+      "translationKey": "legal",
+      "path": "/legal/",
+      "locale": "en",
+      "role": "utility",
+      "parent": null,
+      "canonicalQuery": "fixture legal notes",
+      "contentFile": "src/content/pages/fixtures/en/legal.md"
+    },
+    {
+      "translationKey": "privacy-policy",
+      "path": "/privacy-policy/",
+      "locale": "en",
+      "role": "utility",
+      "parent": null,
+      "canonicalQuery": "fixture privacy policy",
+      "contentFile": "src/content/pages/fixtures/en/privacy-policy.md"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+allowBuilds:
+  core-js: false  # feather-icons dependency; its install script only prints a notice — never run it
+# Single-package repository; this file only carries pnpm settings.
+overrides:
+  # @astrojs/check → astro2tsx loads @emnapi/core 1.x; an unpinned peer otherwise resolves
+  # @emnapi/runtime to a 2.0 prerelease that is ABI-incompatible with core 1.x (crash in astro check).
+  '@emnapi/runtime': 1.11.3

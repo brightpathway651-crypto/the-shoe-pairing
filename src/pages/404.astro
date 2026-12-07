@@ -1,0 +1,32 @@
+---
+import {pageLabel} from '../lib/labels.mjs';
+import {loadFacts,applyTokens} from '../lib/facts.mjs';
+// B6: the 404 page sits inside the site layout (header, footer, design tokens) and offers the main guides, so a
+// visitor or crawler that lands on a dead URL has somewhere to go. It is always noindex (status draft).
+// One static 404 serves every locale: the default locale's shell, then each other locale's home link in its own
+// language and direction.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {activePages,activeSite,routeFor} from '../lib/runtime';
+const site=activeSite();
+const pages=await activePages();
+const locale=site.defaultLocale;
+const facts=loadFacts(site);
+const lc=site.i18n.locales.find(l=>l.code===locale);
+const title=lc?.notFoundLabel||'Page not found';
+const page:any={site:site.key,locale,path:'/404/',translationKey:'404',title,description:title,hero:title,role:'utility',parent:null,canonicalQuery:'404',status:'draft',navOrder:999};
+const guides=pages.filter(p=>p.data.locale===locale&&['hub','pillar'].includes(p.data.role)).sort((a,b)=>a.data.navOrder-b.data.navOrder);
+const others=site.i18n.locales.filter(l=>l.code!==locale);
+---
+<BaseLayout page={page} facts={facts}>
+  <section class="wrap notfound">
+    <h1>{title}</h1>
+    <ul class="notfound-links">{guides.map(p=><li><a href={routeFor(p.data.path,locale,site)}>{applyTokens(pageLabel(p.data,site),facts,site,`${locale} ${p.data.path} title`)}</a></li>)}</ul>
+    {others.length>0&&<ul class="notfound-locales">{others.map(l=><li lang={l.code} dir={l.dir}><a href={routeFor('/',l.code,site)}>{l.home||site.name}</a></li>)}</ul>}
+  </section>
+</BaseLayout>
+<style>
+.notfound{padding-block:3rem 4rem}
+.notfound h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 1.25rem;color:var(--heading)}
+.notfound-links,.notfound-locales{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.notfound-locales{margin-top:1.5rem}
+</style>

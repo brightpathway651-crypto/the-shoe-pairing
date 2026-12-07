@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "status": "current",
+  "site": "the-shoe-pairing",
+  "pages": [
+    {
+      "translationKey": "home",
+      "path": "/",
+      "locale": "en",
+      "role": "hub",
+      "parent": null,
+      "canonicalQuery": "the shoe pairing",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/home.md"
+    },
+    {
+      "translationKey": "boots-outfit-ideas",
+      "path": "/blog/boots-outfit-ideas/",
+      "locale": "en",
+      "role": "landing",
+      "parent": null,
+      "canonicalQuery": "boots outfit ideas women",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md"
+    },
+    {
+      "translationKey": "elegant-heels",
+      "path": "/blog/elegant-heels/",
+      "locale": "en",
+      "role": "landing",
+      "parent": null,
+      "canonicalQuery": "elegant heels for women",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/elegant-heels.md"
+    },
+    {
+      "translationKey": "everyday-shoes",
+      "path": "/blog/everyday-shoes/",
+      "locale": "en",
+      "role": "landing",
+      "parent": null,
+      "canonicalQuery": "everyday shoes women",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/everyday-shoes.md"
+    },
+    {
+      "translationKey": "fall-outfits-and-shoe-trends",
+      "path": "/blog/fall-outfits-and-shoe-trends/",
+      "locale": "en",
+      "role": "landing",
+      "parent": null,
+      "canonicalQuery": "fall outfits",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md"
+    },
+    {
+      "translationKey": "heels-for-every-occasion",
+      "path": "/blog/heels-for-every-occasion/",
+      "locale": "en",
+      "role": "landing",
+      "parent": null,
+      "canonicalQuery": "elegant heels for every occasion",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/heels-for-every-occasion.md"
+    },
+    {
+      "translationKey": "minimalist-chic-shoes",
+      "path": "/blog/minimalist-chic-shoes/",
+      "locale": "en",
+      "role": "landing",
+      "parent": null,
+      "canonicalQuery": "minimalist chic shoes",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md"
+    },
+    {
+      "translationKey": "street-style-shoes",
+      "path": "/blog/street-style-shoes/",
+      "locale": "en",
+      "role": "landing",
+      "parent": null,
+      "canonicalQuery": "street style shoes women",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/street-style-shoes.md"
+    }
+  ]
+}

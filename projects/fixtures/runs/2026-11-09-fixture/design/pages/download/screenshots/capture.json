@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/capture-screenshots.mjs",
+  "site": "fixtures",
+  "route": "/guides/download/",
+  "capturedAt": "2026-11-09T18:03:41.835Z",
+  "browser": {
+    "name": "chrome.exe",
+    "version": "Chrome/156.0.8078.80"
+  },
+  "build": {
+    "file": "dist/fixtures/guides/download/index.html",
+    "sha256": "bc9a6475820c605cded3bd0ca186b085b34e070af975cbd52edecd6dcb253751"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "file": "desktop.png",
+      "sha256": "eac69335bd84b2b18c879e068f707836b984b2e89ab174afd3324bfbab27b4ff",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Fixture app 1.0.0 download | Capability Fixtures",
+      "horizontalOverflowPx": 0
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "file": "mobile.png",
+      "sha256": "98585c83b6ac96b706cdd04a1c5717f13524da258b88c898da9aeacf86f64a1b",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Fixture app 1.0.0 download | Capability Fixtures",
+      "horizontalOverflowPx": 0
+    }
+  },
+  "checks": {
+    "a11y": {
+      "violations": [],
+      "unverifiedContrast": 6
+    },
+    "axe": {
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ],
+      "blockImpacts": [
+        "serious",
+        "critical"
+      ]
+    },
+    "keyboard": {
+      "stops": 9,
+      "violations": []
+    },
+    "locales": [],
+    "primaryAction": {
+      "href": "https://example.org/fixture-app.apk",
+      "ok": true,
+      "note": "external target not fetched — verify in the smoke check after deployment"
+    },
+    "note": "Automated floor only; manual WCAG review remains required."
+  },
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md."
+}

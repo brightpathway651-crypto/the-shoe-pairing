@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/capture-screenshots.mjs",
+  "site": "fixtures",
+  "route": "/legal/",
+  "capturedAt": "2026-11-09T18:03:45.033Z",
+  "browser": {
+    "name": "chrome.exe",
+    "version": "Chrome/156.0.8078.80"
+  },
+  "build": {
+    "file": "dist/fixtures/legal/index.html",
+    "sha256": "1155b1633c34ef4118976df3c5138504f80c524b90dbe5fc88dbbc5881e2b1f6"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "file": "desktop.png",
+      "sha256": "8a432ac296243b6ee5f4ef607f974cb98857d441a71b62e70a9d2f616092c79c",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Legal notes | Capability Fixtures",
+      "horizontalOverflowPx": 0
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "file": "mobile.png",
+      "sha256": "c4e2f86f9b5c719f7cff1b9000c66f5df9ca5c8e899bf356eb87cd06222386b9",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Legal notes | Capability Fixtures",
+      "horizontalOverflowPx": 0
+    }
+  },
+  "checks": {
+    "a11y": {
+      "violations": [],
+      "unverifiedContrast": 0
+    },
+    "axe": {
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [],
+      "blockImpacts": [
+        "serious",
+        "critical"
+      ]
+    },
+    "keyboard": {
+      "stops": 5,
+      "violations": []
+    },
+    "locales": [],
+    "primaryAction": null,
+    "note": "Automated floor only; manual WCAG review remains required."
+  },
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md."
+}

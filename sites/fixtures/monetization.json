@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "note": "Test-only wiring for CI coverage of ad slots, consent and analytics. The publisher and measurement IDs are not real; the fixtures site is never deployed.",
+  "ads": {
+    "network": "adsense",
+    "client": "ca-pub-0000000000000000",
+    "slots": [
+      {
+        "id": "after-first",
+        "after": "section-1",
+        "unit": "1111111111",
+        "height": {
+          "mobile": 280,
+          "desktop": 250
+        }
+      },
+      {
+        "id": "page-end",
+        "after": "end",
+        "unit": "2222222222",
+        "height": {
+          "mobile": 250
+        }
+      }
+    ],
+    "adsTxt": [
+      "google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0"
+    ]
+  },
+  "analytics": {
+    "ga4": "G-TEST0000"
+  }
+}

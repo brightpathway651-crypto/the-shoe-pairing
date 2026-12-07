@@ -1,0 +1,85 @@
+{
+  "schema": "niche-pack/1",
+  "name": "software-download",
+  "description": "Apps, games, APK/mod files, executables, desktop software, browser extensions.",
+  "voice_file": "voice-software-downloads.md",
+  "page_types": {
+    "download-hub": {
+      "attributes": [
+        "latest build facts (owner)",
+        "file size",
+        "version",
+        "requirements",
+        "install steps",
+        "safety evidence (hash, scan)",
+        "permissions",
+        "changelog link"
+      ]
+    },
+    "version-page": {
+      "attributes": [
+        "version",
+        "release date",
+        "changes",
+        "file facts",
+        "compatibility"
+      ]
+    },
+    "platform-page": {
+      "attributes": [
+        "platform-specific install path",
+        "requirements",
+        "known issues",
+        "alternatives on that platform"
+      ]
+    },
+    "safety-page": {
+      "attributes": [
+        "scan results with date",
+        "hash",
+        "permissions explained",
+        "risks",
+        "how to verify"
+      ]
+    },
+    "troubleshooting": {
+      "attributes": [
+        "symptom",
+        "cause",
+        "fix steps per OS/device",
+        "when to reinstall"
+      ]
+    }
+  },
+  "volatile_shapes": [
+    {
+      "name": "version",
+      "regex": "\\bv?\\d+\\.\\d+(?:\\.\\d+){0,2}\\b(?![\\d.]*\\s?(?:mb|gb|kb|%))",
+      "why": "Version strings live on one owner page (single-source rule)."
+    },
+    {
+      "name": "file-size",
+      "regex": "\\b\\d+(?:\\.\\d+)?\\s?(?:mb|gb|kb)\\b",
+      "why": "File size changes per build."
+    },
+    {
+      "name": "hash",
+      "regex": "\\b[a-f0-9]{32}\\b|\\b[a-f0-9]{40}\\b|\\b[a-f0-9]{64}\\b",
+      "why": "Hashes change per build."
+    },
+    {
+      "name": "scan-ratio",
+      "regex": "\\b\\d{1,2}\\s?/\\s?\\d{2}\\b",
+      "why": "Scan ratios (0/72) change per build and scan date."
+    }
+  ],
+  "trust_evidence": [
+    "file hash",
+    "multi-engine scan with date",
+    "package name and signing certificate",
+    "permissions list"
+  ],
+  "collectors": [
+    "apk_facts"
+  ]
+}

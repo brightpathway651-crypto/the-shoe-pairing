@@ -1,0 +1,46 @@
+{
+  "schema": "niche-pack/1",
+  "name": "tools-utilities",
+  "description": "Calculators, solvers, converters, generators, online tools.",
+  "voice_file": "voice-tools-utilities.md",
+  "page_types": {
+    "tool-page": {
+      "attributes": [
+        "working tool above the fold",
+        "inputs explained",
+        "worked example",
+        "formula or method",
+        "limits and edge cases",
+        "related tools"
+      ]
+    },
+    "how-to-use": {
+      "attributes": [
+        "steps",
+        "example input/output",
+        "common mistakes"
+      ]
+    },
+    "method-explainer": {
+      "attributes": [
+        "formula",
+        "variables",
+        "worked example",
+        "source of the method"
+      ]
+    }
+  },
+  "volatile_shapes": [
+    {
+      "name": "rate-or-constant",
+      "regex": "\\b(?:rate|tax|limit|threshold) (?:is|of) \\d",
+      "why": "Rates and thresholds change by year or region."
+    }
+  ],
+  "trust_evidence": [
+    "formula source",
+    "worked example that a reader can repeat",
+    "test cases"
+  ],
+  "collectors": []
+}

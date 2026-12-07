@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/capture-screenshots.mjs",
+  "site": "fixtures",
+  "route": "/guides/",
+  "capturedAt": "2026-11-09T18:03:40.453Z",
+  "browser": {
+    "name": "chrome.exe",
+    "version": "Chrome/156.0.8078.80"
+  },
+  "build": {
+    "file": "dist/fixtures/guides/index.html",
+    "sha256": "ee154d1c961a63438c16cae01837f8fc3f41b98ebbb50ba030fe5d282f35a929"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "file": "desktop.png",
+      "sha256": "a5f0ecd7576d875fd395640cf92077af400ff8ce302cf9129ba907d60c87c71e",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Fixture guides | Capability Fixtures",
+      "horizontalOverflowPx": 0
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "file": "mobile.png",
+      "sha256": "9724beb5a1a0421d2d97b5e8bb6d8203284282c772586011cc98a4f76dcd7c16",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Fixture guides | Capability Fixtures",
+      "horizontalOverflowPx": 0
+    }
+  },
+  "checks": {
+    "a11y": {
+      "violations": [],
+      "unverifiedContrast": 0
+    },
+    "axe": {
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [],
+      "blockImpacts": [
+        "serious",
+        "critical"
+      ]
+    },
+    "keyboard": {
+      "stops": 8,
+      "violations": []
+    },
+    "locales": [],
+    "primaryAction": null,
+    "note": "Automated floor only; manual WCAG review remains required."
+  },
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md."
+}

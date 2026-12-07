@@ -1,0 +1,12 @@
+{
+  "version":"seo-aeo pinned in tools/skills (see manifest.json)",
+  "sitePhases":[0,1,6,7,9],
+  "pagePhases":[2,3,4,5,8],
+  "requiredSiteFiles":["input-map.md","site-tree.json","design/design-profile.json","design/learned-log.md","monitoring-watchlist.md"],
+  "requiredI18nFiles":["i18n/glossary.md"],
+  "requiredPageDesignFiles":["anatomy.md","design-exit.md"],
+  "requiredTranslatedPageFiles":["translation-record.md"],
+  "requiredScreenshots":["desktop.png","mobile.png","capture.json"],
+  "publishPhases":[0,1,2,3,4,5,6,7,8],
+  "blockingTokens":["NOT_RESEARCHED","NOT_MEASURED","NOT_IMPLEMENTED","NOT_TESTED","PLACEHOLDER"]
+}

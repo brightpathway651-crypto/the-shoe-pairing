@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "key": "fixtures",
+  "name": "Capability Fixtures",
+  "origin": "https://fixtures.invalid",
+  "description": "Test fixture covering every page type and capability. Not a real site.",
+  "defaultLocale": "en",
+  "production": false,
+  "voice": {
+    "track": "tool",
+    "thirdPartyBrand": false
+  },
+  "organization": {
+    "logo": null,
+    "sameAs": [],
+    "localBusiness": {
+      "type": "Plumber",
+      "telephone": "+1-555-0100",
+      "address": {
+        "addressLocality": "Springfield",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        "Springfield"
+      ],
+      "evidence": "E-001"
+    }
+  },
+  "currentRun": "2026-11-09-fixture",
+  "approval": {
+    "ownerKey": null,
+    "allowedSignersFile": null
+  },
+  "routing": {
+    "forbiddenPathPatterns": []
+  },
+  "deployment": {
+    "target": "static",
+    "provider": "static",
+    "assetProvider": "none"
+  },
+  "assets": {
+    "providers": {}
+  },
+  "budgets": {
+    "js": 4000
+  },
+  "i18n": {
+    "enabled": false,
+    "locales": [
+      {
+        "code": "en",
+        "name": "English",
+        "nativeName": "English",
+        "dir": "ltr",
+        "home": "Home",
+        "skip": "Skip to content",
+        "navLabel": "Primary",
+        "languageLabel": "Language"
+      }
+    ],
+    "xDefaultLocale": "en",
+    "strategy": "subdirectory",
+    "scope": "full",
+    "requiredTranslationKeys": [],
+    "rejectIdenticalTranslations": true
+  }
+}

@@ -1,0 +1,1 @@
+{"id":"E-001","type":"internal-artifact","source":"repo:projects/fixtures/fixture-source.md","retrievedAt":"2026-11-09T00:00:00.000Z","confidence":"confirmed","limitations":"Fictional fixture data for automated tests only; establishes nothing about the real world.","sha256":"ae2898b17b2773ca49af71047416f33abeee5225c299be887f23b0d7b234a308"}

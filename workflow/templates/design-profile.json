@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "status":"not-started",
+  "source":"NOT_RESEARCHED",
+  "font":{"family":"NOT_RESEARCHED","loadedByFramework":false},
+  "scale":{"h1":[52,38,28],"h2":[34,27,22],"p":[17,16,15]},
+  "color":{"heading":"#172033","body":"#384357","accent":"#2457f5","accent2":"#6d3cf0","background":"#f7f9fc","surface":"#ffffff"},
+  "rhythm":{"section":"standard","hero":"generous","dense":"compact"},
+  "layout":{"maxWidth":"72rem","gridColumns":3},
+  "note":"Values are starter defaults, not a completed per-site design decision. Replace from real site inputs and set status complete."
+}

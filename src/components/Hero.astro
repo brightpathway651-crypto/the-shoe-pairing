@@ -1,0 +1,231 @@
+﻿---
+// Above-the-fold region and the page's focal point. Everything comes from the page: the single H1 (an optional author-
+// supplied phrase of it in the accent colour), the opening answer, an optional eyebrow, a registered hero image, the
+// primary (and optional secondary) action, and the strongest facts as a key-facts card or a stat band. The layout
+// variant comes from the page (designVariant), its tone in the section plan, or the Design Profile (see heroVariantFor).
+// Nothing here is specific to a site: colours, type scale and radius all arrive as design tokens.
+import fs from 'node:fs';
+import path from 'node:path';
+import {factLabel} from '../lib/facts.mjs';
+import {isModuleTool,toolSpec,toolDir,packedTool} from '../lib/tools.mjs';
+import {loadImages,imageText} from '../lib/images.mjs';
+import {resolveDesign} from '../lib/design.mjs';
+import {chipIcon} from '../lib/compose.mjs';
+import {iconSvg} from '../lib/icons.mjs';
+import type {PageData} from '../lib/runtime';
+import type {SiteConfig,Facts} from '../lib/types';
+// Band layout extras (see Sections.astro): lead = the intro's first paragraph (HTML of the page's own words), panel = the
+// rest of the intro as a raised card, picture = the hero picture tag (slot sizes, srcset, fetchpriority high).
+interface Props {page:PageData;site:SiteConfig;facts:Facts;lead?:string|null;panel?:string;picture?:string|null}
+const {page,site,facts,lead=null,panel='',picture=null}=Astro.props;
+const c=page.centerpiece;
+const rows=(c?.type==='facts'||c?.type==='stats')?(c.facts||[]).map(k=>{if(!facts[k])throw Error(`centerpiece fact "${k}" is not defined in facts.json`);return{label:factLabel(facts[k],k,page.locale,site.defaultLocale),value:facts[k].value}}):[];
+// Volume threshold: a stat band needs >=3 short values; otherwise the same facts stay a plain key-facts card.
+const asStats=c?.type==='stats'&&rows.length>=3&&rows.every(r=>r.value.length<=24);
+let tool='';let toolModule=null;
+if(c?.type==='tool'){
+  if(isModuleTool(site.key,c.tool)){
+    // T1: module tool — markup in the page, its packed (hashed) entry script loads only here; labels in the page language.
+    const spec=toolSpec(site.key,c.tool);const packed=packedTool(site.key,c.tool);
+    if(!packed)throw Error(`tool ${c.tool} is not packed — build through node scripts/run-astro.mjs`);
+    tool=fs.readFileSync(path.join(toolDir(site.key,c.tool),spec.markup),'utf8');
+    // tool.json "anchor": the id content links to (#...); the wrapper carries it unless the markup already does
+    const anchor=spec.anchor&&!new RegExp(`\\bid=["']${spec.anchor}["']`).test(tool)?spec.anchor:undefined;
+    toolModule={anchor,surface:spec.surface==='own'?'own':undefined,name:c.tool,entry:packed.entry,strings:JSON.stringify(spec.strings?.[page.locale]||spec.strings?.[site.defaultLocale]||{})};
+  }else{const file=path.resolve('src/tools',site.key,`${c.tool}.html`);if(!fs.existsSync(file))throw Error(`tool centerpiece src/tools/${site.key}/${c.tool}.html is missing`);tool=fs.readFileSync(file,'utf8')}
+}
+// Proof strip: figures a page names from facts.json (never typed into the page).
+const proof=((page as any).heroStats||[]).map((k:string)=>{if(!facts[k])throw Error(`heroStats fact "${k}" is not defined in facts.json`);return{label:factLabel(facts[k],k,page.locale,site.defaultLocale),value:facts[k].value}});
+const action=page.primaryAction;const second=page.secondaryAction;
+// Hero image: a registered image (alt text and size come from the manifest, never typed here).
+let media=null;
+// a band-layout hero picture (picture prop) replaces the older media figure, never both
+if(page.heroImage&&!Astro.props.picture){
+  const img=loadImages(site).find(x=>x.id===page.heroImage&&x.status!=='retired');
+  if(!img)throw Error(`heroImage "${page.heroImage}" is not an active image in projects/${site.key}/images/manifest.json`);
+  media={src:'/'+String(img.path).replace(/^\/+/,''),width:img.width,height:img.height,alt:imageText(img.alt,page.locale,site.defaultLocale),orientation:img.height>img.width?'portrait':'landscape'};
+}
+// The accent phrase is author-supplied and must be a phrase of the heading (validated at source level).
+const at=page.heroAccent?page.hero.indexOf(page.heroAccent):-1;
+// Band pages: short trust chips with icons right under the tool (a visitor's main doubts, answered at a glance).
+// The words are the site's own (page heroBadges, else the Design Profile's hero.chips); the engine writes none.
+const dsn=resolveDesign(site);const banded=dsn.pageLayout==='bands';
+const iconChips:string[]=!banded||page.role==='utility'||!tool?[]:(page.heroBadges?.length?page.heroBadges:(page.locale===site.defaultLocale?dsn.heroChips:[]));
+const accent=page.heroAccent||'';const parts=at>=0&&accent?[page.hero.slice(0,at),accent,page.hero.slice(at+accent.length)]:[page.hero,'',''];
+---
+<section class="hero" data-pic={picture?'yes':'no'} data-mark={site.organization?.logoMark?'yes':'no'} data-page-type={page.pageType||'article'} data-variant={page.designVariant||'standard'} data-media={media?'yes':'no'}>
+  {site.organization?.logoMark&&<img class="watermark" src={site.organization.logoMark.src} alt="" aria-hidden="true" fetchpriority="low" width={site.organization.logoMark.width} height={site.organization.logoMark.height}/>}
+  <div class="wrap grid">
+    <div class="copy">
+      {page.eyebrow&&<p class="eyebrow">{page.eyebrow}</p>}
+      <h1>{parts[0]}{parts[1]&&<span class="accent">{parts[1]}</span>}{parts[2]}</h1>
+      {lead?<p class="lede" set:html={lead}/>:<p class="lede">{page.description}</p>}
+      {(action||second)&&<p class="action">{action&&<a class="cta" href={action.href}>{action.label}</a>}{second&&<a class="cta-alt" href={second.href}>{second.label}</a>}</p>}
+      {picture&&tool&&!toolModule&&<div class="tool" data-centerpiece="tool" set:html={tool}/>}
+      {picture&&toolModule&&<div class="tool" data-centerpiece="tool" id={toolModule.anchor} data-surface={toolModule.surface} data-tool={toolModule.name} data-strings={toolModule.strings} set:html={tool}/>}
+      {picture&&iconChips.length>0&&<ul class="icon-chips" role="list">{iconChips.map((t:string)=><li><span class="ic" aria-hidden="true" set:html={iconSvg(chipIcon(t),18)}/>{t}</li>)}</ul>}
+    </div>
+    {picture&&<figure class="hero-pic" set:html={picture}/>}
+    {!media&&!banded&&(page.heroBadges||[]).length>0&&<ul class="chips">{(page.heroBadges||[]).map((b:string)=><li>{b}</li>)}</ul>}
+    {media&&<figure class="media" data-orientation={media.orientation} data-frame={page.heroFrame||(media.orientation==='portrait'?'phone':'card')}>{(page.heroBadges||[]).map((b,i)=><span class="badge" data-i={i}>{b}</span>)}<img src={media.src} width={media.width} height={media.height} alt={media.alt} fetchpriority="high" decoding="async"/></figure>}
+    {rows.length>0&&!asStats&&<table class="facts" id={c?.id} role="table">{c?.caption&&<caption>{c.caption}</caption>}<tbody role="rowgroup">{[...rows.filter(r=>r.value.length<=44),...rows.filter(r=>r.value.length>44)].map(r=><tr role="row" class={r.value.length>44?"wide":undefined}><th scope="row" role="rowheader">{r.label}</th><td role="cell">{r.value}</td></tr>)}</tbody></table>}
+    {asStats&&<dl class="stats" id={c?.id}>{rows.map(r=><div><dt>{r.label}</dt><dd>{r.value}</dd></div>)}</dl>}
+  </div>
+  {!picture&&tool&&!toolModule&&<div class="wrap tool" data-centerpiece="tool" set:html={tool}/>}
+  {!picture&&toolModule&&<div class="wrap tool" data-centerpiece="tool" id={toolModule.anchor} data-surface={toolModule.surface} data-tool={toolModule.name} data-strings={toolModule.strings} set:html={tool}/>}
+  {!picture&&iconChips.length>0&&<ul class="wrap icon-chips under-tool" role="list">{iconChips.map((t:string)=><li><span class="ic" aria-hidden="true" set:html={iconSvg(chipIcon(t),18)}/>{t}</li>)}</ul>}
+  {toolModule&&<script type="module" src={toolModule.entry}></script>}
+  {panel&&<div class="wrap hero-panel" set:html={panel}/>}
+  {proof.length>0&&<dl class="wrap proof">{proof.map((p:{label:string;value:string})=><div><dt>{p.label}</dt><dd>{p.value}</dd></div>)}</dl>}
+</section>
+<style>
+/* Base = the light brand treatment: a tinted field, dark heading, accent phrase, solid accent button, white fact cards.
+   Variants: standard (default), action (copy left, facts/media right), reference (flat, calm), compact (short),
+   centered (landing), bold (the loud gradient slab — opt-in only). */
+.hero{padding-block:var(--space-hero);background:var(--hero-bg,linear-gradient(180deg,color-mix(in srgb,var(--accent) 10%,var(--surface)),var(--background)));color:var(--heading);border-block-end:1px solid var(--line);position:relative;overflow:clip}
+.hero::before{content:"";display:var(--hero-glow,block);position:absolute;inset-inline-end:-8rem;inset-block-start:-10rem;width:30rem;height:30rem;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent) 16%,transparent),transparent);pointer-events:none}
+.grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:1.75rem;align-items:center}
+.hero[data-media=yes] .grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);column-gap:3rem}
+.eyebrow{display:inline-block;margin:0 0 1rem;padding:.3rem .8rem;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:var(--label-space,.1em);text-transform:var(--label-case,uppercase)}
+h1{font-family:var(--font-heading);font-size:var(--h1-d);line-height:1.1;letter-spacing:-.02em;max-width:18ch;margin:0;font-weight:var(--heading-weight);color:var(--heading)}
+.accent{color:var(--accent)}
+.lede{font-size:calc(var(--p-d) * 1.18);line-height:1.6;max-width:60ch;color:var(--body);margin-block:1.1rem 0}
+.action{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.75rem 0 0}
+.cta,.cta-alt{display:inline-flex;align-items:center;gap:.6rem;min-height:3.1rem;padding:.8rem 1.5rem;border-radius:var(--btn-radius);font-weight:800;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s}
+.cta{background:var(--accent);color:#fff;border:1px solid var(--accent);box-shadow:0 10px 22px color-mix(in srgb,var(--accent) 28%,transparent)}
+.cta::after{content:"";width:1.05rem;height:1.05rem;background:currentColor;-webkit-mask:var(--arrow) center/contain no-repeat;mask:var(--arrow) center/contain no-repeat}
+[dir=rtl] .cta::after{transform:scaleX(-1)}
+.cta:hover{transform:translateY(-1px);box-shadow:0 14px 28px color-mix(in srgb,var(--accent) 34%,transparent)}
+.cta-alt{background:var(--surface);color:var(--heading);border:1px solid var(--line)}
+.cta-alt:hover{border-color:var(--accent);color:var(--accent)}
+.cta:focus-visible,.cta-alt:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.media{margin:0;justify-self:center;width:100%}
+.media img{display:block;width:100%;height:auto;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);background:var(--surface)}
+.media[data-orientation=portrait]{max-width:19rem}
+.facts,.stats{grid-column:1 / -1}
+.facts{border-collapse:separate;border-spacing:0;display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);width:100%}
+.facts caption{text-align:start;font-weight:800;padding:.8rem 1.1rem;color:var(--heading);border-block-end:1px solid var(--line)}
+/* key facts: label over value in a responsive grid (a 9-row table would otherwise dominate the first screen); long values span the row */
+.facts caption{display:block;grid-column:1 / -1}
+/* short facts first, full-width (long) facts after them, so a wide row never leaves an empty cell; any space left in the
+   last short row shows the card surface, not a grey gap */
+.facts tbody{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin:0 -1px -1px 0;background:var(--surface)}
+.facts tr{display:flex;flex-direction:column;gap:.15rem;padding:.8rem 1.1rem;background:var(--surface);border-block-end:1px solid var(--line);border-inline-end:1px solid var(--line)}
+.facts tr.wide{grid-column:1 / -1}
+.facts th{font-size:.74rem;font-weight:700;letter-spacing:var(--label-space,.07em);text-transform:var(--label-case,uppercase);color:var(--body);text-align:start;padding:0}
+.facts td{overflow-wrap:anywhere;font-weight:700;color:var(--heading);padding:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.stats>div{padding:1.1rem 1.25rem;border-inline-end:1px solid var(--line)}.stats>div:last-child{border-inline-end:0}
+.stats dt{font-size:.75rem;font-weight:700;letter-spacing:var(--label-space,.08em);text-transform:var(--label-case,uppercase);color:var(--body)}
+.stats dd{margin:.2rem 0 0;font-size:calc(var(--h2-d) * 1.05);font-weight:850;line-height:1.1;letter-spacing:-.02em;color:var(--heading)}
+.tool{margin-block-start:2rem;background:var(--surface);color:var(--body);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow)}
+/* a hero with nothing beside its copy (no image, facts or tool) stays short and lets the heading use the width */
+.hero:not([data-media=yes]):not(:has(.facts,.stats,.tool)){padding-block:clamp(2.25rem,5vw,4rem)}
+.hero:not([data-media=yes]):not(:has(.facts,.stats,.tool)) h1{max-width:26ch}
+/* action: copy left, facts (or media) right on wide screens */
+.hero[data-variant=action][data-media=no] .grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:3rem;align-items:start}
+.hero[data-variant=action][data-media=no] .copy{grid-column:1}
+.hero[data-variant=action][data-media=no] :is(.facts,.stats){grid-column:2;grid-row:1;align-self:center}
+/* reference / compact / centered */
+.hero[data-variant=reference]{background:var(--surface);padding-block:clamp(2rem,5vw,3.5rem)}.hero[data-variant=reference]::before{display:none}
+.hero[data-variant=reference] h1{max-width:24ch;font-size:calc(var(--h1-d) * .82)}
+.hero[data-variant=compact]{padding-block:clamp(1.75rem,4vw,3rem)}.hero[data-variant=compact]::before{display:none}.hero[data-variant=compact] h1{font-size:calc(var(--h1-d) * .72);max-width:none}
+.hero[data-variant=centered] .copy{text-align:center}.hero[data-variant=centered] :is(h1,.lede){margin-inline:auto}.hero[data-variant=centered] h1{max-width:20ch}.hero[data-variant=centered] .action{justify-content:center}.hero[data-variant=centered] :is(.facts,.stats){margin-inline:auto;text-align:start}
+/* bold: the gradient slab, only when a page or the Design Profile asks for it */
+.hero[data-variant=bold]{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border-block-end:0}
+.hero[data-variant=bold]::before{inset:0;width:auto;height:auto;border-radius:0;background:radial-gradient(60rem 28rem at 85% -10%,#ffffff26,transparent 60%)}
+.hero[data-variant=bold] :is(h1,.accent,.lede){color:#fff}.hero[data-variant=bold] .lede{opacity:.95}
+.hero[data-variant=bold] .eyebrow{background:#ffffff26;color:#fff}
+.hero[data-variant=bold] .cta{background:#fff;color:var(--heading);border-color:#fff;box-shadow:0 6px 18px #0000003a}
+.hero[data-variant=bold] .cta-alt{background:transparent;color:#fff;border-color:#ffffff80}
+.hero[data-variant=bold] .cta:focus-visible,.hero[data-variant=bold] .cta-alt:focus-visible{outline-color:#fff}
+@media(max-width:64rem){.hero[data-variant=action][data-media=no] .grid,.hero[data-media=yes] .grid{grid-template-columns:minmax(0,1fr)}.hero[data-variant=action][data-media=no] :is(.facts,.stats){grid-column:1;grid-row:auto}h1{font-size:var(--h1-t)}.media[data-orientation=portrait]{max-width:15rem}}
+@media(max-width:42rem){h1{font-size:var(--h1-m);max-width:none}.lede{font-size:calc(var(--p-m) * 1.1)}.hero[data-variant=reference] h1{font-size:var(--h1-m)}.cta,.cta-alt{width:100%;justify-content:center}.stats>div{border-inline-end:0;border-block-end:1px solid var(--line)}.stats>div:last-child{border-block-end:0}}
+@media(prefers-reduced-motion:reduce){.cta,.cta-alt{transition:none}}
+/* A6: the hero visual sits in a frame (phone, browser or card) with up to four chips that repeat facts from the page */
+.media{position:relative}
+.media[data-frame=phone] img{border:.55rem solid var(--heading);border-radius:2rem;box-shadow:var(--shadow-accent),0 30px 60px color-mix(in srgb,var(--heading) 22%,transparent)}
+.media[data-frame=browser]{padding-top:1.7rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-accent);overflow:hidden}
+.media[data-frame=browser]::before{content:"";position:absolute;inset-block-start:.65rem;inset-inline-start:.9rem;width:3rem;height:.5rem;background:radial-gradient(circle,var(--line) .25rem,transparent .26rem) 0 0/1rem .5rem repeat-x}
+.media[data-frame=browser] img{border:0;border-radius:0;box-shadow:none}
+.media[data-frame=card] img{box-shadow:var(--shadow-accent)}
+.media::after{content:"";position:absolute;inset:8% -6% -6% 8%;z-index:-1;border-radius:calc(var(--radius) * 2);background:var(--grad);opacity:.14;filter:blur(2px)}
+.badge{position:absolute;z-index:1;display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .8rem;border-radius:999px;background:var(--surface);color:var(--heading);font-size:.8rem;font-weight:700;box-shadow:var(--shadow);border:1px solid var(--line);white-space:nowrap}
+.badge::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+.badge[data-i="0"]{inset-block-start:12%;inset-inline-start:-14%}.badge[data-i="1"]{inset-block-start:46%;inset-inline-end:-12%}
+.badge[data-i="2"]{inset-block-end:10%;inset-inline-start:-10%}.badge[data-i="3"]{inset-block-start:-3%;inset-inline-end:4%}
+@media(max-width:42rem){.badge[data-i]{position:static;margin:0 .35rem .5rem 0}.media::after{display:none}}
+/* band: one solid brand field (no gradient), centred copy, the tool as a raised white card */
+.hero[data-variant=band]{background:var(--accent);border:0;color:#fff;text-align:center;padding-block:clamp(2.25rem,5vw,4rem)}
+.hero[data-variant=band]::before{display:block;background:#ffffff0f;width:34rem;height:34rem}
+.hero[data-variant=band]::after{content:"";position:absolute;inset-inline-start:-9rem;inset-block-end:-14rem;width:26rem;height:26rem;border-radius:50%;background:#ffffff0a;pointer-events:none}
+.hero[data-variant=band] .grid{grid-template-columns:minmax(0,1fr);justify-items:center}
+.hero[data-variant=band] h1{color:#fff;max-width:24ch;margin-inline:auto}
+.hero[data-variant=band] :is(.accent,.lede){color:#fff}
+.hero[data-variant=band] .lede{margin-inline:auto;opacity:.92}
+.hero[data-variant=band] .action{justify-content:center}
+.hero[data-variant=band] .cta{background:#fff;border-color:#fff;color:var(--accent)}
+.hero[data-variant=band] .cta-alt{background:transparent;border-color:#ffffff80;color:#fff}
+.hero[data-variant=band] .tool{position:relative;z-index:1;max-width:min(calc(100% - 2rem),52rem);text-align:start;padding:clamp(1rem,3vw,2rem);box-shadow:0 24px 60px #00000033}
+.hero[data-variant=band] :is(.facts,.stats){text-align:start;max-width:56rem;color:var(--body)}
+.hero[data-variant=band] :focus-visible{outline-color:#fff}
+.hero[data-variant=band] .tool :focus-visible{outline-color:var(--accent)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;flex-wrap:balance;justify-content:center;gap:.6rem}
+.chips li{display:inline-flex;align-items:center;gap:.45rem;padding:.35rem .85rem;border-radius:999px;border:1px solid var(--line);font-size:.9rem;font-weight:600}
+.chips li::before{content:"";width:.45rem;height:.8rem;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.hero[data-variant=band] .chips li{border-color:#ffffff59;background:#ffffff14;color:#fff}
+.proof{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem 3.5rem;margin-block:2rem 0;text-align:center;position:relative}
+.proof div{display:flex;flex-direction:column-reverse}
+.proof dd{margin:0;font-family:var(--font-heading);font-size:calc(var(--h2-d) * 1.15);font-weight:var(--heading-weight);line-height:1.2;font-variant-numeric:tabular-nums;color:var(--heading)}
+.proof dt{font-size:.9rem;color:var(--body)}
+.hero[data-variant=band] .proof :is(dt,dd){color:#fff}
+.watermark{display:none}
+.hero[data-variant=band] .watermark{display:block;position:absolute;inset-inline-end:-4rem;inset-block-start:-3rem;width:26rem;height:auto;opacity:.09;filter:brightness(0) invert(1);transform:rotate(-12deg);pointer-events:none}
+.hero[data-variant=band][data-mark=yes]::before,.hero[data-variant=band][data-mark=yes]::after{display:none}
+@media(max-width:47.99rem){.hero[data-variant=band] .watermark{width:15rem}}
+/* fluid headline (font-relative bounds, so zoom still works) */
+.hero[data-variant=band] h1{font-size:clamp(var(--h1-m),1.2rem + 3vw,var(--h1-d))}
+.chips li{text-box:trim-both cap alphabetic;padding-block:.65rem}
+/* split: one solid brand band; headline, lead and tool on one side, the product picture on the other (stacked on
+   phones); the rest of the intro sits below as a raised panel. All colours are site tokens. */
+.hero[data-variant=split]{background:var(--band-brand,var(--accent));color:var(--on-brand,#fff);border:0;padding-block:clamp(1.5rem,5vw,4.5rem) clamp(2rem,5vw,4.5rem)}
+.hero[data-variant=split]::before{display:none}
+.hero[data-variant=split] .grid{grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(2rem,6vw,4rem);align-items:center}
+.hero[data-variant=split][data-pic=no] .grid{grid-template-columns:minmax(0,1fr)}
+.hero[data-variant=split] h1{color:var(--on-brand,#fff);font-size:clamp(var(--h1-m),1rem + 3.4vw,var(--h1-d));line-height:1.12;letter-spacing:var(--tracking,-.02em);max-width:20ch}
+.hero[data-variant=split] :is(.accent,.lede,.eyebrow){color:var(--on-brand,#fff)}
+.hero[data-variant=split] .lede{font-size:clamp(var(--lead-m,1rem),.9rem + .5vw,var(--lead-d,1.2rem));max-width:38rem}
+.hero[data-variant=split] .lede :global(:is(a,strong)){color:inherit}
+.hero[data-variant=split] .tool{margin-block-start:1.75rem;border-radius:var(--r-panel,24px);box-shadow:0 24px 60px #00000038;padding:clamp(.75rem,2vw,1rem);color:var(--body)}
+.hero[data-variant=split] .cta{background:var(--surface);color:var(--heading);border-color:var(--surface)}
+.hero[data-variant=split] .cta-alt{background:transparent;color:var(--on-brand,#fff);border-color:currentColor}
+.hero[data-variant=split] :focus-visible{outline-color:var(--on-brand,#fff)}
+.hero[data-variant=split] .tool :focus-visible{outline-color:var(--accent)}
+.hero-pic{margin:0;justify-self:center}
+.hero-pic :global(img){display:block;height:auto;max-width:100%;margin-inline:auto}
+.hero-panel{position:relative;margin-block-start:clamp(1.5rem,4vw,2.5rem)}
+.hero[data-variant=split] .wrap{width:min(calc(100% - 2.5rem),var(--max))}
+@media(max-width:64rem){.hero[data-variant=split] .grid{grid-template-columns:minmax(0,1fr);row-gap:2rem}}
+.icon-chips{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.icon-chips li{display:inline-flex;align-items:center;gap:.45rem;margin:0;padding:.45rem .85rem;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 32%,transparent);background:transparent;font-size:.875rem;font-weight:600;line-height:1.3}
+.icon-chips .ic{display:inline-flex;flex:none}
+/* a split hero with a tool and no picture: one centred column, so no side is left empty and the tool keeps its width */
+.hero[data-variant=split][data-pic=no]:has(.tool){text-align:center;padding-block:clamp(1.5rem,4vw,3rem)}
+.hero[data-variant=split][data-pic=no]:has(.tool) :is(h1,.lede){margin-inline:auto}
+.hero[data-variant=split][data-pic=no]:has(.tool) h1{max-width:26ch;text-wrap:balance}
+.hero[data-variant=split][data-pic=no]:has(.tool) .lede{max-width:46rem}
+.hero[data-variant=split][data-pic=no]:has(.tool) .action{justify-content:center}
+.hero[data-variant=split][data-pic=no] .wrap.tool{width:min(calc(100% - 2rem),44rem);margin-inline:auto;text-align:start}
+.icon-chips.under-tool{position:relative;justify-content:center}
+/* a tool marked data-split with data-pane="in" and "out": one column on phones and tablets (panes vanish from layout),
+   two cards side by side on desktop */
+.hero .tool :global([data-pane]){display:contents}
+@media(min-width:64rem){
+  .hero .wrap.tool:has(:global([data-split])),.hero[data-variant=split][data-pic=no] .wrap.tool:has(:global([data-split])){width:min(calc(100% - 2rem),70rem);max-width:70rem}
+  .hero .tool :global([data-split]){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.25rem;align-items:start;max-width:none!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+  .hero .tool :global([data-split]>[data-pane]){display:block;min-width:0;background:var(--surface);color:var(--body);border-radius:var(--r-panel,24px);padding:1.75rem;box-shadow:0 24px 60px #00000030;text-align:start}
+  @media(min-height:58rem){.hero .tool :global([data-split]>[data-pane=in]){position:sticky;inset-block-start:calc(var(--header-h) + 1rem)}}
+}
+/* a tool that draws its own card (tool.json "surface":"own") gets no second frame */
+.hero .tool[data-surface=own]{background:transparent;padding:0;box-shadow:none;border:0}
+</style>

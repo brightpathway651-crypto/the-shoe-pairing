@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/capture-screenshots.mjs",
+  "site": "fixtures",
+  "route": "/guides/local-service/",
+  "capturedAt": "2026-11-09T18:03:42.856Z",
+  "browser": {
+    "name": "chrome.exe",
+    "version": "Chrome/156.0.8078.80"
+  },
+  "build": {
+    "file": "dist/fixtures/guides/local-service/index.html",
+    "sha256": "62328760141148fb553f5a07290ad6805db505688cc65b77d4c2e465d974db20"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "file": "desktop.png",
+      "sha256": "cd1b969669a95c6c3cae9c5b6ecc6a4cd981b637d4f24b1eae02abc3499c1595",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Fixture plumber in Springfield | Capability Fixtures",
+      "horizontalOverflowPx": 0
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "file": "mobile.png",
+      "sha256": "91ce8cd1e1fc44d96cde9091a865c0cdcb30750ad74a077b49d21b8806a3c30e",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Fixture plumber in Springfield | Capability Fixtures",
+      "horizontalOverflowPx": 0
+    }
+  },
+  "checks": {
+    "a11y": {
+      "violations": [],
+      "unverifiedContrast": 0
+    },
+    "axe": {
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [],
+      "blockImpacts": [
+        "serious",
+        "critical"
+      ]
+    },
+    "keyboard": {
+      "stops": 6,
+      "violations": []
+    },
+    "locales": [],
+    "primaryAction": null,
+    "note": "Automated floor only; manual WCAG review remains required."
+  },
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md."
+}

@@ -1,0 +1,404 @@
+{
+ "schema": "thresholds/1",
+ "why": "Every tunable number used by the research engine, with its reason (no magic constants in code). Projects may override a value in state.json; the override is recorded with its date.",
+ "cache_ttl_s": {
+  "crawl": {
+   "value": 86400,
+   "why": "Third-party page HTML: 24 h (plan value); pages change, but not within one research session."
+  },
+  "serp": {
+   "value": 604800,
+   "why": "SERP API responses: 7 days (plan value); rankings move slowly enough for one build cycle."
+  },
+  "kw": {
+   "value": 2592000,
+   "why": "Keyword volume and difficulty: 30 days (plan value); monthly data."
+  },
+  "own": {
+   "value": 0,
+   "why": "Pages of the site being built are never cached; checks after a write must see the live state."
+  },
+  "psi": {
+   "value": 86400,
+   "why": "PageSpeed lab runs vary run to run; refresh after any change."
+  },
+  "crux": {
+   "value": 604800,
+   "why": "CrUX is a rolling 28-day window and updates slowly."
+  },
+  "gsc": {
+   "value": 86400,
+   "why": "Search Console data lags about 2 days."
+  },
+  "rdap": {
+   "value": 86400,
+   "why": "Domain registration status."
+  },
+  "wayback": {
+   "value": 2592000,
+   "why": "Archive availability answers do not change."
+  },
+  "blocked": {
+   "value": 3600,
+   "why": "Negative entry after a block or CAPTCHA: stops retry loops; the blocked body is never stored."
+  }
+ },
+ "http": {
+  "per_host_delay_s": {
+   "value": 2.0,
+   "why": "Polite pacing to one host; also avoids tripping rate limits."
+  },
+  "timeout_s": {
+   "value": 40,
+   "why": "Slow hosts still answer; longer waits mean a dead host."
+  },
+  "max_retries": {
+   "value": 1,
+   "why": "One retry for a network error only; never retry a 403/429 or a CAPTCHA."
+  },
+  "max_bytes": {
+   "value": 6000000,
+   "why": "Pages above 6 MB are not articles."
+  },
+  "empty_words": {
+   "value": 50,
+   "why": "Under 50 words of text after boilerplate removal = script-rendered or empty; read it in the browser instead."
+  }
+ },
+ "research": {
+  "competitors_min": {
+   "full": 5,
+   "light": 3,
+   "why": "Depth sample size; matches the Phase 2 contract."
+  },
+  "table_stakes_share": {
+   "value": 0.6,
+   "why": "An attribute covered by at least 60% of the comparable set is table stakes."
+  },
+  "two_cluster_ratio": {
+   "value": 2.0,
+   "why": "Longest comparable page over twice the shortest = two page types mixed (the 2x split rule)."
+  },
+  "snapshot_max_age_days": {
+   "value": 7,
+   "why": "Same as the SERP TTL; an older snapshot needs --accept-age with a reason."
+  }
+ },
+ "wp": {
+  "shrink_share": {
+   "value": 0.3,
+   "why": "Two pages were truncated to hero-only (most content lost); a drop of more than 30% must be declared with --allow-shrink."
+  },
+  "request_delay_s": {
+   "value": 1.0,
+   "why": "Serial requests; 30 parallel fetches once caused a database error."
+  },
+  "verify_delay_s": {
+   "value": 20,
+   "why": "Autosave or heartbeat from an open editor can overwrite a REST write within seconds (W-04)."
+  }
+ },
+ "design": {
+  "dense_words": {
+   "value": 160,
+   "why": "Generic readability default, not a copy of any site. A site's brand kit may override it (rhythm block). About 160 words fill an 800px band at a comfortable measure; more reads as an article wall. Sanity-checked 2026-11-11 against a well-designed external page (max 129) and our own builds (up to 346)."
+  },
+  "dense_bands_error": {
+   "value": 2,
+   "why": "One dense band can be a deliberate long answer; two or more is a pattern."
+  },
+  "bare_run": {
+   "value": 3,
+   "why": "Generic readability default, not a copy of any site. A site's brand kit may override it (rhythm block). Three bands (~2400px) of text with no visual component is where readers stop scanning. Our worst build had 9."
+  },
+  "bare_min_words": {
+   "value": 40,
+   "why": "A band with a heading and a sentence is a transition, not a wall."
+  },
+  "min_line_height": {
+   "value": 1.65,
+   "why": "Generic readability default, not a copy of any site. A site's brand kit may override it (rhythm block). Body text below 1.65 looks cramped at 15-17px."
+  },
+  "max_font_sizes": {
+   "value": 16,
+   "why": "Generic readability default, not a copy of any site. A site's brand kit may override it (rhythm block). More distinct sizes than this means no type scale is being followed."
+  },
+  "max_card_styles": {
+   "value": 5,
+   "why": "Generic readability default, not a copy of any site. A site's brand kit may override it (rhythm block). More card treatments than this on one page means no single card recipe."
+  },
+  "max_families": {
+   "value": 1,
+   "why": "One brand font; system and monospace fallbacks are ignored."
+  },
+  "reference_density_ratio": {
+   "value": 1.6,
+   "why": "Only used when the operator picks an inspiration page: flag pages clearly denser than it."
+  },
+  "require_action": {
+   "value": true,
+   "why": "Visual semantics: a page that offers something (download, tool, play, buy, book) shows that action in the first screen. A site whose pages are pure guides sets false in its brand kit."
+  },
+  "dense_max_comps": {
+   "value": 1,
+   "why": "A dense band is a wall only when it has at most this many visual components. Found on the first live fast-path build (2026-11-11): 200 words spread over 6 cards read fine; 200 words of plain paragraphs do not."
+  },
+  "composition_same_min_pages": {
+   "value": 3,
+   "why": "composition_variance flags a block-sequence signature shared by this many pages of one sub-type or more (2 alike can be chance)."
+  }
+ },
+ "trust": {
+  "required_pages": {
+   "value": [
+    "about",
+    "contact",
+    "privacy"
+   ],
+   "why": "Generic: a stranger (reader, rater, ad network) checks who runs the site and how to reach them. A brand kit can add terms, disclaimer, editorial."
+  },
+  "max_claims_listed": {
+   "value": 8,
+   "why": "Keeps findings short; the probe lists at most 8."
+  },
+  "max_ads_first_screen": {
+   "value": 0,
+   "why": "Ads above the fold push content down (page layout signals) and read as untrusted. The first slot goes after the main content starts."
+  }
+ },
+ "ads": {
+  "min_words_before_first": {
+   "value": 150,
+   "why": "The first slot sits after the reader has real content (Google's page-layout signal penalises pages whose first screen is ads, not content)."
+  },
+  "min_gap_words": {
+   "value": 350,
+   "why": "Slots closer than this read as ad-stacked and invite accidental clicks."
+  },
+  "words_per_slot": {
+   "value": 600,
+   "why": "At most one slot per ~600 words of content keeps the page content-first."
+  },
+  "action_blocks": {
+   "value": [
+    "kadence/advancedbtn",
+    "kadence/singlebtn",
+    "core/buttons",
+    "core/button"
+   ],
+   "why": "A slot right next to the main button invites accidental clicks (ad-network policy) and confuses the page's main action."
+  }
+ },
+ "perf": {
+  "max_dom_nodes": {
+   "value": 1500,
+   "why": "Lighthouse warns above ~800 body elements and flags ~1,400+ as excessive; the measured popular reference home was 1,147 and our builds 783-1,444. A warning, not a rule."
+  }
+ },
+ "semantic": {
+  "why": "semantic_check.py. Proxies, not Google scores: TF-IDF cosine on content words (optional sentence embeddings). Calibrated 2026-11-12 on the home-repair pilot (draft vs 5 competitors); recalibrate when a second niche has a run.",
+  "term_df_share": {
+   "value": 0.5,
+   "why": "A competitor term counts as expected vocabulary when at least this share of the measured competitors use it (and at least 2)."
+  },
+  "term_gap_max": {
+   "value": 15,
+   "why": "Most expected-but-missing terms listed in one finding."
+  },
+  "info_gain_min_terms": {
+   "value": 3,
+   "why": "A draft with fewer content terms (used 2+ times) that no competitor uses adds little new: warning."
+  },
+  "fanout_min_sim": {
+   "value": 0.15,
+   "why": "Pilot 2026-11-12: answered fan-out questions scored 0.18-0.26, the unanswered one (cost) 0.14. Below this = not answered. Recalibrate on the second niche."
+  },
+  "heading_min_sim": {
+   "value": 0.05,
+   "why": "Absolute floor: an H2 is flagged only when it is both a relative outlier and below this similarity to the SERP topic (query + H1 + competitor text)."
+  },
+  "flow_min_sim": {
+   "value": 0.02,
+   "why": "Adjacent H2 sections this unrelated, with no shared term in the first sentence of the second, jump without a bridge."
+  },
+  "passage_max_words": {
+   "value": 150,
+   "why": "A paragraph longer than this is hard to lift as one passage (AI answers and featured snippets quote 40-60 words)."
+  },
+  "answer_max_words": {
+   "value": 40,
+   "why": "The first sentence under a question heading should answer it within this many words."
+  },
+  "sentence_avg_max": {
+   "value": 22,
+   "why": "Average sentence length above this reads as dense for a general audience."
+  },
+  "sentence_long": {
+   "value": 35,
+   "why": "A sentence longer than this counts as long."
+  },
+  "sentence_long_share_max": {
+   "value": 0.15,
+   "why": "More than this share of long sentences: readability warning."
+  },
+  "salience_intro_words": {
+   "value": 100,
+   "why": "The main entity must appear within the first this-many words."
+  },
+  "salience_ratio_min": {
+   "value": 0.5,
+   "why": "Entity mentions per 1000 words below this share of the competitor median: low salience."
+  },
+  "heading_rel_min": {
+   "value": 0.35,
+   "why": "An H2 whose topic similarity is below this share of the page's median H2 similarity is an outlier (relative, so it works for any niche's vocabulary)."
+  },
+  "site_rel_min": {
+   "value": 0.5,
+   "why": "--site: a page whose similarity to the rest of the site is below this share of the site's median page is off-topic (relative, so it works for any niche). Proxy for the leaked siteRadius idea, not a Google value."
+  }
+ },
+ "gsc": {
+  "why": "gsc_ctr_gaps.py title and brand modes. Proxies from Search Console exports, not Google scores.",
+  "title_top_queries": {
+   "value": 10,
+   "why": "The page's top queries by impressions that the title is checked against."
+  },
+  "title_cover_min": {
+   "value": 0.5,
+   "why": "Share of a query's content words the title must contain to count as matching it (main query) and the impression-weighted floor across the top queries. Proxy for the leaked titlematchScore idea."
+  }
+ },
+ "calibration": {
+  "why": "Fable review #19: thresholds set on too few niches stay warnings. A niche counts once a real run's scores are appended to skills-data/calibration/<block>.jsonl and its name is added here. At min_niches the rules return to their normal severity.",
+  "min_niches": {
+   "value": 3,
+   "why": "Three different niches before a rhythm or semantic threshold may fail a page."
+  },
+  "design_rhythm_niches": {
+   "value": [
+    "mobile game mod (subwaysurfersmod.org, 2026-11-11)"
+   ],
+   "why": "Niches whose live pages the design rhythm thresholds were checked against."
+  },
+  "semantic_niches": {
+   "value": [
+    "home repair (DIY pilot, 2026-11-12)"
+   ],
+   "why": "Niches whose runs calibrated rules/thresholds.json semantic."
+  }
+ },
+ "offpage": {
+  "why": "tracker_stats gates. Practitioner heuristics from offpage-seo-authority-system/references/campaign-planner.md (not Google-published): risk management, benchmark against the SERP. A campaign file may override any value.",
+  "exact_max_pct": {
+   "value": 5,
+   "why": "Exact-match / money-keyword anchors <=5% of live links (EMD sites lower)."
+  },
+  "exact_max_pct_emd": {
+   "value": 3,
+   "why": "EMD sites: the domain already matches the keyword; keep exact-match even lower."
+  },
+  "brand_naked_min_pct": {
+   "value": 55,
+   "why": "Branded + naked URL should be the majority (~55-65%)."
+  },
+  "gray_max_pct": {
+   "value": 20,
+   "why": "Gray tactics (cloud/Google stacks, mass web 2.0, open forums) capped at ~15-20% of built links."
+  },
+  "gray_types": {
+   "value": [
+    "web2.0",
+    "web 2.0",
+    "cloud-stack",
+    "cloud stack",
+    "google stack",
+    "forum"
+   ],
+   "why": "Link Type values counted as gray."
+  },
+  "rd_month_ceiling": {
+   "value": {
+    "new": 5,
+    "growing": 12,
+    "established": 40
+   },
+   "why": "Referring domains per month by site maturity: new ~3-5 (to ~8 by month 3), growing ~8-12 (to ~20), established ~20 (30-40+)."
+  },
+  "week_spike_factor": {
+   "value": 2.0,
+   "why": "A week with more than twice the median weekly count (and at least spike_min links) is a spike: ramps should be gradual."
+  },
+  "spike_min": {
+   "value": 3,
+   "why": "Ignore 'spikes' of 1-2 links: noise at low volume."
+  },
+  "dofollow_all_min_links": {
+   "value": 10,
+   "why": "A 100% dofollow profile is unnatural; judged only once there are at least this many live links."
+  }
+ },
+ "local": {
+  "why": "nap_check: what counts as the same Name, Address, Phone across citations.",
+  "fields": {
+   "value": [
+    "name",
+    "address",
+    "phone"
+   ],
+   "why": "NAP: the three fields Google and citation sites compare."
+  },
+  "ignore_case_fields": {
+   "value": [
+    "name",
+    "address"
+   ],
+   "why": "Case-only differences are reported as info, not mismatch."
+  }
+ },
+ "domain": {
+  "why": "metrics_flags thresholds from expired-emd-domain-finder/references/metric-thresholds.md. Flags only: the verdict stays with the AI and the full audit.",
+  "tfcf_reject": {
+   "value": 0.3,
+   "why": "TF:CF below 0.30: link volume without trust (spammed expired domain)."
+  },
+  "tfcf_review": {
+   "value": 0.5,
+   "why": "TF:CF 0.30-0.50: review; above 0.50 minimum healthy."
+  },
+  "spam_reject_pct": {
+   "value": 15,
+   "why": "Moz Spam Score above 15%: manipulative profile, reject/investigate (10-15% investigate)."
+  },
+  "spam_watch_pct": {
+   "value": 4,
+   "why": "Spam Score 4-10%: watch."
+  },
+  "links_per_rd_reject": {
+   "value": 40,
+   "why": "Around 40 links per referring domain or more: sitewide spam."
+  },
+  "rd_thin": {
+   "value": 30,
+   "why": "Fewer than 30 referring domains: thin."
+  },
+  "tf_weak": {
+   "value": 10,
+   "why": "Trust Flow under 10 is usually too weak."
+  },
+  "authority_vs_rd": {
+   "value": {
+    "min_dr": 40,
+    "max_rd": 30
+   },
+   "why": "High DR/DA with few referring domains: likely spoofed."
+  }
+ },
+ "drift": {
+  "why": "baseline.py compare thresholds (architecture section 13).",
+  "words_change_share": {
+   "value": 0.2,
+   "why": "Main text word count moving by more than 20% between snapshots is a depth change worth a look."
+  }
+ }
+}

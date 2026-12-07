@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "markup": "tool.html",
+  "entry": "tool.js",
+  "lazy": ["table.js"],
+  "budget": { "initial": 4000 },
+  "strings": {
+    "en": { "input": "Kilometres", "miles": "miles", "km": "km", "invalid": "Enter a number" }
+  }
+}

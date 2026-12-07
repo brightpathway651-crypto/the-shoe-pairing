@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/capture-screenshots.mjs",
+  "site": "fixtures",
+  "route": "/guides/compare/",
+  "capturedAt": "2026-11-09T18:03:44.015Z",
+  "browser": {
+    "name": "chrome.exe",
+    "version": "Chrome/156.0.8078.80"
+  },
+  "build": {
+    "file": "dist/fixtures/guides/compare/index.html",
+    "sha256": "6f537e2337404b20fc0c797db305eeb4cf4f56d846d9f43daeddd1bd46084095"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "file": "desktop.png",
+      "sha256": "6ee70c9ee27459114dea80822ff081a62c40f9dac8ef6aa4a5658a79cdd4817a",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Converter versus manual calculation | Capability Fixtures",
+      "horizontalOverflowPx": 0
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "file": "mobile.png",
+      "sha256": "06838a2028253685e5346fd72197e736a2c49ce8ced382fd54d4da036e32ffb7",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Converter versus manual calculation | Capability Fixtures",
+      "horizontalOverflowPx": 0
+    }
+  },
+  "checks": {
+    "a11y": {
+      "violations": [],
+      "unverifiedContrast": 2
+    },
+    "axe": {
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "blockImpacts": [
+        "serious",
+        "critical"
+      ]
+    },
+    "keyboard": {
+      "stops": 7,
+      "violations": []
+    },
+    "locales": [],
+    "primaryAction": null,
+    "note": "Automated floor only; manual WCAG review remains required."
+  },
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md."
+}

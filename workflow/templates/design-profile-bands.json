@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "source": "NOT_RESEARCHED: fill every value from the approved brand kit, then set status complete",
+  "font": {
+    "family": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+    "loadedByFramework": false,
+    "headingWeight": 700
+  },
+  "scale": {
+    "h1": [
+      56,
+      44,
+      32
+    ],
+    "h2": [
+      40,
+      32,
+      26
+    ],
+    "p": [
+      17,
+      16,
+      16
+    ],
+    "h3": [
+      20,
+      19,
+      18
+    ],
+    "lead": [
+      19,
+      18,
+      17
+    ]
+  },
+  "color": {
+    "heading": "#172033",
+    "body": "#384357",
+    "accent": "#2457f5",
+    "accent2": "#2457f5",
+    "background": "#f7f9fc",
+    "surface": "#ffffff"
+  },
+  "rhythm": {
+    "section": "standard",
+    "hero": "compact",
+    "dense": "compact"
+  },
+  "layout": {
+    "maxWidth": "72rem",
+    "gridColumns": 3,
+    "page": "bands"
+  },
+  "radius": "16px",
+  "bands": {
+    "white": "#ffffff",
+    "tint": "#eef3ff",
+    "page": "#f7f9fc",
+    "ink": "#172033",
+    "brand": "#2457f5",
+    "onBrand": "#ffffff",
+    "onInk": "#d5dbe7",
+    "brandSoft": "#cdd9ff"
+  },
+  "shape": {
+    "card": 16,
+    "panel": 24,
+    "input": 12,
+    "button": "pill"
+  },
+  "shadow": {
+    "rest": "0 2px 8px rgba(23,32,51,.06)",
+    "raised": "0 18px 40px rgba(36,87,245,.14)"
+  },
+  "type": {
+    "tracking": "-0.02em",
+    "strongWeight": 600,
+    "h3Weight": 600
+  },
+  "spacing": {
+    "section": [
+      56,
+      96
+    ]
+  },
+  "header": {
+    "style": "plain",
+    "logoHeight": 32
+  },
+  "footer": {
+    "style": "brand"
+  },
+  "sections": {
+    "faq": "accordion",
+    "steps": "row",
+    "cards": "top",
+    "split": "brand",
+    "mediaStart": "end",
+    "accent": "auto",
+    "marks": "icon",
+    "closing": "content",
+    "align": "center"
+  },
+  "components": {
+    "sectionHeader": "centered",
+    "card": "shadow",
+    "button": "pill",
+    "header": "bar",
+    "cardIcon": "initial",
+    "decoration": "flat",
+    "labels": "sentence",
+    "sectionMark": "icon"
+  },
+  "hero": {
+    "variant": "split",
+    "lead": "intro"
+  },
+  "note": "Band layout starter. Colours, type scale, radius, shadows, bands, header/footer style, section variants (see src/lib/bands.mjs SECTION_OPTIONS) and picture slots are per site; pictures.hero and pictures.sections are filled by scripts/import-pictures.mjs. Values here are neutral placeholders, not a design decision."
+}

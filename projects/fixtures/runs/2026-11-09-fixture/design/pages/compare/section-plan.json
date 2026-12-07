@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "sections": [
+    {
+      "heading": "Side by side",
+      "composition": "table"
+    }
+  ]
+}

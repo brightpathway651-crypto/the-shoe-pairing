@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "sections": [
+    {
+      "heading": "Install steps",
+      "composition": "steps"
+    },
+    {
+      "heading": "FAQ",
+      "composition": "faq"
+    }
+  ]
+}

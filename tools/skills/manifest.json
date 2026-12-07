@@ -1,0 +1,32 @@
+{
+ "schemaVersion": 1,
+ "version": "2.1.1",
+ "skills": [
+  "_shared"
+ ],
+ "files": {
+  "_shared/VERSION": "7b3ff271f1373cfb97e9e53349794e1450f3794e4c0788c54a2060c7596da821",
+  "_shared/niche-packs/README.md": "048a0c7e2c0fd91bfd80d075b7a1119721c270d3b0110b143c479339e0d3aa41",
+  "_shared/niche-packs/ecommerce/pack.json": "7a0d37517b21ffaa8bbb018909b9c019f6d2ab4946a8f813aab32912e98dbafc",
+  "_shared/niche-packs/generic/pack.json": "b89b1cf03159e476c640bf65d9e7fbbe4cb8f9c7e998f98d99bbca1b94a833c4",
+  "_shared/niche-packs/info-content/pack.json": "f7145ce6497730d27435f5c126fcfbda8afca21c34f18eb935aa85446e747df8",
+  "_shared/niche-packs/local-services/pack.json": "0d76b9a5abdcbae478877a28b381290c906e2070d9d6ba88fcf7b9b21132d634",
+  "_shared/niche-packs/software-download/pack.json": "5f791e509c12c0d03763bcc940464ee9eaffc7df76d08e7d964b619276f667f4",
+  "_shared/niche-packs/tools-utilities/pack.json": "42783c3aee63a67e1f66690e6c11203abe373a39f9a46fbc169203131779e709",
+  "_shared/scripts/handoff.py": "8a6245efc23f627e293fdace3ee330cd0f221ef1a9a4495a7b30aea8e59e3021",
+  "_shared/scripts/heading_lint.py": "a65ea9cb46c76ce9061af0d797af2ac761b89a34bcda6b537c4c6f9a90b84f68",
+  "_shared/scripts/linkgraph.py": "d468a32fbcc3f56abc04f646ebb78d80181bef9664a55c6e63be2cb277d9925c",
+  "_shared/scripts/meta_lint.py": "de0180afa3d30aa0124f27219d07ac9e945fec9ba21c3e6c8e2c63f20020eeb5",
+  "_shared/scripts/names_lint.py": "f83a210b986e650be9af129f7915a9e5e4eacdb0ccd12aa5736cdb3230bae1ae",
+  "_shared/scripts/overlap.py": "b2538eb54bbdf3557f27d49f8b34613b94eb918f9b0083d9896333dbad137eb1",
+  "_shared/scripts/placeholders.py": "091d91624503017f6525ecec7e1dcc9d7a08e2b990aed1e2953a04a468b058a7",
+  "_shared/scripts/voice_lint.py": "3f807ba2735277cec1020a89fe081e8a98e98ee04a09ebbb0712b2a7918e5b9c",
+  "_shared/scripts/volatile_facts.py": "b60dec0a16f551eff21c407fa1b6cd687ceb4ac440d2b9424fbc78ee0954d20a",
+  "_shared/scripts/_common.py": "2866e94cedc21973eca1ffe8f889bd8ce55d639f572b2dddf968b3f9138150f2",
+  "_shared/scripts/_findings.py": "29872ee30c4f8f93b2b0c0e4d182920673fb69d3ea775c5c759d7f0556955eb9",
+  "_shared/scripts/_text.py": "62c53a7d6bf26276613fb18247388fab901008633bf9a4321eea0a3abf9249b0",
+  "_shared/scripts/_workorder.py": "990e42b2ef5eb4e7898b7070d207def5e1d0c5e2801c0c1d8903b849dabcf811",
+  "_shared/scripts/rules/thresholds.json": "e94582cbc73889c52feafee2b8ef34f96d5ca36e9adb426381cfd23284ce298f",
+  "_shared/scripts/rules/voice-patterns.json": "b749e4d841df6f2214231947af3c63d38e8a604e685f2d0dd3e78ab08efe4abd"
+ }
+}

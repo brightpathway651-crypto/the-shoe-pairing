@@ -1,0 +1,10 @@
+{
+  // Copy this folder to workers/<site>-monitor/, write the site's checks in its own src/index.mjs, bind one KV
+  // namespace, then set the secrets (never in a file):
+  //   wrangler secret put TELEGRAM_TOKEN ; wrangler secret put TELEGRAM_CHAT   (and/or ALERT_WEBHOOK)
+  "name": "REPLACE-site-monitor",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-11-01",
+  "triggers": { "crons": ["*/10 * * * *", "0 8 * * 1"] },
+  "kv_namespaces": [{ "binding": "STATE", "id": "REPLACE_WITH_KV_ID" }]
+}

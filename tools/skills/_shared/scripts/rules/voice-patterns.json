@@ -1,0 +1,172 @@
+{
+  "schema": "voice-patterns/1",
+  "why": "Machine form of seo-aeo-ranking-system references/banned-words.md and writing-rules.md, plus defect shapes recorded in POST-MORTEMS (C-01..C-05). Patterns are case-insensitive regexes matched per prose line (code, comments, link URLs and frontmatter removed). A hit is a flag for the AI to judge; the script never rewrites text.",
+  "packs": {
+    "banned": [
+      {
+        "rule": "VOICE-BANNED",
+        "severity": "error",
+        "why": "Hype/AI-filler words with no payload (banned-words.md).",
+        "regex": "\\b(amazing|remarkable|breakthrough|paving the way|state-of-the-art|unprecedented|revolutionary|cutting-edge|excitingly|only time will tell|revolutioni[sz]e the way|groundbreaking|bringing us one step closer|push the boundaries|next-generation|delve|delving|dazzling|unveil(?:ing|s|ed)?|in conclusion|embark|unleash(?:ing|es|ed)?|tapestry|realm|multifaceted|seamless(?:ly)?|testament to|game[- ]changer|treasure trove|look no further)\\b"
+      },
+      {
+        "rule": "VOICE-BANNED",
+        "severity": "warning",
+        "why": "Filler verbs and certainty-inflaters; fine only as a literal, precise action (banned-words.md note).",
+        "regex": "\\b(disruptive|leverag(?:e|es|ed|ing)|utili[sz](?:e|es|ed|ing)|facilitat(?:e|es|ed|ing)|elucidat(?:e|es|ed|ing)|empower(?:s|ed|ing)?|harness(?:es|ed|ing)?|foster(?:s|ed|ing)?|elevat(?:e|es|ed|ing)|robust|pivotal|crucial|meticulous(?:ly)?|streamline[sd]?|comprehensive|furthermore|obviously|undeniably|landscape of|ecosystem of|boasts?)\\b"
+      }
+    ],
+    "filler": [
+      {
+        "rule": "VOICE-FILLER",
+        "severity": "error",
+        "why": "Zero-payload filler and scaled-content template phrases (banned-words.md).",
+        "regex": "\\b(in this (?:article|guide|post),? we will|as mentioned (?:above|earlier|before)|it is worth noting that|it's worth noting that|having said that|there are many reasons why|this section will cover|let's take a look|when it comes to|in today's digital age|in the world of|it'?s important to note|at the end of the day|without further ado|the bottom line is|needless to say|as we all know|one thing is for certain|if you'?re looking for|are you wondering|have you ever wondered|whether you'?re a beginner or an expert|in this comprehensive guide)\\b"
+      }
+    ],
+    "recap": [
+      {
+        "rule": "VOICE-RECAP-TRANSITION",
+        "severity": "error",
+        "why": "Recap transitions restate the previous section (C-03).",
+        "regex": "\\b(now that you(?:'ve| have)? (?:know|read|understand|learned|seen)|now you know|with that (?:out of the way|covered)|to sum (?:it )?up|to recap)\\b"
+      }
+    ],
+    "hedge": [
+      {
+        "rule": "VOICE-HEDGE-WORD",
+        "severity": "warning",
+        "why": "Hedges cede authority; state the verified fact or attribute it to a named source. Keep the hedge only if removing it would assert something unverified (banned-words.md guardrail).",
+        "regex": "\\b(it seems|some might say|we think|possibly|arguably|perhaps|maybe|appears to be|suggests that|tends? to|reportedly|(?:a |the )?(?:higher|lower|greater) reported|reported(?=\\s+(?:chance|risk|rate|cases?|issues?)))\\b"
+      },
+      {
+        "rule": "VOICE-VAGUE-QUANTIFIER",
+        "severity": "warning",
+        "why": "Vague quantifiers; replace with a number or named examples.",
+        "regex": "\\b(several|numerous|countless|a number of|plenty of|various)\\b"
+      }
+    ],
+    "source-voice": [
+      {
+        "rule": "VOICE-SELF-NARRATION",
+        "severity": "error",
+        "why": "The page describes its own scope, depth or structure (C-01, no-meta-scope-narration).",
+        "regex": "\\b(this (?:technical |full |short |quick |complete )?(?:guide|page|article|section|post|resource|site|tutorial) (?:covers?|provides|details|explains|walks|stays|focuses|is about|will|keeps|looks at|lists)|(?:at|on) a summary level|summary-level|covered here in brief|kept (?:short|brief) here|at (?:hub|pillar|spoke) depth|this article is about|in this (?:section|page),? (?:we|you)|(?:read|see) (?:on|in) (?:this|the) (?:page|section) below)\\b"
+      },
+      {
+        "rule": "VOICE-META-VERIFY",
+        "severity": "error",
+        "why": "Research-methodology or verification exposure; the page is the source (C-02).",
+        "regex": "\\b(published anywhere checkable|anywhere checkable|independently confirmed|independently verified|check (?:this|it|that) yourself|verify (?:it |this )?on the official|confirm before trusting|worth (?:naming|watching for)|checked for this page|across (?:\\w+ )?(?:sources|hosts|domains|mirrors)|(?:five|several|three|four|\\d+) (?:unrelated |separate |different )?(?:domains|sites) (?:advertise|claim|list|host))\\b"
+      },
+      {
+        "rule": "VOICE-OBSERVER",
+        "severity": "error",
+        "why": "Observer/reviewer voice frames the site as an outside observer (banned-words.md).",
+        "regex": "\\b(ha(?:ve|s) been (?:observed|documented|reported)|reports indicate|sources (?:suggest|say|indicate)|a pattern confirmed by|varies by host|mirrors host|independent mirrors)\\b"
+      },
+      {
+        "rule": "VOICE-THIRD-PARTY-SUBJECT",
+        "severity": "error",
+        "why": "A third party's page or channel is the subject instead of the fact (C-02, authoritative-source voice).",
+        "regex": "\\b((?:the |its |their )?(?:developer'?s?|developers'|publisher'?s?|official) (?:page|site|website|channel|listing|changelog|docs?) (?:states|says|lists|shows|confirms|notes|mentions)|according to (?:the )?(?:developer|developers|publisher|official (?:site|page|channel))|(?:own )?developers? (?:don'?t|do not|doesn'?t|does not) publish)\\b"
+      },
+      {
+        "rule": "VOICE-DEFERRAL",
+        "severity": "error",
+        "why": "Authority-surrendering deferral (banned-words.md).",
+        "regex": "\\b(check (?:the )?official (?:site|page) (?:to|for) confirm|confirm (?:this )?(?:on|with) the official|double-check (?:this|it) (?:on|with))\\b"
+      },
+      {
+        "rule": "VOICE-EDIT-HISTORY",
+        "severity": "error",
+        "why": "Edit-history confessions; freshness belongs in dateModified (banned-words.md).",
+        "regex": "\\b(we (?:last )?updated this|this page was (?:last )?(?:revised|updated)|recently updated|last checked:|last verified:)"
+      },
+      {
+        "rule": "VOICE-DATE-STAMP",
+        "severity": "warning",
+        "why": "Volatile date-stamp on a status; fine only for a stable one-time verification (banned-words.md).",
+        "regex": "\\b(?:as of|current as of|active as of) (?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* \\d{4}\\b"
+      },
+      {
+        "rule": "VOICE-ABSENCE-OPENER",
+        "severity": "warning",
+        "why": "Absence-first opener; the AI decides delete vs positive reframe (C-04).",
+        "regex": "^\\s*(?:[-*>]\\s*)?(?:no \\w+(?: \\w+)? (?:exists|is published|is available|has been published)|there is no \\w+)",
+        "line_start": true
+      },
+      {
+        "rule": "VOICE-COMPETITOR-COMPARE",
+        "severity": "error",
+        "why": "The page reviews other sites (banned-words.md source voice).",
+        "regex": "\\b(none of the competitors|(?:other|most|many) (?:sites|websites|competitors) (?:don'?t|do not|fail to|never)|unlike (?:other|most) (?:sites|websites|guides|pages))\\b"
+      }
+    ],
+    "jargon": [
+      {
+        "rule": "VOICE-JARGON",
+        "severity": "error",
+        "case_sensitive": true,
+        "why": "Capitalized pipeline roles used as names in reader text (C-05: 'the Hub', 'Safety Pillar').",
+        "regex": "\\b(the Hub|[A-Z][a-z]+ (?:Pillar|Spoke)(?:'s)?|Pillar page|Spoke page|Hub page)\\b"
+      },
+      {
+        "rule": "VOICE-JARGON",
+        "severity": "error",
+        "why": "Pipeline vocabulary in reader-facing text (C-05, no-internal-jargon).",
+        "regex": "(?<![-\\w])((?:hub|pillar|spoke|cluster|money) pages?|topical map|canonical query|macro[- ]context|QDP)\\b"
+      },
+      {
+        "rule": "VOICE-JARGON",
+        "severity": "warning",
+        "why": "Possible pipeline word; 'hub' may be a real word in the niche (USB hub, script hub).",
+        "regex": "\\b(pillar|spoke|silo|the hub)\\b"
+      }
+    ],
+    "unofficial": [
+      {
+        "rule": "VOICE-UNOFFICIAL",
+        "severity": "error",
+        "why": "Never self-describe as unofficial in the content network (risk-and-neutrality.md). Not for disclaimer/terms pages.",
+        "regex": "\\b(?:this|our) (?:site|page|guide|resource|website)\\b.{0,40}\\bunofficial\\b|\\bunofficial (?:site|guide|resource|website|fan site|page)\\b|\\bwe(?:'re| are) (?:an? )?unofficial\\b"
+      },
+      {
+        "rule": "VOICE-UNOFFICIAL",
+        "severity": "warning",
+        "why": "'unofficial' near no self-reference: check that it describes a third party (e.g. an unofficial seller), not this site.",
+        "regex": "\\bunofficial\\b"
+      }
+    ],
+    "first-person": [
+      {
+        "rule": "VOICE-FIRST-PERSON",
+        "severity": "error",
+        "why": "Third-party-brand track only: first person on hub/pillar/spoke pages (banned-words.md). Not for legal pages or own-brand sites. Questions are skipped: an FAQ question is the reader's voice.",
+        "skip_questions": true,
+        "regex": "\\b(I|I'm|I've|me|my|mine|we|we're|we've|our|ours|us)\\b",
+        "case_sensitive": true,
+        "skip_quoted": true
+      }
+    ]
+  },
+  "default_packs": [
+    "banned",
+    "filler",
+    "recap",
+    "hedge",
+    "source-voice",
+    "jargon"
+  ],
+  "track_packs": {
+    "third-party-brand": [
+      "unofficial",
+      "first-person"
+    ],
+    "own-brand": [],
+    "tool": [
+      "unofficial"
+    ],
+    "local-service": []
+  }
+}

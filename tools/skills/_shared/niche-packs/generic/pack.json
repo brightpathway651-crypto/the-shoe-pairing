@@ -1,0 +1,70 @@
+{
+  "schema": "niche-pack/1",
+  "name": "generic",
+  "description": "Always loaded. Rules that hold for every niche.",
+  "voice_file": null,
+  "page_types": {
+    "hub": {
+      "attributes": [
+        "what it is",
+        "who it is for",
+        "primary action",
+        "key facts table",
+        "next steps / handoffs"
+      ]
+    },
+    "guide": {
+      "attributes": [
+        "direct answer",
+        "steps or explanation",
+        "prerequisites",
+        "troubleshooting",
+        "related pages"
+      ]
+    },
+    "comparison": {
+      "attributes": [
+        "criteria",
+        "side-by-side table",
+        "verdict by use case",
+        "sources"
+      ]
+    },
+    "faq": {
+      "attributes": [
+        "question",
+        "direct answer",
+        "source or basis"
+      ]
+    }
+  },
+  "volatile_shapes": [
+    {
+      "name": "date",
+      "regex": "\\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* \\d{1,2},? \\d{4}\\b|\\b20\\d\\d-\\d\\d-\\d\\d\\b",
+      "why": "Dates go stale; one owner page states them."
+    },
+    {
+      "name": "last-updated",
+      "regex": "\\blast (?:updated|checked|verified)\\b",
+      "why": "Edit-history line; freshness is dateModified."
+    },
+    {
+      "name": "price",
+      "regex": "(?:[$€£₹]\\s?\\d[\\d,.]*|\\b\\d[\\d,.]*\\s?(?:usd|eur|gbp|pkr|inr)\\b)",
+      "why": "Prices change; one owner page states them."
+    },
+    {
+      "name": "plus-count",
+      "regex": "\\b\\d{2,}\\+\\s+[a-z]+",
+      "why": "'70+ engines' style counts are vaguer than the owner's exact value (C-07).",
+      "vague": true
+    }
+  ],
+  "trust_evidence": [
+    "named primary source",
+    "first-hand measurement with date",
+    "screenshot or file evidence"
+  ],
+  "collectors": []
+}

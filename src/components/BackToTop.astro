@@ -1,0 +1,17 @@
+---
+// A "back to top" button on long pages: appears after about two screens, hidden without JavaScript.
+// The label is the locale's topLabel (English has a default); another language without one gets no button.
+import type {SiteConfig} from '../lib/types';
+interface Props {site:SiteConfig;locale:string}
+const {site,locale}=Astro.props;
+const language:any=site.i18n.locales.find(l=>l.code===locale);
+const label=language?.topLabel||(locale.toLowerCase().startsWith('en')?'Back to top':null);
+---
+{label&&<button class="to-top" type="button" aria-label={label} title={label} hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>}
+{label&&<script is:inline data-fw="top">(()=>{const b=document.querySelector('.to-top');if(!b)return;let t=0;const u=()=>{t=0;const x=document.querySelector('.hero .tool'),r=x&&x.getBoundingClientRect();b.hidden=scrollY<innerHeight*1.5||!!(r&&r.bottom>innerHeight/2&&r.top<innerHeight)};addEventListener('scroll',()=>{t=t||requestAnimationFrame(u)},{passive:true});b.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));u()})()</script>}
+<style>
+.to-top{position:fixed;inset-inline-end:max(1rem,env(safe-area-inset-right));inset-block-end:max(1rem,env(safe-area-inset-bottom));z-index:40;display:grid;place-items:center;width:3rem;height:3rem;padding:0;border:2px solid #fff;border-radius:999px;background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
+.to-top[hidden]{display:none}
+.to-top:focus-visible{outline:3px solid var(--heading);outline-offset:2px}
+@media print{.to-top{display:none}}
+</style>

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "status": "current",
+  "facts": {
+    "app_version": {
+      "value": "1.0.0",
+      "owner": "download",
+      "evidence": "E-001",
+      "label": {
+        "en": "Version"
+      }
+    },
+    "app_size": {
+      "value": "8.2 MB",
+      "owner": "download",
+      "evidence": "E-001",
+      "label": {
+        "en": "File size"
+      }
+    }
+  }
+}

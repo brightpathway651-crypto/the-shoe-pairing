@@ -1,0 +1,39 @@
+{
+  "schema": "niche-pack/1",
+  "name": "info-content",
+  "description": "Informational sites: explainers, how-tos, news-adjacent evergreen content.",
+  "voice_file": "voice-info-content.md",
+  "page_types": {
+    "explainer": {
+      "attributes": [
+        "definition",
+        "how it works",
+        "examples",
+        "misconceptions",
+        "sources"
+      ]
+    },
+    "how-to": {
+      "attributes": [
+        "outcome",
+        "requirements",
+        "steps",
+        "variations by device/region",
+        "troubleshooting"
+      ]
+    }
+  },
+  "volatile_shapes": [
+    {
+      "name": "statistic",
+      "regex": "\\b\\d+(?:\\.\\d+)?\\s?%",
+      "why": "Statistics need a source row and date."
+    }
+  ],
+  "trust_evidence": [
+    "primary source citations",
+    "author expertise",
+    "dated data"
+  ],
+  "collectors": []
+}

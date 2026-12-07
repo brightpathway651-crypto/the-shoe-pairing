@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.astro/
+.env
+test-artifacts/
+*.log
+*.pid
+# Generated provider packages: rebuild from the approved commit; keep the chosen package in your release storage.
+deploy/packages/
+# Transient pipeline lock (scripts/pipeline.mjs)
+.pipeline.lock
+# Verification output regenerated on every run. Tracking it would dirty the tree right after `test-all`,
+# and release-check requires a clean tree — so CI could never package a production site.
+projects/*/runs/*/tests.json
+projects/*/runs/*/test-logs/
+projects/*/runs/*/link-checks/
+projects/*/runs/*/smoke/
+
+# Local preview launcher (machine-specific paths); keeps the release gate's clean-tree rule satisfied
+.claude/
+
+# T1: packed tool files are generated at build time from src/tools/<site>/<name>/
+public/*/tools/

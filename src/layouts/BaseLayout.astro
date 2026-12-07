@@ -1,0 +1,66 @@
+---
+import {applyTokens} from '../lib/facts.mjs';
+import {pageLabel} from '../lib/labels.mjs';
+import BackToTop from '../components/BackToTop.astro';
+import SeoHead from '../components/SeoHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import {activePages,activeSite,routeFor} from '../lib/runtime';
+import {resolveDesign,designVars,pageLayoutFor,bandCss} from '../lib/design.mjs';
+import {isIndexable} from '../lib/release.mjs';
+import ThirdPartyTags from '../components/ThirdPartyTags.astro';
+import {loadMonetization} from '../lib/monetization.mjs';
+const mon=loadMonetization(activeSite() as any);
+// A6: the site's brand font, one self-hosted woff2 (public/<site>/), preloaded; the system stack stays the fallback.
+const dsn=resolveDesign(activeSite());const fontName=dsn.fontFile?String(dsn.headingFont||dsn.font).split(',')[0].replace(/["']/g,'').trim():null;
+// Band system tokens and picture-slot sizes (only on pages that use the band layout).
+const bandStyle=pageLayoutFor(Astro.props.page,dsn)==='bands'?bandCss(dsn):'';
+const fontFace=fontName?dsn.fontFiles.map((f:{file:string;weight:string})=>`@font-face{font-family:"${fontName}";src:url(${f.file}) format("woff2");font-weight:${f.weight};font-display:swap}`).join(''):'';
+const preloadFont=fontName?(dsn.fontFiles.find((f:{file:string;weight:string})=>String(f.weight).includes(String(dsn.headingWeight)))||dsn.fontFiles[0]).file:null;
+const fillAds=mon.ads?.network==='adsense'?"document.querySelectorAll('ins.adsbygoogle').forEach(function(){(window.adsbygoogle=window.adsbygoogle||[]).push({})})":mon.ads?.network==='gam'?"window.googletag=window.googletag||{cmd:[]};googletag.cmd.push(function(){document.querySelectorAll('[data-gam-unit]').forEach(function(d){googletag.defineSlot(d.dataset.gamUnit,[[300,250],[336,280],'fluid'],d.id).addService(googletag.pubads())});googletag.enableServices();document.querySelectorAll('[data-gam-unit]').forEach(function(d){googletag.display(d.id)})})":'';
+import type {PageData} from '../lib/runtime';
+import type {Alternate,Facts,LocaleConfig} from '../lib/types';
+interface Props {page:PageData;alternates?:Alternate[];facts?:Facts}
+const {page,alternates=[],facts={}}=Astro.props;
+const site=activeSite();
+const pages=await activePages();
+const canonical=new URL(routeFor(page.path,page.locale,site),site.origin).href;
+const noindex=!isIndexable(site,page);
+const language:LocaleConfig=site.i18n.locales.find(l=>l.code===page.locale)??{code:page.locale,name:page.locale,nativeName:page.locale,dir:'ltr'};
+// B1: the hub > pillar > spoke chain from each page's parent, in the page's locale; shown on the page and in BreadcrumbList.
+const byPath=new Map(pages.filter(p=>p.data.locale===page.locale).map(p=>[p.data.path,p.data]));
+const chain=[];for(let cur:any=page,guard=0;cur&&guard<10;guard++){chain.unshift(cur);cur=cur.parent?byPath.get(cur.parent):null}
+if(chain[0]?.path!=='/')chain.unshift({path:'/',title:language.home||site.name});
+const crumbLabel=(p:any,i:number)=>i===0?(language.home||site.name):applyTokens(pageLabel(p,site),facts,site,`${page.locale} ${p.path} title`);
+const breadcrumbs=chain.map((p:any,i:number)=>({name:crumbLabel(p,i),href:routeFor(p.path,page.locale,site)}));
+---
+<!doctype html><html dir={language?.dir||'ltr'} lang={page.locale} style={designVars(resolveDesign(site))}><head><SeoHead page={page} site={site} canonical={canonical} alternates={alternates} noindex={noindex} breadcrumbs={breadcrumbs}/>{preloadFont&&<link rel="preload" href={preloadFont} as="font" type="font/woff2" crossorigin/>}{fontName&&<style set:html={fontFace}/>}{bandStyle&&<style set:html={bandStyle}/>}<ThirdPartyTags site={site}/></head><body><a class="skip" href="#content">{language.skip||site.name}</a><Header alternates={alternates} site={site} pages={pages} locale={page.locale} facts={facts} current={routeFor(page.path,page.locale,site)}/><main id="content">{breadcrumbs.length>1&&<nav class="crumbs wrap" aria-label={language.breadcrumbLabel||"Breadcrumb"}><ol>{breadcrumbs.map((c,i)=>i===breadcrumbs.length-1?<li aria-current="page">{c.name}</li>:<li><a href={c.href}>{c.name}</a></li>)}</ol></nav>}<slot/></main><Footer site={site} pages={pages} locale={page.locale} facts={facts}/><BackToTop site={site} locale={page.locale}/>{fillAds&&<script data-fw="ads" set:html={fillAds}/>}</body></html>
+<style is:global>
+*{box-sizing:border-box}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms;animation-iteration-count:1;transition-duration:.01ms}}
+body{margin:0;background:var(--background);color:var(--body);font-family:var(--font);font-size:var(--p-d);line-height:1.75}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(calc(100% - 2rem),var(--max));margin-inline:auto}
+a{color:var(--accent);text-underline-offset:.2em}
+.skip{position:absolute;inset-block-start:1rem;inset-inline-start:1rem;background:white;padding:.7rem;z-index:99;transform:translateY(-300%)}.skip:focus{transform:none}
+@media(max-width:42rem){.wrap{width:min(calc(100% - 1.25rem),var(--max))}}
+.crumbs{font-size:.875rem;margin-block:1rem 0}.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem .5rem;margin:0;padding:0}.crumbs li{display:flex;align-items:center;gap:.5rem;color:var(--body);opacity:.85}.crumbs li+li::before{content:'/';content:'/' / '';opacity:.5}.crumbs a{color:inherit}
+/* breadcrumbs sit inside a band hero, not on a separate strip above it */
+main:has(>.hero:is([data-variant=band],[data-variant=split]))>.crumbs{width:100%;margin:0;padding:1rem max(1rem,calc((100% - var(--max))/2)) 0;background:var(--accent);color:#fff}
+main:has(>.hero:is([data-variant=band],[data-variant=split]))>.crumbs :is(li,a){color:#fff;opacity:1}
+main:has(>.hero[data-variant=split])>.crumbs{background:var(--band-brand,var(--accent));color:var(--on-brand,#fff)}main:has(>.hero[data-variant=split])>.crumbs :is(li,a){color:var(--on-brand,#fff)}
+/* web practices, see docs/web-guidance.md */
+body{font-size-adjust:from-font}
+h1,h2,h3,caption,summary h3{text-wrap:balance}
+p,li,blockquote,dd,figcaption{text-wrap:pretty}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+:root{color-scheme:light}
+body{overflow-wrap:break-word;accent-color:var(--accent)}
+::selection{background:var(--accent);color:#fff}
+/* forced colours remove backgrounds and shadows: keep every card and button outlined */
+@media (forced-colors:active){:is(.qa,.io-card,.closing,.tool,.table-scroll,.toc a,.cta,.chips li,[data-composition] li){border:1px solid CanvasText!important}}
+/* document typography, tables, sections and accordions live with their components (Sections.astro, Header.astro, Hero.astro) */
+/* long formulas and code lines wrap on phones instead of being cut off */
+@media(max-width:42rem){pre,pre code{white-space:pre-wrap!important;overflow-wrap:anywhere}}
+</style>

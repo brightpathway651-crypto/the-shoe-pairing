@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "status": "complete",
+  "source": "Fixture Design Profile (fictional brand, for tests)",
+  "font": {
+    "family": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+    "loadedByFramework": false,
+    "headingWeight": 700
+  },
+  "scale": {
+    "h1": [
+      56,
+      44,
+      32
+    ],
+    "h2": [
+      40,
+      32,
+      26
+    ],
+    "p": [
+      17,
+      16,
+      16
+    ],
+    "h3": [
+      20,
+      19,
+      18
+    ],
+    "lead": [
+      19,
+      18,
+      17
+    ]
+  },
+  "color": {
+    "heading": "#14281d",
+    "body": "#3d4f44",
+    "accent": "#2f6b3f",
+    "accent2": "#2f6b3f",
+    "background": "#f6f8f6",
+    "surface": "#ffffff"
+  },
+  "rhythm": {
+    "section": "standard",
+    "hero": "compact",
+    "dense": "compact"
+  },
+  "layout": {
+    "maxWidth": "72rem",
+    "gridColumns": 3,
+    "page": "bands"
+  },
+  "radius": "16px",
+  "bands": {
+    "white": "#ffffff",
+    "tint": "#eef6f0",
+    "page": "#f6f8f6",
+    "ink": "#14281d",
+    "brand": "#2f6b3f",
+    "onBrand": "#ffffff",
+    "onInk": "#d3ddd6",
+    "brandSoft": "#c9e6cf"
+  },
+  "shape": {
+    "card": 16,
+    "panel": 24,
+    "input": 12,
+    "button": "pill"
+  },
+  "shadow": {
+    "rest": "0 2px 8px rgba(20,40,29,.06)",
+    "raised": "0 18px 40px rgba(47,107,63,.14)"
+  },
+  "type": {
+    "tracking": "-0.02em",
+    "strongWeight": 600,
+    "h3Weight": 600
+  },
+  "spacing": {
+    "section": [
+      56,
+      96
+    ]
+  },
+  "header": {
+    "style": "plain",
+    "logoHeight": 32
+  },
+  "footer": {
+    "style": "brand"
+  },
+  "sections": {
+    "faq": "grid",
+    "steps": "row",
+    "cards": "top",
+    "split": "brand",
+    "mediaStart": "end",
+    "accent": "auto",
+    "marks": "icon",
+    "closing": "content",
+    "align": "center"
+  },
+  "components": {
+    "sectionHeader": "centered",
+    "card": "shadow",
+    "button": "pill",
+    "header": "bar",
+    "cardIcon": "initial",
+    "decoration": "flat",
+    "labels": "sentence",
+    "sectionMark": "icon"
+  },
+  "hero": {
+    "variant": "split",
+    "lead": "intro"
+  }
+}

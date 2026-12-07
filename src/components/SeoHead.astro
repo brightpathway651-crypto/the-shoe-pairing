@@ -1,0 +1,66 @@
+﻿---
+// SEO fields are owned by the SEO layer: everything here comes from site config or page
+// frontmatter. Optional properties are emitted only when supplied — never invented.
+import {jsonLd} from '../lib/sections.mjs';
+import {documentTitle} from '../lib/titles.mjs';
+import {publishedOn,modifiedOn} from '../lib/release.mjs';
+import {loadImages,imageText} from '../lib/images.mjs';
+import type {PageData} from '../lib/runtime';
+import type {SiteConfig,Alternate,Breadcrumb} from '../lib/types';
+interface Props {page:PageData;site:SiteConfig;canonical:string;alternates:Alternate[];noindex:boolean;breadcrumbs:Breadcrumb[]}
+const {page,site,canonical,alternates,noindex,breadcrumbs}=Astro.props;
+const origin=site.origin;const org=site.organization||{};
+const publisherId=new URL('/#organization',origin).href;const websiteId=new URL('/#website',origin).href;
+const pageType=page.pageType||(page.role==='utility'?'legal':'article');
+const isArticle=pageType==='article';
+const date=(d?:Date|string)=>d?new Date(d).toISOString().slice(0,10):undefined;
+// Social/schema image: explicit frontmatter image, else the page's registered hero image (never invented).
+const hero=!page.image&&page.heroImage?loadImages(site).find(x=>x.id===page.heroImage&&x.status!=='retired'):null;
+const image=page.image?{url:new URL(page.image.src,origin).href,width:page.image.width,height:page.image.height,alt:page.image.alt}:hero?{url:new URL('/'+String(hero.path).replace(/^\/+/,''),origin).href,width:hero.width,height:hero.height,alt:imageText(hero.alt,page.locale,site.defaultLocale)}:null;
+// a page without a picture of its own shares the site's default sharing image (organization.shareImage), when set
+const fallback=(site.organization as any)?.shareImage;
+const share=image||(fallback?{url:new URL(fallback.src,origin).href,width:fallback.width,height:fallback.height,alt:imageText(fallback.alt,page.locale,site.defaultLocale)}:null);
+const organization={"@context":"https://schema.org","@type":"Organization","@id":publisherId,name:site.name,url:origin,...(org.logo?{logo:new URL(org.logo,origin).href}:{}),...(org.sameAs?.length?{sameAs:org.sameAs}:{}),...(org.contactLocalPart?{email:`${org.contactLocalPart}@${new URL(origin).hostname}`,contactPoint:{"@type":"ContactPoint",contactType:"customer support",email:`${org.contactLocalPart}@${new URL(origin).hostname}`}}:{})};
+const website={"@context":"https://schema.org","@type":"WebSite","@id":websiteId,name:site.name,url:new URL('/',origin).href,publisher:{"@id":publisherId}};
+const webPage={"@context":"https://schema.org","@type":isArticle?"Article":"WebPage",name:page.title,description:page.description,url:canonical,inLanguage:page.locale,isPartOf:{"@id":websiteId},
+  ...(isArticle?{headline:page.title,mainEntityOfPage:canonical,publisher:{"@id":publisherId},author:page.author?{"@type":"Person",name:page.author.name,...(page.author.url?{url:page.author.url}:{})}:{"@id":publisherId}}:{}),
+  ...(publishedOn(page)?{datePublished:publishedOn(page)}:{}),...(modifiedOn(page)?{dateModified:modifiedOn(page)}:{}),
+  ...(image?{image:image.url}:{})};
+const crumb={"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:breadcrumbs.map((x,i)=>({"@type":"ListItem",position:i+1,name:x.name,item:new URL(x.href,origin).href}))};
+const extra:Record<string,unknown>[]=(page.structuredData||[]).map(node=>({"@context":"https://schema.org",...node}));
+// LocalBusiness only on local-service pages, only from config facts the publisher recorded with evidence.
+const lb=org.localBusiness;
+if(pageType==='local-service'&&lb)extra.unshift({"@context":"https://schema.org","@type":lb.type,"@id":new URL('/#localbusiness',origin).href,name:site.name,url:new URL('/',origin).href,...(lb.telephone?{telephone:lb.telephone}:{}),...(lb.address?{address:{"@type":"PostalAddress",...lb.address}}:{}),...(lb.areaServed?.length?{areaServed:lb.areaServed}:{}),parentOrganization:{"@id":publisherId}});
+// Favicon and app icons (organization.icons, written by scripts/import-brand.mjs); else the logo mark.
+const icons=(org as any).icons||null;
+const ogLocale=(code:string)=>site.i18n.locales.find(l=>l.code===code)?.ogLocale||code.replace('-','_');
+---
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>{documentTitle(page.title,site)}</title>
+<meta name="description" content={page.description}/>
+<link rel="canonical" href={canonical}/>
+{alternates.map(a=><link rel="alternate" hreflang={a.locale} href={a.href}/>)}
+{alternates.length>1&&alternates.some(a=>a.locale===site.i18n.xDefaultLocale)&&<link rel="alternate" hreflang="x-default" href={alternates.find(a=>a.locale===site.i18n.xDefaultLocale)?.href}/>}
+{noindex&&<meta name="robots" content="noindex,nofollow,noarchive"/>}
+<meta property="og:title" content={page.title}/>
+<meta property="og:description" content={page.description}/>
+<meta property="og:url" content={canonical}/>
+<meta property="og:type" content={isArticle?'article':'website'}/>
+<meta property="og:site_name" content={site.name}/>
+<meta property="og:locale" content={ogLocale(page.locale)}/>
+{alternates.filter(a=>a.locale!==page.locale).map(a=><meta property="og:locale:alternate" content={ogLocale(a.locale)}/>)}
+{icons?<>{icons.ico&&<link rel="icon" href={icons.ico} sizes="any"/>}{icons.svg&&<link rel="icon" href={icons.svg} type="image/svg+xml"/>}{icons.apple&&<link rel="apple-touch-icon" href={icons.apple}/>}{icons.manifest&&<link rel="manifest" href={icons.manifest}/>}</>:site.organization?.logoMark&&<link rel="icon" href={site.organization.logoMark.src} type={site.organization.logoMark.src.endsWith('.svg')?'image/svg+xml':undefined}/>}
+{icons?.themeColor&&<meta name="theme-color" content={icons.themeColor}/>}
+{share&&<meta property="og:image" content={share.url}/>}
+{share&&<meta property="og:image:width" content={String(share.width)}/>}
+{share&&<meta property="og:image:height" content={String(share.height)}/>}
+{share&&<meta property="og:image:alt" content={share.alt}/>}
+<meta name="twitter:card" content={share?'summary_large_image':'summary'}/>
+{isArticle&&publishedOn(page)&&<meta property="article:published_time" content={publishedOn(page)}/>}
+{isArticle&&date(page.updated)&&<meta property="article:modified_time" content={date(page.updated)}/>}
+<script type="application/ld+json" set:html={jsonLd(organization)}/>
+<script type="application/ld+json" set:html={jsonLd(website)}/>
+<script type="application/ld+json" set:html={jsonLd(webPage)}/>
+<script type="application/ld+json" set:html={jsonLd(crumb)}/>
+{extra.map(node=><script type="application/ld+json" set:html={jsonLd(node)}/>)}

@@ -1,0 +1,17 @@
+---
+// A7: one reserved ad space. Its height is set before the ad loads, so a filled, late or empty slot never moves the
+// content around it (CLS). The label is the site's own text for "Advertisement".
+interface Props {slot:{id:string;unit?:string;height?:{mobile?:number;desktop?:number};format?:string};network:string;client:string|null;label?:string}
+const {slot,network,client,label='Advertisement'}=Astro.props;
+const mobile=slot.height?.mobile??280;const desktop=slot.height?.desktop??mobile;
+---
+<aside class="ad-slot" data-ad-slot-id={slot.id} aria-label={label} style={`--ad-h:${mobile}px;--ad-h-d:${desktop}px`}>
+  <span class="ad-label">{label}</span>
+  {network==='adsense'&&client&&slot.unit&&<ins class="adsbygoogle" style="display:block;width:100%;height:100%" data-ad-client={client} data-ad-slot={slot.unit} data-ad-format={slot.format||'auto'} data-full-width-responsive="true"></ins>}
+  {network==='gam'&&slot.unit&&<div id={`gam-${slot.id}`} data-gam-unit={slot.unit} style="width:100%;height:100%"></div>}
+</aside>
+<style is:global>
+.ad-slot{display:block;position:relative;width:100%;min-height:var(--ad-h);margin-block:2rem;padding-top:1.1rem;contain:layout}
+@media(min-width:48rem){.ad-slot{min-height:var(--ad-h-d)}}
+.ad-label{position:absolute;inset-block-start:0;inset-inline-start:0;font-size:.7rem;letter-spacing:.04em;text-transform:uppercase;color:var(--body);opacity:.6}
+</style>

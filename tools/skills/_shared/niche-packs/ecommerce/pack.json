@@ -1,0 +1,45 @@
+{
+  "schema": "niche-pack/1",
+  "name": "ecommerce",
+  "description": "Online stores, product and category pages, affiliate product reviews.",
+  "voice_file": "voice-ecommerce.md",
+  "page_types": {
+    "product-page": {
+      "attributes": [
+        "specs table",
+        "price",
+        "availability",
+        "shipping/returns",
+        "reviews",
+        "comparison to alternatives"
+      ]
+    },
+    "category-page": {
+      "attributes": [
+        "filters",
+        "buying criteria",
+        "product list",
+        "guide links"
+      ]
+    }
+  },
+  "volatile_shapes": [
+    {
+      "name": "stock",
+      "regex": "\\b(?:in stock|out of stock|only \\d+ left)\\b",
+      "why": "Availability changes daily."
+    },
+    {
+      "name": "discount",
+      "regex": "\\b\\d{1,2}% off\\b",
+      "why": "Discounts expire."
+    }
+  ],
+  "trust_evidence": [
+    "hands-on photos",
+    "measured specs",
+    "verified reviews",
+    "return policy"
+  ],
+  "collectors": []
+}

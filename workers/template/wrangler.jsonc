@@ -1,0 +1,15 @@
+{
+  // Copy this folder to workers/<site>-api/, set the name and the route, bind KV namespaces, then
+  //   wrangler secret put SIGNING_KEY      (a long random string; never put it in a file)
+  // The Worker runs on the site's own domain under /api/*, so the browser never sees another origin.
+  "name": "REPLACE-site-api",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-11-01",
+  "routes": [{ "pattern": "example.com/api/*", "zone_name": "example.com" }],
+  // Exact rate limiting. The Worker must also: export {RateCounter} from '../template/src/index.mjs';
+  "durable_objects": { "bindings": [{ "name": "LIMITER", "class_name": "RateCounter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["RateCounter"] }],
+  "kv_namespaces": [
+    { "binding": "REPORTS", "id": "REPLACE_WITH_KV_ID" }
+  ]
+}

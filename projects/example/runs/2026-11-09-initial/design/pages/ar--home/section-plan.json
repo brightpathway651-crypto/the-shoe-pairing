@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "sections": [
+    {
+      "heading": "ما الذي يفرضه الإطار",
+      "composition": "evidence"
+    },
+    {
+      "heading": "استخدامه لأنواع مختلفة من المواقع",
+      "composition": "prose"
+    }
+  ]
+}
