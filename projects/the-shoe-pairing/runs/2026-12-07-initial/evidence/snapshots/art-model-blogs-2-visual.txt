@@ -1,0 +1,8 @@
+Model fashion blogs round 2 (Dec 7, 2026) — visual pin-format study excerpt for E-105.
+Source report: ~/workspace/research_notes/model-fashion-blogs-2-20261207/report.md
+Original public URL: https://fashionjackson.com
+- Visual study of the top 3 blogs' Pinterest profiles (signed-out; ~50 recent pins each; Pinterest shows no signed-out "top pins" sort, so these are recent/representative pins, not necessarily best-performing).
+- Merrick's Art (1.2m followers): the only one of the three using designed text overlays. White or black rounded-rectangle caption boxes; huge bold white all-caps line with black outline at the bottom ("EVERY. SINGLE. SHOE"); single black caption pill at top-centre ("The BEST Slippers!"); cream gift-guide collage with large black serif headline top-centre.
+- Fashion Jackson (232.5k followers, 936.7k monthly views): photo-only pins — no on-image text, logo, CTA, badge or number on any of the 4 pins opened. Formats: text-free many-pair flat-lay (~30 sandals in rows on pale wood) and single full-length modelled shots.
+- Hello Fashion (167.7k followers, 1.4m monthly views): also photo-only — single mirror selfies / street photos in white or neutral interiors, no overlay. Shoe examples: black loafers street-style, black woven flats mirror selfie, black ankle boots closet selfie.
+- Lesson: two valid strategies exist — designed text overlays (Merrick's Art) vs clean photo-only pins (Fashion Jackson, Hello Fashion).

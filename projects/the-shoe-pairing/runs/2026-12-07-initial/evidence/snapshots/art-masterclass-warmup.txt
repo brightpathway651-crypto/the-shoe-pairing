@@ -1,0 +1,9 @@
+Pinterest Blogging Mastery masterclass (Sheikh Muhammad Umar) — excerpt for E-117.
+Source notes: ~/workspace/research_notes/pinterest-masterclass-sheikh-umar/notes.md (analysed Dec 6, 2026).
+Original public URL: https://youtu.be/KeZGdKDXx2c
+- Warm up a new account by browsing like a normal user for 1-2 days with no links; start pinning from day 3; stay very slow for the first 1-3 months.
+- Do not repeat the same link too much (shadow-ban / website-block risk); write more articles first. He makes 3 pins per article; pinning the same article's 3 pins 10 times over repeats the link too much.
+- One board per article, named after that article's keyword, holding that article's 3 pins (Pin Prompt Image Generator at gadgetguide.site/pin-prompt/).
+- Build 15 articles BEFORE creating the Pinterest account (for future sites, not retroactively for @theshoepairing).
+- Convert article images from PNG/JPG to WebP (1 MB+ becomes about 100 KB).
+- One account at a time; running two accounts for one website at once risks bans or shadow bans.

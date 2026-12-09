@@ -1,0 +1,10 @@
+Dec 9, 2026 SERP observation — query "boots outfit ideas women" — excerpt for E-107.
+Supplied in the prep brief by the parent agent (not fetched in this run). Idea counts and update ages as observed that day; no word counts, H2 counts, or exact article URLs were supplied.
+Top results:
+1. whowhatwear.com — "7 Outfits With Boots" — 7 ideas — updated 447 days ago.
+2. sceneandstyled.com — "11 Winter Boots Outfit Ideas" — 11 ideas — updated 64 days ago.
+3. alifeofcolor.com — "31 Winter Boots Outfits" — 31 ideas — updated 51 days ago, crawled 2 hours ago.
+4. eleganceandhome.com — "32 Fall Outfits with Boots" — 32 ideas — updated 12 days ago, crawled 1 hour ago.
+5. estilier.com — app data page (no idea count observed).
+6. thebridalbox.com — "12 Best Styling Ideas" — 12 ideas — updated 534 days ago.
+Observed range: 7-32 ideas per guide; freshest update 12 days ago, stalest 534 days ago.

@@ -1,29 +1,94 @@
 ---
 phase: 3
 scope: page
-status: not-started
-date: null
+status: complete
+date: 2026-12-09
 page: "/blog/everyday-shoes/"
 ---
 # Phase 3 Exit — Content Brief
 
 ## Research reopened
-NOT_TESTED — confirm Phase 2 and the phase-3 reference were re-read in this phase.
+Phase 2 for this page was re-read in full on Dec 9, 2026, together with the ShoeTease analysis, model-blogs rounds 1–2, the competitor in-article-pins report, Wajahat Lecture 4 notes and the Umar masterclass notes. No new SERP was run in Phase 3. The brief maps the existing imported draft only; no content was retyped or rewritten. [E-100] [E-102] [E-104] [E-106] [E-116] [E-117]
 
 ## Search task and table stakes
-NOT_RESEARCHED — what the page must help the visitor decide or do; every Phase 2 table-stakes section present as a heading or deliberately dropped with reason.
+What the page must help the visitor decide: which comfortable shoe to wear every day — pick from 25 everyday shoe-and-outfit pairings, then narrow to a 5-pair capsule. [E-100]
+
+Table stakes from Phase 2, mapped to the imported draft:
+
+- Numbered outfit list (25 ideas) — present. [E-101] [E-107]
+- One shoe + one complete outfit per item, garment named — present in every item heading. [E-100]
+- Capsule summary: present — "The 5-Pair Everyday Capsule". [E-101]
+- Everyday wear named per item: shoe + everyday outfit (jeans, trousers, dresses, athleisure). [E-100]
+- One designed per-item image under every H2 — planned on the Fashion Jackson / My Chic Obsession pattern (127 of 128, 101 of 104 designed collages). [E-106]
+- 3-pin pack per article, one board per article — planned per the masterclass. [E-117]
+- Distinct URL per pin per day; no heavy link repetition — publishing rule, not a content change. [E-116] [E-117]
+- Number + power word in pin titles — the frontmatter title carries the count (25). [E-116]
+- SHOP THE LOOK item list at the end of every post — section present in the draft; prices and links pending (no affiliate programme yet), deliberately carried, not dropped. [E-104]
 
 ## Heading and evidence map
-NOT_RESEARCHED — H1 and ordered H2s, each mapped to findings, sources, format and required action.
+H1 (frontmatter title, read from the content file, not invented): "25 Everyday Shoes: White Sneakers, Ballet Flats & Loafers"
+
+Ordered H2s as written in the imported draft (read from src/content/pages/the-shoe-pairing/en/everyday-shoes.md):
+
+Numbered items (25):
+
+1. 1. Classic White Leather Sneakers + Straight-Leg Jeans
+2. 2. White Ballet Flats + Floral Midi Dress
+3. 3. Tan Leather Loafers + Chinos
+4. 4. Chunky Retro Sneakers + Wide-Leg Jeans
+5. 5. Cream Canvas Sneakers + Sundress
+6. 6. Black Ballet Flats + Black Trousers
+7. 7. White Platform Sneakers + Pleated Mini Skirt
+8. 8. Brown Suede Loafers + Knit Co-ord
+9. 9. Slip-On Knit Sneakers + Leggings and Oversized Tee
+10. 10. Beige Ballet Flats + Cropped Jeans
+11. 11. White High-Top Sneakers + Cargo Trousers
+12. 12. Nude Loafers + Linen Trousers
+13. 13. Retro Running Sneakers + Tracksuit
+14. 14. Mary Jane Flats + A-Line Dress
+15. 15. White Sneakers + Tailored Blazer and Jeans
+16. 16. Comfort Loafers + Wide-Leg Trousers
+17. 17. Canvas Slip-Ons + Denim Midi Skirt
+18. 18. Ballet Flats + Shirt Dress
+19. 19. Chunky Sneakers + Midi Skirt and Tee
+20. 20. Everyday White Trainers + Athleisure Set
+21. 21. Leather Loafers + Pleated Skirt
+22. 22. Suede Sneakers + Corduroy Trousers
+23. 23. Pointed-Toe Ballet Flats + Cropped Trousers
+24. 24. Sporty Sneakers + Midi Dress
+25. 25. Classic Loafers + Jeans and Knit Sweater
+
+Mapping for the numbered-item block: format — per-item outfit block (designed collage image + pairing paragraph + shop line); evidence — ShoeTease numbered-listicle pattern [E-101] and the Fashion Jackson / My Chic Obsession per-item collage [E-106]; required action — keep as imported, no rewrite.
+
+Other H2s:
+
+- "The 5-Pair Everyday Capsule" — format: cards — capsule summary (5 pairs), keep as imported; action: keep as imported, no rewrite.
+- "Frequently Asked Questions" — format: faq — question + answer pairs, keep each pair together; action: keep as imported, no rewrite.
+- "The Takeaway" — format: statement — closing summary, keep as imported; action: keep as imported, no rewrite.
+- "Pinterest Pack" — format: evidence — the 3-pin pack for this article, keep as imported; action: keep as imported, no rewrite.
 
 ## Depth target copied from Phase 2
-NOT_MEASURED — the Phase 2 band exactly, per-section targets and their reconciled sum.
+Section-count band: 7–32 numbered ideas per guide, from at least 3 measured niche competitors: the Dec 9 boots query returned guides of 7, 11, 31 and 32 ideas; the Dec 9 jeans query returned a 10-style guide; ShoeTease listicles run 9, 12, 15 and 21 styles. [E-107] [E-108] [E-101] Word-count band: N/A — no competitor word count was measured in this run; the Dec 9 observations recorded idea counts and update ages only, so no word-count band is claimed rather than estimated. Calibration source: the Dec 9, 2026 boots-query observation plus the ShoeTease listicle counts. Reader-need sanity check: a 25-idea guide sits in the middle of the 7–32 band — longer than the quick 7–15-idea lists and shorter than the 31–32-idea mega-lists — and matches the ShoeTease listicle norm this project copies. Our imported draft: 3370 body words and 29 H2s, measured from the content file Dec 9, 2026. [E-111]
+
+Per-section targets (measured from the imported draft, same counts as Phase 2): intro before the first H2, 134 words; each numbered item averages 95 words (2385 words across 25 items); capsule, FAQ, takeaway, Pinterest Pack and any other sections together, 822 words. Reconciled sum: 3370 body words across 29 H2s. [E-111]
 
 ## Macro/micro budget and handoffs
-NOT_RESEARCHED — page-owned task (~70–80%) plus each "summary + handoff → /owner-page/" marker.
+Macro (the numbered-items block): 70.8% of body words (2385 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway + Pinterest Pack): the remainder (956 words). Handoffs: none to another site page — the imported draft is self-contained and no "summary + handoff" marker to an owner page is specified in it; the Pinterest Pack hands off to Pinterest (3 pins per article [E-117]), not to a site page. [E-111] [E-117]
 
 ## Co-locate markers
-NOT_RESEARCHED — sentences/facts the designer must keep in one semantic block.
+Keep in one semantic block — the designer must not split these: each numbered H2 + its designed collage image + its pairing paragraph (and shop line where present) [E-106]; each FAQ question + its answer; the capsule heading + its pair list; the Pinterest Pack heading + its 3 pin entries [E-117]. [E-106]
 
 ## Reconciliation
-NOT_TESTED — every Phase 2 need/gap allocated or explicitly omitted with reason.
+Every Phase 2 need and gap, allocated or omitted with reason:
+
+- Numbered list — present in the draft. [E-101]
+- Per-item shoe + outfit pairing — present in the draft. [E-100]
+- Capsule summary — allocated where the draft carries one; where it does not, carried as a known gap, not a rewrite trigger. [E-101]
+- Per-item designed image — planned under every H2 on the Fashion Jackson / My Chic Obsession pattern. [E-106]
+- 3-pin pack — planned per the masterclass. [E-117]
+- Distinct-URL discipline — publishing rule, allocated to publishing, not a content change. [E-116] [E-117]
+- Number + power-word titles — present (title carries the count). [E-116]
+- SHOP THE LOOK — section present; prices omitted, reason: no affiliate programme joined yet, so no verified prices exist to publish. [E-104]
+- Per-query SERP gap — not closed in this run; the coordinator decides whether to fill it later. [E-107] [E-108]
+- Search-volume verification — omitted, reason: Pinterest publishes no exact search volume. [E-116]
+- Test-lab framing ("I tried 30+ pairs") — omitted, reason: the imported draft was written without wear-testing. [E-104]

@@ -1,0 +1,8 @@
+Model fashion blogs round 1 (Dec 5, 2026) — excerpt for E-102.
+Source report: ~/workspace/research_notes/model-fashion-blogs-mediavine-pinterest-20261205-1550/report.md
+Original public URL: https://wardrobeoxygen.com
+- 10 blogs verified via live ads.txt reads Dec 5, 2026: 4 on Mediavine (Wardrobe Oxygen, Style by Savina, Over 50 Feeling 40, Sagely Chic via Journey), 6 on Raptive.
+- Traffic (third-party estimates, labelled): Wardrobe Oxygen ~173k visits/mo (HypeStat, Mar 2026) — highest in the set; My Chic Obsession ~125k/mo (HypeStat, Feb 2026); Putting Me Together ~57k/mo.
+- Pinterest: NO blog has a verified current monthly-views figure above 100k. Strongest verifiable numbers are follower counts: Classy Yet Trendy 163.3k followers (live, Dec 5, 2026), My Chic Obsession ~205k (indexed pin page, ~Oct 2026, not live-verified), Wardrobe Oxygen 60.5k followers (live), Style by Savina 13.3k followers (live).
+- Ranked top 3 to copy: 1) Wardrobe Oxygen, 2) Classy Yet Trendy, 3) My Chic Obsession.
+- Stale figures that must not be quoted as current: Savina's 2.4M monthly views (~2022 audit); Classy Yet Trendy's 100k monthly pageviews (2015 post).

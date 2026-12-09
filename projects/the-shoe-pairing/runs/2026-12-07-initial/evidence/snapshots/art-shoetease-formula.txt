@@ -1,0 +1,10 @@
+ShoeTease analysis (Dec 4, 2026) — excerpt for E-100.
+Source report: ~/workspace/research_notes/shoetease-pinterest-analysis-20261204-1638/report.md
+Original public URL: https://shoetease.com
+- ShoeTease (@shoetease, Cristina Ehm, shoe-tease.com) launched 2010; shoe-first styling account.
+- Dominant formula: "what shoes to wear with [garment]" and "what colour shoes to wear with [dress colour]", plus capsule shoe wardrobes and shoe-type guides.
+- Boards observed (indexed Pinterest Mexico mirror, crawled 2026-09-05): "Boots Outfit Ideas for Women" (79 Pins), "Women's Jeans and Shoes Guide" (51), "How To Wear Boots With Jeans" (29), "Shoes to Wear With" (308), "Capsule Wardrobe Shoes for Women" (23), "Shoes and Dresses" (204).
+- Jeans split by cut in pins: wide-leg, straight-leg, flare / kick-flare, baggy, boyfriend, bootcut, skinny, cropped flare.
+- Pinterest related-interest phrasing (exact, from Pin pages): "Boot Guide For Jeans", "Shoe Pairing Guide Women", "What Shoes To Wear With Jeans 2025", "Shoes To Wear With Suit Pants", "Shoes For Pantsuits", "What Kind Of Shoes To Wear With Black Suit", "Pink Dress With Shoes", "Best Shoes For Pink Dress", "What Colour Heels With Pink Dress".
+- Neutrals dominate colours: black, white, beige, nude / skin-tone, blush, taupe, soft grey, brown / chocolate brown.
+- No exact Pinterest search volume, competition score, CPC or RPM was found for any keyword.

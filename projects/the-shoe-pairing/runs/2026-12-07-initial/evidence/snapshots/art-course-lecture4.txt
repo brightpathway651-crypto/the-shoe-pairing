@@ -1,0 +1,10 @@
+Wajahat Badar free Pinterest Marketing Course, Lecture 4 — keyword research method — excerpt for E-116.
+Source notes: ~/workspace/research_notes/pinterest-course-wajahat-badar/course-notes.md (analysed Dec 5, 2026).
+Original public URL: https://youtu.be/Ycdl4QYmmvM
+- Method: use Pinterest Trends with region United States; choose only rising keywords with trend score 80-100.
+- Suggestion test: paste the keyword in the Pinterest search bar; many long-tail suggestions = real search volume, few = skip.
+- Competition test: skip keywords whose top pins are relevant; target ones whose top results do not match searcher intent.
+- Choose keywords for the next month/season because ranking takes about a month; new accounts target long-tail keywords.
+- Lecture 5 pin anatomy: a number in the title, power words like "Easy", multiple images, good colour combination — these raise CTR.
+- Publishing: 3-5 pins per day, minimum 5 per day; the pins must go to DIFFERENT URLs — never publish two pins for the same URL on the same day.
+- Pinterest does not publish exact search volume (Trends graph is 0-100 normalised).

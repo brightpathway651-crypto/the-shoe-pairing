@@ -1,0 +1,10 @@
+Imported draft measurement — everyday-shoes — Dec 9, 2026.
+Content file: src/content/pages/the-shoe-pairing/en/everyday-shoes.md (read only, not edited).
+Frontmatter title (H1): 25 Everyday Shoes: White Sneakers, Ballet Flats & Loafers
+Method: body text after frontmatter, whitespace-split word count; H2 count by '^## ' regex; item sections counted separately. Tool: python3, run Dec 9, 2026.
+Body words: 3370. H2 count: 29 (25 numbered items).
+Intro words (before first H2): 134. Numbered-item sections: 2385 words across 25 H2s (avg 95 words per item). Other sections (capsule/FAQ/takeaway/pack etc.): 822 words.
+Item share of body: 70.8%.
+Non-item H2s in order: The 5-Pair Everyday Capsule; Frequently Asked Questions; The Takeaway; Pinterest Pack
+First numbered H2: 1. Classic White Leather Sneakers + Straight-Leg Jeans. Last numbered H2: none.
+This measures only the imported draft's length and structure. It does not establish search demand, ranking, or content quality (Phase 4).
