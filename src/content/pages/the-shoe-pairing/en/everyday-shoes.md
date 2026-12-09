@@ -1,8 +1,8 @@
 ---
-title: "25 Everyday Shoes: White Sneakers, Ballet Flats & Loafers"
+title: "25 Everyday Shoes"
 slug: "everyday-shoes"
 description: "Everyday shoes for women: 25 white sneakers, ballet flats, loafers and comfy casual shoes for work, weekends and everything in between."
-seoTitle: "25 Everyday Shoes: White Sneakers, Ballet Flats & Loafers"
+seoTitle: "25 Everyday Shoes"
 pubDate: 2026-12-07
 category: "sneakers"
 tags: ["everyday shoes", "white sneakers", "ballet flats"]
@@ -27,10 +27,6 @@ navLabel: "Everyday Shoes"
 published: 2026-12-07
 ---
 
-<!-- NOTE: primary keyword "everyday shoes women" is NOT yet verified in Pinterest Trends — verify (Trends score, suggestion test, competition test) before publish. -->
-<!-- NOTE: internal links below use future /blog/<slug>/ paths — draft links until deploy. -->
-<!-- NOTE: heroImage resolved Dec 7, 2026 — Pin A image copied to ./assets/everyday-shoes/hero.webp (AI-generated pin image; label as AI at publish). At repo setup, move posts/assets/ to src/assets/ and update the path. -->
-<!-- NOTE: pin images in this post are AI-generated; label as AI at publish per the pipeline. -->
 
 You are in the right place. Below are 25 everyday shoes — white sneakers, ballet flats, loafers, chunky retro styles and comfort picks — for work, weekends and everything in between. The most versatile pairs come first, so start at the top.
 
@@ -217,16 +213,3 @@ White leather sneakers and loafers work year-round, because they suit both warm 
 ## The Takeaway
 
 Everyday shoes are the shoes you actually live in, so comfort is not a bonus — it is the whole point. Five good pairs in white, black and tan will carry more outfits than a closet full of shoes you avoid wearing, because every pair on this list was chosen to be comfortable, versatile and easy to pair. Start with the white sneakers, add the flats and the loafers, and build from there.
-
-## Pinterest Pack
-
-<!-- CONFIRMED Dec 7, 2026 — competitor research (~/workspace/research_notes/competitor-in-article-pins-20261207/report.md): in-article pin count stays 3. Visual check corrected the text-fetch finding: Fashion Jackson puts a designed flat-lay collage on 127 of 128 images, My Chic Obsession 101 of 104; Merrick's Art 0–2, Wardrobe Oxygen/Hello Fashion 0; 0 of 8 embed actual Pinterest pins. Placement: A = hero/top, B = mid-article after ~first third of items, C = near the end of the article. -->
-<!-- RESOLVED Dec 7, 2026 — per-item photos DONE: 1 designed image per list item (25 items), generated with the image tool (FJ/MCO flat-lay model, item name + THE SHOE PAIRING baked in), in ./assets/<slug>/item-NN.jpg. -->
-
-| Pin | Pin title | Pin description | Board | Format | Image | Placement |
-|-----|-----------|-----------------|-------|--------|-------|-----------|
-| A | 25 Everyday Shoes: White Sneakers, Ballet Flats & Loafers | Trendy white sneakers, comfy ballet flats and stylish everyday shoes. Everyday shoe essentials for every outfit. See the full guide on the blog. | Sneakers & Everyday Shoes | Published pin, reused | workspace/imagine_media/media-generation-shoe-trends-pin-2-casual-0-e7376f22-ad2c-4696-bee3-efff61d18094.webp | Hero — top of article |
-| B | Everyday Shoes for Women: 25 White Sneakers, Flats & Loafers | Everyday shoes for women — white sneakers, ballet flats and loafers that go with everything you own. See the 25 outfit ideas on the blog. #EverydayShoes #WhiteSneakers | Sneakers & Everyday Shoes | Photo-only (fresh) | workspace/projects/the-shoe-pairing/pins/everyday-shoes/media-generation-pin-b-photo-only-0-f728ce38-05e2-4335-8489-e6edae717778.jpg | Mid-article, after ~item 8 of 25 |
-| C | 25 Comfy Everyday Shoes to Wear With Everything | Comfy everyday shoes to wear with everything — white sneakers, ballet flats and loafers for work, weekends and travel. See the full guide on the blog. #EverydayShoes #ComfyShoes | Sneakers & Everyday Shoes | PinnerPic Bottom Panel (fresh) | workspace/projects/the-shoe-pairing/pins/everyday-shoes/media-generation-pin-c-bottom-panel-0-91408cea-4335-40ea-8604-7390cb4348a9.jpg | Near the end of the article |
-
-Alt text — Pin B: "White sneakers everyday outfit street style". Pin C: "White sneakers ballet flats loafers". Live Pin A: https://www.pinterest.com/pin/267119821647365269/

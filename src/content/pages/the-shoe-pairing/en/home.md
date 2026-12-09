@@ -21,13 +21,13 @@ Every guide here starts with the outfit and works out which shoes make it work �
 
 ## Shoe guides
 
-- [25+ Boots Outfit Ideas for Women: Knee-High, Ankle & Winter Boots](/blog/boots-outfit-ideas/) — Knee-high boots, suede ankle boots and chunky winter boots styled for fall and winter. 25 outfits to copy.
-- [25 Elegant Heels & Classy Shoes for Every Occasion](/blog/elegant-heels/) — 25 classy heels, loafers and flats organised by occasion: work, wedding guest, evening and party.
-- [25 Everyday Shoes: White Sneakers, Ballet Flats & Loafers](/blog/everyday-shoes/) — 25 white sneakers, ballet flats, loafers and comfy casual shoes for work, weekends and everything in between.
-- [25+ Women's Shoe Trends: Fall Outfits That Make Them Work](/blog/fall-outfits-and-shoe-trends/) — 27 cute fall outfits built around top shoe trends: loafers, boots, ballet flats and sneakers, with colors, layers and easy styling tips.
-- [25 Elegant Heels for Every Occasion: Pointed-Toe, Stiletto & Block Heels](/blog/heels-for-every-occasion/) — Pointed-toe pumps, stilettos and block heels styled for work, weddings, evenings and parties. 25 looks.
-- [25 Minimalist Chic Shoes: Beige Flats, Loafers & Pointed Heels](/blog/minimalist-chic-shoes/) — Minimalist chic shoes in beige and cream: 25 ballet flats, loafers, pointed heels, mules and slingbacks, each paired with an outfit.
-- [25 Street Style Shoes: Chunky Sneakers & Ankle Boots](/blog/street-style-shoes/) — 25 chunky sneakers, ankle boots, platforms and statement heels paired with easy street looks.
+- [25+ Boots Outfit Ideas for Women](/blog/boots-outfit-ideas/) — Knee-high boots, suede ankle boots and chunky winter boots styled for fall and winter. 25 outfits to copy.
+- [25 Elegant Heels](/blog/elegant-heels/) — 25 classy heels, loafers and flats organised by occasion: work, wedding guest, evening and party.
+- [25 Everyday Shoes](/blog/everyday-shoes/) — 25 white sneakers, ballet flats, loafers and comfy casual shoes for work, weekends and everything in between.
+- [25+ Women's Shoe Trends](/blog/fall-outfits-and-shoe-trends/) — 27 cute fall outfits built around top shoe trends: loafers, boots, ballet flats and sneakers, with colors, layers and easy styling tips.
+- [25 Elegant Heels for Every Occasion](/blog/heels-for-every-occasion/) — Pointed-toe pumps, stilettos and block heels styled for work, weddings, evenings and parties. 25 looks.
+- [25 Minimalist Chic Shoes](/blog/minimalist-chic-shoes/) — Minimalist chic shoes in beige and cream: 25 ballet flats, loafers, pointed heels, mules and slingbacks, each paired with an outfit.
+- [25 Street Style Shoes](/blog/street-style-shoes/) — 25 chunky sneakers, ankle boots, platforms and statement heels paired with easy street looks.
 
 ## How to pick the right shoes
 

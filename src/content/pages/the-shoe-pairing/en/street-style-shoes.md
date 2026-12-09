@@ -1,8 +1,8 @@
 ---
-title: "25 Street Style Shoes: Chunky Sneakers & Ankle Boots"
+title: "25 Street Style Shoes"
 slug: "street-style-shoes"
 description: "Street style shoes women love: 25 chunky sneakers, ankle boots, platforms and statement heels paired with easy street looks."
-seoTitle: "25 Street Style Shoes: Chunky Sneakers & Ankle Boots"
+seoTitle: "25 Street Style Shoes"
 pubDate: 2026-12-07
 category: "sneakers"
 tags: ["chunky sneakers", "ankle boots", "street style"]
@@ -27,7 +27,6 @@ navLabel: "Street Style"
 published: 2026-12-07
 ---
 
-<!-- Hero image is an AI-generated pin image — label as AI at publish if the site labels AI images. -->
 
 You are in the right place. Here are 25 street style shoes — chunky sneakers, ankle boots, platforms and statement heels — each paired with a street look you can actually walk in. Start at the top: the best, most wearable pairs come first.
 
@@ -208,15 +207,3 @@ White chunky sneakers. They go with jeans, dresses, co-ords and tailored pieces,
 ## The Takeaway
 
 Street style shoes work when they do two jobs at once: they look intentional and they let you walk. Start with white chunky sneakers and black ankle boots, add one platform and one statement pair, and you can build almost every look on this list.
-
-## Pinterest Pack
-
-<!-- CONFIRMED Dec 7, 2026 — competitor research (~/workspace/research_notes/competitor-in-article-pins-20261207/report.md): in-article pin count stays 3. Visual check corrected the text-fetch finding: Fashion Jackson puts a designed flat-lay collage on 127 of 128 images, My Chic Obsession 101 of 104; Merrick's Art 0–2, Wardrobe Oxygen/Hello Fashion 0; 0 of 8 embed actual Pinterest pins. Placement: A = hero/top, B = mid-article after ~first third of items, C = near the end of the article. -->
-<!-- RESOLVED Dec 7, 2026 — per-item photos DONE: 1 designed image per list item (25 items), generated with the image tool (FJ/MCO flat-lay model, item name + THE SHOE PAIRING baked in), in ./assets/<slug>/item-NN.jpg. -->
-
-| Pin | Pin title | Pin description | Placement |
-|-----|-----------|-----------------|-----------|
-| A — published pin, reused | 25 Street Style Shoes: Chunky Sneakers & Ankle Boots | Chunky sneakers, ankle boots and modern statement shoes. Chic and stylish footwear for street style looks. See the full guide on the blog. | Hero — top of article |
-| B — Merrick's Art big-line | 25 Chunky Sneakers & Street Shoes to Wear With Jeans | Street style shoes women love, starting with chunky sneakers and ankle boots. See the full 25-pair guide on the blog. #StreetStyle #Sneakers | Mid-article, after ~item 8 of 25 |
-| C — PinnerPic Side-by-Side | Street Style Shoes Women Love: Sneakers, Boots & Platforms | Street style shoes for every day: chunky sneakers, ankle boots and platforms paired with easy street looks. Which pair is your favourite? #StreetStyleShoes | Near the end of the article |
-

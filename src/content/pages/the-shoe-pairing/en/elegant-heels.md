@@ -1,8 +1,8 @@
 ---
-title: "25 Elegant Heels & Classy Shoes for Every Occasion"
+title: "25 Elegant Heels"
 slug: "elegant-heels"
 description: "Elegant heels for women: 25 classy heels, loafers and flats organised by occasion — work, wedding guest, evening and party."
-seoTitle: "25 Elegant Heels & Classy Shoes for Every Occasion"
+seoTitle: "25 Elegant Heels"
 pubDate: 2026-12-07
 category: "heels"
 tags: ["elegant heels", "pointed-toe pumps", "wedding guest shoes"]
@@ -27,8 +27,6 @@ navLabel: "Elegant Heels"
 published: 2026-12-07
 ---
 
-<!-- Hero image is an AI-generated pin image — label as AI at publish if the site labels AI images. -->
-<!-- Differentiation note: this article is organised by OCCASION first, shoe second, and includes non-heel classy shoes. The sibling article "heels-for-every-occasion" is organised by HEEL TYPE — do not merge the two angles. -->
 
 You are in the right place. Here are 25 elegant heels and classy shoes, organised by occasion — work, wedding guest, evening and party — so you can find the right pair for the day you actually have. Start at the top: the most useful pairs come first.
 
@@ -219,15 +217,3 @@ Black and nude cover the most occasions. Black suits evening and formal outfits,
 ## The Takeaway
 
 Elegant dressing starts with the occasion, not the heel. Pick the day first — work, wedding, evening or party — then choose the shoe that fits it, and keep one classy flat in the wardrobe for the days heels do not suit.
-
-## Pinterest Pack
-
-<!-- CONFIRMED Dec 7, 2026 — competitor research (~/workspace/research_notes/competitor-in-article-pins-20261207/report.md): in-article pin count stays 3. Visual check corrected the text-fetch finding: Fashion Jackson puts a designed flat-lay collage on 127 of 128 images, My Chic Obsession 101 of 104; Merrick's Art 0–2, Wardrobe Oxygen/Hello Fashion 0; 0 of 8 embed actual Pinterest pins. Placement: A = hero/top, B = mid-article after ~first third of items, C = near the end of the article. -->
-<!-- RESOLVED Dec 7, 2026 — per-item photos DONE: 1 designed image per list item (25 items), generated with the image tool (FJ/MCO flat-lay model, item name + THE SHOE PAIRING baked in), in ./assets/<slug>/item-NN.jpg. -->
-
-| Pin | Pin title | Pin description | Placement |
-|-----|-----------|-----------------|-----------|
-| A — published pin, reused | 25 Elegant Heels & Classy Shoes for Every Occasion | Classy heels and sophisticated leather shoes. Latest shoe fashion with a luxury touch. See the full guide on the blog. | Hero — top of article |
-| B — cream gift-guide collage | Elegant Heels for Work, Weddings & Evenings | Elegant heels for women, organised by occasion — work, wedding guest, evening and party. Find your pair in the full guide. #ElegantHeels #WeddingGuest | Mid-article, after ~item 8 of 25 |
-| C — PinnerPic Top Text | Classy Shoes for Every Occasion: Heels, Loafers & Flats | Elegant heels and classy shoes for every occasion, from pointed-toe pumps to loafers and ballet flats. See the full guide on the blog. #ClassyShoes | Near the end of the article |
-

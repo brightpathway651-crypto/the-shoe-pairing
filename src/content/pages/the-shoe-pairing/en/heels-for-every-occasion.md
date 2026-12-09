@@ -1,9 +1,8 @@
 ---
-title: "25 Elegant Heels for Every Occasion: Pointed-Toe, Stiletto & Block Heels"
-titleLengthWaiver: "Title names the count and the three heel types the guide is organized by — pointed-toe, stiletto and block heels; shortening it would hide the guide's structure."
+title: "25 Elegant Heels for Every Occasion"
 slug: "heels-for-every-occasion"
 description: "Elegant heels for every occasion: pointed-toe pumps, stilettos and block heels styled for work, weddings, evenings and parties. 25 looks."
-seoTitle: "25 Elegant Heels for Every Occasion: Pointed-Toe, Stiletto & Block Heels"
+seoTitle: "25 Elegant Heels for Every Occasion"
 pubDate: 2026-12-07
 category: "heels"
 tags: ["heels", "pointed-toe pumps", "stilettos", "block heels", "occasion outfits"]
@@ -28,7 +27,6 @@ navLabel: "Heels for Every Occasion"
 published: 2026-12-07
 ---
 
-<!-- DIFFERENTIATION: this article is organised by HEEL TYPE (pointed-toe pumps, stilettos, block heels) and covers heels only. The sibling article "elegant-heels" is organised by OCCASION and includes non-heel classy shoes — a different angle, not copied here. -->
 
 You are in the right place. This guide is organised by heel type, not by occasion — so you can pick the heel you love, then see how it works for work, weddings, evenings, parties and date nights. Below are 25 looks across pointed-toe pumps, stilettos and block heels, with the most versatile pairs first.
 
@@ -225,15 +223,3 @@ Nude heels closest to your skin tone go with the most outfits, because they disa
 ## The Takeaway
 
 Choose the heel type first and the occasion second: pointed-toe pumps when you want versatility, stilettos when the evening deserves drama, and block heels when you will be on your feet for hours. One good pair of each covers every occasion — and the right heel is the one you can walk in confidently.
-
-## Pinterest Pack
-
-<!-- CONFIRMED Dec 7, 2026 — competitor research (~/workspace/research_notes/competitor-in-article-pins-20261207/report.md): in-article pin count stays 3. Visual check corrected the text-fetch finding: Fashion Jackson puts a designed flat-lay collage on 127 of 128 images, My Chic Obsession 101 of 104; Merrick's Art 0–2, Wardrobe Oxygen/Hello Fashion 0; 0 of 8 embed actual Pinterest pins. Placement: A = hero/top, B = mid-article after ~first third of items, C = near the end of the article. -->
-<!-- RESOLVED Dec 7, 2026 — per-item photos DONE: 1 designed image per list item (25 items), generated with the image tool (FJ/MCO flat-lay model, item name + THE SHOE PAIRING baked in), in ./assets/<slug>/item-NN.jpg. -->
-
-| Pin | Title | Description | Board | Format | Alt text | Placement |
-|-----|-------|-------------|-------|--------|----------|-----------|
-| A | 25 Elegant Heels for Every Occasion: Pointed-Toe, Stiletto & Block Heels | Elegant pointed-toe heels, classy stilettos and sophisticated block heels. Elegant heels for every occasion. See the full guide on the blog. | Heels & Elegant Footwear | Published pin, reused — image: workspace/imagine_media/media-generation-shoe-trends-pin-7-heels-0-3f141717-109a-4c9b-a014-e7a79a4d31aa.webp — live pin: https://www.pinterest.com/pin/267119821647492399/ | Elegant heels every occasion | Hero — top of article |
-| B | Heels for Every Occasion: Dos and Don'ts That Work | Elegant heels for every occasion — the dos and don'ts of wearing pointed-toe pumps, stilettos and block heels to work, weddings and parties. Which rule do you follow? #Heels #OccasionOutfits | Heels & Elegant Footwear | Fresh pin — DOs and DON'Ts two-column format — image: workspace/projects/the-shoe-pairing/pins/heels-for-every-occasion/media-generation-pin-b-dos-and-donts-0-322e7bbb-0f7a-45ac-9404-e7745bb38e6e.jpg | Heels dos and don'ts guide | Mid-article, after ~item 8 of 25 |
-| C | 25 Stiletto & Block Heel Outfits for Every Occasion | Stiletto and block heel outfits for every occasion: pointed-toe pumps, classy stilettos and sophisticated block heels styled for work, weddings and evenings. See the full guide. #StilettoHeels #BlockHeels | Heels & Elegant Footwear | Fresh pin — PinnerPic collage — image: workspace/projects/the-shoe-pairing/pins/heels-for-every-occasion/media-generation-pin-c-collage-0-102c1030-fc37-453f-8657-d8d06b37c9ad.jpg | Four heel outfit collage pin | Near the end of the article |
-

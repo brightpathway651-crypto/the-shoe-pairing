@@ -1,8 +1,8 @@
 ---
-title: "25+ Women's Shoe Trends: Fall Outfits That Make Them Work"
+title: "25+ Women's Shoe Trends"
 slug: "womens-shoe-trends-fall-outfits"
 description: "27 cute fall outfits for women built around top shoe trends — loafers, boots, ballet flats and sneakers — with colors, layers and easy styling tips."
-seoTitle: "25+ Fall Outfits for Women: Shoe Trends to Try"
+seoTitle: "25+ Fall Outfits for Women"
 pubDate: 2026-12-05
 category: "fall"
 tags: ["fall outfits", "cute fall outfits", "casual fall outfits", "fall outfit ideas", "fall outfits for women", "fall fashion trends", "aesthetic fall outfits"]
@@ -27,7 +27,6 @@ navLabel: "Fall Trends"
 published: 2026-12-05
 ---
 
-<!-- Converted Dec 7, 2026 from the fall-outfits PDF (first blog post draft, ~2,600 words, 27 outfit ideas). Content only — nothing invented. pubDate is the draft date (Dec 5, 2026); confirm at publish. Original PDF: workspace/goals/pinterest-earning-from-blogging-affiliate-and-ads/files/womens-shoe-trends-fall-outfits/womens-shoe-trends-fall-outfits.pdf -->
 
 The fastest way to refresh fall outfits is not a new coat. It is the shoes. Swap the pair on your feet and the same sweater, jeans, or dress you already own suddenly reads as a current outfit. This guide pairs 27 shoe-led fall outfit ideas with the colors, layers, and accessories that make each one easy to copy.
 
@@ -256,53 +255,3 @@ Two or three. Pick the ones that match clothes you already own, wear them on rep
 The best fall outfits are not the ones with the most new pieces. They are the ones where one well-chosen shoe makes five outfits you already own feel new. Start with the pair that fits your real week — loafers for office days, sneakers if you are on your feet, boots if you live in dresses — and build from there.
 
 Save the ideas you love, photograph your own versions in natural light, and notice which combinations you reach for twice. That short list is your personal fall style — and exactly the kind of honest, wearable content that performs best on Pinterest.
-
-## Pinterest Pack
-
-<!-- CONFIRMED Dec 7, 2026 — competitor research (~/workspace/research_notes/competitor-in-article-pins-20261207/report.md): in-article pin count stays 3. Visual check corrected the text-fetch finding: Fashion Jackson puts a designed flat-lay collage on 127 of 128 images, My Chic Obsession 101 of 104; Merrick's Art 0–2, Wardrobe Oxygen/Hello Fashion 0; 0 of 8 embed actual Pinterest pins. Placement: A = hero/top, B = mid-article after ~first third of items, C = near the end of the article. -->
-<!-- RESOLVED Dec 7, 2026 — per-item photos DONE: 1 designed image per list item (27 items), generated with the image tool (FJ/MCO flat-lay model, item name + THE SHOE PAIRING baked in), in ./assets/<slug>/item-NN.jpg. -->
-
-In-article pin images (3-pin pack — placement from competitor research Dec 7, 2026):
-
-| Pin | Placement | Image |
-|-----|-----------|-------|
-| A — published pin, reused (PinnerPic Collage) | Hero — top of article | workspace/proactivity/media-generation-shoe-trends-pin-5-collage-0-a16553d2-6400-4955-9f9f-5094fa61b74a.webp |
-| B — many-pair flat-lay, photo-only (fresh) | Mid-article, after ~item 9 of 27 | workspace/projects/the-shoe-pairing/pins/fall-outfits-and-shoe-trends/media-generation-pin-b-flat-lay-0-1046b115-4311-4e02-b1e2-cef431796b2a.jpg |
-| C — PinnerPic 8-photo collage (fresh) | Near the end of the article | workspace/projects/the-shoe-pairing/pins/fall-outfits-and-shoe-trends/media-generation-pin-c-8-photo-collage-0-f565101a-a575-4072-ac67-1d091917fff8.jpg |
-
-The 6-title table below is the PDF draft's original per-outfit pin titles (one pin per outfit, to post over 2–3 weeks) — a different thing from the 3 in-article pin images above; left unchanged.
-
-Post one pin per outfit over two to three weeks rather than all at once, using a vertical image (1000 x 1500 px) with the shoe clearly visible. Use the titles below as written, then vary the descriptions with your own photos and honest notes.
-
-| Pin title | Pin description |
-|---|---|
-| 27 Fall Outfits Built Around the Best Shoe Trends | Fall outfits for women, shoe first: chunky loafers, knee-high boots, ballet flats and sneakers styled 27 ways with colors, layers and accessories for every day of the season. |
-| Chunky Loafers + Trench Coat = The Easiest Fall Outfit | One of the most wearable casual fall outfits: black chunky loafers, straight-leg jeans, a cream sweater and a camel trench. Full color formula and styling tips inside. |
-| Cute Fall Outfits: Knee-High Boots and a Burgundy Dress | Aesthetic fall outfits made simple — tan suede knee-high boots, a burgundy midi dress and a long olive cardigan. Perfect for fall photos, events and date nights. |
-| Red Ballet Flats Outfit Ideas You Will Wear on Repeat | Fall outfit ideas with one pop of color: red ballet flats, cream wide-leg trousers and a plaid blazer, plus 26 more shoe-led looks for women this fall. |
-| 6 Shoes, 27 Fall Outfits: A Capsule That Actually Works | Stop buying shoes you wear once. This 6-pair fall capsule — loafers, boots, sneakers, ankle boots, a fun flat and a weather pair — covers 27 complete fall outfits. |
-| What Shoes to Wear With Wide-Leg Jeans This Fall | Pointed-toe boots, platform loafers and more: the shoes that make wide-leg jeans work, with full fall outfits for women, layering tips and color combinations. |
-
-## Publishing Notes
-
-From the PDF draft — not article body.
-
-**Image alt text suggestions**
-
-- Hero flat lay: "Women's fall shoe trends flat lay with chunky loafers, knee-high boots, ballet flats, suede ankle boots, Mary Janes and white sneakers with autumn leaves — fall outfits inspiration"
-- Outfit 1: "Woman wearing black chunky loafers with a camel trench coat, cream sweater and straight-leg jeans — casual fall outfits for women"
-- Outfit 2: "Woman in a burgundy midi dress and tan knee-high suede boots with a long green cardigan — cute fall outfits for a pumpkin patch visit"
-- Outfit 3: "Woman wearing red ballet flats with cream wide-leg trousers and a plaid blazer — aesthetic fall outfits with a pop of color"
-- Per-outfit template: "Woman wearing [shoe style] with [main garment] and [layer] — [cute / casual / aesthetic] fall outfits for women, fall outfit ideas"
-
-**Quick publish checklist**
-
-- SEO title, meta description, and slug from the frontmatter are pasted into the blog's SEO fields.
-- Primary keyword "fall outfits" appears in the title, first 100 words, one H2, and the conclusion — naturally, not on a schedule.
-- Every outfit photo uses the alt text pattern above and a descriptive file name, e.g. `chunky-loafers-fall-outfit.jpg`.
-- One pin published per outfit, linked back to this post, with a clear affiliate disclosure next to any shopping links.
-- Internal links added from this post to your other fall fashion posts, and back again.
-
-**Illustrations:** the PDF draft's illustrations are original artwork created for this post; replace with your own outfit photos before publishing where possible, as original photography typically performs best on Pinterest.
-
-<!-- Source: "25+ Women's Shoe Trends — a Pinterest-ready blog post draft for a US fashion audience. Word count of the article body: approximately 2,600 words." Converted Dec 7, 2026. No content invented; hyphenation artifacts from the PDF ("wide- leg", "photos-keep") cleaned. -->
