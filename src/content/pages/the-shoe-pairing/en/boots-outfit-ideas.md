@@ -16,7 +16,7 @@ site: the-shoe-pairing
 locale: en
 path: "/blog/boots-outfit-ideas/"
 translationKey: boots-outfit-ideas
-hero: "Boots outfit ideas for women: knee-high boots, suede ankle boots and chunky winter boots styled for fall and winter. 25 outfits to copy."
+hero: "25+ Boots Outfit Ideas for Women"
 heroImage: boots-outfit-ideas-hero
 role: landing
 parent: null
@@ -77,6 +77,8 @@ Suede ankle boots soften leather leggings, and that contrast is what makes the o
 {{image:boots-outfit-ideas-item-08}}
 
 A puffer jacket and chunky winter boots are the practical uniform for the coldest days, and they can still look intentional. Pick the boots and the jacket in the same neutral — black on black, or cream with tan boots — so the outfit reads as coordinated rather than thrown together. Slim trousers or leggings underneath keep the silhouette from ballooning. Avoid a mid-calf boot with a long puffer, because the proportions get lost; a taller shaft or a cropped puffer works better.
+
+{{image:boots-outfit-ideas-pin-b}}
 
 ## 9. Chelsea Boots + Wide-Leg Trousers
 
@@ -211,3 +213,5 @@ The shaft should sit close to the calf without pinching, and you should be able 
 ## The Takeaway
 
 The right boots outfit is less about owning many pairs and more about matching the boot to the outfit's shape: tall boots with dresses and coats, ankle boots with jeans and skirts, and chunky boots when the weather is the priority. Start with one pair from each group, keep the colours in one neutral family, and every outfit in this list becomes easy to copy.
+
+{{image:boots-outfit-ideas-pin-c}}

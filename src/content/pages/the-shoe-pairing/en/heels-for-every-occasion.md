@@ -16,7 +16,7 @@ site: the-shoe-pairing
 locale: en
 path: "/blog/heels-for-every-occasion/"
 translationKey: heels-for-every-occasion
-hero: "Elegant heels for every occasion: pointed-toe pumps, stilettos and block heels styled for work, weddings, evenings and parties. 25 looks."
+hero: "25 Elegant Heels for Every Occasion"
 heroImage: heels-for-every-occasion-hero
 role: landing
 parent: null
@@ -81,6 +81,8 @@ A pleated midi skirt with pointed-toe pumps is feminine and office-friendly at t
 {{image:heels-for-every-occasion-item-08}}
 
 Pointed-toe pumps with a sequin party dress work best when the shoe is simple — the dress is already the statement. A black or nude pump lets the sequins shine, while a metallic pump adds sparkle without competing. A mid-height heel keeps you dancing comfortably for hours. The mistake to avoid is a glittery shoe with a glittery dress, which makes the whole outfit shimmer in the wrong way.
+
+{{image:heels-for-every-occasion-pin-b}}
 
 ## 9. Pointed-Toe Pumps + Daytime Wrap Dress
 
@@ -223,3 +225,5 @@ Nude heels closest to your skin tone go with the most outfits, because they disa
 ## The Takeaway
 
 Choose the heel type first and the occasion second: pointed-toe pumps when you want versatility, stilettos when the evening deserves drama, and block heels when you will be on your feet for hours. One good pair of each covers every occasion — and the right heel is the one you can walk in confidently.
+
+{{image:heels-for-every-occasion-pin-c}}

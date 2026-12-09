@@ -16,7 +16,7 @@ site: the-shoe-pairing
 locale: en
 path: "/blog/fall-outfits-and-shoe-trends/"
 translationKey: fall-outfits-and-shoe-trends
-hero: "27 cute fall outfits for women built around top shoe trends — loafers, boots, ballet flats and sneakers — with colors, layers and easy styling tips."
+hero: "25+ Women's Shoe Trends"
 heroImage: fall-outfits-and-shoe-trends-hero
 role: landing
 parent: null
@@ -99,6 +99,8 @@ Wide-leg jeans need a pointed shoe, or the hem swallows your feet. Black or choc
 {{image:fall-outfits-and-shoe-trends-item-09}}
 
 For early fall, platform loafers ground tailored Bermuda shorts and an oversized navy blazer. Wear a striped tee underneath and crew socks that show. The proportions — long blazer, shorter short, heavy shoe — look intentional. When it cools down, swap the shorts for full-length trousers. Colors: navy, white, tan, black.
+
+{{image:fall-outfits-and-shoe-trends-pin-b}}
 
 ## 10. Combat Boots With a Slip Dress and Oversized Cardigan
 
@@ -255,3 +257,5 @@ Two or three. Pick the ones that match clothes you already own, wear them on rep
 The best fall outfits are not the ones with the most new pieces. They are the ones where one well-chosen shoe makes five outfits you already own feel new. Start with the pair that fits your real week — loafers for office days, sneakers if you are on your feet, boots if you live in dresses — and build from there.
 
 Save the ideas you love, photograph your own versions in natural light, and notice which combinations you reach for twice. That short list is your personal fall style — and exactly the kind of honest, wearable content that performs best on Pinterest.
+
+{{image:fall-outfits-and-shoe-trends-pin-c}}

@@ -16,7 +16,7 @@ site: the-shoe-pairing
 locale: en
 path: "/blog/elegant-heels/"
 translationKey: elegant-heels
-hero: "Elegant heels for women: 25 classy heels, loafers and flats organised by occasion — work, wedding guest, evening and party."
+hero: "25 Elegant Heels"
 heroImage: elegant-heels-hero
 role: landing
 parent: null
@@ -81,6 +81,8 @@ Blush stiletto pumps are a wedding-guest favourite because they suit pastel dres
 {{image:elegant-heels-item-08}}
 
 Metallic block heels bring a festive note to a wedding reception without the wobble of a stiletto. Gold or silver picks up the light and pairs with most dress colours. A block heel also handles a dance floor far better than a thin heel. Avoid a metallic shoe that is very shiny all over if your dress already has sequins — one shine is enough.
+
+{{image:elegant-heels-pin-b}}
 
 ## 9. Slingback Heels in a Soft Neutral for the Ceremony
 
@@ -217,3 +219,5 @@ Black and nude cover the most occasions. Black suits evening and formal outfits,
 ## The Takeaway
 
 Elegant dressing starts with the occasion, not the heel. Pick the day first — work, wedding, evening or party — then choose the shoe that fits it, and keep one classy flat in the wardrobe for the days heels do not suit.
+
+{{image:elegant-heels-pin-c}}

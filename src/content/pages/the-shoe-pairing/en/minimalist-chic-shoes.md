@@ -16,7 +16,7 @@ site: the-shoe-pairing
 locale: en
 path: "/blog/minimalist-chic-shoes/"
 translationKey: minimalist-chic-shoes
-hero: "Minimalist chic shoes in beige and cream: 25 ballet flats, loafers, pointed heels, mules and slingbacks, each paired with an outfit."
+hero: "25 Minimalist Chic Shoes"
 heroImage: minimalist-chic-shoes-hero
 role: landing
 parent: null
@@ -77,6 +77,8 @@ White-on-white sounds risky, but white leather ballet flats with white jeans are
 {{image:minimalist-chic-shoes-item-08}}
 
 Nude kitten-heel mules are the warm-weather answer to looking polished in linen trousers. The small heel lifts the drape of the linen so the trouser hangs well, and the nude shade keeps the whole outfit soft and tonal. Look for a mule with a slightly squared toe, which reads more current than a very rounded one. Avoid a heel that is too slim for all-day wear on uneven pavements — a small block kitten heel is steadier and just as chic.
+
+{{image:minimalist-chic-shoes-pin-b}}
 
 ## 9. Cream Pointed-Toe Flats + Blazer and Jeans
 
@@ -213,3 +215,5 @@ The palette works year-round, but the styles change. Loafers, pumps and ballet f
 ## The Takeaway
 
 Minimalist chic is not about owning fewer shoes — it is about owning the right shoes in the right colours. Five pairs in beige and cream will carry more outfits than twenty pairs in random shades, because every pair on this list was chosen to disappear into the outfit and let you look polished without effort. Start with the flats and the loafers, add the pointed pump, and build from there.
+
+{{image:minimalist-chic-shoes-pin-c}}

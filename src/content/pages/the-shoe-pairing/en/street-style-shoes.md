@@ -16,7 +16,7 @@ site: the-shoe-pairing
 locale: en
 path: "/blog/street-style-shoes/"
 translationKey: street-style-shoes
-hero: "Street style shoes women love: 25 chunky sneakers, ankle boots, platforms and statement heels paired with easy street looks."
+hero: "25 Street Style Shoes"
 heroImage: street-style-shoes-hero
 role: landing
 parent: null
@@ -77,6 +77,8 @@ Retro trainers with a midi skirt are a classic street pairing: sporty shoe, soft
 {{image:street-style-shoes-item-08}}
 
 Black platform boots anchor an oversized coat and stop the outfit from looking shapeless. The platform gives you height and a firm stance on uneven streets. Choose a pair with a side zip so you can get them on and off without a struggle. Avoid pairing them with a coat that is both oversized and very long — too much volume on top and bottom swallows your frame.
+
+{{image:street-style-shoes-pin-b}}
 
 ## 9. White Trainers With a Leather Jacket
 
@@ -207,3 +209,5 @@ White chunky sneakers. They go with jeans, dresses, co-ords and tailored pieces,
 ## The Takeaway
 
 Street style shoes work when they do two jobs at once: they look intentional and they let you walk. Start with white chunky sneakers and black ankle boots, add one platform and one statement pair, and you can build almost every look on this list.
+
+{{image:street-style-shoes-pin-c}}

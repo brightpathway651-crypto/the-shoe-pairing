@@ -16,7 +16,7 @@ site: the-shoe-pairing
 locale: en
 path: "/blog/everyday-shoes/"
 translationKey: everyday-shoes
-hero: "Everyday shoes for women: 25 white sneakers, ballet flats, loafers and comfy casual shoes for work, weekends and everything in between."
+hero: "25 Everyday Shoes"
 heroImage: everyday-shoes-hero
 role: landing
 parent: null
@@ -77,6 +77,8 @@ White platform sneakers add height and a playful edge to a pleated mini skirt. T
 {{image:everyday-shoes-item-08}}
 
 Brown suede loafers soften a knit co-ord and keep the outfit feeling warm and relaxed. The suede texture works beautifully against knit, and the brown shade adds depth to a cream or beige set. Look for loafers with a flexible sole, because a stiff sole fights the easy feeling of knitwear. Avoid wearing suede loafers in the rain — water marks suede quickly, so keep these for dry days and brush them after wearing.
+
+{{image:everyday-shoes-pin-b}}
 
 ## 9. Slip-On Knit Sneakers + Leggings and Oversized Tee
 
@@ -213,3 +215,5 @@ White leather sneakers and loafers work year-round, because they suit both warm 
 ## The Takeaway
 
 Everyday shoes are the shoes you actually live in, so comfort is not a bonus — it is the whole point. Five good pairs in white, black and tan will carry more outfits than a closet full of shoes you avoid wearing, because every pair on this list was chosen to be comfortable, versatile and easy to pair. Start with the white sneakers, add the flats and the loafers, and build from there.
+
+{{image:everyday-shoes-pin-c}}

@@ -22,7 +22,8 @@
           "bytes": 76450,
           "sha256": "7982e5f197e3d3b0ee9e8270bc8ce4dc1b33ee5aeea919eae718c7a4617f02fd"
         }
-      ]
+      ],
+      "href": "https://www.pinterest.com/pin/267119821647492190/"
     },
     {
       "id": "boots-outfit-ideas-item-01",
@@ -220,7 +221,8 @@
           "bytes": 51908,
           "sha256": "1ac2351519d439017051d43fa0ce5bcde4d5b771ce814b879aca6c589bd46ca0"
         }
-      ]
+      ],
+      "href": "https://www.pinterest.com/pin/267119821647365482/"
     },
     {
       "id": "elegant-heels-item-01",
@@ -418,7 +420,8 @@
           "bytes": 61478,
           "sha256": "3c585230231a61b73f0a55492cebfd8cadcd40313ffccddbdd1faa82e7629ab1"
         }
-      ]
+      ],
+      "href": "https://www.pinterest.com/pin/267119821647365269/"
     },
     {
       "id": "everyday-shoes-item-01",
@@ -990,7 +993,8 @@
           "bytes": 32924,
           "sha256": "2bee755a825f4ff47ecd80ed3e3ae7af557c2be44aef3aedb3c5efb06a299122"
         }
-      ]
+      ],
+      "href": "https://www.pinterest.com/pin/267119821647492034/"
     },
     {
       "id": "fall-outfits-and-shoe-trends-item-01",
@@ -1188,7 +1192,8 @@
           "bytes": 32616,
           "sha256": "05271f3c4406bd00df8009fb10df5a84255ddb86847915faa75c809f95e4f917"
         }
-      ]
+      ],
+      "href": "https://www.pinterest.com/pin/267119821647492399/"
     },
     {
       "id": "heels-for-every-occasion-item-01",
@@ -1386,7 +1391,8 @@
           "bytes": 45098,
           "sha256": "dabf8287a0e9c860396291114f652ef6666703faeaf0897ede6317f913b65c85"
         }
-      ]
+      ],
+      "href": "https://www.pinterest.com/pin/267119821647267173/"
     },
     {
       "id": "minimalist-chic-shoes-item-01",
@@ -1584,7 +1590,8 @@
           "bytes": 60142,
           "sha256": "fd8c0e752d0285fab664d30610d5a3fc4e9f9904164a95e93c51a33b882e77f5"
         }
-      ]
+      ],
+      "href": "https://www.pinterest.com/pin/267119821647365393/"
     },
     {
       "id": "street-style-shoes-item-01",
@@ -4047,6 +4054,314 @@
           "path": "images/heels-for-every-occasion-item-25-640.webp",
           "bytes": 23560,
           "sha256": "b33a1073cb35bc5271b0ba72b78b0fa588e165f63e71e1e46ae5d972cd338d67"
+        }
+      ]
+    },
+    {
+      "id": "boots-outfit-ideas-pin-b",
+      "path": "images/boots-outfit-ideas-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 131996,
+      "sha256": "2a39ca45a065bee78e44badca0fe50de2d738ddaa636ef2149efd8644dd88e53",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Six boot outfit collage pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/boots-outfit-ideas-pin-b-640.webp",
+          "bytes": 80176,
+          "sha256": "d1cdf046660756d238896fb92739e5bb0a8266b60ee24e650eb205a6df6351e6"
+        }
+      ]
+    },
+    {
+      "id": "boots-outfit-ideas-pin-c",
+      "path": "images/boots-outfit-ideas-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 38248,
+      "sha256": "8b6b071e4ed492f18d69d96799098b9537c190eb45c3f6baee7ab21d68dc3436",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tan knee-high boots dark background"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/boots-outfit-ideas-pin-c-640.webp",
+          "bytes": 19278,
+          "sha256": "b23298b5f28fb809a0045a0bc6b6a73e0228ce8dddc2778f5cd67ead9be7a584"
+        }
+      ]
+    },
+    {
+      "id": "elegant-heels-pin-b",
+      "path": "images/elegant-heels-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 50520,
+      "sha256": "571be5ea3bf22a9aa4192c28dac397a4b7e9aa6e022e302998992d4bc1cabb6e",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Cream collage of elegant nude and black heels"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/elegant-heels-pin-b-640.webp",
+          "bytes": 30176,
+          "sha256": "246b8fd78f63b19879a00028aa65209d75c1c966483888d658ebee62365711af"
+        }
+      ]
+    },
+    {
+      "id": "elegant-heels-pin-c",
+      "path": "images/elegant-heels-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 58634,
+      "sha256": "a0c4d196294e2977224a3f7518b4de22f258be0428c3655c89e33b129c882542",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Nude and black elegant heels"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/elegant-heels-pin-c-640.webp",
+          "bytes": 36166,
+          "sha256": "e90638ecdfcfa0efe327213b40cc75e3c08c004e8037f0215bbc0a4e305cda5b"
+        }
+      ]
+    },
+    {
+      "id": "everyday-shoes-pin-b",
+      "path": "images/everyday-shoes-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 104992,
+      "sha256": "b3b1f8a21fbfda55aa2f82c135e29d7260f2ca8f7f1da8bd04abbfc535590301",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "White sneakers and ballet flats for everyday street style"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/everyday-shoes-pin-b-640.webp",
+          "bytes": 56574,
+          "sha256": "29948cf6382039bf64dd6b5f180b9ca5b930c680bbbeb62742365b55689fe43c"
+        }
+      ]
+    },
+    {
+      "id": "everyday-shoes-pin-c",
+      "path": "images/everyday-shoes-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 62702,
+      "sha256": "ce17dfa543dbec253fe2d20a0754015f19f5cb6c3b803cf374490ca0431c8c8b",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "White sneakers ballet flats loafers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/everyday-shoes-pin-c-640.webp",
+          "bytes": 36094,
+          "sha256": "4d26a0cd8199c5ffff9ec12d03ba7ac2294d91380a19d15ac94c0ae38fee88b8"
+        }
+      ]
+    },
+    {
+      "id": "fall-outfits-and-shoe-trends-pin-b",
+      "path": "images/fall-outfits-and-shoe-trends-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 156008,
+      "sha256": "1b6085a10e1b62d80801f82955e0d74f4195f807e0d652b19a2df66501f1dd78",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Trending women's shoes flat lay"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/fall-outfits-and-shoe-trends-pin-b-640.webp",
+          "bytes": 91712,
+          "sha256": "2e02562ed1214dfa9887e7a1c3d92b9fcab5226b81ea99e360e77e461e7bbcd6"
+        }
+      ]
+    },
+    {
+      "id": "fall-outfits-and-shoe-trends-pin-c",
+      "path": "images/fall-outfits-and-shoe-trends-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 183536,
+      "sha256": "36588aa438c0e60aaed17f326c42654c00005845025c690979a18461e1266f73",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Eight fall shoe outfit collage"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/fall-outfits-and-shoe-trends-pin-c-640.webp",
+          "bytes": 107492,
+          "sha256": "7fedb3ea57973d96b585fee626ab89c013a9f2d153777a27860badc9ceeba155"
+        }
+      ]
+    },
+    {
+      "id": "heels-for-every-occasion-pin-b",
+      "path": "images/heels-for-every-occasion-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 61142,
+      "sha256": "a37ae4ecba2ac014540378de35fa4fbce69c64d9059c9e4424dec6e9385ac609",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Heels dos and don'ts guide"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/heels-for-every-occasion-pin-b-640.webp",
+          "bytes": 38386,
+          "sha256": "154d0715772c24d329cdec4ed240a7cbbed27fef1b29e1c2984f0341e143b606"
+        }
+      ]
+    },
+    {
+      "id": "heels-for-every-occasion-pin-c",
+      "path": "images/heels-for-every-occasion-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 88160,
+      "sha256": "b83f86d48e07a96e8c5f2681bc50da128b1eb6dfc06fddcfdf02521d64edf353",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Four heel outfit collage pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/heels-for-every-occasion-pin-c-640.webp",
+          "bytes": 54484,
+          "sha256": "d9813be2de0333dc993d304fe1eb0f177880bd288cb88bd6dd2599e043f5af0a"
+        }
+      ]
+    },
+    {
+      "id": "minimalist-chic-shoes-pin-b",
+      "path": "images/minimalist-chic-shoes-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 43910,
+      "sha256": "a63daa6914cc2f540732b50dad5cb7926c4180700485f873abb642246fce1d2a",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Beige minimalist chic shoes flat lay with caption pill"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/minimalist-chic-shoes-pin-b-640.webp",
+          "bytes": 24478,
+          "sha256": "91729c64cf4390f2a480ae9c9f90e600c0ad5be8158574aec072204daba3beca"
+        }
+      ]
+    },
+    {
+      "id": "minimalist-chic-shoes-pin-c",
+      "path": "images/minimalist-chic-shoes-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 78656,
+      "sha256": "8e777abcc1b9a7ee27c6f6ef9068f3ab46f91a44cb4fb4d04f51f49bf232dcbc",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Cream minimalist chic shoes beige"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/minimalist-chic-shoes-pin-c-640.webp",
+          "bytes": 43466,
+          "sha256": "26c5ae1c455d69508a1f9356b41c9b765d7bb9ab901c0f75c5d473c057816f4d"
+        }
+      ]
+    },
+    {
+      "id": "street-style-shoes-pin-b",
+      "path": "images/street-style-shoes-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 120346,
+      "sha256": "0495a53acc1a357cbcd850f95a995aae2b00fc5287abd125eda55b3f0f29e6f2",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Woman wearing chunky white sneakers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/street-style-shoes-pin-b-640.webp",
+          "bytes": 74238,
+          "sha256": "7a1c1420d4cbec119230cacbf7713176cd062e23a0e8fd5434f82f050556b46b"
+        }
+      ]
+    },
+    {
+      "id": "street-style-shoes-pin-c",
+      "path": "images/street-style-shoes-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 84886,
+      "sha256": "1ec9b5f3db3ba54a54c8b9e445e7d0dc51472b19050137a146b86895cfd2cf95",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Chunky sneakers and ankle boots"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/street-style-shoes-pin-c-640.webp",
+          "bytes": 46460,
+          "sha256": "f0bf0e379290f1dacccc137e5f51282766647627493b677505d5fa080a4ca903"
         }
       ]
     }
