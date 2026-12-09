@@ -1,0 +1,1687 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" lang="en">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" lang="en">
+<![endif]-->
+<!--[if (!IE)]><!-->
+<html lang="en">
+<!--<![endif]-->
+
+<head>
+<meta charset="UTF-8" />
+<title>project runway shoe pairing | Shoes &amp; Cocktails</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="pingback" href="https://shoesandcocktails.com/xmlrpc.php" />
+<meta name='robots' content='max-image-preview:large' />
+
+<!-- Async WordPress.com Remote Login -->
+<script id="wpcom_remote_login_js">
+var wpcom_remote_login_extra_auth = '';
+function wpcom_remote_login_remove_dom_node_id( element_id ) {
+	var dom_node = document.getElementById( element_id );
+	if ( dom_node ) { dom_node.parentNode.removeChild( dom_node ); }
+}
+function wpcom_remote_login_remove_dom_node_classes( class_name ) {
+	var dom_nodes = document.querySelectorAll( '.' + class_name );
+	for ( var i = 0; i < dom_nodes.length; i++ ) {
+		dom_nodes[ i ].parentNode.removeChild( dom_nodes[ i ] );
+	}
+}
+function wpcom_remote_login_final_cleanup() {
+	wpcom_remote_login_remove_dom_node_classes( "wpcom_remote_login_msg" );
+	wpcom_remote_login_remove_dom_node_id( "wpcom_remote_login_key" );
+	wpcom_remote_login_remove_dom_node_id( "wpcom_remote_login_validate" );
+	wpcom_remote_login_remove_dom_node_id( "wpcom_remote_login_js" );
+	wpcom_remote_login_remove_dom_node_id( "wpcom_request_access_iframe" );
+	wpcom_remote_login_remove_dom_node_id( "wpcom_request_access_styles" );
+}
+
+// Watch for messages back from the remote login
+window.addEventListener( "message", function( e ) {
+	if ( e.origin === "https://r-login.wordpress.com" ) {
+		var data = {};
+		try {
+			data = JSON.parse( e.data );
+		} catch( e ) {
+			wpcom_remote_login_final_cleanup();
+			return;
+		}
+
+		if ( data.msg === 'LOGIN' ) {
+			// Clean up the login check iframe
+			wpcom_remote_login_remove_dom_node_id( "wpcom_remote_login_key" );
+
+			var id_regex = new RegExp( /^[0-9]+$/ );
+			var token_regex = new RegExp( /^.*|.*|.*$/ );
+			if (
+				token_regex.test( data.token )
+				&& id_regex.test( data.wpcomid )
+			) {
+				// We have everything we need to ask for a login
+				var script = document.createElement( "script" );
+				script.setAttribute( "id", "wpcom_remote_login_validate" );
+				script.src = '/remote-login.php?wpcom_remote_login=validate'
+					+ '&wpcomid=' + data.wpcomid
+					+ '&token=' + encodeURIComponent( data.token )
+					+ '&host=' + window.location.protocol
+					+ '//' + window.location.hostname
+					+ '&postid=4657'
+					+ '&is_singular=';
+				document.body.appendChild( script );
+			}
+
+			return;
+		}
+
+		// Safari ITP, not logged in, so redirect
+		if ( data.msg === 'LOGIN-REDIRECT' ) {
+			window.location = 'https://wordpress.com/log-in?redirect_to=' + window.location.href;
+			return;
+		}
+
+		// Safari ITP, storage access failed, remove the request
+		if ( data.msg === 'LOGIN-REMOVE' ) {
+			var css_zap = 'html { -webkit-transition: margin-top 1s; transition: margin-top 1s; } /* 9001 */ html { margin-top: 0 !important; } * html body { margin-top: 0 !important; } @media screen and ( max-width: 782px ) { html { margin-top: 0 !important; } * html body { margin-top: 0 !important; } }';
+			var style_zap = document.createElement( 'style' );
+			style_zap.type = 'text/css';
+			style_zap.appendChild( document.createTextNode( css_zap ) );
+			document.body.appendChild( style_zap );
+
+			var e = document.getElementById( 'wpcom_request_access_iframe' );
+			e.parentNode.removeChild( e );
+
+			document.cookie = 'wordpress_com_login_access=denied; path=/; max-age=31536000';
+
+			return;
+		}
+
+		// Safari ITP
+		if ( data.msg === 'REQUEST_ACCESS' ) {
+			console.log( 'request access: safari' );
+
+			// Check ITP iframe enable/disable knob
+			if ( wpcom_remote_login_extra_auth !== 'safari_itp_iframe' ) {
+				return;
+			}
+
+			// If we are in a "private window" there is no ITP.
+			var private_window = false;
+			try {
+				var opendb = window.openDatabase( null, null, null, null );
+			} catch( e ) {
+				private_window = true;
+			}
+
+			if ( private_window ) {
+				console.log( 'private window' );
+				return;
+			}
+
+			var iframe = document.createElement( 'iframe' );
+			iframe.id = 'wpcom_request_access_iframe';
+			iframe.setAttribute( 'scrolling', 'no' );
+			iframe.setAttribute( 'sandbox', 'allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-top-navigation-by-user-activation' );
+			iframe.src = 'https://r-login.wordpress.com/remote-login.php?wpcom_remote_login=request_access&origin=' + encodeURIComponent( data.origin ) + '&wpcomid=' + encodeURIComponent( data.wpcomid );
+
+			var css = 'html { -webkit-transition: margin-top 1s; transition: margin-top 1s; } /* 9001 */ html { margin-top: 46px !important; } * html body { margin-top: 46px !important; } @media screen and ( max-width: 660px ) { html { margin-top: 71px !important; } * html body { margin-top: 71px !important; } #wpcom_request_access_iframe { display: block; height: 71px !important; } } #wpcom_request_access_iframe { border: 0px; height: 46px; position: fixed; top: 0; left: 0; width: 100%; min-width: 100%; z-index: 99999; background: #23282d; } ';
+
+			var style = document.createElement( 'style' );
+			style.type = 'text/css';
+			style.id = 'wpcom_request_access_styles';
+			style.appendChild( document.createTextNode( css ) );
+			document.body.appendChild( style );
+
+			document.body.appendChild( iframe );
+		}
+
+		if ( data.msg === 'DONE' ) {
+			wpcom_remote_login_final_cleanup();
+		}
+	}
+}, false );
+
+// Inject the remote login iframe after the page has had a chance to load
+// more critical resources
+window.addEventListener( "DOMContentLoaded", function( e ) {
+	var iframe = document.createElement( "iframe" );
+	iframe.style.display = "none";
+	iframe.setAttribute( "scrolling", "no" );
+	iframe.setAttribute( "id", "wpcom_remote_login_key" );
+	iframe.src = "https://r-login.wordpress.com/remote-login.php"
+		+ "?wpcom_remote_login=key"
+		+ "&origin=aHR0cHM6Ly9zaG9lc2FuZGNvY2t0YWlscy5jb20%3D"
+		+ "&wpcomid=4316159"
+		+ "&time=" + Math.floor( Date.now() / 1000 );
+	document.body.appendChild( iframe );
+}, false );
+</script>
+<link rel='dns-prefetch' href='//s1.wp.com' />
+<link rel='dns-prefetch' href='//s2.wp.com' />
+<link rel='dns-prefetch' href='//s0.wp.com' />
+<link rel='dns-prefetch' href='//af.pubmine.com' />
+<link rel="alternate" type="application/rss+xml" title="Shoes &amp; Cocktails &raquo; Feed" href="https://shoesandcocktails.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Shoes &amp; Cocktails &raquo; Comments Feed" href="https://shoesandcocktails.com/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Shoes &amp; Cocktails &raquo; project runway shoe pairing Tag Feed" href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/feed/" />
+	<script type="text/javascript">
+		/* <![CDATA[ */
+		function addLoadEvent(func) {
+			var oldonload = window.onload;
+			if (typeof window.onload != 'function') {
+				window.onload = func;
+			} else {
+				window.onload = function () {
+					oldonload();
+					func();
+				}
+			}
+		}
+		/* ]]> */
+	</script>
+	<script type="application/ld+json">{"@context":"https:\/\/schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/shoesandcocktails.com\/"},{"@type":"ListItem","position":2,"name":"project runway shoe pairing"}]}]}</script><style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link crossorigin='anonymous' rel='stylesheet' id='all-css-2-1' href='/_static/??/wp-content/mu-plugins/widgets/eu-cookie-law/templates/style.css,/wp-content/mu-plugins/jetpack-plugin/sun/modules/infinite-scroll/infinity.css?m=1777406400j&cssminify=yes' type='text/css' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-content/plugins/gutenberg-core/v24.5.0/build/styles/block-library/common.min.css */
+</style>
+<style id="wp-block-library-inline-css-extra">
+.has-text-align-justify {
+	text-align:justify;
+}
+.has-text-align-justify{text-align:justify;}
+/*# sourceURL=wp-block-library-inline-css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+.wp-block-button__link{background-color:#32373c;border-radius:9999px;box-shadow:none;color:#fff;font-size:1.125em;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-file__button{background:#32373c;color:#fff}.wp-block-accordion-heading{margin:0}.wp-block-accordion-heading__toggle{background-color:inherit!important;color:inherit!important}.wp-block-accordion-heading__toggle:not(:focus-visible){outline:none}.wp-block-accordion-heading__toggle:focus,.wp-block-accordion-heading__toggle:hover{background-color:inherit!important;border:none;box-shadow:none;color:inherit;padding:var(--wp--preset--spacing--20,1em) 0;text-decoration:none}.wp-block-accordion-heading__toggle:focus-visible{outline:auto;outline-offset:0}.wp-block-tab-list button:not(.has-text-color){color:inherit!important}.wp-block-tab-list button:not(.has-background){background-color:inherit!important}.wp-block-tab-list button:focus,.wp-block-tab-list button:hover{text-decoration:none}.wp-block-tab-list button:focus-visible{outline:auto;outline-offset:0}
+/*# sourceURL=/wp-content/plugins/gutenberg-core/v24.5.0/build/styles/block-library/classic.min.css */
+</style>
+
+<style id="coblocks-inline-format-inline-css">
+.uppercase{text-transform:uppercase}
+/*# sourceURL=coblocks-inline-format-inline-css */
+</style>
+<link crossorigin='anonymous' rel='stylesheet' id='all-css-12-1' href='/_static/??-eJx9jUsOwjAMRC+EY6UgCAvEWZrEKoG4jWq3hduTLvisurFG1nszuBQIQ6/UK5Y8dakXDIPPQ3gINsY6Y0ESl0ww0mwOGJPolwDRVyYTRHb4V8QT/LpGqn8ura4EU0wtZeKKbWlLih1p1eWTQem5rZQ6A96XkUSgXk4Tg97qlqzelS/26KzbN835dH8DjlpbIA==&cssminify=yes' type='text/css' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--albert-sans: 'Albert Sans', sans-serif;--wp--preset--font-family--alegreya: Alegreya, serif;--wp--preset--font-family--arvo: Arvo, serif;--wp--preset--font-family--bodoni-moda: 'Bodoni Moda', serif;--wp--preset--font-family--bricolage-grotesque: 'Bricolage Grotesque', sans-serif;--wp--preset--font-family--cabin: Cabin, sans-serif;--wp--preset--font-family--chivo: Chivo, sans-serif;--wp--preset--font-family--commissioner: Commissioner, sans-serif;--wp--preset--font-family--cormorant: Cormorant, serif;--wp--preset--font-family--courier-prime: 'Courier Prime', monospace;--wp--preset--font-family--crimson-pro: 'Crimson Pro', serif;--wp--preset--font-family--dm-mono: 'DM Mono', monospace;--wp--preset--font-family--dm-sans: 'DM Sans', sans-serif;--wp--preset--font-family--dm-serif-display: 'DM Serif Display', serif;--wp--preset--font-family--domine: Domine, serif;--wp--preset--font-family--eb-garamond: 'EB Garamond', serif;--wp--preset--font-family--epilogue: Epilogue, sans-serif;--wp--preset--font-family--fahkwang: Fahkwang, sans-serif;--wp--preset--font-family--figtree: Figtree, sans-serif;--wp--preset--font-family--fira-sans: 'Fira Sans', sans-serif;--wp--preset--font-family--fjalla-one: 'Fjalla One', sans-serif;--wp--preset--font-family--fraunces: Fraunces, serif;--wp--preset--font-family--gabarito: Gabarito, system-ui;--wp--preset--font-family--ibm-plex-mono: 'IBM Plex Mono', monospace;--wp--preset--font-family--ibm-plex-sans: 'IBM Plex Sans', sans-serif;--wp--preset--font-family--ibarra-real-nova: 'Ibarra Real Nova', serif;--wp--preset--font-family--instrument-serif: 'Instrument Serif', serif;--wp--preset--font-family--inter: Inter, sans-serif;--wp--preset--font-family--josefin-sans: 'Josefin Sans', sans-serif;--wp--preset--font-family--jost: Jost, sans-serif;--wp--preset--font-family--libre-baskerville: 'Libre Baskerville', serif;--wp--preset--font-family--libre-franklin: 'Libre Franklin', sans-serif;--wp--preset--font-family--literata: Literata, serif;--wp--preset--font-family--lora: Lora, serif;--wp--preset--font-family--merriweather: Merriweather, serif;--wp--preset--font-family--montserrat: Montserrat, sans-serif;--wp--preset--font-family--newsreader: Newsreader, serif;--wp--preset--font-family--noto-sans-mono: 'Noto Sans Mono', sans-serif;--wp--preset--font-family--nunito: Nunito, sans-serif;--wp--preset--font-family--open-sans: 'Open Sans', sans-serif;--wp--preset--font-family--overpass: Overpass, sans-serif;--wp--preset--font-family--pt-serif: 'PT Serif', serif;--wp--preset--font-family--petrona: Petrona, serif;--wp--preset--font-family--piazzolla: Piazzolla, serif;--wp--preset--font-family--playfair-display: 'Playfair Display', serif;--wp--preset--font-family--plus-jakarta-sans: 'Plus Jakarta Sans', sans-serif;--wp--preset--font-family--poppins: Poppins, sans-serif;--wp--preset--font-family--raleway: Raleway, sans-serif;--wp--preset--font-family--roboto: Roboto, sans-serif;--wp--preset--font-family--roboto-slab: 'Roboto Slab', serif;--wp--preset--font-family--rubik: Rubik, sans-serif;--wp--preset--font-family--rufina: Rufina, serif;--wp--preset--font-family--sora: Sora, sans-serif;--wp--preset--font-family--source-sans-3: 'Source Sans 3', sans-serif;--wp--preset--font-family--source-serif-4: 'Source Serif 4', serif;--wp--preset--font-family--space-mono: 'Space Mono', monospace;--wp--preset--font-family--syne: Syne, sans-serif;--wp--preset--font-family--texturina: Texturina, serif;--wp--preset--font-family--urbanist: Urbanist, sans-serif;--wp--preset--font-family--work-sans: 'Work Sans', sans-serif;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-albert-sans-font-family{font-family: var(--wp--preset--font-family--albert-sans) !important;}.has-alegreya-font-family{font-family: var(--wp--preset--font-family--alegreya) !important;}.has-arvo-font-family{font-family: var(--wp--preset--font-family--arvo) !important;}.has-bodoni-moda-font-family{font-family: var(--wp--preset--font-family--bodoni-moda) !important;}.has-bricolage-grotesque-font-family{font-family: var(--wp--preset--font-family--bricolage-grotesque) !important;}.has-cabin-font-family{font-family: var(--wp--preset--font-family--cabin) !important;}.has-chivo-font-family{font-family: var(--wp--preset--font-family--chivo) !important;}.has-commissioner-font-family{font-family: var(--wp--preset--font-family--commissioner) !important;}.has-cormorant-font-family{font-family: var(--wp--preset--font-family--cormorant) !important;}.has-courier-prime-font-family{font-family: var(--wp--preset--font-family--courier-prime) !important;}.has-crimson-pro-font-family{font-family: var(--wp--preset--font-family--crimson-pro) !important;}.has-dm-mono-font-family{font-family: var(--wp--preset--font-family--dm-mono) !important;}.has-dm-sans-font-family{font-family: var(--wp--preset--font-family--dm-sans) !important;}.has-dm-serif-display-font-family{font-family: var(--wp--preset--font-family--dm-serif-display) !important;}.has-domine-font-family{font-family: var(--wp--preset--font-family--domine) !important;}.has-eb-garamond-font-family{font-family: var(--wp--preset--font-family--eb-garamond) !important;}.has-epilogue-font-family{font-family: var(--wp--preset--font-family--epilogue) !important;}.has-fahkwang-font-family{font-family: var(--wp--preset--font-family--fahkwang) !important;}.has-figtree-font-family{font-family: var(--wp--preset--font-family--figtree) !important;}.has-fira-sans-font-family{font-family: var(--wp--preset--font-family--fira-sans) !important;}.has-fjalla-one-font-family{font-family: var(--wp--preset--font-family--fjalla-one) !important;}.has-fraunces-font-family{font-family: var(--wp--preset--font-family--fraunces) !important;}.has-gabarito-font-family{font-family: var(--wp--preset--font-family--gabarito) !important;}.has-ibm-plex-mono-font-family{font-family: var(--wp--preset--font-family--ibm-plex-mono) !important;}.has-ibm-plex-sans-font-family{font-family: var(--wp--preset--font-family--ibm-plex-sans) !important;}.has-ibarra-real-nova-font-family{font-family: var(--wp--preset--font-family--ibarra-real-nova) !important;}.has-instrument-serif-font-family{font-family: var(--wp--preset--font-family--instrument-serif) !important;}.has-inter-font-family{font-family: var(--wp--preset--font-family--inter) !important;}.has-josefin-sans-font-family{font-family: var(--wp--preset--font-family--josefin-sans) !important;}.has-jost-font-family{font-family: var(--wp--preset--font-family--jost) !important;}.has-libre-baskerville-font-family{font-family: var(--wp--preset--font-family--libre-baskerville) !important;}.has-libre-franklin-font-family{font-family: var(--wp--preset--font-family--libre-franklin) !important;}.has-literata-font-family{font-family: var(--wp--preset--font-family--literata) !important;}.has-lora-font-family{font-family: var(--wp--preset--font-family--lora) !important;}.has-merriweather-font-family{font-family: var(--wp--preset--font-family--merriweather) !important;}.has-montserrat-font-family{font-family: var(--wp--preset--font-family--montserrat) !important;}.has-newsreader-font-family{font-family: var(--wp--preset--font-family--newsreader) !important;}.has-noto-sans-mono-font-family{font-family: var(--wp--preset--font-family--noto-sans-mono) !important;}.has-nunito-font-family{font-family: var(--wp--preset--font-family--nunito) !important;}.has-open-sans-font-family{font-family: var(--wp--preset--font-family--open-sans) !important;}.has-overpass-font-family{font-family: var(--wp--preset--font-family--overpass) !important;}.has-pt-serif-font-family{font-family: var(--wp--preset--font-family--pt-serif) !important;}.has-petrona-font-family{font-family: var(--wp--preset--font-family--petrona) !important;}.has-piazzolla-font-family{font-family: var(--wp--preset--font-family--piazzolla) !important;}.has-playfair-display-font-family{font-family: var(--wp--preset--font-family--playfair-display) !important;}.has-plus-jakarta-sans-font-family{font-family: var(--wp--preset--font-family--plus-jakarta-sans) !important;}.has-poppins-font-family{font-family: var(--wp--preset--font-family--poppins) !important;}.has-raleway-font-family{font-family: var(--wp--preset--font-family--raleway) !important;}.has-roboto-font-family{font-family: var(--wp--preset--font-family--roboto) !important;}.has-roboto-slab-font-family{font-family: var(--wp--preset--font-family--roboto-slab) !important;}.has-rubik-font-family{font-family: var(--wp--preset--font-family--rubik) !important;}.has-rufina-font-family{font-family: var(--wp--preset--font-family--rufina) !important;}.has-sora-font-family{font-family: var(--wp--preset--font-family--sora) !important;}.has-source-sans-3-font-family{font-family: var(--wp--preset--font-family--source-sans-3) !important;}.has-source-serif-4-font-family{font-family: var(--wp--preset--font-family--source-serif-4) !important;}.has-space-mono-font-family{font-family: var(--wp--preset--font-family--space-mono) !important;}.has-syne-font-family{font-family: var(--wp--preset--font-family--syne) !important;}.has-texturina-font-family{font-family: var(--wp--preset--font-family--texturina) !important;}.has-urbanist-font-family{font-family: var(--wp--preset--font-family--urbanist) !important;}.has-work-sans-font-family{font-family: var(--wp--preset--font-family--work-sans) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link crossorigin='anonymous' rel='stylesheet' id='all-css-14-1' href='/_static/??-eJyFi0EKAjEMAD9kDevKigfxLd0QayRNSpuy+HtXvCiC3mZgBpYS0NRJHfxKmRqUPgNajcJK0PwutMXWNvCnZMVXHZaClr+e3EORnlgbVJrF0ooJ1upNf02JLIhhdDb9kHCRyPW5nvNpOOyH6TiOu+n2AKDtUTE=&cssminify=yes' type='text/css' media='all' />
+<style id="jetpack-global-styles-frontend-style-inline-css">
+:root { --font-headings: unset; --font-base: unset; --font-headings-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif; --font-base-default: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;}
+/*# sourceURL=jetpack-global-styles-frontend-style-inline-css */
+</style>
+<link crossorigin='anonymous' rel='stylesheet' id='all-css-16-1' href='/wp-content/themes/h4/global.css?m=1420737423i&cssminify=yes' type='text/css' media='all' />
+<script id="wpcom-actionbar-placeholder-js-extra">
+var actionbardata = {"siteID":"4316159","postID":"0","siteURL":"https://shoesandcocktails.com","xhrURL":"https://shoesandcocktails.com/wp-admin/admin-ajax.php","nonce":"9f706b840a","isLoggedIn":"","statusMessage":"","statusSubscribed":"","subsEmailDefault":"instantly","proxyScriptUrl":"https://s0.wp.com/wp-content/js/wpcom-proxy-request.js?m=1513050504i&amp;ver=20211021","i18n":{"followedText":"New posts from this site will now appear in your \u003Ca href=\"https://wordpress.com/reader\"\u003EReader\u003C/a\u003E","foldBar":"Collapse this bar","unfoldBar":"Expand this bar","shortLinkCopied":"Copied to clipboard."}};
+//# sourceURL=wpcom-actionbar-placeholder-js-extra
+</script>
+<script id="jetpack-mu-wpcom-settings-js-before">
+var JETPACK_MU_WPCOM_SETTINGS = {"assetsUrl":"https://s1.wp.com/wp-content/mu-plugins/jetpack-mu-wpcom-plugin/sun/jetpack_vendor/automattic/jetpack-mu-wpcom/src/build/"};
+//# sourceURL=jetpack-mu-wpcom-settings-js-before
+</script>
+<script crossorigin='anonymous' type='text/javascript'  src='/_static/??/wp-content/js/rlt-proxy.js,/wp-content/blog-plugins/wordads-classes/js/cmp/v2/cmp-non-gdpr.js?m=1780567333j'></script>
+<script id="rlt-proxy-js-after">
+	rltInitialize( {"token":null,"iframeOrigins":["https:\/\/widgets.wp.com"]} );
+//# sourceURL=rlt-proxy-js-after
+</script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://shoesandcocktails.wordpress.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress.com" />
+
+<!-- Jetpack Open Graph Tags -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="project runway shoe pairing &#8211; Shoes &amp; Cocktails" />
+<meta property="og:url" content="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" />
+<meta property="og:site_name" content="Shoes &amp; Cocktails" />
+<meta property="og:image" content="https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=184" />
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta property="og:image:alt" content="" />
+<meta property="og:locale" content="en_US" />
+
+<!-- End Jetpack Open Graph Tags -->
+<link rel='openid.server' href='https://shoesandcocktails.com/?openidserver=1' />
+<link rel='openid.delegate' href='https://shoesandcocktails.com/' />
+<link rel="search" type="application/opensearchdescription+xml" href="https://shoesandcocktails.com/osd.xml" title="Shoes &#38; Cocktails" />
+<link rel="search" type="application/opensearchdescription+xml" href="https://s1.wp.com/opensearch.xml" title="WordPress.com" />
+		<style type="text/css">
+			.recentcomments a {
+				display: inline !important;
+				padding: 0 !important;
+				margin: 0 !important;
+			}
+
+			table.recentcommentsavatartop img.avatar, table.recentcommentsavatarend img.avatar {
+				border: 0px;
+				margin: 0;
+			}
+
+			table.recentcommentsavatartop a, table.recentcommentsavatarend a {
+				border: 0px !important;
+				background-color: transparent !important;
+			}
+
+			td.recentcommentsavatarend, td.recentcommentsavatartop {
+				padding: 0px 0px 1px 0px;
+				margin: 0px;
+			}
+
+			td.recentcommentstextend {
+				border: none !important;
+				padding: 0px 0px 2px 10px;
+			}
+
+			.rtl td.recentcommentstextend {
+				padding: 0px 10px 2px 0px;
+			}
+
+			td.recentcommentstexttop {
+				border: none;
+				padding: 0px 0px 0px 10px;
+			}
+
+			.rtl td.recentcommentstexttop {
+				padding: 0px 10px 0px 0px;
+			}
+		</style>
+		<meta name="description" content="Posts about project runway shoe pairing written by msshoescocktails and missmojito" />
+<script>
+var wa_client = {}; wa_client.cmd = []; wa_client.config = { 'blog_id': 4316159, 'blog_language': 'en', 'is_wordads': false, 'hosting_type': 0, 'afp_account_id': null, 'afp_host_id': 5038568878849053, 'theme': 'pub/coraline', '_': { 'title': 'Advertisement', 'privacy_settings': 'Privacy Settings' }, 'formats': [ 'belowpost', 'bottom_sticky', 'sidebar_sticky_right', 'sidebar', 'gutenberg_rectangle', 'gutenberg_leaderboard', 'gutenberg_mobile_leaderboard', 'gutenberg_skyscraper' ] };
+</script>
+		<script type="text/javascript">
+
+			window.doNotSellCallback = function() {
+
+				var linkElements = [
+					'a[href="https://wordpress.com/?ref=footer_blog"]',
+					'a[href="https://wordpress.com/?ref=footer_website"]',
+					'a[href="https://wordpress.com/?ref=vertical_footer"]',
+					'a[href^="https://wordpress.com/?ref=footer_segment_"]',
+				].join(',');
+
+				var dnsLink = document.createElement( 'a' );
+				dnsLink.href = 'https://wordpress.com/advertising-program-optout/';
+				dnsLink.classList.add( 'do-not-sell-link' );
+				dnsLink.rel = 'nofollow';
+				dnsLink.style.marginLeft = '0.5em';
+				dnsLink.textContent = 'Do Not Sell or Share My Personal Information';
+
+				var creditLinks = document.querySelectorAll( linkElements );
+
+				if ( 0 === creditLinks.length ) {
+					return false;
+				}
+
+				Array.prototype.forEach.call( creditLinks, function( el ) {
+					el.insertAdjacentElement( 'afterend', dnsLink );
+				});
+
+				return true;
+			};
+
+		</script>
+		<link rel="icon" href="https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=32" sizes="32x32" />
+<link rel="icon" href="https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=184" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=180" />
+<meta name="msapplication-TileImage" content="https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=184" />
+<script type="text/javascript">
+	window.google_analytics_uacct = "UA-52447-2";
+</script>
+
+<script type="text/javascript">
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount', 'UA-52447-2']);
+	_gaq.push(['_gat._anonymizeIp']);
+	_gaq.push(['_setDomainName', 'none']);
+	_gaq.push(['_setAllowLinker', true]);
+	_gaq.push(['_initData']);
+	_gaq.push(['_trackPageview']);
+
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(ga);
+	})();
+</script>
+<link crossorigin='anonymous' rel='stylesheet' id='all-css-0-4' href='/_static/??-eJyNjMEKgzAQBX9IfS0NqIfipxRdF4kmm+Bm8fdLwXr2OMMwOHJNSQpLQbQ6B1u8KFYueaTtZKgJPl4IU0i0KfTwmfeGVCvcHsQ0W2AFjXsy5XA1f/H7DfH9bPtH51z/cusXroE6rg==&cssminify=yes' type='text/css' media='all' />
+<style id="jetpack-subscriptions-inline-css">
+#subscribe-email input {
+	width: 95%;
+}
+
+.comment-subscription-form {
+	margin-bottom: 1em;
+}
+
+.comment-subscription-form .subscribe-label {
+	display: inline !important;
+}
+
+/*
+Text meant only for screen readers.
+Provides support for themes that do not bundle this CSS yet.
+@see https://make.wordpress.org/accessibility/2015/02/09/hiding-text-for-screen-readers-with-wordpress-core/
+***********************************/
+.screen-reader-text {
+	border: 0;
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	width: 1px;
+	overflow-wrap: normal !important;
+}
+
+/*# sourceURL=/wp-content/mu-plugins/jetpack-plugin/sun/_inc/build/subscriptions/subscriptions.min.css */
+</style>
+<link crossorigin='anonymous' rel='stylesheet' id='all-css-2-4' href='/wp-content/mu-plugins/jetpack-plugin/sun/modules/tiled-gallery/tiled-gallery/tiled-gallery.css?m=1752872378i&cssminify=yes' type='text/css' media='all' />
+
+</head>
+
+<body class="archive tag tag-project-runway-shoe-pairing tag-9584646 wp-theme-pubcoraline customizer-styles-applied two-column content-sidebar jetpack-reblog-enabled">
+<div id="container" class="hfeed contain">
+	<div id="header">
+		<div id="masthead" role="banner">
+						<div id="site-title">
+				<span>
+					<a href="https://shoesandcocktails.com/" title="Shoes &amp; Cocktails" rel="home">Shoes &amp; Cocktails</a>
+				</span>
+			</div>
+			<div id="site-description"></div>
+		</div><!-- #masthead -->
+
+		<div id="access" role="navigation">
+		  			<div class="skip-link screen-reader-text"><a href="#content" title="Skip to content">Skip to content</a></div>
+						<div class="menu"><ul>
+<li ><a href="https://shoesandcocktails.com/">Home</a></li><li class="page_item page-item-496"><a href="https://shoesandcocktails.com/about/">About</a></li>
+<li class="page_item page-item-2187"><a href="https://shoesandcocktails.com/special-offers/">Special Offers &amp;&nbsp;Events</a></li>
+</ul></div>
+		</div><!-- #access -->
+
+		<div id="branding">
+						<a href="https://shoesandcocktails.com/">
+									<img src="https://shoesandcocktails.com/wp-content/uploads/2008/07/cropped-header1.jpg" width="990" height="180" alt="" />
+							</a>
+					</div><!-- #branding -->
+	</div><!-- #header -->
+
+	<div id="content-box">
+
+<div id="content-container">
+	<div id="content" role="main">
+
+		<h1 class="page-title">Tag Archives: <span>project runway shoe pairing</span></h1>
+
+		
+	<div id="nav-above" class="navigation">
+		<div class="nav-previous"><a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/page/2/" ><span class="meta-nav">&larr;</span> Older posts</a></div>
+		<div class="nav-next"></div>
+	</div><!-- #nav-above -->
+
+
+
+
+			<div id="post-4657" class="post-4657 post type-post status-publish format-standard hentry category-shoes tag-christian-louboutin tag-kate-spade tag-project-runway-shoe-pairing tag-shoes-i-cant-afford tag-yellow-shoes">
+			<h2 class="entry-title"><a href="https://shoesandcocktails.com/2010/04/26/fashion-vs/" rel="bookmark">Fashion vs.</a></h2>
+
+			<div class="entry-meta">
+				<span class="meta-prep meta-prep-author">Posted on</span> <a href="https://shoesandcocktails.com/2010/04/26/fashion-vs/" title="3:06 am" rel="bookmark"><span class="entry-date">April 26, 2010</span></a> <span class="by-author"><span class="sep">by</span> <span class="author vcard"><a class="url fn n" href="https://shoesandcocktails.com/author/msshoescocktails/" title="View all posts by msshoescocktails" rel="author">msshoescocktails</a></span> </span><span class="comments-link"><span class="meta-sep">|</span> <a href="https://shoesandcocktails.com/2010/04/26/fashion-vs/#comments">1 comment</a></span>
+			</div><!-- .entry-meta -->
+
+				<div class="entry-content">
+				<p>We&#8217;ve all heard the whole fashion-as-a-work-of-art concept before. Is fashion more about something you want to look at, or something you want to wear? This season&#8217;s <strong>Project Runway</strong> finale was about fashion versus wearable clothing. Emilio and Mila created looks with commercial appeal (i.e. I could see them selling their designs at Macy&#8217;s). Yet, Seth Aaron designed a collection suited for the runway. And, in the end, it is fashion who wins.</p>
+<p>Throughout the whole season <a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/seth-aaron-henderson" target="_blank">Seth Aaron</a> was consistent and created clothing that represented his design aesthetic. But, I never really loved his designs. Until the finale. Inspired by 1940s German Russian military, Seth Aaron&#8217;s collection had dresses! Belts! Printed tights! Textures! It was chic and polished, and like the judges&#8217; said: grown-up.</p>
+<p><img data-attachment-id="4658" data-permalink="https://shoesandcocktails.com/2010/04/26/fashion-vs/sethaaron-reddress/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-reddress.jpg" data-orig-size="1000,1329" data-comments-opened="1" data-image-title="sethaaron-reddress" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-reddress.jpg?w=500" class="alignleft size-medium wp-image-4658" title="sethaaron-reddress" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-reddress.jpg?w=225&#038;h=300" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-reddress.jpg?w=180 180w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-reddress.jpg?w=360 360w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-reddress.jpg?w=113 113w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-reddress.jpg?w=226 226w" sizes="(max-width: 180px) 100vw, 180px" /><img data-attachment-id="4659" data-permalink="https://shoesandcocktails.com/2010/04/26/fashion-vs/sethaaron-flowydress/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-flowydress.jpg" data-orig-size="1000,1290" data-comments-opened="1" data-image-title="sethaaron-flowydress" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-flowydress.jpg?w=500" class="alignnone size-medium wp-image-4659" title="sethaaron-flowydress" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-flowydress.jpg?w=233&#038;h=300" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-flowydress.jpg?w=186 186w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-flowydress.jpg?w=372 372w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-flowydress.jpg?w=116 116w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-flowydress.jpg?w=233 233w" sizes="(max-width: 186px) 100vw, 186px" /></p>
+<p><img data-attachment-id="4661" data-permalink="https://shoesandcocktails.com/2010/04/26/fashion-vs/sethaaron-prints/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-prints.jpg" data-orig-size="1000,1251" data-comments-opened="1" data-image-title="sethaaron-prints" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-prints.jpg?w=500" class="size-medium wp-image-4661 alignleft" title="sethaaron-prints" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-prints.jpg?w=241&#038;h=300" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-prints.jpg?w=191 191w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-prints.jpg?w=382 382w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-prints.jpg?w=120 120w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-prints.jpg?w=240 240w" sizes="(max-width: 191px) 100vw, 191px" /></p>
+<p><img data-attachment-id="4660" data-permalink="https://shoesandcocktails.com/2010/04/26/fashion-vs/sethaaron-plaiddress/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-plaiddress.jpg" data-orig-size="1000,1254" data-comments-opened="1" data-image-title="sethaaron-plaiddress" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-plaiddress.jpg?w=500" loading="lazy" class="size-medium wp-image-4660 alignnone" title="sethaaron-plaiddress" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-plaiddress.jpg?w=239&#038;h=300" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-plaiddress.jpg?w=239 239w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-plaiddress.jpg?w=191 191w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-plaiddress.jpg?w=382 382w, https://shoesandcocktails.com/wp-content/uploads/2010/04/sethaaron-plaiddress.jpg?w=120 120w" sizes="(max-width: 191px) 100vw, 191px" /></p>
+<p>Seth Aaron&#8217;s collection was all about fashion, but a lot of the items are wearable. I would *love* to wear any of his dresses. He found a way to mix his edginess with femininity, and I think it was a winning combination. For the shoe pairing, these <a href="http://www.barneys.com/Patent%20New%20Simple%20Pump/500382562,default,pd.html" target="_blank">yellow Louboutins</a> complement his infusion of yellow plaid in the line &#8212; a great burst of color. And, I like these Kate Spade <a href="http://shop.nordstrom.com/S/3079000/0~2376778~2372808~2376689~2377052?mediumthumbnail=Y&amp;origin=category&amp;searchtype=&amp;pbo=2377052&amp;P=1" target="_blank">polka dot pumps</a>, because they add to his theme of mixing prints. Way to go, Seth Aaron.</p>
+<p><a href="http://www.barneys.com/Patent%20New%20Simple%20Pump/500382562,default,pd.html" target="_blank"><img data-attachment-id="4665" data-permalink="https://shoesandcocktails.com/2010/04/26/fashion-vs/yellowlouboutin/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/yellowlouboutin.jpg" data-orig-size="154,154" data-comments-opened="1" data-image-title="yellowlouboutin" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/yellowlouboutin.jpg?w=154" loading="lazy" class="size-full wp-image-4665 alignleft" title="yellowlouboutin" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/yellowlouboutin.jpg?w=500" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/yellowlouboutin.jpg 154w, https://shoesandcocktails.com/wp-content/uploads/2010/04/yellowlouboutin.jpg?w=150&amp;h=150 150w" sizes="(max-width: 154px) 100vw, 154px" /></a><a href="http://shop.nordstrom.com/S/3079000/0~2376778~2372808~2376689~2377052?mediumthumbnail=Y&amp;origin=category&amp;searchtype=&amp;pbo=2377052&amp;P=1" target="_blank"><img data-attachment-id="4664" data-permalink="https://shoesandcocktails.com/2010/04/26/fashion-vs/katespadepolkadot/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/katespadepolkadot.jpg" data-orig-size="165,170" data-comments-opened="1" data-image-title="katespadepolkadot" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/katespadepolkadot.jpg?w=165" loading="lazy" class="size-full wp-image-4664 alignnone" title="katespadepolkadot" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/katespadepolkadot.jpg?w=500" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/katespadepolkadot.jpg 165w, https://shoesandcocktails.com/wp-content/uploads/2010/04/katespadepolkadot.jpg?w=146&amp;h=150 146w" sizes="(max-width: 165px) 100vw, 165px" /></a></p>
+<p><em>posted by Ms. S&amp;C</em></p>
+							</div><!-- .entry-content -->
+	
+			<div class="entry-info">
+				<p class="comments-link"><a href="https://shoesandcocktails.com/2010/04/26/fashion-vs/#comments">1 Comment</a></p>
+													<p class="cat-links">
+						<span class="entry-info-prep entry-info-prep-cat-links">Posted in</span> <a href="https://shoesandcocktails.com/category/shoes/" rel="category tag">shoes</a>					</p>
+								<p class="tag-links"><span class="entry-info-prep entry-info-prep-tag-links">Tagged</span> <a href="https://shoesandcocktails.com/tag/christian-louboutin/" rel="tag">christian louboutin</a>, <a href="https://shoesandcocktails.com/tag/kate-spade/" rel="tag">kate spade</a>, <a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" rel="tag">project runway shoe pairing</a>, <a href="https://shoesandcocktails.com/tag/shoes-i-cant-afford/" rel="tag">shoes I can't afford</a>, <a href="https://shoesandcocktails.com/tag/yellow-shoes/" rel="tag">yellow shoes</a></p>							</div><!-- .entry-info -->
+		</div><!-- #post-## -->
+
+		
+	
+
+
+			<div id="post-4617" class="post-4617 post type-post status-publish format-standard hentry category-shoes tag-oxfords tag-project-runway-shoe-pairing">
+			<h2 class="entry-title"><a href="https://shoesandcocktails.com/2010/04/21/project-run-off/" rel="bookmark">Project Run-off</a></h2>
+
+			<div class="entry-meta">
+				<span class="meta-prep meta-prep-author">Posted on</span> <a href="https://shoesandcocktails.com/2010/04/21/project-run-off/" title="6:23 pm" rel="bookmark"><span class="entry-date">April 21, 2010</span></a> <span class="by-author"><span class="sep">by</span> <span class="author vcard"><a class="url fn n" href="https://shoesandcocktails.com/author/msshoescocktails/" title="View all posts by msshoescocktails" rel="author">msshoescocktails</a></span> </span><span class="comments-link"><span class="meta-sep">|</span> <a href="https://shoesandcocktails.com/2010/04/21/project-run-off/#respond">Leave a comment</a></span>
+			</div><!-- .entry-meta -->
+
+				<div class="entry-content">
+				<p>Four designers and only three spots &#8212; who will get the <a href="http://www.mylifetime.com/shows/project-runway" target="_blank"><strong>Project Runway</strong></a> boot and who will move on to compete at New York Fashion Week?</p>
+<p>There&#8217;s actually only two designers and one spot. Emilio and Seth Aaron are shoo-ins, so the competition is between Mod Mila and Jaunty Jay. But, before the run-off, Tim makes his pleasant-yet-awkward home visits. He visits Seth Aaron in Vancouver, Emilio in New York City, Mila in Los Angeles,  and Jay in San Francisco. These visits are pleasant because it is Tim Gunn. Yet awkward because the contestants&#8217; families are invited, and you get the feeling there&#8217;s bound to be some uncomfortable silences (and trampoline jumping according to <a href="http://www.movieline.com/2010/04/project-runway-recap-gunns-goin-off.php" target="_blank">Movie Line</a>). Tim was pretty feisty during his travels and didn&#8217;t let any designer off the hook. He told Seth Aaron to re-conceptualize; he told Emilio that his clothes lacked sophistication and looked old; Mila&#8217;s collection looked conservative and matronly, and Jay&#8217;s was gimmicky student work. Ouch, ouch, ouch, and ouch.</p>
+<p>I thought Mod Mila and Jaunty Jay pulled it together though. Mila was true to herself and designed a retro-inspired black and white collection. Jay created more interesting pieces, but his collection all together was less cohesive.</p>
+<p style="text-align:center;"><em>Highlights from Jay&#8217;s collection. The look on the right is my  personal fave.<br />
+I love the red leggings, shin-guards, and fitted coat with the high  collar.</em></p>
+<p style="text-align:center;"><a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/jay-nicolas-sario" target="_blank"><img data-attachment-id="4621" data-permalink="https://shoesandcocktails.com/2010/04/21/project-run-off/jay-collection/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/jay-collection.jpg" data-orig-size="585,469" data-comments-opened="1" data-image-title="jay-collection" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/jay-collection.jpg?w=500" loading="lazy" class="aligncenter size-medium wp-image-4621" title="jay-collection" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/jay-collection.jpg?w=300&#038;h=240" alt="" width="300" height="240" srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/jay-collection.jpg?w=300 300w, https://shoesandcocktails.com/wp-content/uploads/2010/04/jay-collection.jpg?w=150 150w, https://shoesandcocktails.com/wp-content/uploads/2010/04/jay-collection.jpg 585w" sizes="auto, (max-width: 300px) 100vw, 300px" /></a><em> </em></p>
+<p style="text-align:center;"><em>Highlight&#8217;s from Mila&#8217;s collection. The designs themselves don&#8217;t  stand out,<br />
+but her retro inspiration is enough to secure a spot in the finale.</em></p>
+<p style="text-align:center;"><a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/mila-hermanovski" target="_blank"><img data-attachment-id="4620" data-permalink="https://shoesandcocktails.com/2010/04/21/project-run-off/mila-collection/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/mila-collection.jpg" data-orig-size="585,468" data-comments-opened="1" data-image-title="mila-collection" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/mila-collection.jpg?w=500" loading="lazy" class="aligncenter size-medium wp-image-4620" title="mila-collection" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/mila-collection.jpg?w=300&#038;h=239" alt="" width="300" height="239" srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/mila-collection.jpg?w=300 300w, https://shoesandcocktails.com/wp-content/uploads/2010/04/mila-collection.jpg?w=150 150w, https://shoesandcocktails.com/wp-content/uploads/2010/04/mila-collection.jpg 585w" sizes="auto, (max-width: 300px) 100vw, 300px" /></a><em> </em></p>
+<p style="text-align:center;">
+<p style="text-align:left;"><a href="http://piperlime.gap.com/browse/product.do?cid=54357&amp;vid=1&amp;pid=738695&amp;scid=738695002" target="_blank"><img data-attachment-id="4633" data-permalink="https://shoesandcocktails.com/2010/04/21/project-run-off/steve-madden-oxford/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/steve-madden-oxford.jpg" data-orig-size="200,194" data-comments-opened="1" data-image-title="steve-madden-oxford" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/steve-madden-oxford.jpg?w=200" loading="lazy" class="alignleft size-full wp-image-4633" title="steve-madden-oxford" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/steve-madden-oxford.jpg?w=500" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/steve-madden-oxford.jpg 200w, https://shoesandcocktails.com/wp-content/uploads/2010/04/steve-madden-oxford.jpg?w=150&amp;h=146 150w" sizes="(max-width: 200px) 100vw, 200px" /></a>For the <strong>shoe pairing</strong>, how about these <a href="http://piperlime.gap.com/browse/product.do?cid=54357&amp;vid=1&amp;pid=738695&amp;scid=738695002" target="_blank"><strong>wing tip oxfords</strong></a> from Steve Madden? The black and white menswear-inspired style works with all Mila&#8217;s designs (and likely everything in her own closet).  Btw, Piperlime has oodles and oodles of oxfords to choose from. I definitely want a pair. Not sure I&#8217;m mod enough to pull off the black and white wing tips, but I want to&#8230;</p>
+<p style="text-align:left;"><em>posted by Ms. S&amp;C</em></p>
+<div id="atatags-370373-6b18dea822d4c">
+		<script type="text/javascript">
+			__ATA = window.__ATA || {};
+			__ATA.cmd = window.__ATA.cmd || [];
+			__ATA.cmd.push(function() {
+				__ATA.initVideoSlot('atatags-370373-6b18dea822d4c', {
+					sectionId: '370373',
+					format: 'inread'
+				});
+			});
+		</script>
+	</div>							</div><!-- .entry-content -->
+	
+			<div class="entry-info">
+				<p class="comments-link"><a href="https://shoesandcocktails.com/2010/04/21/project-run-off/#respond">Leave a comment</a></p>
+													<p class="cat-links">
+						<span class="entry-info-prep entry-info-prep-cat-links">Posted in</span> <a href="https://shoesandcocktails.com/category/shoes/" rel="category tag">shoes</a>					</p>
+								<p class="tag-links"><span class="entry-info-prep entry-info-prep-tag-links">Tagged</span> <a href="https://shoesandcocktails.com/tag/oxfords/" rel="tag">oxfords</a>, <a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" rel="tag">project runway shoe pairing</a></p>							</div><!-- .entry-info -->
+		</div><!-- #post-## -->
+
+		
+	
+
+
+			<div id="post-4564" class="post-4564 post type-post status-publish format-standard hentry category-shoes tag-christian-louboutin tag-project-runway-shoe-pairing tag-shoes-i-cant-afford">
+			<h2 class="entry-title"><a href="https://shoesandcocktails.com/2010/04/15/circus-act/" rel="bookmark">Circus act</a></h2>
+
+			<div class="entry-meta">
+				<span class="meta-prep meta-prep-author">Posted on</span> <a href="https://shoesandcocktails.com/2010/04/15/circus-act/" title="2:53 am" rel="bookmark"><span class="entry-date">April 15, 2010</span></a> <span class="by-author"><span class="sep">by</span> <span class="author vcard"><a class="url fn n" href="https://shoesandcocktails.com/author/msshoescocktails/" title="View all posts by msshoescocktails" rel="author">msshoescocktails</a></span> </span><span class="comments-link"><span class="meta-sep">|</span> <a href="https://shoesandcocktails.com/2010/04/15/circus-act/#comments">1 comment</a></span>
+			</div><!-- .entry-meta -->
+
+				<div class="entry-content">
+				<p>Five designers remain on <a href="http://www.mylifetime.com/shows/project-runway" target="_blank">Project Runway</a>, and last week&#8217;s episode was a bit of a circus. Circus, as in Ringling Bros. and Barnum &amp; Bailey, the greatest show on earth, circus. Ringmaster himself, Tim Gunn, tried to carefully point out that the challenge was about creating fashion inspired by the circus, not a circus costume. It seemed most of the designers, with the exception of the one who won, ignored that distinction.</p>
+<p>I thought all the designs were a complete sideshow compared to <a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/emilio-sosa" target="_blank">Emilio</a>&#8216;s glamorous striped and polka dot gown. I love the mixture of prints, and it was perfectly tailored, totally flattering &#8211; a definite show stopper.</p>
+<p style="text-align:center;"><a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/emilio-sosa" target="_blank"><img data-attachment-id="4565" data-permalink="https://shoesandcocktails.com/2010/04/15/circus-act/emilio-circus/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/emilio-circus.jpg" data-orig-size="1000,1215" data-comments-opened="1" data-image-title="emilio-circus" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/emilio-circus.jpg?w=500" loading="lazy" class="aligncenter size-medium wp-image-4565" title="emilio-circus" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/emilio-circus.jpg?w=246&#038;h=300" alt="" width="246" height="300" srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/emilio-circus.jpg?w=246 246w, https://shoesandcocktails.com/wp-content/uploads/2010/04/emilio-circus.jpg?w=492 492w, https://shoesandcocktails.com/wp-content/uploads/2010/04/emilio-circus.jpg?w=123 123w" sizes="auto, (max-width: 246px) 100vw, 246px" /></a></p>
+<p style="text-align:left;">For the shoe pairing, I really like the studded t-straps Emilio paired with the dress. Sticking with the edgy chic look, how about these studded platform Louboutins? Love the hint of the red from the signature sole. Another option, slightly lesser priced, are these tiny-studded strappy sandals from Nordstrom.</p>
+<p style="text-align:left;"><a href="http://www.barneys.com/Zigounette/500514950,default,pd.html" target="_blank"><img data-attachment-id="4566" data-permalink="https://shoesandcocktails.com/2010/04/15/circus-act/louboutin-circus/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/louboutin-circus.jpg" data-orig-size="154,154" data-comments-opened="1" data-image-title="louboutin-circus" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/louboutin-circus.jpg?w=154" loading="lazy" class="alignleft size-full wp-image-4566" title="louboutin-circus" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/louboutin-circus.jpg?w=500" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/louboutin-circus.jpg 154w, https://shoesandcocktails.com/wp-content/uploads/2010/04/louboutin-circus.jpg?w=150&amp;h=150 150w" sizes="(max-width: 154px) 100vw, 154px" /></a><a href="http://shop.nordstrom.com/S/3079966/0~2376778~2372808~2376689~2377052?mediumthumbnail=Y&amp;origin=category&amp;searchtype=&amp;pbo=2377052&amp;P=1" target="_blank"><img data-attachment-id="4597" data-permalink="https://shoesandcocktails.com/2010/04/15/circus-act/via-spiga/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/via-spiga.jpg" data-orig-size="165,170" data-comments-opened="1" data-image-title="via spiga" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/via-spiga.jpg?w=165" loading="lazy" class="alignnone size-full wp-image-4597" title="via spiga" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/via-spiga.jpg?w=500" alt=""   /></a></p>
+<p><em>posted by Ms. S&amp;C</em></p>
+							</div><!-- .entry-content -->
+	
+			<div class="entry-info">
+				<p class="comments-link"><a href="https://shoesandcocktails.com/2010/04/15/circus-act/#comments">1 Comment</a></p>
+													<p class="cat-links">
+						<span class="entry-info-prep entry-info-prep-cat-links">Posted in</span> <a href="https://shoesandcocktails.com/category/shoes/" rel="category tag">shoes</a>					</p>
+								<p class="tag-links"><span class="entry-info-prep entry-info-prep-tag-links">Tagged</span> <a href="https://shoesandcocktails.com/tag/christian-louboutin/" rel="tag">christian louboutin</a>, <a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" rel="tag">project runway shoe pairing</a>, <a href="https://shoesandcocktails.com/tag/shoes-i-cant-afford/" rel="tag">shoes I can't afford</a></p>							</div><!-- .entry-info -->
+		</div><!-- #post-## -->
+
+		
+	
+
+
+			<div id="post-4541" class="post-4541 post type-post status-publish format-standard hentry category-shoes tag-project-runway-shoe-pairing">
+			<h2 class="entry-title"><a href="https://shoesandcocktails.com/2010/04/08/nothing-but-drama/" rel="bookmark">Nothing But Drama</a></h2>
+
+			<div class="entry-meta">
+				<span class="meta-prep meta-prep-author">Posted on</span> <a href="https://shoesandcocktails.com/2010/04/08/nothing-but-drama/" title="1:45 am" rel="bookmark"><span class="entry-date">April 8, 2010</span></a> <span class="by-author"><span class="sep">by</span> <span class="author vcard"><a class="url fn n" href="https://shoesandcocktails.com/author/missmojito/" title="View all posts by missmojito" rel="author">missmojito</a></span> </span><span class="comments-link"><span class="meta-sep">|</span> <a href="https://shoesandcocktails.com/2010/04/08/nothing-but-drama/#comments">2 comments</a></span>
+			</div><!-- .entry-meta -->
+
+				<div class="entry-content">
+				<p>Drama was the name of the game for last week&#8217;s episode of <strong>Project Runway</strong>, which challenged designers to create a red-carpet gown for a post-pregnant Heidi Klum.</p>
+<p><strong>Dramatic Moment Number 1</strong>: Maya, one of my personal fave designers, decides to up and quit! This comes as a big shock to all parties involved this late in the game, and we&#8217;re all sad to see her go.</p>
+<p><strong>Dramatic Moment Number 2</strong>: Anthony comes back to take Maya&#8217;s place! After being ousted last week, Anthony makes a triumphant return.</p>
+<p><strong>Dramatic Moment Number 3</strong>: Heidi crowns not one but two winners. Emilio gets a nod for his coppery, shiny, strapless gown while Anthony gets kudos for his floor-length, flowing dress that very much resembles (in a very good way) a black and white cookie.</p>
+<p style="text-align:center;"><a href="https://shoesandcocktails.com/wp-content/uploads/2010/04/blackandwhite.jpg"><img data-attachment-id="4543" data-permalink="https://shoesandcocktails.com/2010/04/08/nothing-but-drama/blackandwhite/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/blackandwhite.jpg" data-orig-size="1000,1281" data-comments-opened="1" data-image-title="blackandwhite" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/blackandwhite.jpg?w=500" loading="lazy" class="aligncenter size-medium wp-image-4543" title="blackandwhite" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/blackandwhite.jpg?w=234&#038;h=300" alt="" width="234" height="300" srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/blackandwhite.jpg?w=234 234w, https://shoesandcocktails.com/wp-content/uploads/2010/04/blackandwhite.jpg?w=468 468w, https://shoesandcocktails.com/wp-content/uploads/2010/04/blackandwhite.jpg?w=117 117w" sizes="auto, (max-width: 234px) 100vw, 234px" /></a></p>
+<p><strong>Not-So Dramatic Moment</strong>: Jonathan gets kicked off. Since he&#8217;s been on the chopping block for a number of weeks, it comes as no big shock, but I was a fan of his pretty and feminine designs.</p>
+<p>In honor of Anthony&#8217;s return and his striking black-and-white design &#8211; which Jessica Alba will be sporting at a future event &#8211; I&#8217;ve picked out a couple of my fave black-and-white pumps for the <strong>shoe pairing</strong>.</p>
+<p><a href="https://shoesandcocktails.com/wp-content/uploads/2010/04/b_and_w2.jpg"><img data-attachment-id="4544" data-permalink="https://shoesandcocktails.com/2010/04/08/nothing-but-drama/b_and_w2/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/b_and_w2.jpg" data-orig-size="112,82" data-comments-opened="1" data-image-title="b_and_w2" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/b_and_w2.jpg?w=112" loading="lazy" class="alignleft size-full wp-image-4544" title="b_and_w2" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/b_and_w2.jpg?w=500" alt=""   /></a></p>
+<p><a href="https://shoesandcocktails.com/wp-content/uploads/2010/04/b_and_w3.jpg"><img data-attachment-id="4546" data-permalink="https://shoesandcocktails.com/2010/04/08/nothing-but-drama/b_and_w3/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/b_and_w3.jpg" data-orig-size="112,122" data-comments-opened="1" data-image-title="b_and_w3" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/b_and_w3.jpg?w=112" loading="lazy" class="alignright size-full wp-image-4546" title="b_and_w3" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/b_and_w3.jpg?w=500" alt=""   /></a><a href="https://shoesandcocktails.com/wp-content/uploads/2010/04/b_and_w21.jpg"></a></p>
+<p style="text-align:center;">Option number one is a <a href="http://www.zappos.com/kate-spade-gracie-cream-soft-grain-black-patent" target="_blank">classic, open-toe slingback</a> from none other than Miss Kate Spade. Option number too is <a href="http://www.endless.com/dp/B002IFU8UM/ref=asc_df_B002IFU8UM1005513?tag=endlesscj-20&amp;creative=380333&amp;linkCode=asn&amp;creativeASIN=B002IFU8UM" target="_blank">a  trendier pump</a>, with a graphic pattern and sleek platform. Both, please!</p>
+<p style="text-align:left;"><em>Posted by Miss Mojito.</em></p>
+							</div><!-- .entry-content -->
+	
+			<div class="entry-info">
+				<p class="comments-link"><a href="https://shoesandcocktails.com/2010/04/08/nothing-but-drama/#comments">2 Comments</a></p>
+													<p class="cat-links">
+						<span class="entry-info-prep entry-info-prep-cat-links">Posted in</span> <a href="https://shoesandcocktails.com/category/shoes/" rel="category tag">shoes</a>					</p>
+								<p class="tag-links"><span class="entry-info-prep entry-info-prep-tag-links">Tagged</span> <a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" rel="tag">project runway shoe pairing</a></p>							</div><!-- .entry-info -->
+		</div><!-- #post-## -->
+
+		
+	
+
+
+			<div id="post-4500" class="post-4500 post type-post status-publish format-standard hentry category-shoes tag-high-heels tag-project-runway-shoe-pairing">
+			<h2 class="entry-title"><a href="https://shoesandcocktails.com/2010/03/31/fabricated/" rel="bookmark">Fabricated</a></h2>
+
+			<div class="entry-meta">
+				<span class="meta-prep meta-prep-author">Posted on</span> <a href="https://shoesandcocktails.com/2010/03/31/fabricated/" title="3:49 pm" rel="bookmark"><span class="entry-date">March 31, 2010</span></a> <span class="by-author"><span class="sep">by</span> <span class="author vcard"><a class="url fn n" href="https://shoesandcocktails.com/author/msshoescocktails/" title="View all posts by msshoescocktails" rel="author">msshoescocktails</a></span> </span><span class="comments-link"><span class="meta-sep">|</span> <a href="https://shoesandcocktails.com/2010/03/31/fabricated/#respond">Leave a comment</a></span>
+			</div><!-- .entry-meta -->
+
+				<div class="entry-content">
+				<p>There are only seven designers left on <a href="http://www.mylifetime.com/shows/project-runway" target="_blank"><strong>Project Runway</strong></a>. Tensions are high. The competitions are fierce. (But, glad to see <a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/anthony-williams" target="_blank">Anthony</a> keep his good humor despite being sent home.)</p>
+<p>Last week&#8217;s challenge had the contestants creating their own custom fabrics for a design. Truth be told, I didn&#8217;t *love* any of the designers&#8217; fabrics. I much preferred guest judge, <a href="http://www.viviennetam.com/" target="_blank">Vivienne Tam</a>&#8216;s butterfly prints. But, that&#8217;s the kind of girl I am (one with a butterfly tattoo, since age 18).</p>
+<p style="text-align:left;"><a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/emilio-sosa" target="_blank">Emilio</a> won with his &#8220;signature&#8221; graffitti print. I liked the concept. Edgy graffitti meets 1940&#8217;s French style. The design was inspired, but I just didn&#8217;t love his name-focused print.</p>
+<p style="text-align:center;"><a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/emilio-sosa" target="_blank"><img data-attachment-id="4507" data-permalink="https://shoesandcocktails.com/2010/03/31/fabricated/esosa-design/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/esosa-design1.jpg" data-orig-size="440,587" data-comments-opened="1" data-image-title="esosa-design" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/esosa-design1.jpg?w=440" loading="lazy" class="aligncenter size-medium wp-image-4507" title="esosa-design" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/esosa-design1.jpg?w=224&#038;h=300" alt="" width="224" height="300" srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/esosa-design1.jpg?w=224 224w, https://shoesandcocktails.com/wp-content/uploads/2010/04/esosa-design1.jpg?w=112 112w, https://shoesandcocktails.com/wp-content/uploads/2010/04/esosa-design1.jpg 440w" sizes="auto, (max-width: 224px) 100vw, 224px" /></a><em>Emilio wins the Project Runway fabric design challenge<br />
+with his signature graffitti print</em></p>
+<p>For the <strong>shoe pairing</strong>, I&#8217;ve chosen some killer black pumps found over at Piperlime. On the Calvin Klein&#8217;s (left), the cutout and patent trim accent toughen up a classic peep toe. There are two pairs of Vince Camuto&#8217;s that are a good match. The scalloped textured peep toe (center), and the studded platforms (right), both complement the edgy graffitti style.</p>
+<p><a href="http://piperlime.gap.com/browse/product.do?cid=37075&amp;vid=1&amp;pid=745139&amp;scid=745139002" target="_blank"><img data-attachment-id="4503" data-permalink="https://shoesandcocktails.com/2010/03/31/fabricated/calvin-klein/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/calvin-klein.jpg" data-orig-size="202,269" data-comments-opened="1" data-image-title="calvin-klein" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/calvin-klein.jpg?w=202" loading="lazy" class="size-full wp-image-4503 alignleft" title="calvin-klein" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/calvin-klein.jpg?w=500" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/calvin-klein.jpg?w=142&amp;h=189 142w, https://shoesandcocktails.com/wp-content/uploads/2010/04/calvin-klein.jpg?w=113&amp;h=150 113w, https://shoesandcocktails.com/wp-content/uploads/2010/04/calvin-klein.jpg 202w" sizes="(max-width: 142px) 100vw, 142px" /></a><a href="http://piperlime.gap.com/browse/product.do?cid=37075&amp;vid=1&amp;pid=765464&amp;scid=765464002" target="_blank"><img data-attachment-id="4502" data-permalink="https://shoesandcocktails.com/2010/03/31/fabricated/vince-camuto/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto.jpg" data-orig-size="202,269" data-comments-opened="1" data-image-title="vince-camuto" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto.jpg?w=202" loading="lazy" class="size-full wp-image-4502 alignnone" title="vince-camuto" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto.jpg?w=500" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto.jpg?w=142&amp;h=189 142w, https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto.jpg?w=113&amp;h=150 113w, https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto.jpg 202w" sizes="(max-width: 142px) 100vw, 142px" /></a><a href="http://piperlime.gap.com/browse/product.do?cid=37075&amp;vid=1&amp;pid=750739&amp;scid=750739002" target="_blank"><img data-attachment-id="4504" data-permalink="https://shoesandcocktails.com/2010/03/31/fabricated/vince-camuto2/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto2.jpg" data-orig-size="202,269" data-comments-opened="1" data-image-title="vince-camuto2" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto2.jpg?w=202" loading="lazy" class="size-full wp-image-4504 alignnone" title="vince-camuto2" src="https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto2.jpg?w=500" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto2.jpg?w=129&amp;h=172 129w, https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto2.jpg?w=113&amp;h=150 113w, https://shoesandcocktails.com/wp-content/uploads/2010/04/vince-camuto2.jpg 202w" sizes="(max-width: 129px) 100vw, 129px" /></a></p>
+<p><em>posted  by Ms. S&amp;C</em></p>
+							</div><!-- .entry-content -->
+	
+			<div class="entry-info">
+				<p class="comments-link"><a href="https://shoesandcocktails.com/2010/03/31/fabricated/#respond">Leave a comment</a></p>
+													<p class="cat-links">
+						<span class="entry-info-prep entry-info-prep-cat-links">Posted in</span> <a href="https://shoesandcocktails.com/category/shoes/" rel="category tag">shoes</a>					</p>
+								<p class="tag-links"><span class="entry-info-prep entry-info-prep-tag-links">Tagged</span> <a href="https://shoesandcocktails.com/tag/high-heels/" rel="tag">high heels</a>, <a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" rel="tag">project runway shoe pairing</a></p>							</div><!-- .entry-info -->
+		</div><!-- #post-## -->
+
+		
+	
+
+
+			<div id="post-4471" class="post-4471 post type-post status-publish format-standard hentry category-shoes tag-peep-toe-pumps tag-project-runway-shoe-pairing tag-seychelles">
+			<h2 class="entry-title"><a href="https://shoesandcocktails.com/2010/03/25/in-the-neighborhood/" rel="bookmark">In the Neighborhood</a></h2>
+
+			<div class="entry-meta">
+				<span class="meta-prep meta-prep-author">Posted on</span> <a href="https://shoesandcocktails.com/2010/03/25/in-the-neighborhood/" title="11:26 am" rel="bookmark"><span class="entry-date">March 25, 2010</span></a> <span class="by-author"><span class="sep">by</span> <span class="author vcard"><a class="url fn n" href="https://shoesandcocktails.com/author/missmojito/" title="View all posts by missmojito" rel="author">missmojito</a></span> </span><span class="comments-link"><span class="meta-sep">|</span> <a href="https://shoesandcocktails.com/2010/03/25/in-the-neighborhood/#comments">1 comment</a></span>
+			</div><!-- .entry-meta -->
+
+				<div class="entry-content">
+				<p>Inspiration was the name of the game for last week&#8217;s episode of <a href="http://www.mylifetime.com/shows/project-runway" target="_blank"><strong>Project Runway</strong></a>. The designers paired off in teams of two to explore Manhattan and pull some inspiration from local neighborhoods, and were charged with creating a pair of outfits inspired by their assigned locale. I always like the inspiration challenge because it brings out the creative side in the designers.</p>
+<p>Anthony and Maya pulled subtle inspiration from <strong>Chinatown</strong>. The geometric, origami patterns and color scheme hinted instead of screamed Chinatown, earning them the spot of runner-up.</p>
+<p>Team <strong>Lower East Side</strong> was a mixed bag. Jay Nicolas&#8217; ill-fitting pants-and-tank combo was a flop while Mila&#8217;s rocker-inspired look was a hit.</p>
+<p>Amy&#8217;s been in the bottom two a bit too frequently for comfort, so we saw her demise coming with a peachy, voluminous top that, according to the judges, didn&#8217;t fit the bill for an <strong>Upper East Side</strong> ensemble. The judges panned her partner Jonathan&#8217;s intricate floor-length dress, but I thought the design was fun, unique and flattering.</p>
+<p>Emilio and Seth Aaron received top honors for their chic, <strong>Harlem</strong>-infused designs. Emilio&#8217;s floor length, zip-up gown was the right mix of sophisticated and edgy, while Seth Aaron&#8217;s beautifully constructed jacket, pops of color and fantastic hat were totally covetable.</p>
+<p style="text-align:center;"><a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/seth-aaron-henderson" target="_blank"><img data-attachment-id="4474" data-permalink="https://shoesandcocktails.com/2010/03/25/in-the-neighborhood/sethaaron-2/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/03/sethaaron1.jpg" data-orig-size="1000,1194" data-comments-opened="1" data-image-title="SethAaron" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/03/sethaaron1.jpg?w=500" loading="lazy" class="aligncenter size-medium wp-image-4474" title="SethAaron" src="https://shoesandcocktails.com/wp-content/uploads/2010/03/sethaaron1.jpg?w=229&#038;h=300" alt=""   /></a></p>
+<p>For a <strong>shoe pairing</strong>, I&#8217;d continue the color-popping theme and go with this burst of blue and silver from <a href="http://piperlime.gap.com/browse/product.do?cid=37075&amp;vid=1&amp;pid=762220&amp;scid=762220012" target="_blank">Seychelles</a>.</p>
+<p style="text-align:center;"><a href="http://piperlime.gap.com/browse/product.do?cid=37075&amp;vid=1&amp;pid=762220&amp;scid=762220012" target="_blank"><img data-attachment-id="4475" data-permalink="https://shoesandcocktails.com/2010/03/25/in-the-neighborhood/seychelles/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/03/seychelles.jpg" data-orig-size="202,269" data-comments-opened="1" data-image-title="seychelles" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/03/seychelles.jpg?w=202" loading="lazy" class="aligncenter size-full wp-image-4475" title="seychelles" src="https://shoesandcocktails.com/wp-content/uploads/2010/03/seychelles.jpg?w=500" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/03/seychelles.jpg 202w, https://shoesandcocktails.com/wp-content/uploads/2010/03/seychelles.jpg?w=113&amp;h=150 113w" sizes="(max-width: 202px) 100vw, 202px" /></a></p>
+<p><em>Posted by Miss Mojito.</em></p>
+							</div><!-- .entry-content -->
+	
+			<div class="entry-info">
+				<p class="comments-link"><a href="https://shoesandcocktails.com/2010/03/25/in-the-neighborhood/#comments">1 Comment</a></p>
+													<p class="cat-links">
+						<span class="entry-info-prep entry-info-prep-cat-links">Posted in</span> <a href="https://shoesandcocktails.com/category/shoes/" rel="category tag">shoes</a>					</p>
+								<p class="tag-links"><span class="entry-info-prep entry-info-prep-tag-links">Tagged</span> <a href="https://shoesandcocktails.com/tag/peep-toe-pumps/" rel="tag">peep-toe pumps</a>, <a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" rel="tag">project runway shoe pairing</a>, <a href="https://shoesandcocktails.com/tag/seychelles/" rel="tag">seychelles</a></p>							</div><!-- .entry-info -->
+		</div><!-- #post-## -->
+
+		
+	
+
+
+			<div id="post-4430" class="post-4430 post type-post status-publish format-standard hentry category-shoes tag-project-runway-shoe-pairing">
+			<h2 class="entry-title"><a href="https://shoesandcocktails.com/2010/03/11/transforming-hardware/" rel="bookmark">Transforming Hardware</a></h2>
+
+			<div class="entry-meta">
+				<span class="meta-prep meta-prep-author">Posted on</span> <a href="https://shoesandcocktails.com/2010/03/11/transforming-hardware/" title="3:22 am" rel="bookmark"><span class="entry-date">March 11, 2010</span></a> <span class="by-author"><span class="sep">by</span> <span class="author vcard"><a class="url fn n" href="https://shoesandcocktails.com/author/missmojito/" title="View all posts by missmojito" rel="author">missmojito</a></span> </span><span class="comments-link"><span class="meta-sep">|</span> <a href="https://shoesandcocktails.com/2010/03/11/transforming-hardware/#respond">Leave a comment</a></span>
+			</div><!-- .entry-meta -->
+
+				<div class="entry-content">
+				<p>Every season of Project Runway features at least one episode that is vaguely reminiscent of a fashion school homework assignment. These challenges typically present the contestants with unconventional materials &#8211; flowers, maybe, or garbage bags &#8211; and task the designers with transforming those materials into something fashion-forward. Last Thursday&#8217;s episode was no different. Let loose in a hardware store for half an hour, the designers went to work turning metal, rope and plastic into sometimes-chic outfits. Here are the highlights.</p>
+<ul>
+<li>I love that, in addition to an outfit, the designers are tasked with creating a companion, stand-out accessory. My favorite was Maya&#8217;s fun, chic and totally current key necklace.</li>
+<li>The unconventional material challenge inevitably produces results that look futuristic or techno (see Mila&#8217;s armor-style get-up or Seth Aaron&#8217;s futuristic dress), so it&#8217;s always nice to see a softer side &#8211; and that&#8217;s what Anthony pulled out. Unfortunately, the judges were looking for more edge than Anthony had to offer.</li>
+<li>Emilio created a bikini. A string bikini. Made of washers and hot pink string. Michael Kors&#8217; label of &#8220;cheesy&#8221; was too kind.</li>
+<li>But even a taste-free string bikini was a greater success than Jesse&#8217;s Hershey&#8217;s-kiss-inspired, dirty-vacuum-bag reminiscent silver dress.</li>
+</ul>
+<p>Two thumbs up to Jay&#8217;s winner of an outfit. It might not be my favorite pick style-wise, but he truly transformed his hardware materials into a pair of slim and sleek striped pants and a bold, graphic top.</p>
+<p style="text-align:center;"><a href="https://shoesandcocktails.com/wp-content/uploads/2010/03/pants.jpg"><img data-attachment-id="4434" data-permalink="https://shoesandcocktails.com/2010/03/11/transforming-hardware/pants/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/03/pants.jpg" data-orig-size="1000,1260" data-comments-opened="1" data-image-title="pants" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/03/pants.jpg?w=500" loading="lazy" class="aligncenter size-medium wp-image-4434" title="pants" src="https://shoesandcocktails.com/wp-content/uploads/2010/03/pants.jpg?w=238&#038;h=300" alt="" width="238" height="300" srcset="https://shoesandcocktails.com/wp-content/uploads/2010/03/pants.jpg?w=238 238w, https://shoesandcocktails.com/wp-content/uploads/2010/03/pants.jpg?w=476 476w, https://shoesandcocktails.com/wp-content/uploads/2010/03/pants.jpg?w=119 119w" sizes="auto, (max-width: 238px) 100vw, 238px" /></a></p>
+<p>For my shoe pick, I might integrate that same stripe pattern from the pants into the footwear. The horizontal straps on <a href="http://www.shopsavannahs.com//system/search/product.asp?id=120&amp;c=220&amp;page=1&amp;rnum=40&amp;source=shopstyle" target="_blank">these Stella McCartney pumps</a> are certainly stripe-reminiscent, and the toe is actually a super sleek midnight blue.</p>
+<p style="text-align:center;"><a href="https://shoesandcocktails.com/wp-content/uploads/2010/03/stellas.jpg"><img data-attachment-id="4433" data-permalink="https://shoesandcocktails.com/2010/03/11/transforming-hardware/stellas/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/03/stellas.jpg" data-orig-size="459,512" data-comments-opened="1" data-image-title="Stellas" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/03/stellas.jpg?w=459" loading="lazy" class="aligncenter size-medium wp-image-4433" title="Stellas" src="https://shoesandcocktails.com/wp-content/uploads/2010/03/stellas.jpg?w=271&#038;h=300" alt=""   /></a></p>
+<p><em>Posted by Miss Mojito.</em></p>
+							</div><!-- .entry-content -->
+	
+			<div class="entry-info">
+				<p class="comments-link"><a href="https://shoesandcocktails.com/2010/03/11/transforming-hardware/#respond">Leave a comment</a></p>
+													<p class="cat-links">
+						<span class="entry-info-prep entry-info-prep-cat-links">Posted in</span> <a href="https://shoesandcocktails.com/category/shoes/" rel="category tag">shoes</a>					</p>
+								<p class="tag-links"><span class="entry-info-prep entry-info-prep-tag-links">Tagged</span> <a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" rel="tag">project runway shoe pairing</a></p>							</div><!-- .entry-info -->
+		</div><!-- #post-## -->
+
+		
+	
+
+
+			<div id="post-4310" class="post-4310 post type-post status-publish format-standard hentry category-shoes tag-converse tag-kids-shoes tag-michael-kors tag-project-runway-shoe-pairing tag-tory-burch">
+			<h2 class="entry-title"><a href="https://shoesandcocktails.com/2010/02/24/prs-fashion-for-the-family/" rel="bookmark">PR&#8217;s fashion for the&nbsp;family</a></h2>
+
+			<div class="entry-meta">
+				<span class="meta-prep meta-prep-author">Posted on</span> <a href="https://shoesandcocktails.com/2010/02/24/prs-fashion-for-the-family/" title="1:53 am" rel="bookmark"><span class="entry-date">February 24, 2010</span></a> <span class="by-author"><span class="sep">by</span> <span class="author vcard"><a class="url fn n" href="https://shoesandcocktails.com/author/msshoescocktails/" title="View all posts by msshoescocktails" rel="author">msshoescocktails</a></span> </span><span class="comments-link"><span class="meta-sep">|</span> <a href="https://shoesandcocktails.com/2010/02/24/prs-fashion-for-the-family/#respond">Leave a comment</a></span>
+			</div><!-- .entry-meta -->
+
+				<div class="entry-content">
+				<p>Last week&#8217;s <a href="http://www.mylifetime.com/shows/project-runway/project-runway-episodes/project-runway-season-7-episode-6" target="_blank">episode</a> of <strong>Project Runway</strong> wasn&#8217;t billed as a &#8220;mommy and me&#8221; matching clothing challenge, but nevertheless the designers were asked to create a fashionable children&#8217;s look as well as an adult companion piece.</p>
+<p>It wasn&#8217;t much of a surprise that <a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/seth-aaron-henderson" target="_blank">Seth Aaron</a>, who has a daughter close to the age of the child models, won (after all, he made a matching handbag for the little one&#8217;s outfit). It also wasn&#8217;t a shocker that <a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/janeane-marie-ceccanti" target="_blank">Janeane</a> was sent home (she&#8217;s been on shaky ground for weeks now, and Tim Gunn warned her that she was  rockin&#8217; too much Halloween in her look).</p>
+<p style="text-align:center;"><img data-attachment-id="4308" data-permalink="https://shoesandcocktails.com/2010/02/24/prs-fashion-for-the-family/pr7-ep6-seth/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep6-seth.jpg" data-orig-size="1000,1120" data-comments-opened="1" data-image-title="pr7-ep6-seth" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep6-seth.jpg?w=500" loading="lazy" class="aligncenter size-medium wp-image-4308" title="pr7-ep6-seth" src="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep6-seth.jpg?w=267&#038;h=300" alt="" width="267" height="300" srcset="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep6-seth.jpg?w=267 267w, https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep6-seth.jpg?w=534 534w, https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep6-seth.jpg?w=134 134w" sizes="auto, (max-width: 267px) 100vw, 267px" /><em>Seth Aaron&#8217;s winning little girl and big girl<br />
+outfits on Project Runway.</em></p>
+<p><a href="http://www.toryburch.com/toryburch/" target="_blank">Tory Burch</a> was guest judge, so it&#8217;s only appropriate to pair shoes from her line with the winning outfit. Her <a href="http://www.saksfifthavenue.com/main/ProductDetail.jsp?PRODUCT%3C%3Eprd_id=845524446245068&amp;FOLDER%3C%3Efolder_id=282574492716172&amp;ASSORTMENT%3C%3East_id=1408474395222441&amp;bmUID=1266769980982&amp;ev19=1:12" target="_blank">back-zip sandals</a>, with leather straps and a prominent back zip, have an edgy style that are a perfect match for Seth Aaron&#8217;s grown-up mod look (and his apparent love of infusing hardware in his designs).</p>
+<p style="text-align:left;"><a href="http://www.saksfifthavenue.com/main/ProductDetail.jsp?PRODUCT%3C%3Eprd_id=845524446245068&amp;FOLDER%3C%3Efolder_id=282574492716172&amp;ASSORTMENT%3C%3East_id=1408474395222441&amp;bmUID=1266769980982&amp;ev19=1:12" target="_blank"><img data-attachment-id="4309" data-permalink="https://shoesandcocktails.com/2010/02/24/prs-fashion-for-the-family/tb-pr/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/tb-pr.jpg" data-orig-size="493,299" data-comments-opened="1" data-image-title="TB-PR" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/tb-pr.jpg?w=493" loading="lazy" class="aligncenter size-medium wp-image-4309" title="TB-PR" src="https://shoesandcocktails.com/wp-content/uploads/2010/02/tb-pr.jpg?w=300&#038;h=181" alt="" width="300" height="181" srcset="https://shoesandcocktails.com/wp-content/uploads/2010/02/tb-pr.jpg?w=300 300w, https://shoesandcocktails.com/wp-content/uploads/2010/02/tb-pr.jpg?w=150 150w, https://shoesandcocktails.com/wp-content/uploads/2010/02/tb-pr.jpg 493w" sizes="auto, (max-width: 300px) 100vw, 300px" /></a>For the little girl&#8217;s look, Michael Kors&#8217; <a href="http://www.saksfifthavenue.com/main/ProductDetail.jsp?PRODUCT%3C%3Eprd_id=845524446230148&amp;FOLDER%3C%3Efolder_id=282574492713710&amp;ASSORTMENT%3C%3East_id=1408474395222441&amp;bmUID=1266771699857&amp;ev19=1:55" target="_blank">ballerina mary janes</a> with the oversized rhinestone could be a good fit for a proper young lady, but I can&#8217;t resist pairing <a href="http://www.saksfifthavenue.com/main/ProductDetail.jsp?PRODUCT%3C%3Eprd_id=845524446241453&amp;FOLDER%3C%3Efolder_id=282574492713710&amp;ASSORTMENT%3C%3East_id=1408474395222441&amp;bmUID=1266771902120&amp;RVL=true" target="_blank">pink converse sneakers</a> with the houndstooth hoodie (and especially after last week&#8217;s <a href="https://shoesandcocktails.com/2010/02/17/sc-for-baby/" target="_blank">S&amp;C for baby</a> post).</p>
+<p style="text-align:left;"><img data-attachment-id="4318" data-permalink="https://shoesandcocktails.com/2010/02/24/prs-fashion-for-the-family/kids-pr/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/kids-pr.jpg" data-orig-size="543,208" data-comments-opened="1" data-image-title="kids-PR" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/kids-pr.jpg?w=500" loading="lazy" class="aligncenter size-medium wp-image-4318" title="kids-PR" src="https://shoesandcocktails.com/wp-content/uploads/2010/02/kids-pr.jpg?w=300&#038;h=114" alt="" width="300" height="114" srcset="https://shoesandcocktails.com/wp-content/uploads/2010/02/kids-pr.jpg?w=300 300w, https://shoesandcocktails.com/wp-content/uploads/2010/02/kids-pr.jpg?w=150 150w, https://shoesandcocktails.com/wp-content/uploads/2010/02/kids-pr.jpg 543w" sizes="auto, (max-width: 300px) 100vw, 300px" /></p>
+<p style="text-align:left;">
+<p style="text-align:left;"><em>posted by Ms. S&amp;C</em></p>
+							</div><!-- .entry-content -->
+	
+			<div class="entry-info">
+				<p class="comments-link"><a href="https://shoesandcocktails.com/2010/02/24/prs-fashion-for-the-family/#respond">Leave a comment</a></p>
+													<p class="cat-links">
+						<span class="entry-info-prep entry-info-prep-cat-links">Posted in</span> <a href="https://shoesandcocktails.com/category/shoes/" rel="category tag">shoes</a>					</p>
+								<p class="tag-links"><span class="entry-info-prep entry-info-prep-tag-links">Tagged</span> <a href="https://shoesandcocktails.com/tag/converse/" rel="tag">converse</a>, <a href="https://shoesandcocktails.com/tag/kids-shoes/" rel="tag">kids shoes</a>, <a href="https://shoesandcocktails.com/tag/michael-kors/" rel="tag">michael kors</a>, <a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" rel="tag">project runway shoe pairing</a>, <a href="https://shoesandcocktails.com/tag/tory-burch/" rel="tag">tory burch</a></p>							</div><!-- .entry-info -->
+		</div><!-- #post-## -->
+
+		
+	
+
+
+			<div id="post-4296" class="post-4296 post type-post status-publish format-standard hentry category-shoes tag-project-runway-shoe-pairing">
+			<h2 class="entry-title"><a href="https://shoesandcocktails.com/2010/02/18/shoes-for-a-cover-shoot-pr-recap/" rel="bookmark">Shoes for a Cover Shoot: PR&nbsp;Recap</a></h2>
+
+			<div class="entry-meta">
+				<span class="meta-prep meta-prep-author">Posted on</span> <a href="https://shoesandcocktails.com/2010/02/18/shoes-for-a-cover-shoot-pr-recap/" title="1:23 pm" rel="bookmark"><span class="entry-date">February 18, 2010</span></a> <span class="by-author"><span class="sep">by</span> <span class="author vcard"><a class="url fn n" href="https://shoesandcocktails.com/author/missmojito/" title="View all posts by missmojito" rel="author">missmojito</a></span> </span><span class="comments-link"><span class="meta-sep">|</span> <a href="https://shoesandcocktails.com/2010/02/18/shoes-for-a-cover-shoot-pr-recap/#respond">Leave a comment</a></span>
+			</div><!-- .entry-meta -->
+
+				<div class="entry-content">
+				<p>The Season 7 cast of Project Runway really seems to be bringing their a-games to the catwalk. And the judges are seeing that they live up to their potential with some truly excellent challenges. This week? Design a cover look for Hedi Klum herself to sport on the April issue of Marie Claire. Here are the highs-and-lows of last week&#8217;s episode to gear us up for this evening&#8217;s showing:</p>
+<p>The contestants receive some guidance from the Marie Claire editor on how to create a cover look: focus on intricate details in the neckline; favor solids over prints; and don&#8217;t be afraid of color. <a href="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-jay-f.jpg"><img data-attachment-id="4297" data-permalink="https://shoesandcocktails.com/2010/02/18/shoes-for-a-cover-shoot-pr-recap/pr7-ep5-rtr-jay-f/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-jay-f.jpg" data-orig-size="69,87" data-comments-opened="1" data-image-title="pr7-ep5-rtr-jay-f" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-jay-f.jpg?w=69" loading="lazy" class="alignright size-full wp-image-4297" title="pr7-ep5-rtr-jay-f" src="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-jay-f.jpg?w=500" alt=""   /></a></p>
+<p>Some of my favorite looks didn&#8217;t even make it to the runway. Jay Nicolas&#8217; floaty gown is super chic and original.</p>
+<p><a href="https://shoesandcocktails.com/wp-content/uploads/2010/02/romper1.jpg"><img data-attachment-id="4299" data-permalink="https://shoesandcocktails.com/2010/02/18/shoes-for-a-cover-shoot-pr-recap/romper-2/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/romper1.jpg" data-orig-size="69,87" data-comments-opened="1" data-image-title="romper" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/romper1.jpg?w=69" loading="lazy" class="alignleft size-full wp-image-4299" title="romper" src="https://shoesandcocktails.com/wp-content/uploads/2010/02/romper1.jpg?w=500" alt=""   /></a>I&#8217;m surprisingly obsessed with Jonathan&#8217;s playful romper look. It certainly stands out from the other designs.</p>
+<ul>
+<li><a href="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-ben-f.jpg"></a></li>
+</ul>
+<p><a href="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-anna-f.jpg"><img data-attachment-id="4301" data-permalink="https://shoesandcocktails.com/2010/02/18/shoes-for-a-cover-shoot-pr-recap/pr7-ep5-rtr-anna-f/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-anna-f.jpg" data-orig-size="69,87" data-comments-opened="1" data-image-title="pr7-ep5-rtr-anna-f" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-anna-f.jpg?w=69" loading="lazy" class="alignleft size-full wp-image-4301" title="pr7-ep5-rtr-anna-f" src="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-anna-f.jpg?w=500" alt=""   /></a>The loser of the night is no surprise: shorts, a shapeless<a href="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-ben-f.jpg"><img data-attachment-id="4300" data-permalink="https://shoesandcocktails.com/2010/02/18/shoes-for-a-cover-shoot-pr-recap/pr7-ep5-rtr-ben-f/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-ben-f.jpg" data-orig-size="69,87" data-comments-opened="1" data-image-title="pr7-ep5-rtr-ben-f" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-ben-f.jpg?w=69" loading="lazy" class="alignright size-full wp-image-4300" title="pr7-ep5-rtr-ben-f" src="https://shoesandcocktails.com/wp-content/uploads/2010/02/pr7-ep5-rtr-ben-f.jpg?w=500" alt=""   /></a><br />
+tank and a vest do not a PR winner make. I love the second-runner-up, though. Ben&#8217;s butterfly-inspired colorblock dress is fresh and bright, and I&#8217;m a big fan of the shape.</p>
+<p>Anthony is the winner for his asymmetrical and brilliant blue cocktail dress. It&#8217;s totally fun and modern, but the shoes are a snooze-fest. Even though the focus of the cover will be on the dress, that&#8217;s no excuse to ignore footwear! My choice would be something a bit more colorful, like these purple Vince Camuto shoes over at <a href="http://piperlime.gap.com/browse/product.do?cid=43003&amp;vid=1&amp;pid=744132&amp;scid=744132012" target="_blank">Piperlime.com</a>.</p>
+<p><a href="https://shoesandcocktails.com/wp-content/uploads/2010/02/ep5winner.jpg"><img data-attachment-id="4302" data-permalink="https://shoesandcocktails.com/2010/02/18/shoes-for-a-cover-shoot-pr-recap/ep5winner/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/ep5winner.jpg" data-orig-size="440,576" data-comments-opened="1" data-image-title="ep5winner" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/ep5winner.jpg?w=440" loading="lazy" class="alignleft size-medium wp-image-4302" title="ep5winner" src="https://shoesandcocktails.com/wp-content/uploads/2010/02/ep5winner.jpg?w=229&#038;h=300" alt="" width="229" height="300" srcset="https://shoesandcocktails.com/wp-content/uploads/2010/02/ep5winner.jpg?w=229 229w, https://shoesandcocktails.com/wp-content/uploads/2010/02/ep5winner.jpg?w=115 115w, https://shoesandcocktails.com/wp-content/uploads/2010/02/ep5winner.jpg 440w" sizes="auto, (max-width: 229px) 100vw, 229px" /></a></p>
+<p><a href="https://shoesandcocktails.com/wp-content/uploads/2010/02/pl744132-01qlv01.jpg"><img data-attachment-id="4303" data-permalink="https://shoesandcocktails.com/2010/02/18/shoes-for-a-cover-shoot-pr-recap/pl744132-01qlv01/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/pl744132-01qlv01.jpg" data-orig-size="202,269" data-comments-opened="1" data-image-title="pl744132-01qlv01" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/02/pl744132-01qlv01.jpg?w=202" loading="lazy" class="alignright size-full wp-image-4303" title="pl744132-01qlv01" src="https://shoesandcocktails.com/wp-content/uploads/2010/02/pl744132-01qlv01.jpg?w=500" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/02/pl744132-01qlv01.jpg 202w, https://shoesandcocktails.com/wp-content/uploads/2010/02/pl744132-01qlv01.jpg?w=113&amp;h=150 113w" sizes="(max-width: 202px) 100vw, 202px" /></a></p>
+<p><em> </em></p>
+<p><em> </em></p>
+<p><em> </em></p>
+<p><em> </em></p>
+<p><em> </em></p>
+<p><em> </em></p>
+<p><em> </em></p>
+<p><em> </em></p>
+<p><em>Posted by Miss Mojito.</em></p>
+							</div><!-- .entry-content -->
+	
+			<div class="entry-info">
+				<p class="comments-link"><a href="https://shoesandcocktails.com/2010/02/18/shoes-for-a-cover-shoot-pr-recap/#respond">Leave a comment</a></p>
+													<p class="cat-links">
+						<span class="entry-info-prep entry-info-prep-cat-links">Posted in</span> <a href="https://shoesandcocktails.com/category/shoes/" rel="category tag">shoes</a>					</p>
+								<p class="tag-links"><span class="entry-info-prep entry-info-prep-tag-links">Tagged</span> <a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" rel="tag">project runway shoe pairing</a></p>							</div><!-- .entry-info -->
+		</div><!-- #post-## -->
+
+		
+	
+
+
+			<div id="post-4174" class="post-4174 post type-post status-publish format-standard hentry category-shoes tag-high-heels tag-project-runway-shoe-pairing">
+			<h2 class="entry-title"><a href="https://shoesandcocktails.com/2010/01/28/an-outfit-fit-for-a-potato/" rel="bookmark">An Outfit Fit for a&nbsp;Potato</a></h2>
+
+			<div class="entry-meta">
+				<span class="meta-prep meta-prep-author">Posted on</span> <a href="https://shoesandcocktails.com/2010/01/28/an-outfit-fit-for-a-potato/" title="2:10 am" rel="bookmark"><span class="entry-date">January 28, 2010</span></a> <span class="by-author"><span class="sep">by</span> <span class="author vcard"><a class="url fn n" href="https://shoesandcocktails.com/author/missmojito/" title="View all posts by missmojito" rel="author">missmojito</a></span> </span><span class="comments-link"><span class="meta-sep">|</span> <a href="https://shoesandcocktails.com/2010/01/28/an-outfit-fit-for-a-potato/#respond">Leave a comment</a></span>
+			</div><!-- .entry-meta -->
+
+				<div class="entry-content">
+				<p>It seems like the folks at <strong>Project Runway</strong> should have come up with the theme of <a href="http://www.mylifetime.com/shows/project-runway/project-runway-episodes/project-runway-season-7-episode-2" target="_blank">episode 2</a> ages ago. The challenge: turn a potato sack into a dress suitable for their models to wear to an upscale &#8220;industry event.&#8221; And boy, did the designers live up to the task! The vast majority of the bunch showed fabulous mixes of innovation and taste on last week&#8217;s runway.</p>
+<p>Miss Mojito has a confession to make. When I was just a tiny mojito, dreaming of what I wanted to be when I grew up, I spent several months convinced that I was destined to be a fashion designer. I&#8217;d sketch out designs of intricate, multi-layered dresses. Inevitably, one of those layers was always burlap. A particular favorite design when I was nine years old was a three-layer gown: a floor-length, satin, 0ne-shouldered dress, layered under a knee-length burlap dress layered under a burgundy velvet mini-dress. It might sound like a confusing nightmare now, but to my nine-year-old mind it was fashion heaven.</p>
+<p>Needless to say I was delighted to see burlap make its way into the equation for this Project Runway episode. And I was pretty floored by the results! Here are some highlights and lowlights.</p>
+<ul>
+<li>Several designers dyed their burlap with fantastic results. This is a technique we don&#8217;t get to see too often on PR, so it was fun to see the results.<a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/amy-sarabi" target="_blank"><img data-attachment-id="4175" data-permalink="https://shoesandcocktails.com/2010/01/28/an-outfit-fit-for-a-potato/burlap/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/01/burlap.jpg" data-orig-size="69,87" data-comments-opened="1" data-image-title="burlap" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/01/burlap.jpg?w=69" loading="lazy" class="alignright size-full wp-image-4175" title="burlap" src="https://shoesandcocktails.com/wp-content/uploads/2010/01/burlap.jpg?w=500" alt=""   /></a></li>
+<li>I was surprised at how burlap can be at once fluid and structured. The runner-up winner, Amy, showcased an impressive mix of both, in an outfit that played up the organic side of the fabric. I love the burned look of the hemline.</li>
+<li>The episodes are always more satisfying to me when there&#8217;s an actual client to please, not just the judges. A client with demands and preferences adds a small touch of reality to the challenges.</li>
+<li>Lauren Hutton is a sophisticated treat of a judge. What an icon!<a href="http://www.mylifetime.com/shows/project-runway/project-runway-designers/jay-nicolas-sario" target="_blank"><img data-attachment-id="4179" data-permalink="https://shoesandcocktails.com/2010/01/28/an-outfit-fit-for-a-potato/jaynicholas-2/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/01/jaynicholas1.jpg" data-orig-size="1000,1293" data-comments-opened="1" data-image-title="JayNicholas" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/01/jaynicholas1.jpg?w=500" loading="lazy" class="alignright size-medium wp-image-4179" title="JayNicholas" src="https://shoesandcocktails.com/wp-content/uploads/2010/01/jaynicholas1.jpg?w=232&#038;h=300" alt=""   srcset="https://shoesandcocktails.com/wp-content/uploads/2010/01/jaynicholas1.jpg?w=232 232w, https://shoesandcocktails.com/wp-content/uploads/2010/01/jaynicholas1.jpg?w=209 209w, https://shoesandcocktails.com/wp-content/uploads/2010/01/jaynicholas1.jpg?w=418 418w, https://shoesandcocktails.com/wp-content/uploads/2010/01/jaynicholas1.jpg?w=116 116w" sizes="(max-width: 209px) 100vw, 209px" /></a></li>
+</ul>
+<p>Designer Jay Nicolas is the winner, and you could have seen it coming from a mile away. While his design isn&#8217;t necessarily innovative in terms of color or silhouette, it&#8217;s a supremely chic creation that looks much more expensive than it actually is.<img data-attachment-id="4181" data-permalink="https://shoesandcocktails.com/2010/01/28/an-outfit-fit-for-a-potato/yellowshoes-2/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/01/yellowshoes1.jpg" data-orig-size="520,693" data-comments-opened="1" data-image-title="yellowshoes" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/01/yellowshoes1.jpg?w=500" loading="lazy" class="alignleft size-medium wp-image-4181" title="yellowshoes" src="https://shoesandcocktails.com/wp-content/uploads/2010/01/yellowshoes1.jpg?w=247&#038;h=300" alt=""   /></p>
+<p>For a shoe pairing, I&#8217;d play up the mini-nature of the dress with a pair of sky-high heels. And since this design is a safe black, it might be fun to play with some color in the shoes.</p>
+<p>These electric yellow suede platform <a href="http://piperlime.gap.com/browse/product.do?cid=43003&amp;vid=1&amp;pid=763819&amp;scid=763819002" target="_blank">pumps by Elizabeth and James</a> (a brand of the Olsen twin fame) would be my first choice.</p>
+<p><img data-attachment-id="4182" data-permalink="https://shoesandcocktails.com/2010/01/28/an-outfit-fit-for-a-potato/blueshoes/" data-orig-file="https://shoesandcocktails.com/wp-content/uploads/2010/01/blueshoes.jpg" data-orig-size="140,140" data-comments-opened="1" data-image-title="blueshoes" data-image-description="" data-image-caption="" data-large-file="https://shoesandcocktails.com/wp-content/uploads/2010/01/blueshoes.jpg?w=140" loading="lazy" class="size-full wp-image-4182 alignright" title="blueshoes" src="https://shoesandcocktails.com/wp-content/uploads/2010/01/blueshoes.jpg?w=500" alt=""   /></p>
+<p>But, $350 not being in the mojito shoe budget, a vibrant blue in a more reasonable price range would be an excellent alternative. I like these <a href="http://www.endless.com/Womens-Shoes-Pumps/s/ref=topnav_sd_pumps_gw/192-9791668-8947136?ie=UTF8&amp;node=242321011&amp;pf_rd_r=1WYKGMC0206DNRNERR1Q&amp;pf_rd_m=AF16NM0QF9TKW&amp;pf_rd_t=101&amp;pf_rd_i=homepage&amp;pf_rd_p=51276082&amp;pf_rd_s=headernav#__colors=519115011|519129011&amp;size=40&amp;dept=242321011&amp;node=242321011&amp;nodes=242321011&amp;sort=shoesbrowserel2&amp;tag=sr_nr_col_519115011" target="_blank">Steve Madden&#8217;s</a> with floral detail.</p>
+<p><em> </em></p>
+<p><em> </em></p>
+<p><em> </em></p>
+<p><em>Posted by Miss Mojito.</em></p>
+							</div><!-- .entry-content -->
+	
+			<div class="entry-info">
+				<p class="comments-link"><a href="https://shoesandcocktails.com/2010/01/28/an-outfit-fit-for-a-potato/#respond">Leave a comment</a></p>
+													<p class="cat-links">
+						<span class="entry-info-prep entry-info-prep-cat-links">Posted in</span> <a href="https://shoesandcocktails.com/category/shoes/" rel="category tag">shoes</a>					</p>
+								<p class="tag-links"><span class="entry-info-prep entry-info-prep-tag-links">Tagged</span> <a href="https://shoesandcocktails.com/tag/high-heels/" rel="tag">high heels</a>, <a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" rel="tag">project runway shoe pairing</a></p>							</div><!-- .entry-info -->
+		</div><!-- #post-## -->
+
+		
+	
+
+				<div id="nav-below" class="navigation">
+					<div class="nav-previous"><a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/page/2/" ><span class="meta-nav">&larr;</span> Older posts</a></div>
+					<div class="nav-next"></div>
+				</div><!-- #nav-below -->
+	</div><!-- #content -->
+</div><!-- #content-container -->
+
+
+		
+		<div id="primary" class="widget-area" role="complementary">
+					<ul class="xoxo">
+
+			<li id="text-179591651" class="widget-container widget_text"><h3 class="widget-title">About Shoes &#038; Cocktails</h3>			<div class="textwidget">The blog dedicated to shoes, cocktails, and things related was created by Ms. Shoes &amp; Cocktails, a Washington, DC area resident, who lives with her husband and dogs, and is surrounded by friends with good taste and a weakness for cocktails. Miss Mojito also joins Ms. S&amp;C as a contributor. Miss M is from Richmond, VA, and lives and breathes for the delightful Cuban cocktail from which she borrows her name.</div>
+		</li><li id="twitter-389507881" class="widget-container widget_twitter"><h3 class="widget-title"><a href='http://twitter.com/shoescocktails'>Follow Ms. S&amp;C on Twitter</a></h3><a class="twitter-timeline" data-height="600" data-dnt="true" href="https://twitter.com/shoescocktails">Tweets by shoescocktails</a></li>
+		<li id="recent-posts-2" class="widget-container widget_recent_entries">
+		<h3 class="widget-title">Recent Posts</h3>
+		<ul>
+											<li>
+					<a href="https://shoesandcocktails.com/2022/02/18/grandma-chic-florals-%f0%9f%92%90/">Grandma (chic) florals&nbsp;💐</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2022/02/06/sweater-vesting/">Sweater vesting</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2022/01/31/ms-sc-is-back/">Ms. S&amp;C is&nbsp;back</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2012/12/28/on-the-receiving-end/">On the receiving&nbsp;end</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2012/12/19/sc-gifts-reading-material/">S&amp;C Gifts: reading&nbsp;material</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2012/11/26/happy-vegan-thanksgiving/">Happy [Vegan] Thanksgiving</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2012/11/20/perfectly-ordinary/">Perfectly ordinary</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2012/09/17/a-beer-drinkers-holiday/">A beer drinker&#8217;s&nbsp;holiday</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2012/02/12/love-means/">Love means</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2012/01/20/happy-healthy-new-year/">Happy healthy new&nbsp;year</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2011/11/29/happiness-awaits/">Happiness awaits</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2011/10/07/savasana/">Savasana</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2011/09/21/at-a-loss-for-shoes/">At a loss for&nbsp;shoes</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2011/09/04/how-to-end-summer/">How to end&nbsp;summer</a>
+									</li>
+											<li>
+					<a href="https://shoesandcocktails.com/2011/09/03/fall-favorites-dresses/">Fall favorites: dresses</a>
+									</li>
+					</ul>
+
+		</li><li id="categories-268347131" class="widget-container widget_categories"><h3 class="widget-title">Categories</h3>
+			<ul>
+					<li class="cat-item cat-item-23940784"><a href="https://shoesandcocktails.com/category/cocktail-type/">cocktail type</a>
+<ul class='children'>
+	<li class="cat-item cat-item-1043300"><a href="https://shoesandcocktails.com/category/cocktail-type/fizz/">fizz</a>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-9960136"><a href="https://shoesandcocktails.com/category/cocktail-related/">cocktail-related</a>
+</li>
+	<li class="cat-item cat-item-5412"><a href="https://shoesandcocktails.com/category/cocktails/">cocktails</a>
+<ul class='children'>
+	<li class="cat-item cat-item-10685029"><a href="https://shoesandcocktails.com/category/cocktails/fallwinter-cocktails/">fall/winter cocktails</a>
+</li>
+	<li class="cat-item cat-item-18611"><a href="https://shoesandcocktails.com/category/cocktails/non-alcoholic/">non-alcoholic</a>
+</li>
+	<li class="cat-item cat-item-10074490"><a href="https://shoesandcocktails.com/category/cocktails/springsummer-cocktails/">spring/summer cocktails</a>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-3737"><a href="https://shoesandcocktails.com/category/fashion/">fashion</a>
+</li>
+	<li class="cat-item cat-item-22788671"><a href="https://shoesandcocktails.com/category/sc-categories/">S&amp;C categories</a>
+<ul class='children'>
+	<li class="cat-item cat-item-238043"><a href="https://shoesandcocktails.com/category/sc-categories/advice-column/">advice column</a>
+</li>
+	<li class="cat-item cat-item-10378"><a href="https://shoesandcocktails.com/category/sc-categories/alerts/">alerts</a>
+</li>
+	<li class="cat-item cat-item-9076"><a href="https://shoesandcocktails.com/category/sc-categories/diversion/">diversion</a>
+</li>
+	<li class="cat-item cat-item-22376"><a href="https://shoesandcocktails.com/category/sc-categories/exclusive/">exclusive</a>
+</li>
+	<li class="cat-item cat-item-18"><a href="https://shoesandcocktails.com/category/sc-categories/music/">music</a>
+</li>
+	<li class="cat-item cat-item-204473"><a href="https://shoesandcocktails.com/category/sc-categories/reader-mail/">reader mail</a>
+</li>
+	<li class="cat-item cat-item-6696"><a href="https://shoesandcocktails.com/category/sc-categories/spotted/">spotted</a>
+</li>
+	<li class="cat-item cat-item-219115"><a href="https://shoesandcocktails.com/category/sc-categories/test-kitchen/">test kitchen</a>
+</li>
+	<li class="cat-item cat-item-55787"><a href="https://shoesandcocktails.com/category/sc-categories/three-things/">three things</a>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-17245"><a href="https://shoesandcocktails.com/category/shoes/">shoes</a>
+</li>
+	<li class="cat-item cat-item-2682"><a href="https://shoesandcocktails.com/category/spirits/">spirits</a>
+<ul class='children'>
+	<li class="cat-item cat-item-27622376"><a href="https://shoesandcocktails.com/category/spirits/aperol-spirits/">aperol</a>
+</li>
+	<li class="cat-item cat-item-6137548"><a href="https://shoesandcocktails.com/category/spirits/apple-brandy/">apple brandy</a>
+</li>
+	<li class="cat-item cat-item-1917"><a href="https://shoesandcocktails.com/category/spirits/beer/">beer</a>
+</li>
+	<li class="cat-item cat-item-399614"><a href="https://shoesandcocktails.com/category/spirits/benedictine/">benedictine</a>
+</li>
+	<li class="cat-item cat-item-38479"><a href="https://shoesandcocktails.com/category/spirits/bourbon/">bourbon</a>
+</li>
+	<li class="cat-item cat-item-257987"><a href="https://shoesandcocktails.com/category/spirits/cachaca/">cachaca</a>
+</li>
+	<li class="cat-item cat-item-528187"><a href="https://shoesandcocktails.com/category/spirits/campari/">campari</a>
+</li>
+	<li class="cat-item cat-item-32474106"><a href="https://shoesandcocktails.com/category/spirits/champagne-spirits/">champagne</a>
+</li>
+	<li class="cat-item cat-item-7217610"><a href="https://shoesandcocktails.com/category/spirits/cherry-liqueur/">cherry liqueur</a>
+</li>
+	<li class="cat-item cat-item-574863"><a href="https://shoesandcocktails.com/category/spirits/cognac/">cognac</a>
+</li>
+	<li class="cat-item cat-item-1342764"><a href="https://shoesandcocktails.com/category/spirits/cointreau/">cointreau</a>
+</li>
+	<li class="cat-item cat-item-2516150"><a href="https://shoesandcocktails.com/category/spirits/dark-rum/">dark rum</a>
+</li>
+	<li class="cat-item cat-item-4988758"><a href="https://shoesandcocktails.com/category/spirits/dimmi/">dimmi</a>
+</li>
+	<li class="cat-item cat-item-996182"><a href="https://shoesandcocktails.com/category/spirits/galliano/">galliano</a>
+</li>
+	<li class="cat-item cat-item-987"><a href="https://shoesandcocktails.com/category/spirits/gin/">gin</a>
+</li>
+	<li class="cat-item cat-item-2180176"><a href="https://shoesandcocktails.com/category/spirits/lillet/">lillet</a>
+</li>
+	<li class="cat-item cat-item-2792081"><a href="https://shoesandcocktails.com/category/spirits/pernod/">pernod</a>
+</li>
+	<li class="cat-item cat-item-1366768"><a href="https://shoesandcocktails.com/category/spirits/pimms/">pimms</a>
+</li>
+	<li class="cat-item cat-item-507049"><a href="https://shoesandcocktails.com/category/spirits/sake/">sake</a>
+</li>
+	<li class="cat-item cat-item-990"><a href="https://shoesandcocktails.com/category/spirits/scotch/">scotch</a>
+</li>
+	<li class="cat-item cat-item-916407"><a href="https://shoesandcocktails.com/category/spirits/st-germain/">st germain</a>
+</li>
+	<li class="cat-item cat-item-4186928"><a href="https://shoesandcocktails.com/category/spirits/sweet-vermouth/">sweet vermouth</a>
+</li>
+	<li class="cat-item cat-item-10369246"><a href="https://shoesandcocktails.com/category/spirits/tequila-spirits/">tequila</a>
+</li>
+	<li class="cat-item cat-item-485671"><a href="https://shoesandcocktails.com/category/spirits/vermouth/">vermouth</a>
+</li>
+	<li class="cat-item cat-item-988"><a href="https://shoesandcocktails.com/category/spirits/vodka/">vodka</a>
+</li>
+	<li class="cat-item cat-item-985"><a href="https://shoesandcocktails.com/category/spirits/whiskey/">whiskey</a>
+</li>
+	<li class="cat-item cat-item-1401433"><a href="https://shoesandcocktails.com/category/spirits/white-rum/">white rum</a>
+</li>
+	<li class="cat-item cat-item-814"><a href="https://shoesandcocktails.com/category/spirits/wine/">wine</a>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-1"><a href="https://shoesandcocktails.com/category/uncategorized/">Uncategorized</a>
+</li>
+			</ul>
+
+			</li><li id="wp_tag_cloud-2" class="widget-container wp_widget_tag_cloud"><h3 class="widget-title"></h3><a href="https://shoesandcocktails.com/tag/a-different-kind-of-sports-drink/" class="tag-cloud-link tag-link-9253433 tag-link-position-1" style="font-size: 8pt;" aria-label="a different kind of sports drink (3 items)">a different kind of sports drink</a>
+<a href="https://shoesandcocktails.com/tag/agave-nectar/" class="tag-cloud-link tag-link-494953 tag-link-position-2" style="font-size: 13.104166666667pt;" aria-label="agave nectar (8 items)">agave nectar</a>
+<a href="https://shoesandcocktails.com/tag/anthropologie/" class="tag-cloud-link tag-link-134008 tag-link-position-3" style="font-size: 11.645833333333pt;" aria-label="Anthropologie (6 items)">Anthropologie</a>
+<a href="https://shoesandcocktails.com/tag/banana-republic/" class="tag-cloud-link tag-link-316212 tag-link-position-4" style="font-size: 9.4583333333333pt;" aria-label="banana republic (4 items)">banana republic</a>
+<a href="https://shoesandcocktails.com/tag/bargains/" class="tag-cloud-link tag-link-16545 tag-link-position-5" style="font-size: 14.416666666667pt;" aria-label="bargains (10 items)">bargains</a>
+<a href="https://shoesandcocktails.com/tag/beer/" class="tag-cloud-link tag-link-1917 tag-link-position-6" style="font-size: 11.645833333333pt;" aria-label="beer (6 items)">beer</a>
+<a href="https://shoesandcocktails.com/tag/booties/" class="tag-cloud-link tag-link-170323 tag-link-position-7" style="font-size: 15.4375pt;" aria-label="booties (12 items)">booties</a>
+<a href="https://shoesandcocktails.com/tag/boots/" class="tag-cloud-link tag-link-18893 tag-link-position-8" style="font-size: 17.1875pt;" aria-label="boots (16 items)">boots</a>
+<a href="https://shoesandcocktails.com/tag/bringing-back-old-school-cocktails/" class="tag-cloud-link tag-link-9253430 tag-link-position-9" style="font-size: 10.625pt;" aria-label="bringing back old-school cocktails (5 items)">bringing back old-school cocktails</a>
+<a href="https://shoesandcocktails.com/tag/champagne-goes-with-everything/" class="tag-cloud-link tag-link-9960011 tag-link-position-10" style="font-size: 18.5pt;" aria-label="champagne goes with everything (20 items)">champagne goes with everything</a>
+<a href="https://shoesandcocktails.com/tag/christian-louboutin/" class="tag-cloud-link tag-link-485940 tag-link-position-11" style="font-size: 15.4375pt;" aria-label="christian louboutin (12 items)">christian louboutin</a>
+<a href="https://shoesandcocktails.com/tag/dessert-cocktail/" class="tag-cloud-link tag-link-31321712 tag-link-position-12" style="font-size: 9.4583333333333pt;" aria-label="dessert cocktail (4 items)">dessert cocktail</a>
+<a href="https://shoesandcocktails.com/tag/drinking-during-the-day/" class="tag-cloud-link tag-link-9253431 tag-link-position-13" style="font-size: 15.4375pt;" aria-label="drinking during the day (12 items)">drinking during the day</a>
+<a href="https://shoesandcocktails.com/tag/drinking-for-research/" class="tag-cloud-link tag-link-11284708 tag-link-position-14" style="font-size: 9.4583333333333pt;" aria-label="drinking for research (4 items)">drinking for research</a>
+<a href="https://shoesandcocktails.com/tag/environmentally-friendly/" class="tag-cloud-link tag-link-721400 tag-link-position-15" style="font-size: 12.375pt;" aria-label="environmentally-friendly (7 items)">environmentally-friendly</a>
+<a href="https://shoesandcocktails.com/tag/exotic-print-shoes/" class="tag-cloud-link tag-link-10280669 tag-link-position-16" style="font-size: 13.104166666667pt;" aria-label="exotic print shoes (8 items)">exotic print shoes</a>
+<a href="https://shoesandcocktails.com/tag/fall-2008/" class="tag-cloud-link tag-link-2019480 tag-link-position-17" style="font-size: 11.645833333333pt;" aria-label="fall 2008 (6 items)">fall 2008</a>
+<a href="https://shoesandcocktails.com/tag/fall-2009/" class="tag-cloud-link tag-link-8101645 tag-link-position-18" style="font-size: 11.645833333333pt;" aria-label="fall 2009 (6 items)">fall 2009</a>
+<a href="https://shoesandcocktails.com/tag/fall-2010/" class="tag-cloud-link tag-link-13276290 tag-link-position-19" style="font-size: 13.104166666667pt;" aria-label="fall 2010 (8 items)">fall 2010</a>
+<a href="https://shoesandcocktails.com/tag/fashion-pioneers/" class="tag-cloud-link tag-link-9306257 tag-link-position-20" style="font-size: 11.645833333333pt;" aria-label="fashion pioneers (6 items)">fashion pioneers</a>
+<a href="https://shoesandcocktails.com/tag/flats/" class="tag-cloud-link tag-link-18889 tag-link-position-21" style="font-size: 11.645833333333pt;" aria-label="flats (6 items)">flats</a>
+<a href="https://shoesandcocktails.com/tag/flavored-ice-cubes/" class="tag-cloud-link tag-link-7580663 tag-link-position-22" style="font-size: 10.625pt;" aria-label="flavored ice cubes (5 items)">flavored ice cubes</a>
+<a href="https://shoesandcocktails.com/tag/floral-print-shoes/" class="tag-cloud-link tag-link-9652798 tag-link-position-23" style="font-size: 9.4583333333333pt;" aria-label="floral print shoes (4 items)">floral print shoes</a>
+<a href="https://shoesandcocktails.com/tag/for-a-good-cause/" class="tag-cloud-link tag-link-4424289 tag-link-position-24" style="font-size: 9.4583333333333pt;" aria-label="for a good cause (4 items)">for a good cause</a>
+<a href="https://shoesandcocktails.com/tag/friends/" class="tag-cloud-link tag-link-677 tag-link-position-25" style="font-size: 12.375pt;" aria-label="friends (7 items)">friends</a>
+<a href="https://shoesandcocktails.com/tag/fruity-cocktails/" class="tag-cloud-link tag-link-9426892 tag-link-position-26" style="font-size: 9.4583333333333pt;" aria-label="fruity cocktails (4 items)">fruity cocktails</a>
+<a href="https://shoesandcocktails.com/tag/gift-ideas/" class="tag-cloud-link tag-link-7792 tag-link-position-27" style="font-size: 11.645833333333pt;" aria-label="gift ideas (6 items)">gift ideas</a>
+<a href="https://shoesandcocktails.com/tag/good-cocktails-in-dc/" class="tag-cloud-link tag-link-10885928 tag-link-position-28" style="font-size: 16.020833333333pt;" aria-label="good cocktails in DC (13 items)">good cocktails in DC</a>
+<a href="https://shoesandcocktails.com/tag/good-cocktails-in-nyc/" class="tag-cloud-link tag-link-12282315 tag-link-position-29" style="font-size: 11.645833333333pt;" aria-label="good cocktails in NYC (6 items)">good cocktails in NYC</a>
+<a href="https://shoesandcocktails.com/tag/high-heels/" class="tag-cloud-link tag-link-588875 tag-link-position-30" style="font-size: 16.75pt;" aria-label="high heels (15 items)">high heels</a>
+<a href="https://shoesandcocktails.com/tag/holidays/" class="tag-cloud-link tag-link-4325 tag-link-position-31" style="font-size: 19.083333333333pt;" aria-label="holidays (22 items)">holidays</a>
+<a href="https://shoesandcocktails.com/tag/im-funnier-when-i-drink/" class="tag-cloud-link tag-link-9249359 tag-link-position-32" style="font-size: 13.104166666667pt;" aria-label="I&#039;m funnier when I drink (8 items)">I&#039;m funnier when I drink</a>
+<a href="https://shoesandcocktails.com/tag/if-you-are-wearing-this-then-youre-probably-drinking-a/" class="tag-cloud-link tag-link-9253435 tag-link-position-33" style="font-size: 10.625pt;" aria-label="if you are wearing this then you&#039;re probably drinking a (5 items)">if you are wearing this then you&#039;re probably drinking a</a>
+<a href="https://shoesandcocktails.com/tag/infused-simple-syrup/" class="tag-cloud-link tag-link-13478093 tag-link-position-34" style="font-size: 13.833333333333pt;" aria-label="infused simple syrup (9 items)">infused simple syrup</a>
+<a href="https://shoesandcocktails.com/tag/is-it-cocktail-hour-yet/" class="tag-cloud-link tag-link-10886578 tag-link-position-35" style="font-size: 9.4583333333333pt;" aria-label="is it cocktail hour yet? (4 items)">is it cocktail hour yet?</a>
+<a href="https://shoesandcocktails.com/tag/jcrew/" class="tag-cloud-link tag-link-266384 tag-link-position-36" style="font-size: 13.833333333333pt;" aria-label="j.crew (9 items)">j.crew</a>
+<a href="https://shoesandcocktails.com/tag/kate-spade/" class="tag-cloud-link tag-link-346178 tag-link-position-37" style="font-size: 11.645833333333pt;" aria-label="kate spade (6 items)">kate spade</a>
+<a href="https://shoesandcocktails.com/tag/lake-trip/" class="tag-cloud-link tag-link-37188737 tag-link-position-38" style="font-size: 11.645833333333pt;" aria-label="lake trip (6 items)">lake trip</a>
+<a href="https://shoesandcocktails.com/tag/latest-news-in-cocktails/" class="tag-cloud-link tag-link-9652800 tag-link-position-39" style="font-size: 13.833333333333pt;" aria-label="latest news in cocktails (9 items)">latest news in cocktails</a>
+<a href="https://shoesandcocktails.com/tag/latest-news-in-footwear/" class="tag-cloud-link tag-link-9652799 tag-link-position-40" style="font-size: 15pt;" aria-label="latest news in footwear (11 items)">latest news in footwear</a>
+<a href="https://shoesandcocktails.com/tag/margarita/" class="tag-cloud-link tag-link-129929 tag-link-position-41" style="font-size: 9.4583333333333pt;" aria-label="margarita (4 items)">margarita</a>
+<a href="https://shoesandcocktails.com/tag/martini/" class="tag-cloud-link tag-link-141375 tag-link-position-42" style="font-size: 9.4583333333333pt;" aria-label="martini (4 items)">martini</a>
+<a href="https://shoesandcocktails.com/tag/maybe-i-have-image-issues/" class="tag-cloud-link tag-link-9249357 tag-link-position-43" style="font-size: 8pt;" aria-label="maybe I have image issues (3 items)">maybe I have image issues</a>
+<a href="https://shoesandcocktails.com/tag/mocktails/" class="tag-cloud-link tag-link-931809 tag-link-position-44" style="font-size: 9.4583333333333pt;" aria-label="mocktails (4 items)">mocktails</a>
+<a href="https://shoesandcocktails.com/tag/nine-west/" class="tag-cloud-link tag-link-907134 tag-link-position-45" style="font-size: 14.416666666667pt;" aria-label="nine west (10 items)">nine west</a>
+<a href="https://shoesandcocktails.com/tag/oxfords/" class="tag-cloud-link tag-link-2348944 tag-link-position-46" style="font-size: 9.4583333333333pt;" aria-label="oxfords (4 items)">oxfords</a>
+<a href="https://shoesandcocktails.com/tag/peep-toe-pumps/" class="tag-cloud-link tag-link-4180602 tag-link-position-47" style="font-size: 13.104166666667pt;" aria-label="peep-toe pumps (8 items)">peep-toe pumps</a>
+<a href="https://shoesandcocktails.com/tag/pimms-cup/" class="tag-cloud-link tag-link-7304921 tag-link-position-48" style="font-size: 9.4583333333333pt;" aria-label="pimm&#039;s cup (4 items)">pimm&#039;s cup</a>
+<a href="https://shoesandcocktails.com/tag/platforms/" class="tag-cloud-link tag-link-9552 tag-link-position-49" style="font-size: 10.625pt;" aria-label="platforms (5 items)">platforms</a>
+<a href="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" class="tag-cloud-link tag-link-9584646 tag-link-position-50" style="font-size: 22pt;" aria-label="project runway shoe pairing (35 items)">project runway shoe pairing</a>
+<a href="https://shoesandcocktails.com/tag/punch/" class="tag-cloud-link tag-link-143240 tag-link-position-51" style="font-size: 13.833333333333pt;" aria-label="punch (9 items)">punch</a>
+<a href="https://shoesandcocktails.com/tag/pure-elegance/" class="tag-cloud-link tag-link-9306428 tag-link-position-52" style="font-size: 13.104166666667pt;" aria-label="pure elegance (8 items)">pure elegance</a>
+<a href="https://shoesandcocktails.com/tag/red-wine/" class="tag-cloud-link tag-link-18118 tag-link-position-53" style="font-size: 9.4583333333333pt;" aria-label="red wine (4 items)">red wine</a>
+<a href="https://shoesandcocktails.com/tag/sc-advice-column/" class="tag-cloud-link tag-link-10886392 tag-link-position-54" style="font-size: 9.4583333333333pt;" aria-label="S&amp;C advice column (4 items)">S&amp;C advice column</a>
+<a href="https://shoesandcocktails.com/tag/sc-alerts/" class="tag-cloud-link tag-link-10420824 tag-link-position-55" style="font-size: 13.833333333333pt;" aria-label="S&amp;C alerts (9 items)">S&amp;C alerts</a>
+<a href="https://shoesandcocktails.com/tag/sc-diversion/" class="tag-cloud-link tag-link-10792470 tag-link-position-56" style="font-size: 14.416666666667pt;" aria-label="S&amp;C diversion (10 items)">S&amp;C diversion</a>
+<a href="https://shoesandcocktails.com/tag/sc-exclusive/" class="tag-cloud-link tag-link-13462306 tag-link-position-57" style="font-size: 10.625pt;" aria-label="s&amp;c exclusive (5 items)">s&amp;c exclusive</a>
+<a href="https://shoesandcocktails.com/tag/sc-music/" class="tag-cloud-link tag-link-11476485 tag-link-position-58" style="font-size: 11.645833333333pt;" aria-label="S&amp;C music (6 items)">S&amp;C music</a>
+<a href="https://shoesandcocktails.com/tag/sc-on-the-road/" class="tag-cloud-link tag-link-12366076 tag-link-position-59" style="font-size: 18.208333333333pt;" aria-label="S&amp;C on the road (19 items)">S&amp;C on the road</a>
+<a href="https://shoesandcocktails.com/tag/sc-wish-list/" class="tag-cloud-link tag-link-11143185 tag-link-position-60" style="font-size: 16.75pt;" aria-label="S&amp;C wish list (15 items)">S&amp;C wish list</a>
+<a href="https://shoesandcocktails.com/tag/sandals/" class="tag-cloud-link tag-link-182101 tag-link-position-61" style="font-size: 16.020833333333pt;" aria-label="sandals (13 items)">sandals</a>
+<a href="https://shoesandcocktails.com/tag/seen-elsewhere/" class="tag-cloud-link tag-link-546627 tag-link-position-62" style="font-size: 16.75pt;" aria-label="seen elsewhere (15 items)">seen elsewhere</a>
+<a href="https://shoesandcocktails.com/tag/serendipity/" class="tag-cloud-link tag-link-18151 tag-link-position-63" style="font-size: 8pt;" aria-label="serendipity (3 items)">serendipity</a>
+<a href="https://shoesandcocktails.com/tag/shoes-and-drinks-for-every-occasion/" class="tag-cloud-link tag-link-9426748 tag-link-position-64" style="font-size: 14.416666666667pt;" aria-label="shoes and drinks for every occasion (10 items)">shoes and drinks for every occasion</a>
+<a href="https://shoesandcocktails.com/tag/shoes-i-cant-afford/" class="tag-cloud-link tag-link-9582713 tag-link-position-65" style="font-size: 18.5pt;" aria-label="shoes I can&#039;t afford (20 items)">shoes I can&#039;t afford</a>
+<a href="https://shoesandcocktails.com/tag/slingbacks/" class="tag-cloud-link tag-link-176539 tag-link-position-66" style="font-size: 10.625pt;" aria-label="slingbacks (5 items)">slingbacks</a>
+<a href="https://shoesandcocktails.com/tag/speakeasy-style/" class="tag-cloud-link tag-link-15107791 tag-link-position-67" style="font-size: 9.4583333333333pt;" aria-label="speakeasy-style (4 items)">speakeasy-style</a>
+<a href="https://shoesandcocktails.com/tag/spring-2009/" class="tag-cloud-link tag-link-6210027 tag-link-position-68" style="font-size: 9.4583333333333pt;" aria-label="spring 2009 (4 items)">spring 2009</a>
+<a href="https://shoesandcocktails.com/tag/tomato-cocktails/" class="tag-cloud-link tag-link-9935977 tag-link-position-69" style="font-size: 9.4583333333333pt;" aria-label="tomato cocktails (4 items)">tomato cocktails</a>
+<a href="https://shoesandcocktails.com/tag/top-chef-drink-pairing/" class="tag-cloud-link tag-link-13457945 tag-link-position-70" style="font-size: 21.416666666667pt;" aria-label="top chef drink pairing (32 items)">top chef drink pairing</a>
+<a href="https://shoesandcocktails.com/tag/tory-burch/" class="tag-cloud-link tag-link-1187043 tag-link-position-71" style="font-size: 9.4583333333333pt;" aria-label="tory burch (4 items)">tory burch</a>
+<a href="https://shoesandcocktails.com/tag/to-your-health/" class="tag-cloud-link tag-link-423321 tag-link-position-72" style="font-size: 13.104166666667pt;" aria-label="to your health (8 items)">to your health</a>
+<a href="https://shoesandcocktails.com/tag/valentines/" class="tag-cloud-link tag-link-71618 tag-link-position-73" style="font-size: 9.4583333333333pt;" aria-label="valentines (4 items)">valentines</a>
+<a href="https://shoesandcocktails.com/tag/wedges/" class="tag-cloud-link tag-link-18890 tag-link-position-74" style="font-size: 14.416666666667pt;" aria-label="wedges (10 items)">wedges</a>
+<a href="https://shoesandcocktails.com/tag/what-cocktail-goes-with-these-shoes/" class="tag-cloud-link tag-link-9306258 tag-link-position-75" style="font-size: 10.625pt;" aria-label="what cocktail goes with these shoes (5 items)">what cocktail goes with these shoes</a></li><li id="archives-2" class="widget-container widget_archive"><h3 class="widget-title">Archives</h3>
+			<ul>
+					<li><a href='https://shoesandcocktails.com/2022/02/'>February 2022</a></li>
+	<li><a href='https://shoesandcocktails.com/2022/01/'>January 2022</a></li>
+	<li><a href='https://shoesandcocktails.com/2012/12/'>December 2012</a></li>
+	<li><a href='https://shoesandcocktails.com/2012/11/'>November 2012</a></li>
+	<li><a href='https://shoesandcocktails.com/2012/09/'>September 2012</a></li>
+	<li><a href='https://shoesandcocktails.com/2012/02/'>February 2012</a></li>
+	<li><a href='https://shoesandcocktails.com/2012/01/'>January 2012</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/11/'>November 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/10/'>October 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/09/'>September 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/08/'>August 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/07/'>July 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/06/'>June 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/05/'>May 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/04/'>April 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/03/'>March 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/02/'>February 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2011/01/'>January 2011</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/12/'>December 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/11/'>November 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/10/'>October 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/09/'>September 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/08/'>August 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/07/'>July 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/06/'>June 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/05/'>May 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/04/'>April 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/03/'>March 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/02/'>February 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2010/01/'>January 2010</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/12/'>December 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/11/'>November 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/10/'>October 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/09/'>September 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/08/'>August 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/07/'>July 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/06/'>June 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/05/'>May 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/04/'>April 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/03/'>March 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/02/'>February 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2009/01/'>January 2009</a></li>
+	<li><a href='https://shoesandcocktails.com/2008/12/'>December 2008</a></li>
+	<li><a href='https://shoesandcocktails.com/2008/11/'>November 2008</a></li>
+	<li><a href='https://shoesandcocktails.com/2008/10/'>October 2008</a></li>
+	<li><a href='https://shoesandcocktails.com/2008/09/'>September 2008</a></li>
+	<li><a href='https://shoesandcocktails.com/2008/08/'>August 2008</a></li>
+	<li><a href='https://shoesandcocktails.com/2008/07/'>July 2008</a></li>
+			</ul>
+
+			</li><li id="search-2" class="widget-container widget_search"><form role="search" method="get" id="searchform" class="searchform" action="https://shoesandcocktails.com/">
+				<div>
+					<label class="screen-reader-text" for="s">Search for:</label>
+					<input type="text" value="" name="s" id="s" />
+					<input type="submit" id="searchsubmit" value="Search" />
+				</div>
+			</form></li><li id="linkcat-1356" class="widget-container widget_links"><h3 class="widget-title">Blogroll</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://jiggerofblog.wordpress.com/" rel="noopener" target="_blank">A Jigger of Blog</a></li>
+<li><a href="http://www.caphillstyle.com/" rel="noopener" target="_blank">Capitol Hill Style</a></li>
+<li><a href="http://www.fashionisspinach.com/" rel="noopener" target="_blank">fashion is spinach</a></li>
+<li><a href="http://littlebrownpen.blogspot.com/" rel="noopener" target="_blank">little brown pen</a></li>
+<li><a href="http://www.poeticandchic.com" rel="noopener" target="_blank">Poetic &amp; Chic</a></li>
+<li><a href="http://scofflawsden.com/" rel="noopener" target="_blank">Scofflaw&#8217;s Den</a></li>
+<li><a href="http://thesartorialist.blogspot.com/" rel="noopener" target="_blank">The Sartorialist</a></li>
+
+	</ul>
+</li>
+<li id="blog_subscription-9" class="widget-container widget_blog_subscription jetpack_subscription_widget"><h3 class="widget-title"><label for="subscribe-field">Shoes &amp; Cocktails Email Subscription</label></h3>
+
+			<div class="wp-block-jetpack-subscriptions__container">
+			<form
+				action="https://subscribe.wordpress.com"
+				method="post"
+				accept-charset="utf-8"
+				data-blog="4316159"
+				data-post_access_level="everybody"
+				id="subscribe-blog"
+			>
+				<p>Enter your email address to receive notifications of new S&amp;C posts.</p>
+				<p id="subscribe-email">
+					<label
+						id="subscribe-field-label"
+						for="subscribe-field"
+						class="screen-reader-text"
+					>
+						Email Address:					</label>
+
+					<input
+							type="email"
+							name="email"
+							autocomplete="email"
+							
+							style="width: 95%; padding: 1px 10px"
+							placeholder="Email Address"
+							value=""
+							id="subscribe-field"
+							required
+						/>				</p>
+
+				<p id="subscribe-submit"
+									>
+					<input type="hidden" name="action" value="subscribe"/>
+					<input type="hidden" name="blog_id" value="4316159"/>
+					<input type="hidden" name="source" value="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/"/>
+					<input type="hidden" name="sub-type" value="widget"/>
+					<input type="hidden" name="redirect_fragment" value="subscribe-blog"/>
+					<input type="hidden" id="_wpnonce" name="_wpnonce" value="c6146c867c" />					<button type="submit"
+													class="wp-block-button__link"
+																	>
+						Sign up!					</button>
+				</p>
+			</form>
+							<div class="wp-block-jetpack-subscriptions__subscount">
+					Join 29 other subscribers				</div>
+						</div>
+			
+</li><li id="text-242043521" class="widget-container widget_text"><h3 class="widget-title">Blog Networks</h3>			<div class="textwidget"><div style="text-align:center;"><a href="http://www.foodista.com/wbod?src=dbod_badge"><img src="https://i0.wp.com/cf.foodista.com/content/fp/dbod_badge.png" alt="Foodista Drink Blog of the Day Badge" title="Foodista Drink Blog of the Day Badge" style="border:none;width:120px;height:120px;" /></a></div>
+
+<a href="http://www.blogcatalog.com/directory/food_drink/cocktails" title="cocktails Blogs - Blog Catalog Blog Directory"><img src="https://i0.wp.com/www.blogcatalog.com/images/buttons/blogcatalog2.gif" alt="cocktails Blogs - Blog Catalog Blog Directory" style="border:0;" /></a>
+
+<a title="Shoes &amp; Cocktails on Bloglovin" href="http://www.bloglovin.com/blogg/547764/shoes-amp-cocktails"><img src="https://i0.wp.com/www.bloglovin.com/widget/bilder/en/widget.gif" alt="Follow Shoes &amp; Cocktails" /></a>
+
+<a href="http://technorati.com/faves?sub=addfavbtn&amp;add=http://shoesandcocktails.com"><img src="https://i0.wp.com/static.technorati.com/pix/fave/tech-fav-1.png" alt="Add to Technorati Favorites" /></a>
+
+<a href="http://www.blogrollcenter.com"><img src="https://i0.wp.com/www.blogrollcenter.com/banner/fashion/a2/shoescocktails.gif" alt="Blogroll Center " border="0" /></a>
+
+<!-- Start BlogNetworks code --><!--.bn_widget {}.bn_widget .bn_header {}.bn_widget .bn_footer {}.bn_widget .bn_body {}.bn_widget a {text-decoration:none;color:#3B5998;font-weight:normal;}.bn_widget .bn_footer a {text-decoration:none;color:#FFFFFF;font-weight:normal;}--><div class='bn_widgetcontainer'><div class='bn_widget' style="width:120px;margin-left:auto;margin-right:auto;font-family:'lucida grande',tahoma,Verdana,Arial,Sans-Serif;font-size:11px;font-weight:normal;text-decoration:none;background:#3B5998 none repeat scroll 0 0;border:none;line-height:13px;padding:0;"><div class='bn_header' style="text-align:left;font-size:11px;font-weight:normal;color:#FFFFFF;padding:1px 1px 2px 3px;">Blog Network:</div><div class='bn_body' style="background-color:#FFFFFF;color:#444444;border-left:1px solid #D8DFEA;border-right:1px solid #D8DFEA;text-align:left;padding:4px;"><div><span style="color:#777777;">Name:</span><br><a target="_blank" href="http://apps.facebook.com/blognetworks/blogpage.php?blogid=28109" rel="noopener">Shoes &amp; Cocktails</a></div><div><span style="color:#777777;">Topics:</span><br><a target='_blank' href='http://apps.facebook.com/blognetworks/searchpage.php?tag=fashion' rel="noopener">fashion</a>, <a target='_blank' href='http://apps.facebook.com/blognetworks/searchpage.php?tag=cocktails' rel="noopener">cocktails</a></div><div><a target="_blank" href="http://apps.facebook.com/blognetworks/blogpage.php?aid=1341315216&amp;blogid=28109" rel="noopener">Join my network</a></div></div><div class='bn_footer' style="text-align:center;padding:1px;"><a href='http://apps.facebook.com/blognetworks/'>Blog Networks</a></div></div></div><!-- End BlogNetworks code --></div>
+		</li>			</ul>
+		</div><!-- #primary .widget-area -->
+
+		
+			</div><!-- #content-box -->
+
+	<div id="footer" role="contentinfo">
+		
+		<div id="colophon">
+			<span class="generator-link"><a href="https://wordpress.com/?ref=footer_blog" rel="nofollow">Blog at WordPress.com.</a></span>
+					</div><!-- #colophon -->
+	</div><!-- #footer -->
+
+</div><!-- #container -->
+
+		<script type="text/javascript">
+		var infiniteScroll = {"settings":{"id":"content","ajaxurl":"https://shoesandcocktails.com/?infinity=scrolling","type":"scroll","wrapper":true,"wrapper_class":"infinite-wrap","footer":"container","click_handle":"1","text":"Older posts","totop":"Scroll back to top","currentday":"28.01.10","order":"DESC","scripts":[],"styles":[],"google_analytics":false,"offset":1,"history":{"host":"shoesandcocktails.com","path":"/tag/project-runway-shoe-pairing/page/%d/","use_trailing_slashes":true,"parameters":""},"query_args":{"tag":"project-runway-shoe-pairing","error":"","m":"","p":0,"post_parent":"","subpost":"","subpost_id":"","attachment":"","attachment_id":0,"name":"","pagename":"","page_id":0,"second":"","minute":"","hour":"","day":0,"monthnum":0,"year":0,"w":0,"category_name":"","cat":"","tag_id":9584646,"author":"","author_name":"","feed":"","tb":"","paged":0,"meta_key":"","meta_value":"","preview":"","s":"","sentence":"","title":"","fields":"all","menu_order":"","embed":"","category__in":[],"category__not_in":[],"category__and":[],"post__in":[],"post__not_in":[],"post_name__in":[],"tag__in":[],"tag__not_in":[],"tag__and":[],"tag_slug__in":["project-runway-shoe-pairing"],"tag_slug__and":[],"post_parent__in":[],"post_parent__not_in":[],"author__in":[],"author__not_in":[],"search_columns":[],"lazy_load_term_meta":false,"posts_per_page":10,"ignore_sticky_posts":false,"suppress_filters":false,"cache_results":true,"update_post_term_cache":true,"update_menu_item_cache":false,"update_post_meta_cache":true,"post_type":"","nopaging":false,"comments_per_page":"50","no_found_rows":false,"order":"DESC"},"query_before":"2026-12-09 04:52:56","last_post_date":"2010-01-28 02:10:40","body_class":"infinite-scroll neverending","loading_text":"Loading new page","stats":"blog=4316159\u0026v=wpcom\u0026tz=0\u0026user_id=0\u0026arch_tag=project-runway-shoe-pairing\u0026arch_results=10\u0026subd=shoesandcocktails\u0026x_pagetype=infinite"}};
+		</script>
+		<!--  -->
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/files/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/pub/coraline/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+	<div style="display:none">
+	</div>
+		<div id="infinite-footer">
+			<div class="container">
+				<div class="blog-info">
+					<a id="infinity-blog-title" href="https://shoesandcocktails.com/" rel="home">
+						Shoes &amp; Cocktails					</a>
+				</div>
+				<div class="blog-credits">
+					<a href="https://wordpress.com/?ref=footer_blog" rel="nofollow">Blog at WordPress.com.</a> 				</div>
+			</div>
+		</div><!-- #infinite-footer -->
+				<!-- CCPA [start] -->
+		<script type="text/javascript">
+			( function () {
+
+				var setupPrivacy = function() {
+
+					// Minimal Mozilla Cookie library
+					// https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie/Simple_document.cookie_framework
+					var cookieLib = window.cookieLib = {getItem:function(e){return e&&decodeURIComponent(document.cookie.replace(new RegExp("(?:(?:^|.*;)\\s*"+encodeURIComponent(e).replace(/[\-\.\+\*]/g,"\\$&")+"\\s*\\=\\s*([^;]*).*$)|^.*$"),"$1"))||null},setItem:function(e,o,n,t,r,i){if(!e||/^(?:expires|max\-age|path|domain|secure)$/i.test(e))return!1;var c="";if(n)switch(n.constructor){case Number:c=n===1/0?"; expires=Fri, 31 Dec 9999 23:59:59 GMT":"; max-age="+n;break;case String:c="; expires="+n;break;case Date:c="; expires="+n.toUTCString()}return"rootDomain"!==r&&".rootDomain"!==r||(r=(".rootDomain"===r?".":"")+document.location.hostname.split(".").slice(-2).join(".")),document.cookie=encodeURIComponent(e)+"="+encodeURIComponent(o)+c+(r?"; domain="+r:"")+(t?"; path="+t:"")+(i?"; secure":""),!0}};
+
+					// Implement IAB USP API.
+					window.__uspapi = function( command, version, callback ) {
+
+						// Validate callback.
+						if ( typeof callback !== 'function' ) {
+							return;
+						}
+
+						// Validate the given command.
+						if ( command !== 'getUSPData' || version !== 1 ) {
+							callback( null, false );
+							return;
+						}
+
+						// Check for GPC. If set, override any stored cookie.
+						if ( navigator.globalPrivacyControl ) {
+							callback( { version: 1, uspString: '1YYN' }, true );
+							return;
+						}
+
+						// Check for cookie.
+						var consent = cookieLib.getItem( 'usprivacy' );
+
+						// Invalid cookie.
+						if ( null === consent ) {
+							callback( null, false );
+							return;
+						}
+
+						// Everything checks out. Fire the provided callback with the consent data.
+						callback( { version: 1, uspString: consent }, true );
+					};
+
+					// Initialization.
+					document.addEventListener( 'DOMContentLoaded', function() {
+
+						// Internal functions.
+						var setDefaultOptInCookie = function() {
+							var value = '1YNN';
+							var domain = '.wordpress.com' === location.hostname.slice( -14 ) ? '.rootDomain' : location.hostname;
+							cookieLib.setItem( 'usprivacy', value, 365 * 24 * 60 * 60, '/', domain );
+						};
+
+						var setDefaultOptOutCookie = function() {
+							var value = '1YYN';
+							var domain = '.wordpress.com' === location.hostname.slice( -14 ) ? '.rootDomain' : location.hostname;
+							cookieLib.setItem( 'usprivacy', value, 24 * 60 * 60, '/', domain );
+						};
+
+						var setDefaultNotApplicableCookie = function() {
+							var value = '1---';
+							var domain = '.wordpress.com' === location.hostname.slice( -14 ) ? '.rootDomain' : location.hostname;
+							cookieLib.setItem( 'usprivacy', value, 24 * 60 * 60, '/', domain );
+						};
+
+						var setCcpaAppliesCookie = function( applies ) {
+							var domain = '.wordpress.com' === location.hostname.slice( -14 ) ? '.rootDomain' : location.hostname;
+							cookieLib.setItem( 'ccpa_applies', applies, 24 * 60 * 60, '/', domain );
+						}
+
+						var maybeCallDoNotSellCallback = function() {
+							if ( 'function' === typeof window.doNotSellCallback ) {
+								return window.doNotSellCallback();
+							}
+
+							return false;
+						}
+
+						// Look for usprivacy cookie first.
+						var usprivacyCookie = cookieLib.getItem( 'usprivacy' );
+
+						// Found a usprivacy cookie.
+						if ( null !== usprivacyCookie ) {
+
+							// If the cookie indicates that CCPA does not apply, then bail.
+							if ( '1---' === usprivacyCookie ) {
+								return;
+							}
+
+							// CCPA applies, so call our callback to add Do Not Sell link to the page.
+							maybeCallDoNotSellCallback();
+
+							// We're all done, no more processing needed.
+							return;
+						}
+
+						// We don't have a usprivacy cookie, so check to see if we have a CCPA applies cookie.
+						var ccpaCookie = cookieLib.getItem( 'ccpa_applies' );
+
+						// No CCPA applies cookie found, so we'll need to geolocate if this visitor is from California.
+						// This needs to happen client side because we do not have region geo data in our $SERVER headers,
+						// only country data -- therefore we can't vary cache on the region.
+						if ( null === ccpaCookie ) {
+
+							var request = new XMLHttpRequest();
+							request.open( 'GET', 'https://public-api.wordpress.com/geo/', true );
+
+							request.onreadystatechange = function () {
+								if ( 4 === this.readyState ) {
+									if ( 200 === this.status ) {
+
+										// Got a geo response. Parse out the region data.
+										var data = JSON.parse( this.response );
+										var region      = data.region ? data.region.toLowerCase() : '';
+										var ccpa_applies = ['california', 'colorado', 'connecticut', 'delaware', 'indiana', 'iowa', 'montana', 'new jersey', 'oregon', 'tennessee', 'texas', 'utah', 'virginia'].indexOf( region ) > -1;
+										// Set CCPA applies cookie. This keeps us from having to make a geo request too frequently.
+										setCcpaAppliesCookie( ccpa_applies );
+
+										// Check if CCPA applies to set the proper usprivacy cookie.
+										if ( ccpa_applies ) {
+											if ( maybeCallDoNotSellCallback() ) {
+												// Do Not Sell link added, so set default opt-in.
+												setDefaultOptInCookie();
+											} else {
+												// Failed showing Do Not Sell link as required, so default to opt-OUT just to be safe.
+												setDefaultOptOutCookie();
+											}
+										} else {
+											// CCPA does not apply.
+											setDefaultNotApplicableCookie();
+										}
+									} else {
+										// Could not geo, so let's assume for now that CCPA applies to be safe.
+										setCcpaAppliesCookie( true );
+										if ( maybeCallDoNotSellCallback() ) {
+											// Do Not Sell link added, so set default opt-in.
+											setDefaultOptInCookie();
+										} else {
+											// Failed showing Do Not Sell link as required, so default to opt-OUT just to be safe.
+											setDefaultOptOutCookie();
+										}
+									}
+								}
+							};
+
+							// Send the geo request.
+							request.send();
+						} else {
+							// We found a CCPA applies cookie.
+							if ( ccpaCookie === 'true' ) {
+								if ( maybeCallDoNotSellCallback() ) {
+									// Do Not Sell link added, so set default opt-in.
+									setDefaultOptInCookie();
+								} else {
+									// Failed showing Do Not Sell link as required, so default to opt-OUT just to be safe.
+									setDefaultOptOutCookie();
+								}
+							} else {
+								// CCPA does not apply.
+								setDefaultNotApplicableCookie();
+							}
+						}
+					} );
+				};
+
+				// Kickoff initialization.
+				if ( window.defQueue && defQueue.isLOHP && defQueue.isLOHP === 2020 ) {
+					defQueue.items.push( setupPrivacy );
+				} else {
+					setupPrivacy();
+				}
+
+			} )();
+		</script>
+
+		<!-- CCPA [end] -->
+		<div class="widget widget_eu_cookie_law_widget">
+<div
+	class="hide-on-button ads-active"
+	data-hide-timeout="30"
+	data-consent-expiration="180"
+	id="eu-cookie-law"
+	style="display: none"
+>
+	<form method="post">
+		<input type="submit" value="Close and accept" class="accept" />
+
+		Privacy &amp; Cookies: This site uses cookies. By continuing to use this website, you agree to their use. <br />
+To find out more, including how to control cookies, see here:
+				<a href="https://automattic.com/cookies/" rel="nofollow">
+			Cookie Policy		</a>
+ </form>
+</div>
+</div>			<div id="actionbar" dir="ltr" style="display: none;"
+				class="actnbr-pub-coraline" role="region" aria-label="Site actions">
+			<span class="actnbr-live" aria-live="polite"></span>
+			<ul>
+										<li class="actnbr-btn actnbr-hidden">
+										<a class="actnbr-action actnbr-actn-follow " href="" role="button" aria-haspopup="dialog" aria-expanded="false">
+				<svg class="actnbr-icon actnbr-icon-bell" width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M17 11.5c0 1.353.17 2.368.976 3 .266.209.602.376 1.024.5v1H5v-1c.422-.124.757-.291 1.024-.5.806-.632.976-1.647.976-3V9c0-2.8 2.2-5 5-5s5 2.2 5 5v2.5ZM15.5 9v2.5c0 .93.066 1.98.515 2.897l.053.103H7.932a4.018 4.018 0 0 0 .053-.103c.449-.917.515-1.967.515-2.897V9c0-1.972 1.528-3.5 3.5-3.5s3.5 1.528 3.5 3.5Zm-5.492 9.008c0-.176.023-.346.065-.508h3.854A1.996 1.996 0 0 1 12 20c-1.1 0-1.992-.892-1.992-1.992Z"/></svg>				<span>Subscribe</span>
+			</a>
+			<a class="actnbr-action actnbr-actn-following  no-display" href="" role="button">
+				<svg class="actnbr-icon actnbr-icon-check" width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" style="fill: none" stroke="currentColor" stroke-width="1.5"><path d="M7 12L10 15L17 8" vector-effect="non-scaling-stroke"/></svg>				<span>Subscribed</span>
+			</a>
+																<div class="actnbr-popover actnbr-panel actnbr-notice" id="follow-bubble" role="dialog" aria-label="Subscribe to Shoes &amp; Cocktails">
+								<div class="actnbr-follow-bubble">
+								<div class="actnbr-panel__group"><a class="actnbr-menu__item actnbr-sitename" href="https://shoesandcocktails.com"><img loading='lazy' alt='' src='https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=50' srcset='https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=50 1x, https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=75 1.5x, https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=100 2x, https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=150 3x, https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=184 4x' class='avatar avatar-50' height='50' width='50' /><span class="actnbr-menu__label">Shoes &amp; Cocktails</span></a></div>																	<div class="actnbr-panel__group">
+										<div class="actnbr-message no-display" aria-live="polite"></div>
+										<form method="post" action="https://subscribe.wordpress.com" accept-charset="utf-8" class="no-display">
+																							<div class="actnbr-follow-count">Join 29 other subscribers</div>
+																							<input type="email" name="email" placeholder="Want updates? Enter your email" class="actnbr-email-field" aria-label="Email address" />
+											<input type="hidden" name="action" value="subscribe" />
+											<input type="hidden" name="blog_id" value="4316159" />
+											<input type="hidden" name="source" value="https://shoesandcocktails.com/tag/project-runway-shoe-pairing/" />
+											<input type="hidden" name="sub-type" value="actionbar-follow" />
+											<input type="hidden" id="_wpnonce" name="_wpnonce" value="c6146c867c" />											<button type="submit" class="actnbr-button">Sign me up</button>
+										</form>
+										<p class="actnbr-login-nudge">
+											Have a WordPress.com account? <a href="https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fr-login.wordpress.com%2Fremote-login.php%3Faction%3Dlink%26back%3Dhttps%253A%252F%252Fshoesandcocktails.com%252F2010%252F04%252F26%252Ffashion-vs%252F">Log in now.</a>										</p>
+									</div>
+																	</div>
+							</div>
+						</li>
+									<li class="actnbr-ellipsis actnbr-hidden">
+					<button type="button" class="actnbr-more-toggle" aria-haspopup="true" aria-expanded="false" aria-label="More options">
+						<svg class="actnbr-icon actnbr-icon-more-horizontal" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" fill="currentColor"><path d="M11 13h2v-2h-2v2zm-6 0h2v-2H5v2zm12-2v2h2v-2h-2z"/></svg>					</button>
+					<div class="actnbr-popover actnbr-menu" role="menu" aria-label="Site options">
+						<div class="actnbr-menu__group" role="group"><a role="menuitem" class="actnbr-menu__item actnbr-sitename" href="https://shoesandcocktails.com"><img loading='lazy' alt='' src='https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=50' srcset='https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=50 1x, https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=75 1.5x, https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=100 2x, https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=150 3x, https://shoesandcocktails.com/wp-content/uploads/2022/02/cropped-mssc.jpg?w=184 4x' class='avatar avatar-50' height='50' width='50' /><span class="actnbr-menu__label">Shoes &amp; Cocktails</span></a></div><div class="actnbr-menu__group" role="group"><a role="menuitem" class="actnbr-menu__item actnbr-reader" href="https://wordpress.com/reader/feeds/224780"><span class="actnbr-menu__label">View site in Reader</span></a></div><div class="actnbr-menu__group" role="group"><a role="menuitem" class="actnbr-menu__item actnbr-subs" href="https://subscribe.wordpress.com/"><span class="actnbr-menu__label">Manage subscriptions</span></a><a role="menuitem" class="actnbr-menu__item actnbr-signup" href="https://wordpress.com/start/"><span class="actnbr-menu__label">Sign up</span></a><a role="menuitem" class="actnbr-menu__item actnbr-login" href="https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fr-login.wordpress.com%2Fremote-login.php%3Faction%3Dlink%26back%3Dhttps%253A%252F%252Fshoesandcocktails.com%252F2010%252F04%252F26%252Ffashion-vs%252F"><span class="actnbr-menu__label">Log in</span></a></div><div class="actnbr-menu__group" role="group"><a role="menuitem" class="actnbr-menu__item flb-report" href="https://wordpress.com/abuse/?report_url=https://shoesandcocktails.com" target="_blank" rel="noopener noreferrer"><span class="actnbr-menu__label">Report this content</span><span class="actnbr-menu__icon"><svg class="actnbr-icon actnbr-icon-external" width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" fill="currentColor"><path d="M19.5 4.5h-7V6h4.44l-5.97 5.97 1.06 1.06L18 7.06v4.44h1.5v-7Zm-13 1a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3H17v3a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h3V5.5h-3Z"/></svg></span></a></div><div class="actnbr-menu__group" role="group"><a role="menuitem" class="actnbr-menu__item actnbr-fold" href=""><span class="actnbr-menu__label">Collapse this bar</span></a></div>					</div>
+				</li>
+			</ul>
+		</div>
+		<script>
+window.addEventListener( "DOMContentLoaded", function () {
+				var link = document.createElement( "link" );
+				link.href = "\/wp-content\/mu-plugins\/jetpack-plugin\/sun\/jetpack_vendor\/automattic\/jetpack-newsletter\/src\/..\/build\/action-bar.css?ver=53f8c839663979c89a1c";
+				link.rel = "stylesheet";
+				document.head.appendChild( link );
+
+				var script = document.createElement( "script" );
+				script.src = "\/wp-content\/mu-plugins\/jetpack-plugin\/sun\/jetpack_vendor\/automattic\/jetpack-newsletter\/src\/..\/build\/action-bar.js?ver=53f8c839663979c89a1c";
+				document.body.appendChild( script );
+			} );
+</script>
+<link rel="prefetch" href="/wp-content/mu-plugins/jetpack-plugin/sun/_inc/blocks/swiper.js" as="script" />
+		<div id="jp-carousel-loading-overlay" style="display: none;">
+			<div id="jp-carousel-loading-wrapper">
+				<span id="jp-carousel-library-loading"><svg class="jetpack-spinner" width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="46" fill="none" stroke="#ddd" stroke-width="8"/><path d="M 50 4 A 46 46 0 0 1 96 50" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" dur="1.4s" from="0 50 50" to="360 50 50" repeatCount="indefinite"/></path></svg></span>
+			</div>
+		</div>
+		<div class="jp-carousel-overlay" style="display: none;">
+
+		<div class="jp-carousel-container">
+			<!-- The Carousel Swiper -->
+			<div
+				class="jp-carousel-wrap swiper jp-carousel-swiper-container jp-carousel-transitions"
+				itemscope
+				itemtype="https://schema.org/ImageGallery">
+				<div class="jp-carousel swiper-wrapper"></div>
+				<div class="jp-swiper-button-prev swiper-button-prev">
+					<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+						<mask id="maskPrev" mask-type="alpha" maskUnits="userSpaceOnUse" x="8" y="6" width="9" height="12">
+							<path d="M16.2072 16.59L11.6496 12L16.2072 7.41L14.8041 6L8.8335 12L14.8041 18L16.2072 16.59Z" fill="white"/>
+						</mask>
+						<g mask="url(#maskPrev)">
+							<rect x="0.579102" width="23.8823" height="24" fill="#FFFFFF"/>
+						</g>
+					</svg>
+				</div>
+				<div class="jp-swiper-button-next swiper-button-next">
+					<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+						<mask id="maskNext" mask-type="alpha" maskUnits="userSpaceOnUse" x="8" y="6" width="8" height="12">
+							<path d="M8.59814 16.59L13.1557 12L8.59814 7.41L10.0012 6L15.9718 12L10.0012 18L8.59814 16.59Z" fill="white"/>
+						</mask>
+						<g mask="url(#maskNext)">
+							<rect x="0.34375" width="23.8822" height="24" fill="#FFFFFF"/>
+						</g>
+					</svg>
+				</div>
+			</div>
+			<!-- The main close buton -->
+			<div class="jp-carousel-close-hint">
+				<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+					<mask id="maskClose" mask-type="alpha" maskUnits="userSpaceOnUse" x="5" y="5" width="15" height="14">
+						<path d="M19.3166 6.41L17.9135 5L12.3509 10.59L6.78834 5L5.38525 6.41L10.9478 12L5.38525 17.59L6.78834 19L12.3509 13.41L17.9135 19L19.3166 17.59L13.754 12L19.3166 6.41Z" fill="white"/>
+					</mask>
+					<g mask="url(#maskClose)">
+						<rect x="0.409668" width="23.8823" height="24" fill="#FFFFFF"/>
+					</g>
+				</svg>
+			</div>
+			<!-- Image info, comments and meta -->
+			<div class="jp-carousel-info">
+				<div class="jp-carousel-info-footer">
+					<div class="jp-carousel-pagination-container">
+						<div class="jp-swiper-pagination swiper-pagination"></div>
+						<div class="jp-carousel-pagination"></div>
+					</div>
+					<div class="jp-carousel-photo-title-container">
+						<div class="jp-carousel-photo-caption"></div>
+					</div>
+					<div class="jp-carousel-photo-icons-container">
+						<a href="#" class="jp-carousel-icon-btn jp-carousel-icon-info" aria-label="Toggle photo metadata visibility">
+							<span class="jp-carousel-icon">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+									<mask id="maskInfo" mask-type="alpha" maskUnits="userSpaceOnUse" x="2" y="2" width="21" height="20">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M12.7537 2C7.26076 2 2.80273 6.48 2.80273 12C2.80273 17.52 7.26076 22 12.7537 22C18.2466 22 22.7046 17.52 22.7046 12C22.7046 6.48 18.2466 2 12.7537 2ZM11.7586 7V9H13.7488V7H11.7586ZM11.7586 11V17H13.7488V11H11.7586ZM4.79292 12C4.79292 16.41 8.36531 20 12.7537 20C17.142 20 20.7144 16.41 20.7144 12C20.7144 7.59 17.142 4 12.7537 4C8.36531 4 4.79292 7.59 4.79292 12Z" fill="white"/>
+									</mask>
+									<g mask="url(#maskInfo)">
+										<rect x="0.8125" width="23.8823" height="24" fill="#FFFFFF"/>
+									</g>
+								</svg>
+							</span>
+						</a>
+												<a href="#" class="jp-carousel-icon-btn jp-carousel-icon-comments" aria-label="Toggle photo comments visibility">
+							<span class="jp-carousel-icon">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+									<mask id="maskComments" mask-type="alpha" maskUnits="userSpaceOnUse" x="2" y="2" width="21" height="20">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M4.3271 2H20.2486C21.3432 2 22.2388 2.9 22.2388 4V16C22.2388 17.1 21.3432 18 20.2486 18H6.31729L2.33691 22V4C2.33691 2.9 3.2325 2 4.3271 2ZM6.31729 16H20.2486V4H4.3271V18L6.31729 16Z" fill="white"/>
+									</mask>
+									<g mask="url(#maskComments)">
+										<rect x="0.34668" width="23.8823" height="24" fill="#FFFFFF"/>
+									</g>
+								</svg>
+
+								<span class="jp-carousel-has-comments-indicator" aria-label="This image has comments."></span>
+							</span>
+						</a>
+											</div>
+				</div>
+				<div class="jp-carousel-info-extra">
+					<div class="jp-carousel-info-content-wrapper">
+						<div class="jp-carousel-photo-title-container">
+							<div class="jp-carousel-photo-title"></div>
+						</div>
+						<div class="jp-carousel-comments-wrapper">
+															<div id="jp-carousel-comments-loading">
+									<span>Loading Comments...</span>
+								</div>
+								<div class="jp-carousel-comments"></div>
+								<div id="jp-carousel-comment-form-container">
+									<span id="jp-carousel-comment-form-spinner"><svg class="jetpack-spinner" width="20" height="20" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="46" fill="none" stroke="#ddd" stroke-width="8"/><path d="M 50 4 A 46 46 0 0 1 96 50" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" dur="1.4s" from="0 50 50" to="360 50 50" repeatCount="indefinite"/></path></svg></span>
+									<div id="jp-carousel-comment-post-results"></div>
+																														<form id="jp-carousel-comment-form">
+												<label for="jp-carousel-comment-form-comment-field" class="screen-reader-text">Write a Comment...</label>
+												<textarea
+													name="comment"
+													class="jp-carousel-comment-form-field jp-carousel-comment-form-textarea"
+													id="jp-carousel-comment-form-comment-field"
+													placeholder="Write a Comment..."
+												></textarea>
+												<div id="jp-carousel-comment-form-submit-and-info-wrapper">
+													<div id="jp-carousel-comment-form-commenting-as">
+																													<fieldset>
+																<label for="jp-carousel-comment-form-email-field">Email</label>
+																<input type="text" name="email" class="jp-carousel-comment-form-field jp-carousel-comment-form-text-field" id="jp-carousel-comment-form-email-field" />
+															</fieldset>
+															<fieldset>
+																<label for="jp-carousel-comment-form-author-field">Name</label>
+																<input type="text" name="author" class="jp-carousel-comment-form-field jp-carousel-comment-form-text-field" id="jp-carousel-comment-form-author-field" />
+															</fieldset>
+															<fieldset>
+																<label for="jp-carousel-comment-form-url-field">Website</label>
+																<input type="text" name="url" class="jp-carousel-comment-form-field jp-carousel-comment-form-text-field" id="jp-carousel-comment-form-url-field" />
+															</fieldset>
+																											</div>
+													<input
+														type="submit"
+														name="submit"
+														class="jp-carousel-comment-form-button"
+														id="jp-carousel-comment-form-button-submit"
+														value="Post Comment" />
+												</div>
+											</form>
+																											</div>
+													</div>
+						<div class="jp-carousel-image-meta">
+							<div class="jp-carousel-title-and-caption">
+								<div class="jp-carousel-photo-info">
+									<div class="jp-carousel-caption" itemprop="caption description"></div>
+								</div>
+
+								<div class="jp-carousel-photo-description"></div>
+							</div>
+							<a class="jp-carousel-image-download" href="#" aria-label="Download image" target="_blank" style="display: none;">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+									<mask id="mask0" mask-type="alpha" maskUnits="userSpaceOnUse" x="3" y="3" width="19" height="18">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M5.84615 5V19H19.7775V12H21.7677V19C21.7677 20.1 20.8721 21 19.7775 21H5.84615C4.74159 21 3.85596 20.1 3.85596 19V5C3.85596 3.9 4.74159 3 5.84615 3H12.8118V5H5.84615ZM14.802 5V3H21.7677V10H19.7775V6.41L9.99569 16.24L8.59261 14.83L18.3744 5H14.802Z" fill="white"/>
+									</mask>
+									<g mask="url(#mask0)">
+										<rect x="0.870605" width="23.8823" height="24" fill="#FFFFFF"/>
+									</g>
+								</svg>
+								<span class="jp-carousel-download-text"></span>
+							</a>
+							<div class="jp-carousel-image-map" style="display: none;"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		</div>
+		
+	<script type="text/javascript">
+		(function () {
+			var wpcom_reblog = {
+				source: 'toolbar',
+
+				toggle_reblog_box_flair: function (obj_id, post_id) {
+
+					// Go to site selector. This will redirect to their blog if they only have one.
+					const postEndpoint = `https://wordpress.com/post`;
+
+					// Ideally we would use the permalink here, but fortunately this will be replaced with the 
+					// post permalink in the editor.
+					const originalURL = `${ document.location.href }?page_id=${ post_id }`; 
+					
+					const url =
+						postEndpoint +
+						'?url=' +
+						encodeURIComponent( originalURL ) +
+						'&is_post_share=true' +
+						'&v=5';
+
+					const redirect = function () {
+						if (
+							! window.open( url, '_blank' )
+						) {
+							location.href = url;
+						}
+					};
+
+					if ( /Firefox/.test( navigator.userAgent ) ) {
+						setTimeout( redirect, 0 );
+					} else {
+						redirect();
+					}
+				},
+			};
+
+			window.wpcom_reblog = wpcom_reblog;
+		})();
+	</script>
+<script id="jetpack-carousel-js-extra">
+var jetpackSwiperLibraryPath = {"url":"/wp-content/mu-plugins/jetpack-plugin/sun/_inc/blocks/swiper.js"};
+var jetpackCarouselStrings = {"widths":[370,700,1000,1200,1400,2000],"is_logged_in":"","lang":"en","ajaxurl":"https://shoesandcocktails.com/wp-admin/admin-ajax.php","nonce":"cb33305953","display_exif":"1","display_comments":"1","single_image_gallery":"1","single_image_gallery_media_file":"","background_color":"black","comment":"Comment","post_comment":"Post Comment","write_comment":"Write a Comment...","image_label":"Open image in full-screen.","download_original":"View full size \u003Cspan class=\"photo-size\"\u003E{0}\u003Cspan class=\"photo-size-times\"\u003E\u00d7\u003C/span\u003E{1}\u003C/span\u003E","no_comment_text":"Please be sure to submit some text with your comment.","no_comment_email":"Please provide an email address to comment.","no_comment_author":"Please provide your name to comment.","comment_post_error":"Sorry, but there was an error posting your comment. Please try again later.","comment_approved":"Your comment was approved.","comment_unapproved":"Your comment is in moderation.","camera":"Camera","aperture":"Aperture","shutter_speed":"Shutter Speed","focal_length":"Focal Length","copyright":"Copyright","comment_registration":"0","require_name_email":"0","login_url":"https://shoesandcocktails.wordpress.com/wp-login.php?redirect_to=https%3A%2F%2Fshoesandcocktails.com%2F2010%2F04%2F26%2Ffashion-vs%2F","blog_id":"4316159","meta_data":["camera","aperture","shutter_speed","focal_length","copyright"],"loading_comments":"Loading Comments...","stats_query_args":"blog=4316159&v=wpcom&tz=0&user_id=0&arch_tag=project-runway-shoe-pairing&arch_results=10&subd=shoesandcocktails","is_public":"1"};
+//# sourceURL=jetpack-carousel-js-extra
+</script>
+<script crossorigin='anonymous' type='text/javascript'  src='/_static/??-eJydjMEOgjAQRH/IulEjyMH4Kaa0K9mybQm7lfj3cgA1Hjx4nDczD6bBuJwUk0LLuTMDl46SwJRHb70Yx1YEBcKMrLK577dBNvBxi+V9It+hCmCZ29wTGrYTKMaBreIX/+EJqIN1/ZJBSoIrJQdtIfZA6UaJFI24MTOv+bGNlP6WOjvmIsiv2QoW6yWed3VTVcemPh3CE3N5c+A='></script>
+<script id="twitter-widgets-js" src="https://platform.twitter.com/widgets.js?ver=20111117"></script>
+<script data-wp-strategy="defer" defer id="tiled-gallery-js" src="/wp-content/mu-plugins/jetpack-plugin/sun/_inc/build/tiled-gallery/tiled-gallery/tiled-gallery.min.js?m=1755011788i&#038;ver=16.6-a.0"></script>
+<script crossorigin='anonymous' type='text/javascript'  src='/wp-content/mu-plugins/carousel-wpcom/carousel-wpcom.js?m=1761899756i'></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s0.wp.com/wp-content/mu-plugins/wpcom-smileys/twemoji/2/72x72/","ext":".png","svgUrl":"https://s0.wp.com/wp-content/mu-plugins/wpcom-smileys/twemoji/2/svg/","svgExt":".svg","source":{"concatemoji":"/wp-includes/js/wp-emoji-release.min.js?m=1794848738i&ver=7.2-RC4-65917"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=/wp-includes/js/wp-emoji-loader.min.js
+</script>
+		<script type="text/javascript">
+			(function() {
+				var extend = function(out) {
+					out = out || {};
+
+					for (var i = 1; i < arguments.length; i++) {
+						if (!arguments[i])
+						continue;
+
+						for (var key in arguments[i]) {
+						if (arguments[i].hasOwnProperty(key))
+							out[key] = arguments[i][key];
+						}
+					}
+
+					return out;
+				};
+				extend( window.infiniteScroll.settings.scripts, ["jetpack-mu-wpcom-settings","rlt-proxy","cmp-script-stub","wpcom-actionbar-placeholder","wordads-client","eu-cookie-law-script","the-neverending-homepage","jetpack-carousel","twitter-widgets","tiled-gallery","carousel-wpcom"] );
+				extend( window.infiniteScroll.settings.styles, ["eu-cookie-law-style","the-neverending-homepage","coblocks-frontend","wpcom-core-compat-playlist-styles","wpcom-text-widget-styles","wpcom-bbpress2-staff-css","coraline","coraline-wpcom","reblogging","geo-location-flair","h4-global","wp-img-auto-sizes-contain","wp-emoji-styles","wp-block-library","classic-theme-styles","wp-block-styles-placeholder","coblocks-inline-format","wp-global-styles-placeholder","jetpack-global-styles-frontend-style","global-styles","jetpack-swiper-library","jetpack-carousel","tiled-gallery","jetpack-subscriptions","core-block-supports-duotone"] );
+			})();
+		</script>
+				<span id="infinite-aria" aria-live="polite"></span>
+		<script src="//stats.wp.com/w.js?71" defer></script> <script type="text/javascript">
+_tkq = window._tkq || [];
+_stq = window._stq || [];
+_tkq.push(['storeContext', {'blog_id':'4316159','blog_tz':'0','user_lang':'en','blog_lang':'en','user_id':'0'}]);
+		// Prevent sending pageview tracking from WP-Admin pages.
+		_stq.push(['view', {'blog':'4316159','v':'wpcom','tz':'0','user_id':'0','arch_tag':'project-runway-shoe-pairing','arch_results':'10','subd':'shoesandcocktails'}]);
+		_stq.push(['extra', {'crypt':'UE5XaGUuOTlwaD85flAmcm1mcmZsaDhkV11YdWtpP0NsWnVkPS9sL0ViLndld3BuVT01Uj14Ti1yYTBnX3xuYUQ3Qz1oblZbVHV3MTZ6aj0wcy01aFV6Y1RhRDhuPzkwMncsNm1ad0EldTZtNXh1JSxyYW44MzAxMFBndmg2Wy16eVsyMS1CX1JPW2Z+Jj1KMDF3U0xZU2hySkwxVThObFRmV25JWkRjbzd6aHFSNFg0NHB2dGk5NTVJcENMbTUwb0t5TXIxdU13SWFmb3NofkwzbWkyOHY/LUw/P1ktcy1LJlFsRUtfN245NXNaOWUsWlNFOFFmdGErVkN5NS5LT2pHJnVmSVssWWw2VkQ/K11NVzN5VFt+PSt4Y0JCflpzdT9iNlJZcEdTMGNoY29LJi4lRjBHZFFrPT85W3A/SWlaQ1FrekN0Jkk4VmRoTGZJcElXMC9xWVVxS3QrNHxhNkV1OXpRc1NTQ0I/WUo='}]);
+_stq.push([ 'clickTrackerInit', '4316159', '0' ]);
+</script>
+<noscript><img src="https://pixel.wp.com/b.gif?v=noscript" style="height:1px;width:1px;overflow:hidden;position:absolute;bottom:1px;" alt="" /></noscript>
+<meta id="bilmur" property="bilmur:data" content="" data-provider="wordpress.com" data-service="simple" data-site-tz="Etc/GMT-0" data-custom-props="{&quot;font_type&quot;:&quot;unknown&quot;,&quot;logged_in&quot;:&quot;0&quot;,&quot;wptheme&quot;:&quot;pub\/coraline&quot;,&quot;wptheme_is_block&quot;:&quot;0&quot;}"   >
+		<script defer src="/wp-content/js/bilmur.min.js?i=24&amp;m=202650"></script> 	</body>
+</html>

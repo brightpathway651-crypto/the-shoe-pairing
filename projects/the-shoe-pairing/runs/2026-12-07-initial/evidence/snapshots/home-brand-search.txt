@@ -1,0 +1,22 @@
+BRAND SEARCH SNAPSHOT — query "The Shoe Pairing" shoes blog, Dec 9 2026
+Source URL: https://www.google.com/search?q=%22The+Shoe+Pairing%22+shoes+blog
+Market: United States, English, all devices. Collected Dec 9, 2026.
+Rank order below is the order observed in the search results as collected; it is presence-based order, not a rank-verified scrape.
+
+Top 5 results observed:
+1. autumlove.com — "Shoe Outfit Guide: What Shoes to Wear With Everything" (Shoe Style Hub, no articles yet)
+   URL: https://www.autumlove.com/what-shoes-to-wear-with
+2. kobexshoes.com — "Shoe Pairing Rules That Make Every Outfit Look Better" (231 days ago)
+   URL: https://kobexshoes.com/shoe-pairing-rules-make-every-outfit-look-better/
+3. macys.com — shoe-pairing guide "Step Into Style With the Right Shoes for Every Outfit" (retailer, 20 days ago)
+   URL: https://www.macys.com/s/guides/footwear-fashion-guide-right-shoes-outfits/
+4. arqs.pk — "The Art of Shoe Pairing" (807 days ago)
+   URL: https://arqs.pk/blogs/news/the-art-of-shoe-pairing-how-to-match-your-footwear-with-any-outfit/
+5. shoesandcocktails.com — "Project Runway Shoe Pairing" (a TV recap feature)
+   URL: https://shoesandcocktails.com/tag/project-runway-shoe-pairing/
+
+Negative findings (observed, Dec 9 2026):
+- No site using the exact name "The Shoe Pairing" was found in the top results.
+- Our site the-shoe-pairing-site.pages.dev did NOT appear in the results (new, not indexed).
+
+Verification the same day: each of the 5 result pages was fetched (browser.open, Dec 9 2026) and its text saved alongside this file as home-autumlove.txt, home-kobexshoes.txt, home-macys.txt, home-arqs.txt and home-shoesandcocktails.txt; word/H2 counts in the Phase 2 receipt were counted from those fetched texts. Raw HTML captures from curl the same day are saved as home-*.html (Macy's curl fetch returned a 403 Access Denied page; its text comes from the browser fetch).
