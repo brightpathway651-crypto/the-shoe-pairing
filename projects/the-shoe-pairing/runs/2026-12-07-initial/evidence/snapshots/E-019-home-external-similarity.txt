@@ -1,0 +1,9 @@
+External similarity check — home page distinctive sentence, Dec 9, 2026 (browser search, US/en/desktop).
+Query: "Repeat one detail instead of matching exactly" shoes outfit
+Results (top 5):
+1. openstylecollective.co.uk — "The Matching Outfit Myth: When Coordination Helps" — same principle (coordinate one detail), different wording; no verbatim match.
+2. madeformasons.com — "The Small Details That Make an Everyday Outfit Feel More Considered" — "Repeat a color instead of matching everything"; no verbatim match.
+3. kobexshoes.com — "Shoe Pairing Rules That Make Every Outfit Look Better" — heading "Repeat Instead of Matching Exactly" (already a known source, E-302; the brief attributes Rule 3 to it). Our sentence is a paraphrase with "one detail" inserted, not a verbatim copy of the heading.
+4. grandfashionjournal.co.uk — "The Matching-Set Myth: Coordination Without Uniformity" — same principle, different wording; no verbatim match.
+5. nailcarespasalon.com — "How to Match Shoe Colour to an Outfit" — "Repeat a colour from the outfit"; no verbatim match.
+Finding: no verbatim reproduction of the home page's sentence was found. The styling principle (repeat one detail instead of matching exactly) is common advice expressed in many different wordings; our phrasing is original except for the attributed paraphrase of the Kobex heading.

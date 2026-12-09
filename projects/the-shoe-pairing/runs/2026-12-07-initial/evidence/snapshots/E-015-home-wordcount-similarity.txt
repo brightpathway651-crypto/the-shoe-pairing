@@ -1,0 +1,4 @@
+Home page measurement, Dec 9, 2026 (main checkout, commit ee7add3).
+Word count: 395 (method: body after frontmatter, link URLs removed, link text kept, heading markers stripped, whitespace-split, H1 included).
+H2s: ['Shoe guides', 'How to pick the right shoes']
+Internal 6-word overlap vs the other 11 English pages: home vs about: 11; home vs boots-outfit-ideas: 11; home vs elegant-heels: 8; home vs everyday-shoes: 12; home vs fall-outfits-and-shoe-trends: 0; home vs heels-for-every-occasion: 6; home vs minimalist-chic-shoes: 11; home vs street-style-shoes: 10; home vs contact/disclaimer/privacy-policy: 0. All shared 6-grams are the site tagline or the guide titles/descriptions the hub links to; the 4 picking rules share no 6-gram with any other page.
