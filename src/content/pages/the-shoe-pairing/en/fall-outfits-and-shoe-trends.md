@@ -1,6 +1,6 @@
 ---
 title: "25+ Women's Shoe Trends"
-slug: "womens-shoe-trends-fall-outfits"
+slug: "fall-outfits-and-shoe-trends"
 description: "27 cute fall outfits for women built around top shoe trends — loafers, boots, ballet flats and sneakers — with colors, layers and easy styling tips."
 seoTitle: "25+ Fall Outfits for Women"
 pubDate: 2026-12-05
