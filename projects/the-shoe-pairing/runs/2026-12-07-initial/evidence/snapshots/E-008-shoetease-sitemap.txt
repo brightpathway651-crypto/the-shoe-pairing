@@ -1,0 +1,4 @@
+Sitemap endpoint observation — https://shoetease.com/sitemap.xml, Dec 9, 2026 (browser text fetch)
+The fetch returned a single line: https://shoetease.com/lander
+No URL inventory was exposed by the sitemap endpoint as fetched. Sitemap size is therefore unmeasured for ShoeTease from this fetch; the site's structure is evidenced instead by the Dec 4 analysis (20 Pinterest boards, "what shoes to wear with [garment]" formulas) in E-002.
+Other sitemap attempts the same day: wardrobeoxygen.com/sitemap.xml served homepage content (no URL inventory exposed); sagelychic.com/sitemap.xml fetch failed (network error — not retried); sceneandstyled.com/sitemap.xml returned a firewall block ("Unauthorized Access", IP blocked). Sitemap sizes are marked unmeasured — blocked for those competitors.

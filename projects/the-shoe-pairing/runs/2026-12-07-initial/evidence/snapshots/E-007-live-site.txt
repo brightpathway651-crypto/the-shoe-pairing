@@ -1,0 +1,6 @@
+Live site verification — https://the-shoe-pairing-site.pages.dev, Dec 9, 2026 (browser text fetch)
+GitHub check run "Cloudflare Pages" on main (commit 5d1158d) completed with conclusion success — "Deploy successful!". Production URL fetched Dec 9, 2026:
+- Homepage loads: "The Shoe Pairing" — "The right shoes for every outfit." — hero image present.
+- All 7 /blog/ pages load with full content and images: boots-outfit-ideas (25 items), elegant-heels (25), everyday-shoes (25), fall-outfits-and-shoe-trends (27), heels-for-every-occasion (25), minimalist-chic-shoes (25), street-style-shoes (25).
+- Each article page lists its hero image plus one image per list item (e.g. boots: images 0-25, elegant-heels: images 0-25).
+Note: this fetch was of the draft build (commit 5d1158d), before the Dec 9 compliance fixes; the fixes are verified again after the next push.

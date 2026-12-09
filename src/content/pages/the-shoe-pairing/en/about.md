@@ -23,7 +23,7 @@ The Shoe Pairing helps you find the right shoes for every outfit — what shoes 
 
 ## How the guides work
 
-Each guide starts with the shoe, not the outfit. It lists 25 outfit ideas built around one kind of shoe — boots, heels, sneakers, flats or loafers — so you can start from the pair you already own and see what it goes with. The most versatile pairs come first.
+Each guide starts with the shoe, not the outfit. It lists 25 outfit ideas built around one theme — boots, elegant heels, everyday shoes, fall trends, heels for every occasion, minimalist chic or street style (the fall guide lists 27) — so you can start from the pair you already own and see what it goes with.
 
 ## How the pictures are made
 

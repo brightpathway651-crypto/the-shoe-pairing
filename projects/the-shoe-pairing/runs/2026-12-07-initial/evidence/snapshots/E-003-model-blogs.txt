@@ -1,0 +1,10 @@
+Model Fashion Blogs — Mediavine + Pinterest — saved excerpt (research notes, Dec 5, 2026)
+Source report: model-fashion-blogs-mediavine-pinterest-20261205-1550/report.md
+
+"10 blogs verified. Four run Mediavine (Sagely Chic — Mediavine Journey; Wardrobe Oxygen, Style by Savina, Over 50 Feeling 40 — full Mediavine); six run Raptive (formerly AdThrive) — Classy Yet Trendy, Style at a Certain Age, 40+Style, A Well Styled Life, Putting Me Together, My Chic Obsession. Ad-network claims rest on each site's live ads.txt, read 2026-12-05."
+
+"Top picks (Mediavine + strong Pinterest): Wardrobe Oxygen (Mediavine; 60.5k Pinterest followers; ~173k site visits/mo) and Style by Savina (Mediavine; 13.3k followers; 2.4M monthly views only as a stale historical figure). Neither meets the '>100k monthly views, verifiable' bar as of today — that is stated plainly, not fudged."
+
+"Sagely Chic — Ad network: Mediavine Journey — verified. ads.txt (read 2026-12-05): manager-domain journeymv.com. Traffic: HypeStat: ~274 visitors/day, ~8,302 monthly visits; SEMrush 9,180; SimilarWeb 8,295. Domain created 2026-05-21 — a brand-new site. Self-reported via Shared Authority case study: $158 in first 25 days of Mediavine Journey ads, $22.32 RPM on 2026-11-23; 500+ pageviews in the last 7 days from Pinterest with 30 pins published."
+
+Round 2 (Dec 7, 2026) added 9 more blogs; 0/9 Mediavine verified, Raptive in Merrick's Art and Extra Petite; top 3 to copy: Merrick's Art, Fashion Jackson, Hello Fashion. Visual check corrected the photo-only reading: Fashion Jackson 127/128 and My Chic Obsession 101/104 article images are designed collages.
