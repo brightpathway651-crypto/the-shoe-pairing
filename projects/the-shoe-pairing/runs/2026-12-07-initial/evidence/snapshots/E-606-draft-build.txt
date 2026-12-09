@@ -1,0 +1,7 @@
+Verification basis for E-606 — draft build verification in worktree prep/utility-p45, Dec 9, 2026.
+
+Command: node scripts/run-astro.mjs build the-shoe-pairing --draft
+Result: build completed in 3.07s; 13 pages built, including /about/index.html, /contact/index.html, /privacy-policy/index.html and /disclaimer/index.html. No build errors.
+dist/.build/the-shoe-pairing.json: {"site": "the-shoe-pairing", "mode": "draft", "builtAt": "2026-12-09T06:07:02.619Z", "buildDate": "2026-12-09", "sourceDigest": "7809c5fa7cf004246ab4f05db351ed83b13e1520d6dfff04fdcc749f0b85e6a3", "engineDigest": "1d2a499aaab72fc0ce40b005e01a0170a6d8c5a6009965de6ed0cbe0aa8cf683", "astro": "7.4.0", "node": "v24.22.1"}
+
+The four utility section plans (status complete in this worktree: about 4 sections, contact 3, privacy-policy 5, disclaimer 4) render: every planned H2 appears in the built HTML of its page in the planned order, and the build emits no section-plan error. This build is the source of the dist-HTML measurements in E-602..E-605.

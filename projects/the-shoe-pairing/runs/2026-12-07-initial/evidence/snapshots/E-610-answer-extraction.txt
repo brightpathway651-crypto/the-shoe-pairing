@@ -1,0 +1,15 @@
+Verification basis for E-610 — answer extraction: the guides directly answer "what shoes to wear with X", measured Dec 9, 2026 in worktree prep/utility-p45 by reading the H2 structure of all 7 guide content files (src/content/pages/the-shoe-pairing/en/<slug>.md).
+
+Every guide is organised as a numbered list of outfit ideas, each H2 naming a shoe + the outfit/occasion it pairs with — the answer is in the heading itself, followed by the outfit description and one original illustration per idea:
+
+- boots-outfit-ideas (25 items): "1. Knee-High Boots + Knit Midi Dress", "2. Suede Ankle Boots + Straight-Leg Jeans", "3. Chunky Winter Boots + Oversized Knit Sweater", "4. Chelsea Boots + Pleated Midi Skirt", "5. Over-the-Knee Boots + Sweater Dress" (items 6-25 follow the same shoe + outfit pattern).
+- elegant-heels (25 items): "1. Black Pointed-Toe Pumps for the Office", "2. Nude Block-Heel Pumps for Long Work Days", "7. Blush Stiletto Pumps for a Wedding Guest", "12. Black Stiletto Pumps for an Evening Out".
+- everyday-shoes (25 items): "1. Classic White Leather Sneakers + Straight-Leg Jeans", "2. White Ballet Flats + Floral Midi Dress", "3. Tan Leather Loafers + Chinos".
+- fall-outfits-and-shoe-trends (27 items): intro H2 "Why Shoes Decide Your Fall Outfits This Year", then "1. Chunky Loafers With a Trench Coat and Straight-Leg Jeans", "2. Knee-High Suede Boots With a Burgundy Midi Dress".
+- heels-for-every-occasion (25 items): grouped by shoe type ("Pointed-Toe Pumps", "Stilettos", ...), then "1. Nude Pointed-Toe Pumps + Tailored Work Suit", "4. Pointed-Toe Pumps + Wedding-Guest Midi Dress".
+- minimalist-chic-shoes (25 items): "1. Beige Ballet Flats + Straight-Leg Jeans", "2. Cream Leather Loafers + Tailored Trousers".
+- street-style-shoes (25 items): "1. White Chunky Sneakers With Wide-Leg Jeans", "2. Black Ankle Boots With a Long Coat".
+
+The home hub (H2s "Shoe guides", "How to pick the right shoes") indexes all 7 guides with one-line summaries and states 4 picking rules (match the mood; balance proportions; repeat one detail; occasion first). Supporting evidence sits beside the claims it supports: each guide item carries its own illustration and description; the hub's picking rules trace to the Kobex/Macy's style guidance in the Phase 2 research (home/3). The semantic structure is crawlable: one H1 per page (the hero line), numbered H2s per guide item, no skipped levels (verified in the built HTML for the utility pages in E-602..E-605; the same engine renders the guides).
+
+This record establishes the answer structure only; it does not establish that search engines extract or display these answers.

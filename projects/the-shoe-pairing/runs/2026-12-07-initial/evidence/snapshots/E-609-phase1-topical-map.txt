@@ -1,0 +1,16 @@
+Verification basis for E-609 — topical map from the accepted Phase 1 receipt, read Dec 9, 2026 in worktree prep/utility-p45. Source file projects/the-shoe-pairing/runs/2026-12-07-initial/site/phase-1-exit.md, sha256 f36f5c7ba62004ba4b11a0dbaef36592c8661f99b1375c714cce55d17d461ae8 (accepted as site/1 on Dec 9, 2026).
+
+Central intent: help a reader pick the right shoes for an outfit or occasion — informational "what shoes to wear with X". Validated central entity: the shoe x outfit pairing (Phase 0). Core sections: the 7 landing guides (one pairing cluster each) plus the hub. Outer sections: the 4 utility pages (about, contact, privacy, disclaimer) — supporting pages, not ranking targets.
+
+Page table (all 12 canonical queries unique; no two pages share a query):
+- / hub, Core, "the shoe pairing"
+- /blog/boots-outfit-ideas/ landing, Core, "boots outfit ideas women", 25-item guide
+- /blog/elegant-heels/ landing, Core, "elegant heels for women", 25-item guide
+- /blog/everyday-shoes/ landing, Core, "everyday shoes women", 25-item guide
+- /blog/fall-outfits-and-shoe-trends/ landing, Core, "fall outfits", 27-item guide
+- /blog/heels-for-every-occasion/ landing, Core, "elegant heels for every occasion", 25-item guide
+- /blog/minimalist-chic-shoes/ landing, Core, "minimalist chic shoes", 25-item guide
+- /blog/street-style-shoes/ landing, Core, "street style shoes women", 25-item guide
+- /about/, /contact/, /privacy-policy/, /disclaimer/ utility, Outer, brand-qualified queries only ("about the shoe pairing", "contact the shoe pairing", "privacy policy the shoe pairing", "disclaimer the shoe pairing")
+
+Internal-link contract: hub links to all 7 landing guides; utility pages are linked from the footer (navOrder 91-94, footer only) and carry no inbound-link requirement. No pillar pages exist. Content type: Pages (not Posts) — the guides are evergreen reference pages, not date-ordered blog posts.

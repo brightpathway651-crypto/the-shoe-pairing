@@ -1,0 +1,10 @@
+Verification basis for E-601 — utility-page word counts and file hashes re-verified in worktree prep/utility-p45, Dec 9, 2026.
+
+Method (same as E-206/E-013/E-020): body after YAML frontmatter, markdown link URLs removed with link text kept, heading markers stripped, whitespace-split token count; no body H1 line exists in any utility file (removed in main 28d34b9), so no H1 line is counted.
+
+about: 215 words; sha256 9fefc25499b8a403ccab91f201a315edcb00a5cdafe9b0295468f99d4f81e722; H2s: ["How the guides work", "How the pictures are made", "What this site does not do", "Who runs the site"]
+contact: 87 words; sha256 65225eec25c6cf36cc703c6687092428f7bc2dca572dd16af9044eb44d234bb3; H2s: ["Pinterest", "Email", "What to send"]
+privacy-policy: 160 words; sha256 bbd948b5c4660486b80ff8ac01e4aed1b45002e0767cc4b3b759f2b738b048d9; H2s: ["What this site collects", "What the host processes", "Links to other sites", "Affiliate links", "Changes"]
+disclaimer: 170 words; sha256 94f59a6eeff491faa528887c0a3110f7f0707e6086900c37048a8e493543b624; H2s: ["General guidance, not professional advice", "No products sold, no affiliate links yet", "Pictures", "External links"]
+
+All four counts and all four sha256 values match the Phase 4 receipts and records E-020/E-202..E-205 exactly. The counts supersede the pre-H1-fix counts (about 219 in E-013; contact 91, privacy-policy 162, disclaimer 171 in E-206).
