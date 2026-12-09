@@ -194,7 +194,7 @@ For a garden party, block heels with a light dress are the practical elegant cho
 
 Block heels under a wide-leg jumpsuit give you evening height with all-night comfort. Only the toe of the heel shows under the wide leg, so choose a block heel with a neat, pointed toe. A metallic block heel adds evening shine under dark fabric. Check the jumpsuit length with the heels on, so the hem skims the floor rather than dragging. This is the look to pick when the night involves standing, dancing and walking home.
 
-If you want more seasonal ideas, see our [fall outfits and shoe trends guide](/blog/fall-outfits-and-shoe-trends/) for the shoes shaping the season, and our [boots outfit ideas guide](/blog/boots-outfit-ideas/) when the weather calls for boots instead of heels. For a smaller wardrobe that still covers every outfit, the [capsule wardrobe shoes guide](/blog/minimalist-chic-shoes/) shows which pairs earn their place.
+If you want more seasonal ideas, see our [the fall outfits and shoe trends](/blog/fall-outfits-and-shoe-trends/) for the shoes shaping the season, and our [boots outfit ideas guide](/blog/boots-outfit-ideas/) when the weather calls for boots instead of heels. For a smaller wardrobe that still covers every outfit, the [capsule wardrobe shoes guide](/blog/minimalist-chic-shoes/) shows which pairs earn their place.
 
 ## Frequently Asked Questions
 

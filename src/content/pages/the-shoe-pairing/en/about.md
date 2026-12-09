@@ -17,7 +17,6 @@ status: draft
 navOrder: 91
 ---
 
-# About The Shoe Pairing
 
 The Shoe Pairing helps you find the right shoes for every outfit — what shoes to wear with every dress, jeans and occasion.
 

@@ -17,7 +17,6 @@ status: draft
 navOrder: 92
 ---
 
-# Contact The Shoe Pairing
 
 ## Pinterest
 

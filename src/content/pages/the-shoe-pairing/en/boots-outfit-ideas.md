@@ -181,7 +181,7 @@ Chelsea boots with a trench coat are the transitional-weather outfit that never 
 
 For a winter evening out, over-the-knee boots with a coat dress are elegant without needing heels. The coat dress provides the structure, the boots provide the drama, and a small clutch and simple jewellery finish the look. A heeled over-the-knee boot in black suede or leather is the dressiest option. Avoid a coat dress with a busy print here — a solid colour lets the boots and the silhouette carry the outfit.
 
-If you want more seasonal ideas, see our [fall outfits and shoe trends guide](/blog/fall-outfits-and-shoe-trends/) for the boots and shoes shaping the season, and our [elegant heels guide](/blog/heels-for-every-occasion/) when the occasion calls for heels instead of boots. For a smaller wardrobe that still covers every outfit, the [capsule wardrobe shoes guide](/blog/minimalist-chic-shoes/) shows which pairs earn their place.
+If you want more seasonal ideas, see our [fall outfits and shoe trends roundup](/blog/fall-outfits-and-shoe-trends/) for the boots and shoes shaping the season, and our [elegant heels guide](/blog/heels-for-every-occasion/) when the occasion calls for heels instead of boots. For a smaller wardrobe that still covers every outfit, the [capsule wardrobe shoes guide](/blog/minimalist-chic-shoes/) shows which pairs earn their place.
 
 ## Frequently Asked Questions
 
