@@ -1,0 +1,12 @@
+Verification basis for E-608 — entity archetype and SERP observations from the accepted Phase 0 receipt, read Dec 9, 2026 in worktree prep/utility-p45. Source file projects/the-shoe-pairing/runs/2026-12-07-initial/site/phase-0-exit.md, sha256 e615efbd79df753ab2e0d5ee88659859c2971a440453807a71b40222970f4e0c (accepted as site/0 on Dec 9, 2026).
+
+Entity archetype (Phase 0, accepted): shoe-pairing guide site — an editorial listicle site whose entity is the pairing itself (shoe x garment / occasion / season), not a brand and not a person. Page types it requires: one hub (home), landing guides (one pairing cluster per page: boots, elegant heels, everyday shoes, fall trends, heels for every occasion, minimalist chic, street style), and utility pages (about, contact, privacy, disclaimer).
+
+SERP observations that ground the archetype (Dec 9, 2026, US market):
+- "boots outfit ideas women": numbered outfit-idea listicles (7-32 ideas) from blogs and one big publisher; top results updated within the last 2-64 days, stale pages at 447-534 days.
+- "what shoes to wear with jeans women": pairing guides organised by jean cut, from niche blogs and retailers.
+- Low-authority independent blogs rank in the top 5 for both measured queries (sceneandstyled, alifeofcolor, eleganceandhome, women.shoes, dressylane) next to one big publisher (Who What Wear) and retailers.
+- Observable search features in the measured result sets: plain listicle results; no rich result type (no FAQ, no HowTo, no review stars, no sitelinks feature) was observed or claimed for these queries.
+- Brand search: no site using the exact name "The Shoe Pairing" appeared; the name is descriptive, but no formal trademark-register check was done.
+
+This record supports site/6 only; the underlying SERP records E-002..E-008 support site/0.

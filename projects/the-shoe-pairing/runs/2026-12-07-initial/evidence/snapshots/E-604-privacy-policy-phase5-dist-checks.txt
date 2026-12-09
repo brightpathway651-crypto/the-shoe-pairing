@@ -1,0 +1,16 @@
+Verification basis for E-604 — /privacy-policy/ Phase 5 dist-HTML checks, measured Dec 9, 2026 in worktree prep/utility-p45 from a draft build (node scripts/run-astro.mjs build the-shoe-pairing --draft; build completed, 13 pages; dist .build: mode draft, builtAt 2026-12-09T06:07:02.619Z).
+
+File: dist/the-shoe-pairing/privacy-policy/index.html
+- canonical: https://the-shoe-pairing-site.pages.dev/privacy-policy/
+- meta robots: noindex,nofollow,noarchive (expected: production is false and pages are draft)
+- title: Privacy Policy
+- og:title: Privacy Policy; og:description: "Privacy Policy for The Shoe Pairing — what this site collects (nothing) and what its host processes to serve pages."; og:url: https://the-shoe-pairing-site.pages.dev/privacy-policy/; og:type: website; og:site_name: The Shoe Pairing; og:locale: en
+- H1 count: exactly 1. H1 text (the frontmatter hero line): "What this site collects, what its host processes, and what it does not do."
+- H2s in order: "What this site collects", "What the host processes", "Links to other sites", "Affiliate links", "Changes", plus footer headings "Guides" and "Legal". No skipped levels.
+- img count: 0. No hero image: the page has no heroImage in frontmatter and the hero is a text line only.
+- JSON-LD blocks: 4, all parse as valid JSON: Organization (name "The Shoe Pairing", url https://the-shoe-pairing-site.pages.dev, no sameAs — none configured), WebSite (name "The Shoe Pairing", url https://the-shoe-pairing-site.pages.dev/, publisher @id .../#organization), WebPage (name "Privacy Policy", description = page description, url .../privacy-policy/, inLanguage en, isPartOf .../#website), BreadcrumbList (2 items: Home, Privacy Policy). No FAQPage, no Article markup.
+- Footer links to all 4 utility pages present (/about/, /contact/, /privacy-policy/, /disclaimer/).
+- External links in page HTML: only the canonical/OG self-URL. No outbound link to any other site (the policy mentions Pinterest in body text but links nowhere).
+- Sitemap: dist sitemap.xml contains 0 <url> entries (draft pages excluded while production is false), so /privacy-policy/ is not in the sitemap. robots.txt: "User-agent: *\nAllow: /\n".
+
+No browser render was available on this VM, so overflow, responsive rendering, keyboard focus, axe results and performance budgets are not measured here (see E-021).

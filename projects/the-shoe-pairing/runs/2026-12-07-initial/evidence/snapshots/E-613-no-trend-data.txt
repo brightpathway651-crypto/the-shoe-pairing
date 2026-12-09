@@ -1,0 +1,7 @@
+Verification basis for E-613 — material change source for Phase 7: no new trend data was collected in this run.
+
+Checked Dec 9, 2026 in worktree prep/utility-p45: the run's evidence directory (projects/the-shoe-pairing/runs/2026-12-07-initial/evidence/snapshots/) contains no Pinterest Trends export, no trend snapshot, and no seasonal-trend data file for this run. The only filename matching "trend" is art-fall-outfits-and-shoe-trends-length.txt (an article-length check, not trend data). No evidence record in evidence.jsonl cites a trend-data source for this run.
+
+The material change source named in the Phase 7 receipt is therefore Pinterest Trends / seasonal trend data as a source to consult at the recheck — stated plainly as a source to use then, not as data collected now. The recheck trigger is calendar-based (proposed date 2027-02-01, pre-spring review, owner Jaffar Khan Sehani), not data-triggered, because no fresh trend data exists to trigger it.
+
+This record establishes only the absence of trend data in this run; it does not establish that no trend shift has occurred.

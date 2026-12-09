@@ -1,0 +1,16 @@
+Verification basis for E-603 — /contact/ Phase 5 dist-HTML checks, measured Dec 9, 2026 in worktree prep/utility-p45 from a draft build (node scripts/run-astro.mjs build the-shoe-pairing --draft; build completed, 13 pages; dist .build: mode draft, builtAt 2026-12-09T06:07:02.619Z).
+
+File: dist/the-shoe-pairing/contact/index.html
+- canonical: https://the-shoe-pairing-site.pages.dev/contact/
+- meta robots: noindex,nofollow,noarchive (expected: production is false and pages are draft)
+- title: Contact The Shoe Pairing
+- og:title: Contact The Shoe Pairing; og:description: "How to reach The Shoe Pairing — through Pinterest for now, with a dedicated email address on the way."; og:url: https://the-shoe-pairing-site.pages.dev/contact/; og:type: website; og:site_name: The Shoe Pairing; og:locale: en
+- H1 count: exactly 1. H1 text (the frontmatter hero line): "Questions, shoe dilemmas and guide ideas — here is how to reach The Shoe Pairing."
+- H2s in order: "Pinterest", "Email", "What to send", plus footer headings "Guides" and "Legal". No skipped levels.
+- img count: 0. No hero image: the page has no heroImage in frontmatter and the hero is a text line only.
+- JSON-LD blocks: 4, all parse as valid JSON: Organization (name "The Shoe Pairing", url https://the-shoe-pairing-site.pages.dev, no sameAs — none configured), WebSite (name "The Shoe Pairing", url https://the-shoe-pairing-site.pages.dev/, publisher @id .../#organization), WebPage (name "Contact The Shoe Pairing", description = page description, url .../contact/, inLanguage en, isPartOf .../#website), BreadcrumbList (2 items: Home, Contact The Shoe Pairing). No FAQPage, no Article markup.
+- Footer links to all 4 utility pages present (/about/, /contact/, /privacy-policy/, /disclaimer/).
+- External links in page HTML: exactly one outbound link, https://www.pinterest.com/theshoepairing/ (the Pinterest profile named in the page body), plus the canonical/OG self-URL.
+- Sitemap: dist sitemap.xml contains 0 <url> entries (draft pages excluded while production is false), so /contact/ is not in the sitemap. robots.txt: "User-agent: *\nAllow: /\n".
+
+No browser render was available on this VM, so overflow, responsive rendering, keyboard focus, axe results and performance budgets are not measured here (see E-021).

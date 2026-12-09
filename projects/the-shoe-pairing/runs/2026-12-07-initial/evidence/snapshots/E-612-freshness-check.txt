@@ -1,0 +1,16 @@
+Verification basis for E-612 — freshness / seasonal sensitivity of the site's claims, measured Dec 9, 2026 in worktree prep/utility-p45.
+
+Seasonal sensitivity (from the accepted Phase 0 receipt, E-608): shoes-with-outfits is a perennial informational need with seasonal peaks (boots in fall/winter); the model site ShoeTease has run the same formulas since 2010. The pairing advice itself is evergreen; the trend items are seasonal.
+
+Trend-year wording found in the content files:
+- fall-outfits-and-shoe-trends.md: H2 "Why Shoes Decide Your Fall Outfits This Year" — "This Year" is the only trend-year wording in visible body copy on the site; it appears twice in the built fall-guide HTML (the H2 and the table-of-contents entry).
+- Published dates in frontmatter: boots, elegant-heels, everyday-shoes, heels-for-every-occasion, minimalist-chic-shoes, street-style-shoes: published 2026-12-07; fall-outfits-and-shoe-trends: published 2026-12-05. No "2026" or "2027" appears in any other visible body copy.
+- "2026" occurrences in the built dist HTML: 1 per guide page (the rendered published date), 2 on the fall guide page, 0 on the home page.
+- Fall guide seasonal vocabulary: 95 matches of /fall|autumn|winter|season/i in fall-outfits-and-shoe-trends.md (seasonal items throughout the 27-item list: trench coats, suede boots, plaid, corduroy, knitwear).
+
+Affected claims and pages:
+- The fall guide's 27 seasonal items (fall/winter outfits: boots, loafers, trench coats, knits) will read stale once the season turns; the "This Year" H2 will date first.
+- The 6 other guides are evergreen pairing advice (shoe + outfit + occasion) with no seasonal wording; their published dates (2026-12-07) are the only dating element.
+- The about page's "25 outfit ideas" / "fall guide lists 27" counts stay true unless a guide's item count changes.
+
+No new trend data was collected for this check; the recheck trigger in the Phase 7 receipt is calendar-based, not data-triggered (see E-613).

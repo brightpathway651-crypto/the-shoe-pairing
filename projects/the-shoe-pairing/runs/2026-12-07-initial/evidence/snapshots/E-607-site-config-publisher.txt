@@ -1,0 +1,11 @@
+Verification basis for E-607 — publisher identity from the site configuration, read Dec 9, 2026 in worktree prep/utility-p45. Source file sites/the-shoe-pairing/site.config.json, sha256 ec831e534e11b750228ca40e0c6e004058cac18c5504a87467f0a78e252dbc80.
+
+Relevant configuration:
+- name: "The Shoe Pairing"; key: the-shoe-pairing; origin: https://the-shoe-pairing-site.pages.dev; defaultLocale: en; production: false
+- description: "The Shoe Pairing — the right shoes for every outfit. Live on Cloudflare Pages at https://the-shoe-pairing-site.pages.dev (Pages project the-shoe-pairing-site, Git-connected to brightpathway651-crypto/the-shoe-pairing). Custom domain theshoepairing.com verified available Dec 6, 2026, not yet purchased."
+- voice: {track: "editorial", thirdPartyBrand: false} — the site is built around its own brand, not a brand it does not own.
+- organization: {logo: null, sameAs: []} — no logo configured, and sameAs is an empty array: the site claims no social profiles in its structured data.
+- approval: {ownerKey: null, allowedSignersFile: null} — no owner signing key is pinned in this configuration.
+- deployment: {target: "static", provider: "cloudflare-pages"}; i18n enabled: false.
+
+The engine (src/components/SeoHead.astro, line 23) emits the Organization sameAs field only when org.sameAs is non-empty, so the built pages carry no sameAs — verified in the dist HTML measured for E-602..E-605. The Pinterest profile @theshoepairing (linked from the contact page) is not listed in sameAs: it is the site's contact route, not a configured corroborating profile, and it is currently deactivated with an appeal pending (ref P91G0Y-4X3WN).

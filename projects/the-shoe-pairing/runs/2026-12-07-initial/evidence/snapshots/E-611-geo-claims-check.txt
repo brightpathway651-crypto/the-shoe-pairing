@@ -1,0 +1,8 @@
+Verification basis for E-611 — unsupported GEO claims check, run Dec 9, 2026 in worktree prep/utility-p45 over all 12 English content files (src/content/pages/the-shoe-pairing/en/*.md).
+
+Command: grep -rniE 'guarantee|rank(ed)? #?1|number one|ai-powered|ai generated|best in the world|top-ranked|#1 ' src/content/pages/the-shoe-pairing/en/
+Result: no matches.
+
+The site makes no guarantee, no "#1" / "top-ranked" ranking claim, and no AI-markup claim in visible copy. The only "AI" mentions in the repo are working notes in HTML comments (e.g. "AI-generated pin image; label as AI at publish" in everyday-shoes.md and minimalist-chic-shoes.md frontmatter comments) — author notes, not published claims and not rendered as page content. No structuredData frontmatter on any page invents review/rating markup (the engine emits only Organization, WebSite, WebPage and BreadcrumbList — verified in E-602..E-605 for the utility pages; the home receipt records the same engine default). No causal ranking claim ("this will rank #1") appears anywhere in the content files.
+
+This check covers visible content and frontmatter; it does not cover the live deployment's rendered HTML beyond the utility pages measured in E-602..E-605.

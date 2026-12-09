@@ -1,0 +1,7 @@
+Verification basis for E-600 — content lint re-run in worktree prep/utility-p45, Dec 9, 2026.
+
+Command: node scripts/lint-content.mjs the-shoe-pairing
+Worktree: ~/workspace/framework/wt-utility-p45, branch prep/utility-p45, base commit 7dd2f5c
+Result: LINT DONE: the-shoe-pairing — 0 error(s), 0 warning(s). English pages only; review warnings, they are not automatic failures.
+
+This re-run in this worktree (node_modules symlinked, so the lint now runs here) agrees with the main-checkout runs recorded in E-012 (commit ac09f46) and E-020 (commit 28d34b9). No lint findings for any utility page.
