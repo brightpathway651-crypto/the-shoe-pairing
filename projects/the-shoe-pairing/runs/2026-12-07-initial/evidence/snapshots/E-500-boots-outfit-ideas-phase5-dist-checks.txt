@@ -1,0 +1,52 @@
+boots-outfit-ideas Phase 5 technical checks — measured from the built site (Dec 9, 2026)
+============================================================================
+Method: draft build in worktree wt-articles-p5 (base commit 7dd2f5c) with the new
+section plans, `node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
+dist/the-shoe-pairing/blog/boots-outfit-ideas/index.html (46749 bytes, sha256 2fdec9c9b5985a2242311a0182357510cc0f68fb63474a411f1c95ac6ac085af),
+dist/the-shoe-pairing/sitemap.xml and robots.txt, plus the article content file and
+its Phase 2/3 receipts. No browser render was available on this VM.
+
+Content facts (read from the content file and Phase 3 receipt, not re-measured)
+- Title: 25+ Boots Outfit Ideas for Women: Knee-High, Ankle & Winter Boots
+- Primary keyword: boots outfit ideas women
+- Search task (Phase 3): which boots go with which fall/winter outfit — pick from 25 complete boot outfits, then narrow to the pairs worth owning. [E-100]
+- Items: 25 numbered H2 items; total H2 sections: 28
+- Total words (md, approx): 3349; FAQ section words: 328
+- Section word counts (longest first): Pinterest Pack (378), Frequently Asked Questions (328), 25. Over-the-Knee Boots + Evening Coat Dress (158), 1. Knee-High Boots + Knit Midi Dress (113)
+
+Crawl / index
+- canonical: https://the-shoe-pairing-site.pages.dev/blog/boots-outfit-ideas/
+- meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
+- og:title: 25+ Boots Outfit Ideas for Women: Knee-High, Ankle &amp; Winter Boots
+- og:description present: True; og:url: https://the-shoe-pairing-site.pages.dev/blog/boots-outfit-ideas/
+- og:type: article; og:site_name: The Shoe Pairing; og:locale: en
+- og:image: https://the-shoe-pairing-site.pages.dev/images/boots-outfit-ideas-hero-960.webp (960x1707)
+- sitemap.xml contains 0 <url> entries (empty <urlset>): draft pages are
+  excluded while production is false, so /blog/boots-outfit-ideas/ is not in the sitemap.
+- robots.txt: 'User-agent: *\nAllow: /'
+
+Routing / links
+- Route: /blog/boots-outfit-ideas/ (clean, trailing-slash, matches the site tree)
+- Internal /blog/ links on the page (7): /blog/boots-outfit-ideas/, /blog/elegant-heels/, /blog/everyday-shoes/, /blog/fall-outfits-and-shoe-trends/, /blog/heels-for-every-occasion/, /blog/minimalist-chic-shoes/, /blog/street-style-shoes/
+- All distinct internal hrefs (14): /, /_astro/BaseLayout.D-b6z6OK.25beb703.css, /_astro/_..DAMNvzX8.5a8e2f02.css, /about/, /blog/boots-outfit-ideas/, /blog/elegant-heels/, /blog/everyday-shoes/, /blog/fall-outfits-and-shoe-trends/, /blog/heels-for-every-occasion/, /blog/minimalist-chic-shoes/, /blog/street-style-shoes/, /contact/, /disclaimer/, /privacy-policy/
+- No redirects needed for this page.
+
+Structured data
+- JSON-LD blocks: 5, types: Organization, WebSite, Article, BreadcrumbList, FAQPage; every block parses as valid JSON (python json).
+- Article: headline '25+ Boots Outfit Ideas for Women: Knee-High, Ankle & Winter Boots'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/boots-outfit-ideas-hero-960.webp
+- BreadcrumbList: 2 items
+- FAQPage: 6 questions (from the faq-planned section); first: 'What boots go with a midi dress in fall?'
+- No page-level structuredData in frontmatter; all blocks are engine-emitted.
+
+Headings / images
+- Exactly 1 <h1>: Boots outfit ideas for women: knee-high boots, suede ankle boots and chunky winter boots styled for fall and winter. 25 outfits to copy.
+- Content H2s: 28 (matches the section plan); footer H2s: Guides, Legal
+- Hero image tag: <img src="/images/boots-outfit-ideas-hero-960.webp" width="960" height="1707" alt="Knee-high boots fall outfit" fetchpriority="high" decoding="async" data-z0>
+- <figure> elements: 26 (hero + one per item)
+- Co-locate markers: 25 of 25 numbered item sections keep their figure inside the same H2 chunk
+- FAQ accordions: 6 <details> elements in the FAQ section
+
+NOT measured here (no browser render on this VM)
+- Horizontal overflow, responsive rendering, keyboard focus, axe results, tap targets,
+  CLS/LCP. These come only from framework-captured screenshots, which are skipped by
+  owner decision D-013 (see E-021).

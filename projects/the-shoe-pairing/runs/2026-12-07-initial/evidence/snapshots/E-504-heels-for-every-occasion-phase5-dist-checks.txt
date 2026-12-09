@@ -1,0 +1,52 @@
+heels-for-every-occasion Phase 5 technical checks — measured from the built site (Dec 9, 2026)
+============================================================================
+Method: draft build in worktree wt-articles-p5 (base commit 7dd2f5c) with the new
+section plans, `node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
+dist/the-shoe-pairing/blog/heels-for-every-occasion/index.html (47888 bytes, sha256 58cfddf978ce23c79a8a293fdde0c5fe35d71b6263fadfbf6304725333b456e0),
+dist/the-shoe-pairing/sitemap.xml and robots.txt, plus the article content file and
+its Phase 2/3 receipts. No browser render was available on this VM.
+
+Content facts (read from the content file and Phase 3 receipt, not re-measured)
+- Title: 25 Elegant Heels for Every Occasion: Pointed-Toe, Stiletto & Block Heels
+- Primary keyword: elegant heels for every occasion
+- Search task (Phase 3): which heel type for each occasion — pick from 25 heel-and-occasion pairings grouped by heel family. [E-100]
+- Items: 25 numbered H2 items; total H2 sections: 31
+- Total words (md, approx): 3293; FAQ section words: 315
+- Section word counts (longest first): Pinterest Pack (365), Frequently Asked Questions (315), 25. Block Heels + Night-Out Wide-Leg Jumpsuit (159), 4. Pointed-Toe Pumps + Wedding-Guest Midi Dress (105)
+
+Crawl / index
+- canonical: https://the-shoe-pairing-site.pages.dev/blog/heels-for-every-occasion/
+- meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
+- og:title: 25 Elegant Heels for Every Occasion: Pointed-Toe, Stiletto &amp; Block Heels
+- og:description present: True; og:url: https://the-shoe-pairing-site.pages.dev/blog/heels-for-every-occasion/
+- og:type: article; og:site_name: The Shoe Pairing; og:locale: en
+- og:image: https://the-shoe-pairing-site.pages.dev/images/heels-for-every-occasion-hero-960.webp (960x1707)
+- sitemap.xml contains 0 <url> entries (empty <urlset>): draft pages are
+  excluded while production is false, so /blog/heels-for-every-occasion/ is not in the sitemap.
+- robots.txt: 'User-agent: *\nAllow: /'
+
+Routing / links
+- Route: /blog/heels-for-every-occasion/ (clean, trailing-slash, matches the site tree)
+- Internal /blog/ links on the page (7): /blog/boots-outfit-ideas/, /blog/elegant-heels/, /blog/everyday-shoes/, /blog/fall-outfits-and-shoe-trends/, /blog/heels-for-every-occasion/, /blog/minimalist-chic-shoes/, /blog/street-style-shoes/
+- All distinct internal hrefs (14): /, /_astro/BaseLayout.D-b6z6OK.25beb703.css, /_astro/_..DAMNvzX8.11022dcd.css, /about/, /blog/boots-outfit-ideas/, /blog/elegant-heels/, /blog/everyday-shoes/, /blog/fall-outfits-and-shoe-trends/, /blog/heels-for-every-occasion/, /blog/minimalist-chic-shoes/, /blog/street-style-shoes/, /contact/, /disclaimer/, /privacy-policy/
+- No redirects needed for this page.
+
+Structured data
+- JSON-LD blocks: 5, types: Organization, WebSite, Article, BreadcrumbList, FAQPage; every block parses as valid JSON (python json).
+- Article: headline '25 Elegant Heels for Every Occasion: Pointed-Toe, Stiletto & Block Heels'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/heels-for-every-occasion-hero-960.webp
+- BreadcrumbList: 2 items
+- FAQPage: 6 questions (from the faq-planned section); first: 'Which heel type is most comfortable for a wedding?'
+- No page-level structuredData in frontmatter; all blocks are engine-emitted.
+
+Headings / images
+- Exactly 1 <h1>: Elegant heels for every occasion: pointed-toe pumps, stilettos and block heels styled for work, weddings, evenings and parties. 25 looks.
+- Content H2s: 31 (matches the section plan); footer H2s: Guides, Legal
+- Hero image tag: <img src="/images/heels-for-every-occasion-hero-960.webp" width="960" height="1707" alt="Elegant pointed-toe heels outfit" fetchpriority="high" decoding="async" data-z0>
+- <figure> elements: 26 (hero + one per item)
+- Co-locate markers: 25 of 25 numbered item sections keep their figure inside the same H2 chunk
+- FAQ accordions: 6 <details> elements in the FAQ section
+
+NOT measured here (no browser render on this VM)
+- Horizontal overflow, responsive rendering, keyboard focus, axe results, tap targets,
+  CLS/LCP. These come only from framework-captured screenshots, which are skipped by
+  owner decision D-013 (see E-021).

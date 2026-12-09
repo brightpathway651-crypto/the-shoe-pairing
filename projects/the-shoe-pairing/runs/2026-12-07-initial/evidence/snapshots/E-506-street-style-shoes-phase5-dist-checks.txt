@@ -1,0 +1,52 @@
+street-style-shoes Phase 5 technical checks — measured from the built site (Dec 9, 2026)
+============================================================================
+Method: draft build in worktree wt-articles-p5 (base commit 7dd2f5c) with the new
+section plans, `node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
+dist/the-shoe-pairing/blog/street-style-shoes/index.html (42282 bytes, sha256 f6752bd591bd340c778129deaee103ba6818deeec7ea892ee7f582dc1e0af9c1),
+dist/the-shoe-pairing/sitemap.xml and robots.txt, plus the article content file and
+its Phase 2/3 receipts. No browser render was available on this VM.
+
+Content facts (read from the content file and Phase 3 receipt, not re-measured)
+- Title: 25 Street Style Shoes: Chunky Sneakers & Ankle Boots
+- Primary keyword: street style shoes women
+- Search task (Phase 3): which statement shoe carries a street-style outfit — pick from 25 chunky-sneaker, boot and platform pairings. [E-100]
+- Items: 25 numbered H2 items; total H2 sections: 28
+- Total words (md, approx): 2690; FAQ section words: 261
+- Section word counts (longest first): Pinterest Pack (262), Frequently Asked Questions (261), 25. Sock Boots With a Midi Dress (137), 1. White Chunky Sneakers With Wide-Leg Jeans (98)
+
+Crawl / index
+- canonical: https://the-shoe-pairing-site.pages.dev/blog/street-style-shoes/
+- meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
+- og:title: 25 Street Style Shoes: Chunky Sneakers &amp; Ankle Boots
+- og:description present: True; og:url: https://the-shoe-pairing-site.pages.dev/blog/street-style-shoes/
+- og:type: article; og:site_name: The Shoe Pairing; og:locale: en
+- og:image: https://the-shoe-pairing-site.pages.dev/images/street-style-shoes-hero-960.webp (960x1707)
+- sitemap.xml contains 0 <url> entries (empty <urlset>): draft pages are
+  excluded while production is false, so /blog/street-style-shoes/ is not in the sitemap.
+- robots.txt: 'User-agent: *\nAllow: /'
+
+Routing / links
+- Route: /blog/street-style-shoes/ (clean, trailing-slash, matches the site tree)
+- Internal /blog/ links on the page (7): /blog/boots-outfit-ideas/, /blog/elegant-heels/, /blog/everyday-shoes/, /blog/fall-outfits-and-shoe-trends/, /blog/heels-for-every-occasion/, /blog/minimalist-chic-shoes/, /blog/street-style-shoes/
+- All distinct internal hrefs (14): /, /_astro/BaseLayout.D-b6z6OK.25beb703.css, /_astro/_..DAMNvzX8.2e8f6096.css, /about/, /blog/boots-outfit-ideas/, /blog/elegant-heels/, /blog/everyday-shoes/, /blog/fall-outfits-and-shoe-trends/, /blog/heels-for-every-occasion/, /blog/minimalist-chic-shoes/, /blog/street-style-shoes/, /contact/, /disclaimer/, /privacy-policy/
+- No redirects needed for this page.
+
+Structured data
+- JSON-LD blocks: 5, types: Organization, WebSite, Article, BreadcrumbList, FAQPage; every block parses as valid JSON (python json).
+- Article: headline '25 Street Style Shoes: Chunky Sneakers & Ankle Boots'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/street-style-shoes-hero-960.webp
+- BreadcrumbList: 2 items
+- FAQPage: 5 questions (from the faq-planned section); first: 'What shoes go with street style outfits?'
+- No page-level structuredData in frontmatter; all blocks are engine-emitted.
+
+Headings / images
+- Exactly 1 <h1>: Street style shoes women love: 25 chunky sneakers, ankle boots, platforms and statement heels paired with easy street looks.
+- Content H2s: 28 (matches the section plan); footer H2s: Guides, Legal
+- Hero image tag: <img src="/images/street-style-shoes-hero-960.webp" width="960" height="1707" alt="Chunky white sneakers street style" fetchpriority="high" decoding="async" data-z0>
+- <figure> elements: 26 (hero + one per item)
+- Co-locate markers: 25 of 25 numbered item sections keep their figure inside the same H2 chunk
+- FAQ accordions: 5 <details> elements in the FAQ section
+
+NOT measured here (no browser render on this VM)
+- Horizontal overflow, responsive rendering, keyboard focus, axe results, tap targets,
+  CLS/LCP. These come only from framework-captured screenshots, which are skipped by
+  owner decision D-013 (see E-021).
