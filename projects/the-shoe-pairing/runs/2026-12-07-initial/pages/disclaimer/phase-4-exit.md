@@ -8,10 +8,10 @@ page: "/disclaimer/"
 # Phase 4 Exit — Writing
 
 ## Voice and source file
-Voice track is editorial, from sites/the-shoe-pairing/site.config.json (voice.track "editorial", thirdPartyBrand false) [E-201]. The content file is src/content/pages/the-shoe-pairing/en/disclaimer.md (role: utility, status: draft, pubDate 2026-12-09), committed in main e7f8c49 as imported work and read, not retyped, for this audit [E-205].
+Voice track is editorial, from sites/the-shoe-pairing/site.config.json (voice.track "editorial", thirdPartyBrand false) [E-201]. The content file is src/content/pages/the-shoe-pairing/en/disclaimer.md (role: utility, status: draft, pubDate 2026-12-09), committed in main e7f8c49 as imported work and read, not retyped, for this audit, H1-fixed in 28d34b9 (body H1 line removed; the hero renders the single H1) [E-205].
 
 ## Counted words vs brief band
-171 body words, counted directly on the file (not estimated): body is everything after the YAML frontmatter, markdown link URLs removed with link text kept, heading markers stripped, whitespace-split token count, H1 line included [E-206]. Utility pages have no Phase 2/3 brief band; the page's own brief is: complete, accurate, no placeholders. The page meets it: it disclaims professional advice, states the no-sales and no-affiliate-links position, describes the pictures accurately, and limits responsibility for the Pinterest link. No placeholders, no TODO markers, no unfinished sentences were found. All four H2 headings present in the file are covered by the section plan.
+170 body words, counted directly on the file (not estimated): body is everything after the YAML frontmatter, markdown link URLs removed with link text kept, heading markers stripped, whitespace-split token count; the body H1 line was removed in main 28d34b9 (the frontmatter hero renders the page's single H1), so no H1 line is counted [E-020]. Utility pages have no Phase 2/3 brief band; the page's own brief is: complete, accurate, no placeholders. The page meets it: it disclaims professional advice, states the no-sales and no-affiliate-links position, describes the pictures accurately, and limits responsibility for the Pinterest link. No placeholders, no TODO markers, no unfinished sentences were found. All four H2 headings present in the file are covered by the section plan.
 
 ## Handoff fidelity
 N/A — utility pages have no Phase 3 handoffs: the disclaimer is a standalone page with no owner page and no handoff-marked sections, so there is nothing to summarise and link.
@@ -30,4 +30,4 @@ Internal 6-word check across all 11 English content files [E-206]: the disclaime
 - No other numbers, dates, thresholds or closed-set claims appear on the page.
 
 ## Content lint
-`node scripts/lint-content.mjs the-shoe-pairing` run in the main checkout on Dec 9, 2026 (commit ac09f46, after the About accuracy fix) passes: "LINT DONE: the-shoe-pairing — 0 error(s), 0 warning(s). English pages only" [E-012]. No lint findings for this page. The earlier prep-worktree attempt failed before any content check (missing node_modules in the worktree) and contains no content finding [E-208]; that attempt is superseded by the main run.
+`node scripts/lint-content.mjs the-shoe-pairing` re-run in the main checkout on Dec 9, 2026 (commit 28d34b9, after the H1 fix) passes: "LINT DONE: the-shoe-pairing — 0 error(s), 0 warning(s). English pages only" [E-020]; the earlier run at ac09f46 [E-012] had the same result before the fix. No lint findings for this page. The earlier prep-worktree attempt failed before any content check (missing node_modules in the worktree) and contains no content finding [E-208]; that attempt is superseded by the main run.

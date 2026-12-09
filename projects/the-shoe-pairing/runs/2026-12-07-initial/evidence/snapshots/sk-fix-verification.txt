@@ -1,0 +1,9 @@
+Verification basis for E-020 — utility-page H1 fix and post-fix lint, run Dec 9, 2026 in the main checkout after commit 28d34b9.
+
+H1 fix: sk-check heading_lint flagged CONTENT-H1-COUNT on all 4 utility pages (2 H1 headings each). Cause confirmed in the built HTML: the frontmatter hero renders as the page's H1 (e.g. about: "A small independent site about one idea: the fastest way to refresh an outfit is the shoes."), and the body also carried a "# <Title>" H1 line. Fix in main 28d34b9: removed the body "# <Title>" line from about, contact, privacy-policy and disclaimer. The 7 articles and home already had no body H1 (frontmatter hero only), so they were unaffected. After the fix each utility page has 0 body H1 lines.
+
+Word counts (same method as E-206/E-013: body after YAML frontmatter, markdown link URLs removed with link text kept, heading markers stripped, whitespace-split token count; the body H1 line is now absent, so no H1 line is counted): about 215; contact 87; privacy-policy 160; disclaimer 170. These supersede the pre-fix counts (about 219 in E-013, contact 91, privacy-policy 162, disclaimer 171 in E-206).
+
+Lint: `node scripts/lint-content.mjs the-shoe-pairing` re-run in the main checkout after 28d34b9: "LINT DONE: the-shoe-pairing — 0 error(s), 0 warning(s). English pages only".
+
+Anchor fix (same commit 28d34b9): sk-check linkgraph flagged the anchor 'fall outfits and shoe trends guide' used 4x (max 2) across boots, everyday-shoes, heels-for-every-occasion and minimalist-chic-shoes. Fix: varied 2 of the 4 anchor texts (boots -> "fall outfits and shoe trends roundup"; heels-for-every-occasion -> "the fall outfits and shoe trends"); everyday-shoes and minimalist-chic-shoes keep the original anchor (2 uses = max, allowed). Both replacement anchors are 6 words, so the article word counts are unchanged.

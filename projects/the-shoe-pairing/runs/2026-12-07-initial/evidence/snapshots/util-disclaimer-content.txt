@@ -17,7 +17,6 @@ status: draft
 navOrder: 94
 ---
 
-# Disclaimer
 
 ## General guidance, not professional advice
 
