@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "sections": [
+    {
+      "heading": "How the guides work",
+      "composition": "prose"
+    },
+    {
+      "heading": "How the pictures are made",
+      "composition": "prose"
+    },
+    {
+      "heading": "What this site does not do",
+      "composition": "evidence"
+    },
+    {
+      "heading": "Who runs the site",
+      "composition": "prose"
+    }
+  ]
+}

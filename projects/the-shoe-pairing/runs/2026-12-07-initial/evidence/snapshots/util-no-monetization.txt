@@ -1,0 +1,8 @@
+Verification basis for E-200 — The Shoe Pairing has no analytics, no ads, no cookies, no contact form, no personal-data collection and no affiliate links (verified Dec 9, 2026, in worktree prep/utility, main commit e7f8c49).
+Checks run by the prep agent on 2026-12-09:
+1. sites/the-shoe-pairing/site.config.json contains no analytics keys (no ga4, clarity, gtag or analytics section); top-level keys are schemaVersion, key, name, origin, description, defaultLocale, production, currentRun, approval, routing, voice, organization, deployment, assets, design, i18n, budgets.
+2. sites/the-shoe-pairing/monetization.json does not exist (no ads or analytics configured).
+3. Grep over src/content/pages/the-shoe-pairing/en/*.md found no affiliate domains (amazon, rakuten, shopstyle, ltk) and no outbound shop links; the word "affiliate" appears only inside the site's own disclosure sentences.
+4. Grep over the four utility pages found no <form> markup; the only "contact form" mention is the privacy policy sentence stating the site does not have one.
+5. Voice track in site.config.json is "editorial"; thirdPartyBrand is false.
+Basis for the negative claims is operator direction (operator: Jaffar Khan Sehani) plus the repo checks above. This record does not establish anything about the live site's future state or about third-party behaviour on Pinterest.

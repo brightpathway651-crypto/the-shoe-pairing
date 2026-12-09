@@ -1,0 +1,11 @@
+Verification basis for E-206 — word counts and 6-word similarity check, run 2026-12-09 in worktree prep/utility with a node script over src/content/pages/the-shoe-pairing/en/*.md.
+Method: body = file after the YAML frontmatter; markdown link URLs removed but link text kept; heading markers and emphasis characters stripped; words = whitespace-separated tokens (includes the H1 line). Counts are direct, not estimated.
+Word counts: about 212; contact 91; privacy-policy 162; disclaimer 171.
+Internal 6-word matches (all 11 pages compared pairwise, lowercased):
+- about vs privacy-policy: 1 shared 6-gram: "there are no affiliate links on".
+- about vs disclaimer: 6 shared 6-grams: "the pictures on this site are", "pictures on this site are original", "on this site are original illustrations", "links are added later, they will", "are added later, they will be", "added later, they will be clearly".
+- privacy-policy vs disclaimer: 1 shared 6-gram: "if affiliate links are added later,".
+- about vs home: 12 shared 6-grams, all from the site tagline "the right shoes for every outfit — what shoes to wear with every dress, jeans and occasion".
+- No other pair of pages shared any 6-word sequence.
+External check: a web search for the two most distinctive about-page sentences ("the fastest way to refresh an outfit is the shoes" / "The Shoe Pairing helps you find the right shoes for every outfit") returned only topically similar shoe-advice pages (macys.com, kobexshoes.com, comsmith.ca); none reproduced the site's sentences verbatim.
+Interpretation: all shared 6-grams are the site's own repeated disclosure/tagline wording, not copied external text. The affiliate-links sentence is near-identical across three utility pages by design (consistent disclosure); the pictures sentence is shared by about and disclaimer.

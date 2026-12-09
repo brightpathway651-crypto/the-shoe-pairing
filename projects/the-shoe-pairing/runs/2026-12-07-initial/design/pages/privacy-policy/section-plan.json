@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "sections": [
+    {
+      "heading": "What this site collects",
+      "composition": "evidence"
+    },
+    {
+      "heading": "What the host processes",
+      "composition": "prose"
+    },
+    {
+      "heading": "Links to other sites",
+      "composition": "prose"
+    },
+    {
+      "heading": "Affiliate links",
+      "composition": "evidence"
+    },
+    {
+      "heading": "Changes",
+      "composition": "prose"
+    }
+  ]
+}
