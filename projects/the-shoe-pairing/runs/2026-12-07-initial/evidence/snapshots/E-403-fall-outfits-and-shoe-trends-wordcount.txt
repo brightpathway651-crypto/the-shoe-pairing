@@ -1,0 +1,44 @@
+Phase 4 word-count measurement — fall-outfits-and-shoe-trends — Dec 9, 2026, worktree commit 7dd2f5c
+File: src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
+Primary body words: 3600 (Phase 3 measured the same figure).
+Cross-check (heading markers stripped): 3559.
+Reconciliation with Phase 3 per-section figures: intro 121 + numbered items 1809 + other sections 1637 + 33 '##' marker tokens = 3600.
+Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 27 (25, or 27 for fall), inside the 7-32 band.
+H2 count: 33. H2s:
+- Why Shoes Decide Your Fall Outfits This Year
+- 1. Chunky Loafers With a Trench Coat and Straight-Leg Jeans
+- 2. Knee-High Suede Boots With a Burgundy Midi Dress
+- 3. Red Ballet Flats With a Plaid Blazer and Wide-Leg Trousers
+- 4. Chelsea Boots With a Sweater Dress and Belt
+- 5. White Sneakers With a Satin Midi Skirt and Chunky Knit
+- 6. Mary Janes With Cropped Cardigan and Mini Skirt
+- 7. Cowboy Boots With a Floral Midi Dress
+- 8. Pointed-Toe Ankle Boots With Wide-Leg Jeans
+- 9. Platform Loafers With a Blazer and Bermuda Shorts
+- 10. Combat Boots With a Slip Dress and Oversized Cardigan
+- 11. Suede Ankle Boots With Corduroy Pants and a Plaid Shacket
+- 12. Leopard Ballet Flats With an All-Black Outfit
+- 13. Riding Boots With Skinny Jeans and a Quilted Jacket
+- 14. Retro Sneakers With Cargo Pants and a Barn Jacket
+- 15. Kitten-Heel Boots With a Pencil Skirt and Turtleneck
+- 16. Lug-Sole Chelsea Boots With Leggings and a Long Puffer
+- 17. Metallic Flats With Cropped Jeans and a Black Blazer
+- 18. Hiking-Style Boots With a Knit Set and Long Coat
+- 19. Over-the-Knee Boots With a Mini Dress and Long Coat
+- 20. Espadrille Wedges With a Wrap Dress for Warm Fall Days
+- 21. Classic Penny Loafers With a Sweater Vest and Pleated Trousers
+- 22. Block-Heel Pumps With a Plaid Midi Skirt and Cardigan
+- 23. Shearling-Lined Boots With a Flannel Shirt and Jeans
+- 24. Slingback Flats With a Tweed Jacket and Cropped Trousers
+- 25. Rain Boots With a Striped Sweater and Trench Coat
+- 26. Velvet Mary Janes With a Satin Skirt for Evening
+- 27. Suede Sneakers With a Maxi Sweater Dress
+- Build a 6-Pair Fall Shoe Capsule Instead of Buying All 27
+- Frequently Asked Questions
+- The Takeaway: One Good Pair, Worn Five Ways
+- Pinterest Pack
+- Publishing Notes
+Image tokens {{image:...}}: 27 (one per numbered item).
+Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
+Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.

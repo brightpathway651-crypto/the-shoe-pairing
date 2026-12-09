@@ -1,0 +1,7 @@
+Phase 4 sk-check linkgraph run — the-shoe-pairing — Dec 9, 2026, worktree commit 7dd2f5c
+Command: node scripts/sk-check.mjs the-shoe-pairing (mode report, decision D-012). Status: pass, errors: 0, warnings: 2.
+Log: projects/the-shoe-pairing/runs/2026-12-07-initial/test-logs/sk/linkgraph.json
+Findings:
+- [warning] LINKGRAPH src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md line None: anchor '25+ boots outfit ideas for women' is 50% of 4 inbound links
+- [warning] LINKGRAPH src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md line None: anchor '25 minimalist chic shoes: beige flats, loafers & pointed heels' is 50% of 4 inbound links
+Reading: 2 warnings, both anchor-concentration notes (boots and minimalist anchor text is 50% of 4 inbound links each — the title is the natural anchor). No broken, orphan or placeholder links. Fall has 0 outbound and 7 inbound; every article is linked from the hub and from at least one other article.

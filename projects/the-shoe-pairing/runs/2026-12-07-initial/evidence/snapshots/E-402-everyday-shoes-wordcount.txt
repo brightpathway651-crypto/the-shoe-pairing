@@ -1,0 +1,40 @@
+Phase 4 word-count measurement — everyday-shoes — Dec 9, 2026, worktree commit 7dd2f5c
+File: src/content/pages/the-shoe-pairing/en/everyday-shoes.md
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
+Primary body words: 3370 (Phase 3 measured the same figure).
+Cross-check (heading markers stripped): 3335.
+Reconciliation with Phase 3 per-section figures: intro 134 + numbered items 2385 + other sections 822 + 29 '##' marker tokens = 3370.
+Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 25 (25, or 27 for fall), inside the 7-32 band.
+H2 count: 29. H2s:
+- 1. Classic White Leather Sneakers + Straight-Leg Jeans
+- 2. White Ballet Flats + Floral Midi Dress
+- 3. Tan Leather Loafers + Chinos
+- 4. Chunky Retro Sneakers + Wide-Leg Jeans
+- 5. Cream Canvas Sneakers + Sundress
+- 6. Black Ballet Flats + Black Trousers
+- 7. White Platform Sneakers + Pleated Mini Skirt
+- 8. Brown Suede Loafers + Knit Co-ord
+- 9. Slip-On Knit Sneakers + Leggings and Oversized Tee
+- 10. Beige Ballet Flats + Cropped Jeans
+- 11. White High-Top Sneakers + Cargo Trousers
+- 12. Nude Loafers + Linen Trousers
+- 13. Retro Running Sneakers + Tracksuit
+- 14. Mary Jane Flats + A-Line Dress
+- 15. White Sneakers + Tailored Blazer and Jeans
+- 16. Comfort Loafers + Wide-Leg Trousers
+- 17. Canvas Slip-Ons + Denim Midi Skirt
+- 18. Ballet Flats + Shirt Dress
+- 19. Chunky Sneakers + Midi Skirt and Tee
+- 20. Everyday White Trainers + Athleisure Set
+- 21. Leather Loafers + Pleated Skirt
+- 22. Suede Sneakers + Corduroy Trousers
+- 23. Pointed-Toe Ballet Flats + Cropped Trousers
+- 24. Sporty Sneakers + Midi Dress
+- 25. Classic Loafers + Jeans and Knit Sweater
+- The 5-Pair Everyday Capsule
+- Frequently Asked Questions
+- The Takeaway
+- Pinterest Pack
+Image tokens {{image:...}}: 25 (one per numbered item).
+Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
+Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.

@@ -1,0 +1,5 @@
+Phase 4 lint-content run — the-shoe-pairing — Dec 9, 2026, worktree commit 7dd2f5c
+Command (run in ~/workspace/framework/wt-articles-p4): node scripts/lint-content.mjs the-shoe-pairing
+Output: LINT DONE: the-shoe-pairing — 0 error(s), 0 warning(s). English pages only; review warnings, they are not automatic failures.
+Exit code: 0. No lint findings for any of the 7 articles or any other page. This run covers the
+same content files the Phase 4 receipts audit; no content file was edited after the run.

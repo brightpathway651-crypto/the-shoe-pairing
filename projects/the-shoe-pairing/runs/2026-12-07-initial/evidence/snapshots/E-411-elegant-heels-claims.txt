@@ -1,0 +1,8 @@
+Claims + handoff + external-similarity audit — elegant-heels — Dec 9, 2026.
+Title/description/hero claim "25 elegant heels" / "25 classy heels, loafers and flats": verified — 25 numbered items, 25 {{image:}} tokens. Title states exactly 25, no "+" issue on this page.
+Occasion groups in the list (structure, no group counts stated in copy): work 6 (items 1-6), wedding guest 5 (7-11), evening 5 (12-16), party 4 (17-20), everyday polish 5 (21-25) = 25.
+FAQ: 5 questions (H3s). "One pair of each" (black + nude) is advice naming the two colours, not a count claim. No heel heights in inches, no prices, no dates in visible copy.
+No {{fact:}} tokens. No prices, product links or affiliate URLs in the body. No SHOP THE LOOK section exists in this file (only frontmatter affiliateDisclosure: true); prices/links pending, no affiliate programme joined — carried gap.
+Pinterest Pack: 3 pins (A published pin reused, no live pin URL in the file; B cream gift-guide collage; C PinnerPic Top Text).
+Handoff: no handoff-marked section to another site page in the brief. Closing paragraph after item 25 is one clause + link each to the street-style guide, the boots guide and the fall guide — summary + link, not a restatement. Note: the boots link text repeats the boots title "25+ Boots Outfit Ideas for Women", inheriting its "+" wording.
+External check: web search for "Black pointed-toe pumps are the workhorse of an elegant wardrobe" returned no verbatim reproduction; topically similar black-pump guides only (e.g. https://elestyled.com/2026/03/10/10-timeless-shoes-every-elegant-woman-owns/). Search is one distinctive sentence only, not a full-web plagiarism check.

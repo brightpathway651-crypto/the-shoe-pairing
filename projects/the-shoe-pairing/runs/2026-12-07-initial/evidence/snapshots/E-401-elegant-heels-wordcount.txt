@@ -1,0 +1,39 @@
+Phase 4 word-count measurement — elegant-heels — Dec 9, 2026, worktree commit 7dd2f5c
+File: src/content/pages/the-shoe-pairing/en/elegant-heels.md
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
+Primary body words: 2684 (Phase 3 measured the same figure).
+Cross-check (heading markers stripped): 2651.
+Reconciliation with Phase 3 per-section figures: intro 113 + numbered items 1977 + other sections 566 + 28 '##' marker tokens = 2684.
+Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 25 (25, or 27 for fall), inside the 7-32 band.
+H2 count: 28. H2s:
+- 1. Black Pointed-Toe Pumps for the Office
+- 2. Nude Block-Heel Pumps for Long Work Days
+- 3. Leather Loafers for Smart-Casual Work
+- 4. Kitten-Heel Slingbacks for Meetings
+- 5. Navy Pointed-Toe Pumps for a Softer Work Look
+- 6. Ballet Flats for a Polished Commute
+- 7. Blush Stiletto Pumps for a Wedding Guest
+- 8. Metallic Block Heels for a Wedding Reception
+- 9. Slingback Heels in a Soft Neutral for the Ceremony
+- 10. Elegant Loafers for a Daytime Wedding
+- 11. Low-Heel Pumps for an All-Day Wedding
+- 12. Black Stiletto Pumps for an Evening Out
+- 13. Satin Block Heels for a Formal Dinner
+- 14. Pointed-Toe Kitten Heels for the Theatre
+- 15. Strappy Heels for an Evening Dress
+- 16. Velvet Pumps for a Winter Evening
+- 17. Metallic Stiletto Pumps for a Party
+- 18. Block-Heel Sandals for Dancing
+- 19. Embellished Heels for a Celebration
+- 20. Red Pointed-Toe Pumps for a Bold Party Look
+- 21. Classic Ballet Flats for Everyday Polish
+- 22. Pointed-Toe Loafers for a Smart Day Out
+- 23. Low Block Heels for a Family Gathering
+- 24. Slingback Flats for a Warm-Weather Occasion
+- 25. Nude Pumps for Any Occasion
+- Frequently Asked Questions
+- The Takeaway
+- Pinterest Pack
+Image tokens {{image:...}}: 25 (one per numbered item).
+Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
+Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.
