@@ -1,0 +1,54 @@
+Dec 10, 2026 — framework screenshot capture attempt (E-614), the-shoe-pairing
+Run by the framework-repo subagent, ~01:35-02:00 PKT (Dec 9 ~20:35-21:00 UTC).
+
+COMMANDS RUN (from repo root ~/workspace/framework/clean-astro-framework-share-2026-12-07):
+1. node scripts/run-astro.mjs build the-shoe-pairing --draft
+   -> exit 0, "13 page(s) built", so dist/the-shoe-pairing is current (includes D-07 slug fix).
+2. CHROME_PATH=/home/hatch/workspace/framework/chrome-wrapper.sh node scripts/capture-screenshots.mjs the-shoe-pairing
+   -> exit 0, "CAPTURED" printed for all 12 routes, 12 capture.json files written.
+   BUT every desktop.png/mobile.png shows the Chrome error page, NOT the site:
+   "127.0.0.1 is blocked — The connection is blocked because it was initiated by a public
+   page to connect to devices or servers on your local network. ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS"
+   The error page itself has 1 H1 and no <main>, which is why capture.json recorded h1:1 and
+   a11y violations "expected exactly one <main>", "img without alt" (error-page icons),
+   "no element receives keyboard focus". verifyCapture would refuse these captures.
+   The 12 error-page screenshot dirs were DELETED (they are not valid captures).
+
+PROBES (node DevTools-protocol probes in /tmp, all against a local 127.0.0.1 test server):
+- Baseline (wrapper as-is): Page.navigate from about:blank to http://127.0.0.1:PORT/ -> error page above.
+- Extra flags, each still blocked: --disable-features=BlockInsecurePrivateNetworkRequests;
+  --disable-web-security; --disable-features=LocalNetworkAccessChecks (alone);
+  --disable-field-trial-config; --allow-insecure-localhost; both combined.
+- Start URL variants, still blocked: browser started at the local URL directly; browser started
+  at chrome://version (loaded chrome://newtab, "Muse Browser") then Page.navigate to 127.0.0.1.
+- Browser: Chrome/158.0.8127.123 (/opt/meta-chromium/chrome via chrome-wrapper.sh).
+- The wrapper's --disable-features=LocalNetworkAccessChecks,LocalNetworkAccessForNavigations has
+  NO effect on this build: the navigation block persists in every variant.
+- External-IP route: http://198.19.0.2:8766/ is NOT blocked by LNA (different error,
+  ERR_INVALID_HTTP_RESPONSE) but the VM's network routes that IP to the gateway 198.19.0.1,
+  which answers garbage ("Received HTTP/0.9 when not allowed" via curl). Dead end.
+- file:// route: Page.navigate to file:///tmp/lnatest/index.html WORKS (title "LNA TEST", h1:1,
+  body "hello local"). A file://-based capture is technically possible but requires changing
+  scripts/capture-screenshots.mjs (engine change: replace the 127.0.0.1 server base with file://
+  URLs; browserChecks fetch() would also need --allow-file-access-from-files). NOT done here:
+  engine changes need their own session/branch and fixture testing (AGENTS.md).
+
+CORRECTION to E-021's Dec 9 premise: the Hatch WebGL domain policy file DOES now exist
+(~/workspace/framework/chrome-webgl-policy.txt, created Dec 9 05:09) and the wrapper
+(~/workspace/framework/chrome-wrapper.sh) DOES start Chrome. The remaining block is purely
+the Chrome 158 Local Network Access navigation block on 127.0.0.1, which no flag disables.
+
+LIVE-URL AVENUE: not viable without a script change (capture script has no remote-base option)
+and a deploy (pushing is forbidden for this agent; the live site is the Dec 9 build and
+predates the D-07 slug fix, so live captures would not bind to the current dist HTML).
+
+OWNER DIRECTION UPDATE (Dec 10 ~01:30 PKT, recorded in ~/MEMORY.md): Jaffar reversed the
+screenshots plan — Muse is to do the laptop screenshots itself (instead of the D-013 skip),
+with everything except the domain to be finished and a watcher (cron framework-pipeline-watcher,
+hourly, deadline Dec 13 23:59 PKT). This subagent cannot drive the laptop/browser; routed to
+the parent agent.
+
+CONCLUSION: no valid framework-captured screenshots exist for any page. Phase 5 tasks
+(home/5 and all later page/5 tasks) cannot be accepted until real captures exist — via a
+file:// capture-script change, a managed-policy allowance (needs owner approval: it would
+weaken the user's browser LNA protection for loopback), or the laptop-screenshots route.
