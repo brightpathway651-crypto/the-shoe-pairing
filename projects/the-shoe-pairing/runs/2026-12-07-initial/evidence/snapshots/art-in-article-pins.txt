@@ -1,0 +1,9 @@
+Competitor in-article pins (Dec 7, 2026) — excerpt for E-106.
+Source report: ~/workspace/research_notes/competitor-in-article-pins-20261207/report.md
+Original public URL: https://fashionjackson.com/fall-capsule-wardrobe/
+- 8 articles across 6 model blogs (Merrick's Art, Fashion Jackson, Hello Fashion, Wardrobe Oxygen, Classy Yet Trendy, My Chic Obsession).
+- VISUAL CHECK (live browser, Dec 7, 2026) corrected the text-fetch findings: Fashion Jackson — 127 of 128 article images are designed flat-lay collages (baked-in title + site name); My Chic Obsession — 101 of 104 images are designed flat-lay collages (across its two articles); Merrick's Art 0-2 per article; Wardrobe Oxygen 0; Hello Fashion 0; Classy Yet Trendy 1 true pin graphic + 1 promo banner.
+- Embedded Pinterest pins: 0 of 8 articles. Nobody embeds actual Pinterest pins in the article.
+- Consequence for The Shoe Pairing: the 3-pin pack stays the Pinterest publish layer; the in-article layer is 1 designed per-item image under every H2 (25 per article, 27 for fall), built on the Fashion Jackson / My Chic Obsession template — flat-lay collage, item name + "THE SHOE PAIRING" baked in.
+- Text-fetch observable totals (6 of 8 articles): 9, 6, 129, 25, 34, 12 images; excluding the 129 outlier, range 6-34, median 12. For shoe listicles: 6-25 images (1 hero + 1 photo per list item + a few product shots).
+- Placement norm: hero image at the very top, then 1 photo per list item/look, in order, down the body. Shopping/credit lines sit UNDER each photo, not on it.

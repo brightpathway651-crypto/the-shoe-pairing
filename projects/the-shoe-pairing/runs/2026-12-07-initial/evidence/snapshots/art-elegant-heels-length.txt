@@ -1,0 +1,10 @@
+Imported draft measurement — elegant-heels — Dec 9, 2026.
+Content file: src/content/pages/the-shoe-pairing/en/elegant-heels.md (read only, not edited).
+Frontmatter title (H1): 25 Elegant Heels & Classy Shoes for Every Occasion
+Method: body text after frontmatter, whitespace-split word count; H2 count by '^## ' regex; item sections counted separately. Tool: python3, run Dec 9, 2026.
+Body words: 2684. H2 count: 28 (25 numbered items).
+Intro words (before first H2): 113. Numbered-item sections: 1977 words across 25 H2s (avg 79 words per item). Other sections (capsule/FAQ/takeaway/pack etc.): 566 words.
+Item share of body: 73.7%.
+Non-item H2s in order: Frequently Asked Questions; The Takeaway; Pinterest Pack
+First numbered H2: 1. Black Pointed-Toe Pumps for the Office. Last numbered H2: none.
+This measures only the imported draft's length and structure. It does not establish search demand, ranking, or content quality (Phase 4).

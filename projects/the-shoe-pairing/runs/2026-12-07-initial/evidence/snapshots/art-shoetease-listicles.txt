@@ -1,0 +1,9 @@
+ShoeTease analysis (Dec 4, 2026) — excerpt for E-101.
+Source report: ~/workspace/research_notes/shoetease-pinterest-analysis-20261204-1638/report.md
+Original public URL: https://www.shoe-tease.com/classic-shoe-capsule-collection/
+- Numbered listicles are the norm: 9 (linen pants, capsule shoes), 11 (capsule, rompers), 12 (pink/blue/red dress colours), 14 (wide-leg pants), 15 (baggy jeans, midi dress, joggers, shoes that go with everything), 21 (straight-leg jeans), 50 (slides / mules outfit ideas), 55 (white boots ideas).
+- Title formulas (dominant): "What Shoes to Wear with [garment] [for Women]", "What Color Shoes to Wear with a [colour] Dress", "Best Shoes to Wear with [garment]", "How to Wear [shoe type] Outfits", "[Number] Best / Chic / Perfect Shoes ...".
+- Capsule posts: "Here's Your 11-Piece Minimal Classic Shoe Capsule Wardrobe" (2025-04-22); "How to Create a Customizable Capsule Shoe Wardrobe with 9 Shoes"; "7 Year-Round Essential Women's Shoes".
+- Colour guides: "12 Color Shoes to Wear with a Blue Dress"; "These are the 12 Color Shoes to Pair with Red Dresses"; pink-dress pin: "I've picked all 12 shoe colors that go with pink dresses".
+- "What Color Shoes go with Everything - 8 Neutrals, Colors & Prints!" — beige, black, blush, white, nude, clear, gold, silver.
+- The report's 100-keyword list (section 4) is derived ideas from observed patterns, NOT verified search terms.

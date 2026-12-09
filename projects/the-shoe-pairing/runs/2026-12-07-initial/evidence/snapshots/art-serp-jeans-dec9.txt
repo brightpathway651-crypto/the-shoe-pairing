@@ -1,0 +1,9 @@
+Dec 9, 2026 SERP observation — query "what shoes to wear with jeans women" — excerpt for E-108.
+Supplied in the prep brief by the parent agent (not fetched in this run). Top-5 domains and structural notes only; no word counts, H2 counts, or exact article URLs were supplied.
+Top results:
+1. women.shoes — table by jean cut — updated 2 days ago.
+2. dressylane.com.
+3. rayseen.store — 10 styles.
+4. fashionstyleliving.com.
+5. shoezone.com — retailer.
+Observed pattern: the freshest result (2 days old) organises shoes by jean cut (a table), and a 10-style listicle ranks in the top 3 — the cut-by-cut table and the numbered style list are the two structures actually ranking for this query.
