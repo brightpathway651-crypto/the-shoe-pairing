@@ -43,7 +43,9 @@ let media=null;
 if(page.heroImage&&!Astro.props.picture){
   const img=loadImages(site).find(x=>x.id===page.heroImage&&x.status!=='retired');
   if(!img)throw Error(`heroImage "${page.heroImage}" is not an active image in projects/${site.key}/images/manifest.json`);
-  media={src:'/'+String(img.path).replace(/^\/+/,''),width:img.width,height:img.height,alt:imageText(img.alt,page.locale,site.defaultLocale),orientation:img.height>img.width?'portrait':'landscape'};
+  const href=img.href?String(img.href):'';
+  if(href&&!/^https?:\/\//.test(href))throw Error(`heroImage "${page.heroImage}" has a non-http(s) link href`);
+  media={src:'/'+String(img.path).replace(/^\/+/,''),width:img.width,height:img.height,alt:imageText(img.alt,page.locale,site.defaultLocale),orientation:img.height>img.width?'portrait':'landscape',href:href||undefined};
 }
 // The accent phrase is author-supplied and must be a phrase of the heading (validated at source level).
 const at=page.heroAccent?page.hero.indexOf(page.heroAccent):-1;
@@ -67,7 +69,7 @@ const accent=page.heroAccent||'';const parts=at>=0&&accent?[page.hero.slice(0,at
     </div>
     {picture&&<figure class="hero-pic" set:html={picture}/>}
     {!media&&!banded&&(page.heroBadges||[]).length>0&&<ul class="chips">{(page.heroBadges||[]).map((b:string)=><li>{b}</li>)}</ul>}
-    {media&&<figure class="media" data-orientation={media.orientation} data-frame={page.heroFrame||(media.orientation==='portrait'?'phone':'card')}>{(page.heroBadges||[]).map((b,i)=><span class="badge" data-i={i}>{b}</span>)}<img src={media.src} width={media.width} height={media.height} alt={media.alt} fetchpriority="high" decoding="async"/></figure>}
+    {media&&<figure class="media" data-orientation={media.orientation} data-frame={page.heroFrame||(media.orientation==='portrait'?'phone':'card')}>{(page.heroBadges||[]).map((b,i)=><span class="badge" data-i={i}>{b}</span>)}{media.href?<a href={media.href}><img src={media.src} width={media.width} height={media.height} alt={media.alt} fetchpriority="high" decoding="async"/></a>:<img src={media.src} width={media.width} height={media.height} alt={media.alt} fetchpriority="high" decoding="async"/>}</figure>}
     {rows.length>0&&!asStats&&<table class="facts" id={c?.id} role="table">{c?.caption&&<caption>{c.caption}</caption>}<tbody role="rowgroup">{[...rows.filter(r=>r.value.length<=44),...rows.filter(r=>r.value.length>44)].map(r=><tr role="row" class={r.value.length>44?"wide":undefined}><th scope="row" role="rowheader">{r.label}</th><td role="cell">{r.value}</td></tr>)}</tbody></table>}
     {asStats&&<dl class="stats" id={c?.id}>{rows.map(r=><div><dt>{r.label}</dt><dd>{r.value}</dd></div>)}</dl>}
   </div>

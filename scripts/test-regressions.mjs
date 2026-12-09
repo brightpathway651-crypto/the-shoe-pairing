@@ -728,6 +728,31 @@ test('{{image:id}} renders a sized figure; typed images, unknown ids, wrong byte
   manifest({evidence:'E-099'});fails(run(d,'validate-source',['example']),/evidence/,'unknown evidence');
   fs.writeFileSync(path.join(d,'public/example/images/shot.webp'),Buffer.from('not an image at all, just text bytes here'));manifest();fails(run(d,'validate-source',['example']),/not a readable WebP|SHA-256/,'wrong bytes');
 });
+test('linked images: manifest href wraps the image in an anchor (figure, hero); non-http href fails',()=>{
+  const d=sandbox();addEvidence(d,'E-001');
+  const file=tinyWebp(540,1170);wr(d,'public/example/images/shot.webp','');fs.writeFileSync(path.join(d,'public/example/images/shot.webp'),file);
+  const rec=over=>({id:'shot',path:'/images/shot.webp',width:540,height:1170,bytes:file.length,sha256:createHash('sha256').update(file).digest('hex'),mime:'image/webp',kind:'screenshot',status:'approved',evidence:'E-001',alt:{en:'Android settings screen with the install unknown apps switch turned on'},...over});
+  const manifest=over=>wr(d,'projects/example/images/manifest.json',JSON.stringify({schemaVersion:1,status:'current',images:[rec(over)]}));
+  const body=t=>addPage(d,{},`Intro.\n\n## Part\n\n${t}\n\nAfter.\n`,'x');
+  const pin='https://www.pinterest.com/pin/267119821647267173/';
+  manifest({href:pin});body('{{image:shot}}');
+  ok(run(d,'validate-source',['example']),'linked image accepted');
+  ok(run(d,'run-astro',['build','example']),'build');
+  const html=rd(d,'dist/example/x/index.html');
+  assert.match(html,/<figure class="shot" data-image="shot"[^>]*><a href="https:\/\/www\.pinterest\.com\/pin\/267119821647267173\/"><img src="\/images\/shot\.webp"/,'linked figure wraps the image in an anchor');
+  manifest();addPage(d,{canonicalQuery:'y query',title:'Y title'},`Intro.\n\n## Part\n\n{{image:shot}}\n\nAfter.\n`,'y');
+  ok(run(d,'run-astro',['build','example']),'rebuild');
+  assert.doesNotMatch(rd(d,'dist/example/y/index.html'),/<figure class="shot"[^>]*><a href=/,'unlinked figure has no anchor');
+  addPage(d,{title:'Hero page',canonicalQuery:'hero page query',hero:'Download the Brand app',heroImage:'shot',heroAccent:'Brand app',designVariant:'standard'},'Intro.\n\n## Part\n\n{{image:shot}}\n','hp');
+  wr(d,`${RUN}/design/pages/hp/section-plan.json`,JSON.stringify({schemaVersion:1,status:'draft',sections:[{heading:'Part',composition:'prose',eyebrow:'Details'}]}));
+  manifest({href:pin});
+  ok(run(d,'validate-source',['example']),'hero page validates');
+  ok(run(d,'run-astro',['build','example']),'build hero page');
+  const hh=rd(d,'dist/example/hp/index.html');
+  assert.match(hh,/<figure class="media"[^>]*><a href="https:\/\/www\.pinterest\.com\/pin\/267119821647267173\/"[^>]*><img src="\/images\/shot\.webp"/,'hero image links to the pin');
+  manifest({href:'javascript:alert(1)'});
+  fails(run(d,'run-astro',['build','example']),/non-http\(s\) link href/,'javascript: href rejected');
+});
 
 // ---------------------------------------------------------------- signed approval
 test('release approval is a signed tag by the pinned owner key',()=>{
