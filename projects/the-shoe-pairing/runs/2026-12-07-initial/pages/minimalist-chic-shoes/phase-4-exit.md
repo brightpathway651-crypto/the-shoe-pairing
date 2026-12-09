@@ -1,26 +1,34 @@
 ---
 phase: 4
 scope: page
-status: not-started
-date: null
+status: complete
+date: 2026-12-09
 page: "/blog/minimalist-chic-shoes/"
 ---
 # Phase 4 Exit — Writing
 
 ## Voice and source file
-NOT_IMPLEMENTED — the one voice file used (software-downloads | tools-utilities | local-services) and the final content file.
+Voice track is editorial, from sites/the-shoe-pairing/site.config.json (voice.track "editorial", thirdPartyBrand false) [E-017] [E-409]. The content file is src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md (role: landing, status: draft), read, not retyped, for this audit [E-405]. No voice file from the download/tool/local-services set applies to this site; the editorial track is the applicable voice, as for the home page.
 
 ## Counted words vs brief band
-NOT_TESTED — body words counted directly on the draft (not estimated), the brief's band, match or action taken; every brief heading present.
+3,348 body words, counted directly on the file (not estimated): body is everything after the YAML frontmatter, whitespace-split token count — the same method Phase 3 used, so the count reproduces the Phase 3 figure exactly [E-405]. Cross-check with the "##" heading markers stripped (the home Phase 4 method): 3,313 words; the 35-word difference is the heading markers, not a content difference. The Phase 3 brief sets no word-count band — no competitor word count was measured in this run, so no word-count band is claimed rather than estimated [E-405]. The section-count band is 7–32 numbered ideas, and this guide has 25, inside the band. Reconciliation with the Phase 3 per-section figures: intro 137 + numbered items 2,345 + capsule, FAQ, takeaway and Pinterest Pack 837 + 29 "##" marker tokens = 3,348. All 29 brief H2s are present exactly as briefed: the 25 numbered minimalist-chic items, "The 5-Pair Minimalist Capsule", "Frequently Asked Questions", "The Takeaway" and "Pinterest Pack". No placeholders, no TODO markers, no unfinished sentences were found.
 
 ## Handoff fidelity
-NOT_TESTED — each handoff-marked section is a summary sentence plus link, not a restatement of the owner page.
+No handoff-marked section to another site page is specified in the brief, and the article is self-contained [E-415]. The 5-Pair Minimalist Capsule closes with one clause plus a link to each of two guides — the everyday-shoes guide ("more everyday options beyond the minimalist palette") and the fall guide ("for cooler-weather pairings") — summary + link, not a restatement of any owner page. The Pinterest Pack hands off to Pinterest (3 pins per article), not to a site page. No guide content is repeated here beyond the linked titles. Note: the capsule's wording is partly shared with the everyday capsule (see Similarity checks); the links themselves are summary + link as briefed.
 
 ## Similarity checks
-NOT_TESTED — external and internal 6-word matches, structural skeleton and same-claim rewording.
+Internal 6-word check across all 12 English content files, from the Dec 9, 2026 sk-check run in this worktree [E-408]: this page shares 6-word runs with home (12), boots-outfit-ideas (18), elegant-heels (18), everyday-shoes (278), fall-outfits-and-shoe-trends (4), heels-for-every-occasion (16) and street-style-shoes (17), and repeats 33 six-word runs inside the page itself (mostly the title/description/hero wording and repeated item phrasing). The 278 shared runs with everyday-shoes are the largest overlap on the site and are NOT only labels: they include two whole duplicated item passages — an 88-word loafers + pleated-skirt paragraph and a 30-word Mary Jane strap paragraph — plus shared capsule wording ("If you buy only five pairs from this list, buy them in this order:" and "Add the rest slowly, one pair at a time, only when you have an outfit that needs it."). The remaining shared runs are guide titles and descriptions, Pinterest Pack labels ("Mid-article, after ~item 8 of 25", "Near the end of the article") and common styling phrases ("a cushioned insole and a sole"). Three skeleton warnings touch this page: the home-page template sentence built from this guide's description, the "X to X" pin-title template shared with everyday-shoes and street-style-shoes, and "see the 25 outfit ideas on the blog" shared with everyday-shoes [E-408]. Site-wide, sk-check reports 36 error-level overlap findings in report mode (decision D-012): the hub must quote guide titles, articles share Pinterest Pack labels and template advice, and eliminating every shared 6-word run requires rewriting the articles, which the operator forbade — so the overlap, including the two duplicated passages, is recorded here, not eliminated. External check: a web search for the page's most distinctive sentence ("Beige ballet flats are the quiet hero of a minimalist wardrobe") returned no verbatim reproduction; the closest same-idea wording is phia.com ("beige flats are useful because they let the rest of the clothes keep the conversation") — the same idea, different wording [E-415]. No structural skeleton or same-claim rewording from an external source was found. This search covers one distinctive sentence only, not a full-web plagiarism check.
 
 ## Claims register
-NOT_TESTED — every number, version, date, threshold and closed-set claim with its evidence ID or stated basis; volatile values use facts tokens.
+- "25 minimalist chic shoes" / "25 ballet flats, loafers, pointed heels, mules and slingbacks" (intro, title, description, hero) — 25 numbered items, 25 counted {{image:}} items [E-405] [E-016]. The title states exactly 25.
+- Capsule "five pairs" — named in capsule order: beige ballet flats, cream leather loafers, nude pointed-toe pumps, beige suede mules, cream slingback kitten heels [E-415].
+- "Five pairs in beige and cream" (takeaway) — the same five capsule pairs. "Twenty pairs in random shades" (takeaway) is a rhetorical contrast, not a count claim [E-415].
+- Pin A description "25+ trending women's shoes for every season!" — the "+" is NOT substantiated by a 26th item (exactly 25 items); same flag as the boots title; sk-check volatile_facts warns the "25+ trending" is vaguer than an exact figure [E-415] [E-418].
+- "Nude is matched to skin tone, so it varies from person to person; beige is a fixed pale sandy colour" (FAQ) — definitional advice, not a verifiable measurement [E-415].
+- 3-pin Pinterest Pack (A published pin reused, live pin https://www.pinterest.com/pin/267119821647267173/ — the first pin published for the project; B caption-pill; C text-overlay) — 3 pins, as briefed [E-415].
+- No SHOP THE LOOK section exists in this file; only the frontmatter flag affiliateDisclosure: true, with no shopping links in the body. Prices and links are pending because no affiliate programme has been joined — carried gap, not a rewrite trigger [E-415].
+- pubDate 2026-12-07 in frontmatter — matches the Dec 7, 2026 writing date [E-405].
+- No {{fact:}} tokens are used (no volatile values in visible copy); no prices, product links, affiliate URLs, dates or other numbers, thresholds or closed-set claims appear on the page [E-405] [E-415].
 
 ## Content lint
-NOT_TESTED — node scripts/lint-content.mjs result for this page, each finding fixed or justified (necessary-use exception).
+`node scripts/lint-content.mjs the-shoe-pairing` run in this worktree on Dec 9, 2026 passes: "LINT DONE: the-shoe-pairing — 0 error(s), 0 warning(s). English pages only" [E-407]. No lint findings for this page. Two sk-check warnings touch this page, both warnings only: volatile_facts flags the "25+ trending" wording in the pin A description (covered in the Claims register above) [E-418]; linkgraph notes the anchor "25 minimalist chic shoes: beige flats, loafers & pointed heels" is 50% of 4 inbound links — the title is the natural anchor, kept [E-419]. No voice_lint warning touches this page [E-417].

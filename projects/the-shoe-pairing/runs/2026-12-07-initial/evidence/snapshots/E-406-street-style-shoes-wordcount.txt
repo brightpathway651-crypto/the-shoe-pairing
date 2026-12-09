@@ -1,0 +1,39 @@
+Phase 4 word-count measurement — street-style-shoes — Dec 9, 2026, worktree commit 7dd2f5c
+File: src/content/pages/the-shoe-pairing/en/street-style-shoes.md
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
+Primary body words: 2576 (Phase 3 measured the same figure).
+Cross-check (heading markers stripped): 2543.
+Reconciliation with Phase 3 per-section figures: intro 65 + numbered items 1909 + other sections 574 + 28 '##' marker tokens = 2576.
+Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 25 (25, or 27 for fall), inside the 7-32 band.
+H2 count: 28. H2s:
+- 1. White Chunky Sneakers With Wide-Leg Jeans
+- 2. Black Ankle Boots With a Long Coat
+- 3. Platform Trainers With a Slip Dress
+- 4. Chunky Sneakers With a Blazer and Jeans
+- 5. Tan Ankle Boots With Straight-Leg Jeans
+- 6. Statement Heels With Wide-Leg Trousers
+- 7. Retro Trainers With a Midi Skirt
+- 8. Black Platform Boots With an Oversized Coat
+- 9. White Trainers With a Leather Jacket
+- 10. Chunky Loafers With Cropped Trousers
+- 11. Ankle Boots With a Denim Mini Skirt
+- 12. Colourful Sneakers With Neutral Basics
+- 13. Platform Sandals With Wide-Leg Jeans
+- 14. Suede Ankle Boots With a Knit Dress
+- 15. High-Top Sneakers With Cargo Trousers
+- 16. Kitten-Heel Ankle Boots With a Slip Skirt
+- 17. Chunky Sneakers With a Co-ord Set
+- 18. Statement Boots With a Mini Dress
+- 19. Classic Trainers With Tailored Shorts
+- 20. Platform Loafers With Wide-Leg Jeans
+- 21. Ankle Boots With a Leather Mini Skirt
+- 22. Mesh Trainers With Athleisure
+- 23. Heeled Mules With Straight-Leg Jeans
+- 24. Combat Boots With a Floral Dress
+- 25. Sock Boots With a Midi Dress
+- Frequently Asked Questions
+- The Takeaway
+- Pinterest Pack
+Image tokens {{image:...}}: 25 (one per numbered item).
+Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
+Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.

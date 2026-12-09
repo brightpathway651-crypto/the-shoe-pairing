@@ -1,0 +1,39 @@
+Phase 4 word-count measurement — boots-outfit-ideas — Dec 9, 2026, worktree commit 7dd2f5c
+File: src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
+Primary body words: 3156 (Phase 3 measured the same figure).
+Cross-check (heading markers stripped): 3122.
+Reconciliation with Phase 3 per-section figures: intro 52 + numbered items 2339 + other sections 737 + 28 '##' marker tokens = 3156.
+Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 25 (25, or 27 for fall), inside the 7-32 band.
+H2 count: 28. H2s:
+- 1. Knee-High Boots + Knit Midi Dress
+- 2. Suede Ankle Boots + Straight-Leg Jeans
+- 3. Chunky Winter Boots + Oversized Knit Sweater
+- 4. Chelsea Boots + Pleated Midi Skirt
+- 5. Over-the-Knee Boots + Sweater Dress
+- 6. Knee-High Boots + Tailored Wool Coat
+- 7. Suede Ankle Boots + Leather Leggings
+- 8. Chunky Winter Boots + Puffer Jacket
+- 9. Chelsea Boots + Wide-Leg Trousers
+- 10. Over-the-Knee Boots + Long Wool Coat
+- 11. Knee-High Boots + Skinny Jeans
+- 12. Suede Ankle Boots + Floral Midi Dress
+- 13. Chunky Winter Boots + Snow-Day Knit Set
+- 14. Chelsea Boots + Blazer and Jeans
+- 15. Over-the-Knee Boots + Mini Skirt and Tights
+- 16. Knee-High Boots + Slip Dress and Cardigan
+- 17. Suede Ankle Boots + Denim Skirt
+- 18. Chunky Winter Boots + Faux Fur Coat
+- 19. Chelsea Boots + Midi Dress and Tights
+- 20. Over-the-Knee Boots + Oversized Shirt Dress
+- 21. Knee-High Boots + Leather Skirt
+- 22. Suede Ankle Boots + Wide-Leg Jeans
+- 23. Chunky Winter Boots + Ski-Lodge Knit Set
+- 24. Chelsea Boots + Trench Coat
+- 25. Over-the-Knee Boots + Evening Coat Dress
+- Frequently Asked Questions
+- The Takeaway
+- Pinterest Pack
+Image tokens {{image:...}}: 25 (one per numbered item).
+Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
+Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.

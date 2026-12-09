@@ -1,0 +1,42 @@
+Phase 4 word-count measurement — heels-for-every-occasion — Dec 9, 2026, worktree commit 7dd2f5c
+File: src/content/pages/the-shoe-pairing/en/heels-for-every-occasion.md
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
+Primary body words: 3094 (Phase 3 measured the same figure).
+Cross-check (heading markers stripped): 3057.
+Reconciliation with Phase 3 per-section figures: intro 94 + numbered items 2138 + other sections 831 + 31 '##' marker tokens = 3094.
+Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 25 (25, or 27 for fall), inside the 7-32 band.
+H2 count: 31. H2s:
+- Pointed-Toe Pumps
+- 1. Nude Pointed-Toe Pumps + Tailored Work Suit
+- 2. Black Pointed-Toe Pumps + Sheath Dress
+- 3. Pointed-Toe Pumps + Wide-Leg Trousers
+- 4. Pointed-Toe Pumps + Wedding-Guest Midi Dress
+- 5. Pointed-Toe Pumps + Evening Slip Dress
+- 6. Pointed-Toe Pumps + Date-Night Skinny Jeans
+- 7. Pointed-Toe Pumps + Pleated Midi Skirt
+- 8. Pointed-Toe Pumps + Party Sequin Dress
+- 9. Pointed-Toe Pumps + Daytime Wrap Dress
+- Stilettos
+- 10. Black Stilettos + Little Black Dress
+- 11. Stilettos + Floor-Length Evening Gown
+- 12. Stilettos + Cocktail Dress for a Party
+- 13. Red Stilettos + Neutral Evening Outfit
+- 14. Stilettos + Wedding-Guest Formal Dress
+- 15. Stilettos + Date-Night Satin Dress
+- 16. Stilettos + Tailored Jumpsuit
+- 17. Stilettos + Work Suit for a Big Meeting
+- Block Heels
+- 18. Nude Block Heels + Work Trousers
+- 19. Block Heels + Wedding-Guest Floral Dress
+- 20. Block Heels + Evening Midi Dress
+- 21. Block Heels + Party Mini Dress
+- 22. Block Heels + Date-Night Jeans and Blouse
+- 23. Block Heels + Office Pencil Skirt
+- 24. Block Heels + Garden Party Dress
+- 25. Block Heels + Night-Out Wide-Leg Jumpsuit
+- Frequently Asked Questions
+- The Takeaway
+- Pinterest Pack
+Image tokens {{image:...}}: 25 (one per numbered item).
+Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
+Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.
