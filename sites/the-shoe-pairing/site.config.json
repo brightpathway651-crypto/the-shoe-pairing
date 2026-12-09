@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "key": "the-shoe-pairing",
   "name": "The Shoe Pairing",
-  "origin": "https://the-shoe-pairing.invalid",
-  "description": "Draft The Shoe Pairing site. PRODUCTION DOMAIN PENDING: theshoepairing.com verified available Dec 6, 2026, not yet purchased — origin https://the-shoe-pairing.invalid is a placeholder until the domain is bought. Do not deploy to production on this origin.",
+  "origin": "https://the-shoe-pairing-site.pages.dev",
+  "description": "The Shoe Pairing — the right shoes for every outfit. Live on Cloudflare Pages at https://the-shoe-pairing-site.pages.dev (Pages project the-shoe-pairing-site, Git-connected to brightpathway651-crypto/the-shoe-pairing). Custom domain theshoepairing.com verified available Dec 6, 2026, not yet purchased.",
   "defaultLocale": "en",
   "production": false,
   "currentRun": "2026-12-07-initial",
@@ -24,7 +24,7 @@
   },
   "deployment": {
     "target": "static",
-    "provider": "hostinger",
+    "provider": "cloudflare-pages",
     "assetProvider": "none"
   },
   "assets": {

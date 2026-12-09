@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "artifacts": [
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/home.md",
+      "evidence": "E-001",
+      "reason": "Pre-existing draft written Dec 7, 2026 under the operator's direction, before this run started; audited in Phase 4, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md",
+      "evidence": "E-001",
+      "reason": "Pre-existing draft written Dec 7, 2026 under the operator's direction, before this run started; audited in Phase 4, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/elegant-heels.md",
+      "evidence": "E-001",
+      "reason": "Pre-existing draft written Dec 7, 2026 under the operator's direction, before this run started; audited in Phase 4, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/everyday-shoes.md",
+      "evidence": "E-001",
+      "reason": "Pre-existing draft written Dec 7, 2026 under the operator's direction, before this run started; audited in Phase 4, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md",
+      "evidence": "E-001",
+      "reason": "Pre-existing draft written Dec 7, 2026 under the operator's direction, before this run started; audited in Phase 4, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/heels-for-every-occasion.md",
+      "evidence": "E-001",
+      "reason": "Pre-existing draft written Dec 7, 2026 under the operator's direction, before this run started; audited in Phase 4, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md",
+      "evidence": "E-001",
+      "reason": "Pre-existing draft written Dec 7, 2026 under the operator's direction, before this run started; audited in Phase 4, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/street-style-shoes.md",
+      "evidence": "E-001",
+      "reason": "Pre-existing draft written Dec 7, 2026 under the operator's direction, before this run started; audited in Phase 4, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/about.md",
+      "evidence": "E-001",
+      "reason": "Utility page written Dec 9, 2026 during the compliance update, before its Phase 4 acceptance; content audited in Phase 4."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/contact.md",
+      "evidence": "E-001",
+      "reason": "Utility page written Dec 9, 2026 during the compliance update, before its Phase 4 acceptance; content audited in Phase 4."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/privacy-policy.md",
+      "evidence": "E-001",
+      "reason": "Utility page written Dec 9, 2026 during the compliance update, before its Phase 4 acceptance; content audited in Phase 4."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/disclaimer.md",
+      "evidence": "E-001",
+      "reason": "Utility page written Dec 9, 2026 during the compliance update, before its Phase 4 acceptance; content audited in Phase 4."
+    }
+  ]
+}

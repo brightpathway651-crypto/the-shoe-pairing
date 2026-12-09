@@ -1,5 +1,6 @@
 ---
 title: "25 Minimalist Chic Shoes: Beige Flats, Loafers & Pointed Heels"
+titleLengthWaiver: "Title names the count and the three main shoe types in the guide; shortening it would drop the terms readers search for."
 slug: "minimalist-chic-shoes"
 description: "Minimalist chic shoes in beige and cream: 25 ballet flats, loafers, pointed heels, mules and slingbacks, each paired with an outfit."
 seoTitle: "25 Minimalist Chic Shoes: Beige Flats, Loafers & Pointed Heels"
@@ -22,7 +23,8 @@ role: landing
 parent: null
 canonicalQuery: "minimalist chic shoes"
 status: draft
-navOrder: 95
+navOrder: 60
+navLabel: "Minimalist Chic"
 published: 2026-12-07
 ---
 
@@ -30,9 +32,6 @@ published: 2026-12-07
 <!-- NOTE: internal links below use future /blog/<slug>/ paths — draft links until deploy. -->
 <!-- NOTE: heroImage resolved Dec 7, 2026 — Pin A image copied to ./assets/minimalist-chic-shoes/hero.webp (AI-generated pin image; label as AI at publish). At repo setup, move posts/assets/ to src/assets/ and update the path. -->
 <!-- NOTE: pin images in this post are AI-generated; label as AI at publish per the pipeline. -->
-
-
-{{image:minimalist-chic-shoes-hero}}
 
 You are in the right place. Below are 25 minimalist chic shoes in beige and cream — ballet flats, loafers, pointed-toe heels, mules and slingbacks — each paired with an outfit that actually works. Start at the top: the best, most versatile pairs come first.
 
@@ -216,33 +215,19 @@ Nude is matched to skin tone, so it varies from person to person; beige is a fix
 
 The palette works year-round, but the styles change. Loafers, pumps and ballet flats suit spring and autumn; mules and espadrilles are for warm, dry days; in winter, the same beige tones work in a closed shoe or a low boot instead.
 
-
 ## The Takeaway
 
 Minimalist chic is not about owning fewer shoes — it is about owning the right shoes in the right colours. Five pairs in beige and cream will carry more outfits than twenty pairs in random shades, because every pair on this list was chosen to disappear into the outfit and let you look polished without effort. Start with the flats and the loafers, add the pointed pump, and build from there.
 
-## SHOP THE LOOK
-
-[TODO: add real product picks + affiliate links before publish. No invented products, brands or prices.]
-
-- [TODO: real pick + affiliate link] — beige ballet flats
-- [TODO: real pick + affiliate link] — cream leather loafers
-- [TODO: real pick + affiliate link] — nude pointed-toe pumps
-- [TODO: real pick + affiliate link] — beige suede mules
-- [TODO: real pick + affiliate link] — cream slingback kitten heels
-
-[TODO: add the site's standard affiliate disclosure wording next to the links before publish.]
-
 ## Pinterest Pack
 
-<!-- CONFIRMED Dec 7, 2026 — competitor research (~/workspace/research_notes/competitor-in-article-pins-20261207/report.md): in-article pin count stays 3. Visual check corrected the text-fetch finding: Fashion Jackson puts a designed flat-lay collage on 127 of 128 images, My Chic Obsession 101 of 104; Merrick's Art 0–2, Wardrobe Oxygen/Hello Fashion 0; 0 of 8 embed actual Pinterest pins. Placement: A = hero/top, B = mid-article after ~first third of items, C = just before SHOP THE LOOK. -->
+<!-- CONFIRMED Dec 7, 2026 — competitor research (~/workspace/research_notes/competitor-in-article-pins-20261207/report.md): in-article pin count stays 3. Visual check corrected the text-fetch finding: Fashion Jackson puts a designed flat-lay collage on 127 of 128 images, My Chic Obsession 101 of 104; Merrick's Art 0–2, Wardrobe Oxygen/Hello Fashion 0; 0 of 8 embed actual Pinterest pins. Placement: A = hero/top, B = mid-article after ~first third of items, C = near the end of the article. -->
 <!-- RESOLVED Dec 7, 2026 — per-item photos DONE: 1 designed image per list item (25 items), generated with the image tool (FJ/MCO flat-lay model, item name + THE SHOE PAIRING baked in), in ./assets/<slug>/item-NN.jpg. -->
-
 
 | Pin | Pin title | Pin description | Board | Format | Image | Placement |
 |-----|-----------|-----------------|-------|--------|-------|-----------|
 | A | 25 Minimalist Chic Shoes: Beige Flats, Loafers & Pointed Heels | 25+ trending women's shoes for every season! Minimalist chic flats, loafers and pointed-toe heels in beige and cream. Must-have shoe trends and outfit ideas. See the full guide on the blog. | Capsule Wardrobe Shoes | Published pin, reused | workspace/imagine_media/media-generation-shoe-trends-pin-1-minimalist-0-cd2cf5bc-f9f9-4e37-b070-825ee71efc6a.webp | Hero — top of article |
 | B | Minimalist Chic Shoes: 25 Beige Flats, Loafers & Heels to Wear Now | Minimalist chic shoes in beige and cream — ballet flats, loafers and pointed heels that pair with everything you own. See the 25 outfit ideas on the blog. #MinimalistStyle #CapsuleWardrobe | Capsule Wardrobe Shoes | Merrick's Art caption-pill (fresh) | workspace/projects/the-shoe-pairing/pins/minimalist-chic-shoes/media-generation-pin-b-caption-pill-0-0b66221c-f59a-4d6f-a347-03e23e363a31.jpg | Mid-article, after ~item 8 of 25 |
-| C | 25 Cream & Beige Minimalist Shoes for a Capsule Wardrobe | Cream and beige minimalist shoes for a capsule wardrobe — flats, loafers, mules and slingbacks in soft neutrals. See the full guide on the blog. #CapsuleWardrobe #BeigeShoes | Capsule Wardrobe Shoes | PinnerPic Text Overlay (fresh) | workspace/projects/the-shoe-pairing/pins/minimalist-chic-shoes/media-generation-pin-c-text-overlay-0-46e02097-4a7f-4b6d-bf95-263aab8fbf84.jpg | Just before SHOP THE LOOK |
+| C | 25 Cream & Beige Minimalist Shoes for a Capsule Wardrobe | Cream and beige minimalist shoes for a capsule wardrobe — flats, loafers, mules and slingbacks in soft neutrals. See the full guide on the blog. #CapsuleWardrobe #BeigeShoes | Capsule Wardrobe Shoes | PinnerPic Text Overlay (fresh) | workspace/projects/the-shoe-pairing/pins/minimalist-chic-shoes/media-generation-pin-c-text-overlay-0-46e02097-4a7f-4b6d-bf95-263aab8fbf84.jpg | Near the end of the article |
 
 Alt text — Pin B: "Beige minimalist chic shoes flat lay". Pin C: "Cream minimalist chic shoes beige". Live Pin A: https://www.pinterest.com/pin/267119821647267173/

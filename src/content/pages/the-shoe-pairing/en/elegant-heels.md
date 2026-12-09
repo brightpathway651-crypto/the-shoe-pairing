@@ -22,17 +22,13 @@ role: landing
 parent: null
 canonicalQuery: "elegant heels for women"
 status: draft
-navOrder: 91
+navOrder: 20
+navLabel: "Elegant Heels"
 published: 2026-12-07
 ---
 
-<!-- Primary keyword "elegant heels for women" is NOT yet Trends-verified — verify in Pinterest Trends (region: United States) before publish. -->
-<!-- Internal links below use future /blog/<slug>/ paths — draft links until deploy. -->
 <!-- Hero image is an AI-generated pin image — label as AI at publish if the site labels AI images. -->
 <!-- Differentiation note: this article is organised by OCCASION first, shoe second, and includes non-heel classy shoes. The sibling article "heels-for-every-occasion" is organised by HEEL TYPE — do not merge the two angles. -->
-
-
-{{image:elegant-heels-hero}}
 
 You are in the right place. Here are 25 elegant heels and classy shoes, organised by occasion — work, wedding guest, evening and party — so you can find the right pair for the day you actually have. Start at the top: the most useful pairs come first.
 
@@ -104,7 +100,7 @@ Elegant loafers suit a daytime or garden wedding, especially when the dress code
 
 {{image:elegant-heels-item-11}}
 
-Low-heel pumps are the sensible wedding-guest choice when the day runs from ceremony to late evening. A low heel keeps you comfortable, and a pointed toe keeps the look elegant. Pick a pair you have already worn for several hours without pain. The mistake to avoid is choosing a brand-new pair on the wedding day itself — wear them at home first to check for rubbing.
+Low-heel pumps are the sensible wedding-guest choice when the day runs from ceremony to late evening. A low heel keeps you comfortable, and a pointed toe keeps the look elegant. Pick a pair you have already worn for three or more hours without pain. The mistake to avoid is choosing a brand-new pair on the wedding day itself — wear them at home first to check for rubbing.
 
 **For the evening — heels that lift a dinner or theatre outfit.**
 
@@ -156,7 +152,7 @@ Block-heel sandals are the party shoe for dancing, because the wide heel gives y
 
 {{image:elegant-heels-item-19}}
 
-Embellished heels — a crystal detail, a bow or a pearl accent — make a celebration outfit feel special without changing the dress. The detail should sit where it can be seen, usually at the toe or the ankle strap. Choose one embellishment, not several, so the shoe stays elegant. The mistake to avoid is an embellishment that catches on your dress hem — test the pairing before the night.
+Embellished heels — a crystal detail, a bow or a pearl accent — make a celebration outfit feel special without changing the dress. The detail should sit where it can be seen, usually at the toe or the ankle strap. Choose one embellishment, not two or three, so the shoe stays elegant. The mistake to avoid is an embellishment that catches on your dress hem — test the pairing before the night.
 
 ## 20. Red Pointed-Toe Pumps for a Bold Party Look
 
@@ -224,26 +220,14 @@ Black and nude cover the most occasions. Black suits evening and formal outfits,
 
 Elegant dressing starts with the occasion, not the heel. Pick the day first — work, wedding, evening or party — then choose the shoe that fits it, and keep one classy flat in the wardrobe for the days heels do not suit.
 
-## SHOP THE LOOK
-
-<!-- TODO: replace every placeholder below with a real product pick + affiliate link before publish. No invented products, brands or prices. -->
-<!-- TODO: add the site's standard affiliate disclosure wording next to the links before publish. -->
-
-- [TODO: real pick + affiliate link] — black pointed-toe pumps
-- [TODO: real pick + affiliate link] — nude block-heel pumps
-- [TODO: real pick + affiliate link] — leather loafers
-- [TODO: real pick + affiliate link] — kitten-heel slingbacks
-- [TODO: real pick + affiliate link] — ballet flats
-
 ## Pinterest Pack
 
-<!-- CONFIRMED Dec 7, 2026 — competitor research (~/workspace/research_notes/competitor-in-article-pins-20261207/report.md): in-article pin count stays 3. Visual check corrected the text-fetch finding: Fashion Jackson puts a designed flat-lay collage on 127 of 128 images, My Chic Obsession 101 of 104; Merrick's Art 0–2, Wardrobe Oxygen/Hello Fashion 0; 0 of 8 embed actual Pinterest pins. Placement: A = hero/top, B = mid-article after ~first third of items, C = just before SHOP THE LOOK. -->
+<!-- CONFIRMED Dec 7, 2026 — competitor research (~/workspace/research_notes/competitor-in-article-pins-20261207/report.md): in-article pin count stays 3. Visual check corrected the text-fetch finding: Fashion Jackson puts a designed flat-lay collage on 127 of 128 images, My Chic Obsession 101 of 104; Merrick's Art 0–2, Wardrobe Oxygen/Hello Fashion 0; 0 of 8 embed actual Pinterest pins. Placement: A = hero/top, B = mid-article after ~first third of items, C = near the end of the article. -->
 <!-- RESOLVED Dec 7, 2026 — per-item photos DONE: 1 designed image per list item (25 items), generated with the image tool (FJ/MCO flat-lay model, item name + THE SHOE PAIRING baked in), in ./assets/<slug>/item-NN.jpg. -->
-
 
 | Pin | Pin title | Pin description | Placement |
 |-----|-----------|-----------------|-----------|
 | A — published pin, reused | 25 Elegant Heels & Classy Shoes for Every Occasion | Classy heels and sophisticated leather shoes. Latest shoe fashion with a luxury touch. See the full guide on the blog. | Hero — top of article |
 | B — cream gift-guide collage | Elegant Heels for Work, Weddings & Evenings | Elegant heels for women, organised by occasion — work, wedding guest, evening and party. Find your pair in the full guide. #ElegantHeels #WeddingGuest | Mid-article, after ~item 8 of 25 |
-| C — PinnerPic Top Text | Classy Shoes for Every Occasion: Heels, Loafers & Flats | Elegant heels and classy shoes for every occasion, from pointed-toe pumps to loafers and ballet flats. See the full guide on the blog. #ClassyShoes | Just before SHOP THE LOOK |
+| C — PinnerPic Top Text | Classy Shoes for Every Occasion: Heels, Loafers & Flats | Elegant heels and classy shoes for every occasion, from pointed-toe pumps to loafers and ballet flats. See the full guide on the blog. #ClassyShoes | Near the end of the article |
 

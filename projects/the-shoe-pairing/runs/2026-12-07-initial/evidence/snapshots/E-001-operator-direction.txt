@@ -1,0 +1,7 @@
+Operator direction for The Shoe Pairing drafts (saved Dec 9, 2026)
+
+- Dec 4, 2026: Jaffar Khan Sehani instructed Muse to act as his personal AI assistant for a Pinterest earning project (blogging, affiliate marketing, ad networks) and chose the brand The Shoe Pairing, tagline "The right shoes for every outfit."
+- Dec 7, 2026: Jaffar decided all article and pin images must be made by Muse itself with the image tool (no Pexels or other external photos), and that articles are Markdown files published with Astro + GitHub + Cloudflare Pages.
+- Dec 7, 2026: the 7 guides (boots, elegant heels, everyday shoes, fall trends, heels for every occasion, minimalist chic, street style) and the homepage were written as drafts under that direction; the 7 articles' per-item images (177) were generated with the image tool.
+- Dec 9, 2026: Jaffar said the live site was not built fully according to the framework and instructed "Update kr ka push kro" (update it per the framework and push it), after being told the repo content had failed an execution-risk check and explicitly approving the work.
+- This record only establishes that the operator directed the drafts and owns the project. It does not establish the accuracy of the draft content itself; content accuracy is checked in Phase 4.

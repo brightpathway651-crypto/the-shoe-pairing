@@ -74,6 +74,42 @@
       "parent": null,
       "canonicalQuery": "street style shoes women",
       "contentFile": "src/content/pages/the-shoe-pairing/en/street-style-shoes.md"
+    },
+    {
+      "translationKey": "about",
+      "path": "/about/",
+      "locale": "en",
+      "role": "utility",
+      "parent": null,
+      "canonicalQuery": "about the shoe pairing",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/about.md"
+    },
+    {
+      "translationKey": "contact",
+      "path": "/contact/",
+      "locale": "en",
+      "role": "utility",
+      "parent": null,
+      "canonicalQuery": "contact the shoe pairing",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/contact.md"
+    },
+    {
+      "translationKey": "privacy-policy",
+      "path": "/privacy-policy/",
+      "locale": "en",
+      "role": "utility",
+      "parent": null,
+      "canonicalQuery": "privacy policy the shoe pairing",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/privacy-policy.md"
+    },
+    {
+      "translationKey": "disclaimer",
+      "path": "/disclaimer/",
+      "locale": "en",
+      "role": "utility",
+      "parent": null,
+      "canonicalQuery": "disclaimer the shoe pairing",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/disclaimer.md"
     }
   ]
 }
