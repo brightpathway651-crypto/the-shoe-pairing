@@ -1,0 +1,7 @@
+Verification basis for E-208 — lint-content attempt, run 2026-12-09 in worktree prep/utility.
+Command: node scripts/lint-content.mjs the-shoe-pairing
+Result: the script did NOT run. It failed before any content check with this error:
+  Error: Astro's frontmatter parser is unavailable (Cannot find module 'astro/package.json'). Run a clean dependency install (pnpm install --frozen-lockfile) before validating content.
+  (thrown from scripts/lib.mjs frontmatter(), called by scripts/lint-content.mjs:53)
+Cause: node_modules does not exist in the worktree (and does not exist in the main framework checkout either); dependencies were never installed in this environment. No dependency install was run by the prep agent.
+Consequence: no lint findings exist for any of the four utility pages — neither a pass nor any content finding. The lint must be re-run by the coordinator after dependencies are installed. This record establishes only that the lint attempt failed for an environment reason; it does not establish anything about the content files themselves.

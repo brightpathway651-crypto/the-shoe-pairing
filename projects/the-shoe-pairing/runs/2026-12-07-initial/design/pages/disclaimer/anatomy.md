@@ -1,0 +1,12 @@
+# Anatomy and Content Intelligence
+
+STATUS: complete
+
+- Page/type/sub-type: /disclaimer/ — utility / legal page (disclaimer). Editorial voice track; the site's limits-of-advice and no-sales statement.
+- Reader intent: A visitor checking how far to trust the outfit ideas (general guidance, not professional advice), whether anything on the site is a recommendation to buy, and what the pictures actually show.
+- Rank-1 proof point and evidence: "The Shoe Pairing does not sell shoes and currently has no affiliate links. No product, brand or price on this site is a recommendation to buy." — confirmed by the operator record and the repo checks (no monetization.json, no affiliate domains in any content file) [E-200]; the pictures statement is grounded in the content file [E-205].
+- Centerpiece above fold: The frontmatter hero line ("General style guidance, no products sold, and no affiliate links yet.") is the focal point; there is no stats or facts centerpiece — a disclaimer carries no numbers to show, and none was invented. The "No products sold, no affiliate links yet" evidence callout is the page's loud moment.
+- Co-locate markers honored: No co-locate markers exist in the content file and there are no handoff sections, so there is nothing to co-locate; the four H2 sections stay in their written order.
+- Section plan with composition/background/padding: section-plan.json maps all 4 H2s — "General guidance, not professional advice" prose, "No products sold, no affiliate links yet" evidence (callout), "Pictures" prose, "External links" prose. Standard section spacing from the design profile [E-207]; no per-page styling.
+- Volume sequence and adjacent-composition check: Short page (171 body words); the single evidence callout sits second, between prose sections, so it reads as the page's emphasis without competing with anything else. No adjacent-composition clash.
+- Cross-page variance check: The four utility pages share the same plain treatment (prose with one evidence callout at most), which is deliberately plainer than the 7 guides (numbered item sections with per-item figures). Within the utility set, disclaimer mirrors about's shape (4 H2s, one evidence callout in a middle section) but its callout is a sales/affiliate disclaimer rather than a "does not do" list; the pictures section repeats the about page's original-illustrations statement in one sentence, which is intentional cross-page consistency, not duplication to remove.

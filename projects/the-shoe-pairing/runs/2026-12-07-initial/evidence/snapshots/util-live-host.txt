@@ -1,0 +1,4 @@
+Verification basis for E-209 — live host check, run 2026-12-09 with curl HEAD requests.
+- https://the-shoe-pairing-site.pages.dev/ returned HTTP 200 OK, Content-Type text/html; charset=utf-8, Date Wed, 09 Dec 2026 04:52:45 GMT.
+- https://the-shoe-pairing-site.pages.dev/about/ returned HTTP 404 Not Found, Cache-Control no-store, same date.
+Interpretation: the site is served from the *.pages.dev domain, which is Cloudflare Pages hosting — consistent with the privacy policy statement that the site is hosted on Cloudflare Pages. The 404 for /about/ means the currently deployed build predates the Dec 9 utility pages (they are committed as drafts in main e7f8c49 and not yet released/deployed). This record establishes only the live responses observed at that moment; it does not establish the content of any deployed page or the state of a future deployment.

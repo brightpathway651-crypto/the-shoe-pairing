@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "sections": [
+    {
+      "heading": "Pinterest",
+      "composition": "prose"
+    },
+    {
+      "heading": "Email",
+      "composition": "prose"
+    },
+    {
+      "heading": "What to send",
+      "composition": "prose"
+    }
+  ]
+}

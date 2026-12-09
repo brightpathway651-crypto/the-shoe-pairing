@@ -1,0 +1,7 @@
+Verification basis for E-201 — sites/the-shoe-pairing/site.config.json (sha256 ec831e534e11b750228ca40e0c6e004058cac18c5504a87467f0a78e252dbc80).
+Relevant facts read from the file on 2026-12-09:
+- voice.track = "editorial", voice.thirdPartyBrand = false.
+- approval.ownerKey = null, allowedSignersFile = null.
+- No analytics, monetization, ads or consent section exists in the file; the top-level keys are schemaVersion, key, name, origin, description, defaultLocale, production, currentRun, approval, routing, voice, organization, deployment, assets, design, i18n, budgets.
+- No monetization.json exists under sites/the-shoe-pairing/, so no ad network or analytics provider is configured.
+This record establishes only what the checked configuration contains; it does not establish what the live deployment loads at runtime.
