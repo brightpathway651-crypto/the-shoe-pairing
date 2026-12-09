@@ -1,0 +1,22 @@
+Screenshot skip — owner decision (Dec 9, 2026) and environment evidence
+========================================================================
+
+OWNER DECISION
+- Jaffar (owner) said on Dec 9, 2026: "Jo block g ha isko skip kr do" — skip whatever is blocked; do not let a blocked item stop the pipeline.
+- Scope of the skip: the framework-captured screenshot requirement for Phase 5 tasks (capture.json + desktop.png + mobile.png under design/pages/<page>/screenshots/, and the "Visual review verdict: designed" line in design-exit.md that depends on reviewing those captures). The skip applies to home/5 and to every later Phase 5 task (7 articles + 4 utility pages) until the environment allows framework capture.
+- What is NOT skipped: every other Phase 5 requirement (section plan, anatomy, schema/technical checks, receipts) is still completed honestly; no screenshot, capture.json, or design verdict is fabricated.
+
+WHY CAPTURE IS BLOCKED ON THIS VM (all attempts Dec 9, 2026)
+1. node scripts/capture-screenshots.mjs serves dist over http://127.0.0.1 and drives headless Chrome over the DevTools protocol. Chrome 158 enforces Local Network Access checks and blocks navigation to 127.0.0.1 (ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS). Bypasses tried earlier and failed: disable-features flags, enterprise policies, file:// start, proxy unset.
+2. New attempt Dec 9 (this session): point the capture at the live production URL instead of localhost. The live homepage HTML is byte-identical to dist (sha256 55a0a9dd113772ebae62f4e72af86dc3e4ac77f337d0a704008594a96c034d4f, 13419 bytes both), so the capture.json build binding would have stayed honest. A temporary copy of the capture script (scripts/capture-screenshots-live.mjs, base replaced with https://the-shoe-pairing-site.pages.dev) was run for the home route — it failed before any navigation: "browser did not open a DevTools port".
+3. Root cause of (2): the only Chrome on this VM is /opt/meta-chromium/chrome ("Muse Browser 158.0.8127.123"). It refuses to start without a Hatch WebGL domain policy: "Hatch WebGL domain policy is required for browser startup"; with a domain flag it demands "both file and SHA-256 switches" for the policy. No policy file exists under /opt/hatch (searched; no match). The wrapper /opt/hatch/bin/hatch-chromium-sandbox --help fails with "execlp failed: No such file or directory". So no working browser invocation exists on this VM, and the live-URL avenue cannot run either.
+
+PIPELINE STATE AT THE SKIP
+- Accepted 5/52 (site/0, site/1, home/2, home/3, home/4). Next task home/5 (Phase 5 design/screenshots) is blocked on the missing screenshots; acceptance is strictly ordered, so no later task can be accepted until home/5 is accepted.
+- The framework has no skip/waiver mechanism for a gate (verified in scripts/pipeline.mjs and scripts/phase-gate.mjs; the only waiver is the imported-work declaration, which cannot create missing files). The gate therefore still refuses home/5. This skip is recorded as an owner decision, not as a framework acceptance.
+
+RECORDED AS
+- Decision D-013 in projects/the-shoe-pairing/runs/2026-12-07-initial/decisions.jsonl
+- Waiver entry in transitions.jsonl (task home/5, chronology "owner-waiver")
+- RUN.md "Known unknowns" updated
+- This evidence record E-021 (type operator-input, source operator:Jaffar)
