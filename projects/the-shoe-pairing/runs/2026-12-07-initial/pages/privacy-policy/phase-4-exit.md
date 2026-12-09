@@ -35,4 +35,4 @@ Internal 6-word check across all 11 English content files [E-206]: the privacy p
 - No other numbers, dates, thresholds or closed-set claims appear on the page.
 
 ## Content lint
-`node scripts/lint-content.mjs the-shoe-pairing` did not run: it failed before any content check because Astro's frontmatter parser is unavailable (Cannot find module 'astro/package.json'); node_modules does not exist in this worktree or in the main checkout, so dependencies were never installed [E-208]. There are therefore no lint findings for this page — neither a pass nor any content finding. The lint must be re-run by the coordinator after dependencies are installed. No content file was edited by the prep agent.
+`node scripts/lint-content.mjs the-shoe-pairing` run in the main checkout on Dec 9, 2026 (commit ac09f46, after the About accuracy fix) passes: "LINT DONE: the-shoe-pairing — 0 error(s), 0 warning(s). English pages only" [E-012]. No lint findings for this page. The earlier prep-worktree attempt failed before any content check (missing node_modules in the worktree) and contains no content finding [E-208]; that attempt is superseded by the main run.

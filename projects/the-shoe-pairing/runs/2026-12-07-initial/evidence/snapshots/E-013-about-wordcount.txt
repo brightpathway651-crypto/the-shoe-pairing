@@ -1,0 +1,3 @@
+Word count of the fixed about page, run Dec 9, 2026 in the main checkout (commit ac09f46).
+Method: body after frontmatter, link URLs removed, link text kept, heading markers stripped, whitespace-split token count, H1 included (same method as E-206).
+Result: 219 words (was 212 before the accuracy fix).

@@ -1,5 +1,3 @@
-Verification basis — src/content/pages/the-shoe-pairing/en/privacy-policy.md as committed in main e7f8c49 (utility page, role: utility, status: draft, pubDate 2026-12-09). Verbatim copy of the file follows; sha256 recorded in the evidence record.
-
 ---
 title: "Privacy Policy"
 slug: "privacy-policy"
