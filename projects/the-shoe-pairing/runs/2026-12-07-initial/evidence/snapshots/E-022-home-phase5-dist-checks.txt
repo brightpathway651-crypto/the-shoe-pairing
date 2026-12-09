@@ -1,0 +1,44 @@
+Home Phase 5 technical checks — measured from the built site (Dec 9, 2026)
+============================================================================
+Method: read dist/the-shoe-pairing/index.html (built from commit 6821639; verified
+byte-identical to the live homepage HTML, sha256
+55a0a9dd113772ebae62f4e72af86dc3e4ac77f337d0a704008594a96c034d4f, 13419 bytes),
+dist/the-shoe-pairing/sitemap.xml, dist/the-shoe-pairing/robots.txt, and
+src/components/SeoHead.astro. No browser render was available on this VM.
+
+Crawl / index
+- canonical: https://the-shoe-pairing-site.pages.dev/
+- meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
+- og:title, og:description, og:url, og:type article, og:site_name, og:locale en all present
+- sitemap.xml exists but contains ZERO <url> entries (empty <urlset>): draft pages are
+  excluded from the sitemap while production is false, so "/" is not in the sitemap.
+- robots.txt: "User-agent: * / Allow: /"
+
+Routing / links
+- All 7 guide links present on the home page: /blog/boots-outfit-ideas/,
+  /blog/elegant-heels/, /blog/everyday-shoes/, /blog/fall-outfits-and-shoe-trends/,
+  /blog/heels-for-every-occasion/, /blog/minimalist-chic-shoes/,
+  /blog/street-style-shoes/ (all trailing-slash clean URLs, matching the site tree).
+- No redirects needed: home route is "/".
+
+Structured data
+- No page-level structuredData in home.md frontmatter.
+- Engine emits one JSON-LD block (Organization, @id .../#organization, name "The Shoe
+  Pairing", url https://the-shoe-pairing-site.pages.dev) from
+  src/components/SeoHead.astro line 23 (built from site.name/origin). The block parses
+  as valid JSON (verified with python json).
+- No FAQPage (no faq section on the hub), no Article markup on the hub.
+
+Headings / images
+- Exactly 1 <h1> ("The Shoe Pairing").
+- Hero image: /images/minimalist-chic-shoes-hero-960.webp, width 960 height 1707,
+  alt "Beige minimalist chic shoes flat lay", fetchpriority high.
+- Co-locate markers verified in the built HTML: each of the 7 guide items keeps its
+  link and one-line description in a single <li>; the 4 picking rules are one <ul>
+  block; the intro's first sentence repeats the hero line, so hero lead and intro
+  panel read as one promise.
+
+NOT measured here (no browser render on this VM)
+- Horizontal overflow, responsive rendering, keyboard focus, axe results, tap targets,
+  CLS/LCP. These come only from framework-captured screenshots, which are skipped by
+  owner decision D-013 (see E-021).
