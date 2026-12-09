@@ -1,10 +1,10 @@
 Imported draft measurement — boots-outfit-ideas — Dec 9, 2026.
 Content file: src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md (read only, not edited).
-Frontmatter title (H1): 25+ Boots Outfit Ideas for Women: Knee-High, Ankle & Winter Boots
-Method: body text after frontmatter, whitespace-split word count; H2 count by '^## ' regex; item sections counted separately. Tool: python3, run Dec 9, 2026.
-Body words: 3156. H2 count: 28 (25 numbered items).
-Intro words (before first H2): 52. Numbered-item sections: 2339 words across 25 H2s (avg 94 words per item). Other sections (capsule/FAQ/takeaway/pack etc.): 737 words.
-Item share of body: 74.1%.
-Non-item H2s in order: Frequently Asked Questions; The Takeaway; Pinterest Pack
+Frontmatter title (H1): 25+ Boots Outfit Ideas for Women
+Method: body text after frontmatter, whitespace-split word count; H2 count by '^## ' regex; item sections counted separately. Per-section counts include the H2 heading words excluding the `##` token and exclude `{{image:}}` tokens (receipt style; see E-400). Re-measured Dec 9, 2026 after the d4ddaa1 content fix (internal Pinterest Pack / Publishing Notes sections removed, H1s shortened, pin B/C images embedded). Tool: python3, run Dec 9, 2026.
+Body words: 2812. H2 count: 27 (25 numbered items).
+Intro words (before first H2): 52. Numbered-item sections: 2314 words across 25 H2s (avg 93 words per item). Other sections (capsule/FAQ/takeaway etc.): 392 words.
+Item share of body: 82.3%.
+Non-item H2s in order: Frequently Asked Questions; The Takeaway
 First numbered H2: 1. Knee-High Boots + Knit Midi Dress. Last numbered H2: none.
 This measures only the imported draft's length and structure. It does not establish search demand, ranking, or content quality (Phase 4).

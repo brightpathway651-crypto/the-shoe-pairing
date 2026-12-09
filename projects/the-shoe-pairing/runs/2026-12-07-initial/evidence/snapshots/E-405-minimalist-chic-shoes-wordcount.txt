@@ -1,11 +1,41 @@
-Phase 4 word-count measurement — minimalist-chic-shoes — Dec 9, 2026, worktree commit 7dd2f5c
+Phase 4 word-count measurement — minimalist-chic-shoes — Dec 9, 2026, worktree commit d4ddaa1
 File: src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md
-Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
-Primary body words: 3348 (Phase 3 measured the same figure).
-Cross-check (heading markers stripped): 3313.
-Reconciliation with Phase 3 per-section figures: intro 137 + numbered items 2345 + other sections 837 + 29 '##' marker tokens = 3348.
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used. Cross-check strips the '##' markers (home Phase 4 method). Re-measured Dec 9, 2026 after the d4ddaa1 content fix (internal Pinterest Pack / Publishing Notes sections removed, H1s shortened, pin B/C images embedded); Phase 3 measured 3348 for the earlier file version.
+Primary body words: 2919 (re-measured; Phase 3 measured 3348 for the earlier file version).
+Cross-check (heading markers stripped): 2891.
+Per-section word counts (receipt style): each section counts its H2 heading words excluding the `##` token, plus its body words excluding `{{image:}}` tokens. Intro is the text before the first H2.
+- (intro): 45
+- 1. Beige Ballet Flats + Straight-Leg Jeans: 98
+- 2. Cream Leather Loafers + Tailored Trousers: 87
+- 3. Nude Pointed-Toe Pumps + Midi Dress: 93
+- 4. Beige Suede Mules + Wide-Leg Trousers: 90
+- 5. Cream Slingback Kitten Heels + Slip Skirt: 94
+- 6. Beige Mary Jane Flats + A-Line Skirt: 89
+- 7. White Leather Ballet Flats + White Jeans: 87
+- 8. Nude Kitten-Heel Mules + Linen Trousers: 88
+- 9. Cream Pointed-Toe Flats + Blazer and Jeans: 89
+- 10. Beige Loafers + Pleated Midi Skirt: 104
+- 11. Nude Slingback Pumps + Sheath Dress: 103
+- 12. Cream Espadrille Flats + Sundress: 87
+- 13. Beige Ankle-Strap Low Heels + Cropped Trousers: 101
+- 14. Taupe Suede Loafers + Knit Dress: 93
+- 15. Ivory Ballet Flats + Trench Coat Look: 94
+- 16. Nude Square-Toe Mules + Denim Midi Skirt: 93
+- 17. Beige Pointed-Toe Kitten Heels + Wide-Leg Jeans: 88
+- 18. Cream Penny Loafers + Shirt Dress: 93
+- 19. Blush-Nude Block Heels + Tailored Shorts: 92
+- 20. Beige Slingback Flats + Wrap Dress: 90
+- 21. Cream Heeled Loafers + Wool Trousers: 96
+- 22. Nude D'Orsay Flats + Evening Trousers: 98
+- 23. Beige T-Strap Low Heels + Pleated Trousers: 90
+- 24. Ivory Mules + Satin Midi Skirt: 87
+- 25. Cream Pointed-Toe Pumps + Power Suit: 96
+- The 5-Pair Minimalist Capsule: 120
+- Frequently Asked Questions: 306
+- The Takeaway: 73
+Reconciliation: per-section words 2864 + 27 {{image:}} tokens = 2891 (cross-check total, heading markers stripped); + 28 '##' marker tokens = 2919 primary body words.
 Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 25 (25, or 27 for fall), inside the 7-32 band.
-H2 count: 29. H2s:
+H2 count: 28. H2s:
 - 1. Beige Ballet Flats + Straight-Leg Jeans
 - 2. Cream Leather Loafers + Tailored Trousers
 - 3. Nude Pointed-Toe Pumps + Midi Dress
@@ -34,7 +64,6 @@ H2 count: 29. H2s:
 - The 5-Pair Minimalist Capsule
 - Frequently Asked Questions
 - The Takeaway
-- Pinterest Pack
-Image tokens {{image:...}}: 25 (one per numbered item).
+Image tokens {{image:...}}: 27 (25 item images + pin B + pin C).
 Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
 Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.

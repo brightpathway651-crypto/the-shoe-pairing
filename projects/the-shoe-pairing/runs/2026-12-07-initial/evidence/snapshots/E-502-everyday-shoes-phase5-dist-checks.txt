@@ -1,23 +1,28 @@
 everyday-shoes Phase 5 technical checks — measured from the built site (Dec 9, 2026)
 ============================================================================
-Method: draft build in worktree wt-articles-p5 (base commit 7dd2f5c) with the new
-section plans, `node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
-dist/the-shoe-pairing/blog/everyday-shoes/index.html (47470 bytes, sha256 1eb74db2018631b91ffa78345e5d2ace4da8e9b59d0b945d616f8e3728a9a119),
+Method: draft build from commit d4ddaa1 (built 08:41 UTC Dec 9, 2026),
+`node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
+dist/the-shoe-pairing/blog/everyday-shoes/index.html (45875 bytes, sha256 5dde9b8f8469fdb6be659a1d61eb160c1a65716ce0d6c6ec9c234671e457ea07),
 dist/the-shoe-pairing/sitemap.xml and robots.txt, plus the article content file and
 its Phase 2/3 receipts. No browser render was available on this VM.
+Section word counts use the calibrated method (body after frontmatter,
+whitespace-split; per-section counts include the H2 heading words excluding the
+`##` token and exclude `{{image:}}` tokens; see E-402). The Dec 9 (7dd2f5c) 'md, approx' figures used
+an unrecorded approximation and do not reproduce, so they are replaced here by
+the calibrated figures.
 
 Content facts (read from the content file and Phase 3 receipt, not re-measured)
-- Title: 25 Everyday Shoes: White Sneakers, Ballet Flats & Loafers
+- Title: 25 Everyday Shoes
 - Primary keyword: everyday shoes women
 - Search task (Phase 3): which comfortable shoe to wear every day — pick from 25 everyday shoe-and-outfit pairings, then narrow to a 5-pair capsule. [E-100]
-- Items: 25 numbered H2 items; total H2 sections: 29
-- Total words (md, approx): 3484; FAQ section words: 308
-- Section word counts (longest first): Pinterest Pack (346), Frequently Asked Questions (308), The 5-Pair Everyday Capsule (123), 20. Everyday White Trainers + Athleisure Set (116)
+- Items: 25 numbered H2 items; total H2 sections: 28
+- Total words (md): 2955; FAQ section words: 311
+- Section word counts (longest first): Frequently Asked Questions (311), 20. Everyday White Trainers + Athleisure Set (112), The 5-Pair Everyday Capsule (112), 21. Leather Loafers + Pleated Skirt (103)
 
 Crawl / index
 - canonical: https://the-shoe-pairing-site.pages.dev/blog/everyday-shoes/
 - meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
-- og:title: 25 Everyday Shoes: White Sneakers, Ballet Flats &amp; Loafers
+- og:title: 25 Everyday Shoes
 - og:description present: True; og:url: https://the-shoe-pairing-site.pages.dev/blog/everyday-shoes/
 - og:type: article; og:site_name: The Shoe Pairing; og:locale: en
 - og:image: https://the-shoe-pairing-site.pages.dev/images/everyday-shoes-hero-960.webp (960x1707)
@@ -33,17 +38,19 @@ Routing / links
 
 Structured data
 - JSON-LD blocks: 5, types: Organization, WebSite, Article, BreadcrumbList, FAQPage; every block parses as valid JSON (python json).
-- Article: headline '25 Everyday Shoes: White Sneakers, Ballet Flats & Loafers'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/everyday-shoes-hero-960.webp
+- Article: headline '25 Everyday Shoes'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/everyday-shoes-hero-960.webp
 - BreadcrumbList: 2 items
 - FAQPage: 6 questions (from the faq-planned section); first: 'What are the best everyday shoes for walking all day?'
 - No page-level structuredData in frontmatter; all blocks are engine-emitted.
 
 Headings / images
-- Exactly 1 <h1>: Everyday shoes for women: 25 white sneakers, ballet flats, loafers and comfy casual shoes for work, weekends and everything in between.
-- Content H2s: 29 (matches the section plan); footer H2s: Guides, Legal
+- Exactly 1 <h1>: 25 Everyday Shoes
+- Content H2s: 28 (matches the section plan); footer H2s: Guides, Legal
 - Hero image tag: <img src="/images/everyday-shoes-hero-960.webp" width="960" height="1707" alt="White sneakers everyday outfit street style" fetchpriority="high" decoding="async" data-z0>
-- <figure> elements: 26 (hero + one per item)
+- Hero image link: https://www.pinterest.com/pin/267119821647365269/ (Pin A live pin; matches the hero manifest href)
+- <figure> elements: 28 (hero + one per item + pin B + pin C)
 - Co-locate markers: 25 of 25 numbered item sections keep their figure inside the same H2 chunk
+- Pin B figure is in the '8. Brown Suede Loafers + Knit Co-ord' section; pin C figure is in the 'The Takeaway' section
 - FAQ accordions: 6 <details> elements in the FAQ section
 
 NOT measured here (no browser render on this VM)

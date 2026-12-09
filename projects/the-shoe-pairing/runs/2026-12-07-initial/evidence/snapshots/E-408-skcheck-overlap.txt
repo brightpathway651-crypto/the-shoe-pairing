@@ -1,49 +1,43 @@
-Phase 4 sk-check overlap run — the-shoe-pairing — Dec 9, 2026, worktree commit 7dd2f5c
+Phase 4 sk-check overlap run — the-shoe-pairing — Dec 9, 2026, worktree commit d4ddaa1
 Command: node scripts/sk-check.mjs the-shoe-pairing (mode report per projects/the-shoe-pairing/sk-config.json, decision D-012)
-Result: overlap check 36 error-level findings (OVERLAP-PAIR), 5 warnings (OVERLAP-SKELETON); all other checks pass (placeholders, heading_lint, voice_lint 3 warnings, volatile_facts 6 warnings, linkgraph 2 warnings, meta_lint 5 warnings, names_lint). Log: projects/the-shoe-pairing/runs/2026-12-07-initial/test-logs/sk/overlap.json
+Result: overlap check 33 error-level findings (25 OVERLAP-PAIR + 8 OVERLAP-REPEAT), 1 warning (OVERLAP-SKELETON); placeholders, heading_lint, voice_lint (3 warnings), volatile_facts (6 warnings), meta_lint (13 warnings) and names_lint pass; linkgraph FAILS with 1 error (boots anchor '25+ boots outfit ideas for women' used 3x, max 2) + 2 warnings. Log: projects/the-shoe-pairing/runs/2026-12-07-initial/test-logs/sk/overlap.json
 Pair counts (shared 6-word runs):
-- home.md <-> boots-outfit-ideas.md: 11 e.g. "25 boots outfit ideas for women"
-- home.md <-> elegant-heels.md: 9 e.g. "25 boots outfit ideas for women"
-- home.md <-> everyday-shoes.md: 13 e.g. "25 white sneakers ballet flats loafers"
-- home.md <-> fall-outfits-and-shoe-trends.md: 8 e.g. "and sneakers with colors layers and"
-- home.md <-> heels-for-every-occasion.md: 10 e.g. "25 elegant heels for every occasion"
-- home.md <-> minimalist-chic-shoes.md: 12 e.g. "25 ballet flats loafers pointed heels"
-- home.md <-> street-style-shoes.md: 13 e.g. "25 boots outfit ideas for women"
-- boots-outfit-ideas.md <-> elegant-heels.md: 8 e.g. "25 boots outfit ideas for women"
-- boots-outfit-ideas.md <-> everyday-shoes.md: 15 e.g. "and the outfit loses its shape"
-- boots-outfit-ideas.md <-> fall-outfits-and-shoe-trends.md: 6 e.g. "near the end of the article"
-- boots-outfit-ideas.md <-> heels-for-every-occasion.md: 29 e.g. "a smaller wardrobe that still covers"
-- boots-outfit-ideas.md <-> minimalist-chic-shoes.md: 18 e.g. "article after item 8 of 25"
-- boots-outfit-ideas.md <-> street-style-shoes.md: 9 e.g. "25 boots outfit ideas for women"
-- elegant-heels.md <-> everyday-shoes.md: 19 e.g. "a ballet flat that is too"
-- elegant-heels.md <-> fall-outfits-and-shoe-trends.md: 1 e.g. "near the end of the article"
-- elegant-heels.md <-> heels-for-every-occasion.md: 22 e.g. "a stiletto so high you cannot"
-- elegant-heels.md <-> minimalist-chic-shoes.md: 18 e.g. "a mid height heel is the"
-- elegant-heels.md <-> street-style-shoes.md: 26 e.g. "25 boots outfit ideas for women"
-- everyday-shoes.md <-> fall-outfits-and-shoe-trends.md: 2 e.g. "near the end of the article"
-- everyday-shoes.md <-> heels-for-every-occasion.md: 12 e.g. "article after item 8 of 25"
-- everyday-shoes.md <-> minimalist-chic-shoes.md: 278 e.g. "25 outfit ideas on the blog"
-- everyday-shoes.md <-> street-style-shoes.md: 28 e.g. "a cushioned insole and a sole"
-- fall-outfits-and-shoe-trends.md <-> heels-for-every-occasion.md: 3 e.g. "keep the rest of the outfit"
-- fall-outfits-and-shoe-trends.md <-> minimalist-chic-shoes.md: 4 e.g. "jeans a white tee and a"
-- fall-outfits-and-shoe-trends.md <-> street-style-shoes.md: 2 e.g. "keep the rest of the outfit"
-- heels-for-every-occasion.md <-> minimalist-chic-shoes.md: 16 e.g. "a height you can walk in"
-- heels-for-every-occasion.md <-> street-style-shoes.md: 16 e.g. "a heel height you can walk"
-- minimalist-chic-shoes.md <-> street-style-shoes.md: 17 e.g. "a cushioned insole and a sole"
+- home.md <-> boots-outfit-ideas.md: 2 e.g. "25 boots outfit ideas for women"
+- home.md <-> elegant-heels.md: 2 e.g. "25 boots outfit ideas for women"
+- home.md <-> everyday-shoes.md: 3 e.g. "and long days on your feet"
+- home.md <-> heels-for-every-occasion.md: 3 e.g. "25 elegant heels for every occasion"
+- home.md <-> minimalist-chic-shoes.md: 7 e.g. "and slingbacks each paired with an"
+- home.md <-> street-style-shoes.md: 4 e.g. "25 boots outfit ideas for women"
+- boots-outfit-ideas.md <-> elegant-heels.md: 3 e.g. "25 boots outfit ideas for women"
+- boots-outfit-ideas.md <-> everyday-shoes.md: 8 e.g. "and the outfit loses its shape"
+- boots-outfit-ideas.md <-> fall-outfits-and-shoe-trends.md: 4 e.g. "over the knee boots with a"
+- boots-outfit-ideas.md <-> heels-for-every-occasion.md: 22 e.g. "a smaller wardrobe that still covers"
+- boots-outfit-ideas.md <-> minimalist-chic-shoes.md: 11 e.g. "keeps the outfit comfortable for a"
+- boots-outfit-ideas.md <-> street-style-shoes.md: 4 e.g. "25 boots outfit ideas for women"
+- elegant-heels.md <-> everyday-shoes.md: 14 e.g. "a ballet flat that is too"
+- elegant-heels.md <-> heels-for-every-occasion.md: 17 e.g. "a stiletto so high you cannot"
+- elegant-heels.md <-> minimalist-chic-shoes.md: 13 e.g. "a mid height heel is the"
+- elegant-heels.md <-> street-style-shoes.md: 18 e.g. "25 boots outfit ideas for women"
+- everyday-shoes.md <-> heels-for-every-occasion.md: 5 e.g. "the fall outfits and shoe trends"
+- everyday-shoes.md <-> minimalist-chic-shoes.md: 267 e.g. "a bad combination so keep these"
+- everyday-shoes.md <-> street-style-shoes.md: 23 e.g. "a cushioned insole and a sole"
+- fall-outfits-and-shoe-trends.md <-> heels-for-every-occasion.md: 1 e.g. "keep the rest of the outfit"
+- fall-outfits-and-shoe-trends.md <-> minimalist-chic-shoes.md: 2 e.g. "jeans a white tee and a"
+- fall-outfits-and-shoe-trends.md <-> street-style-shoes.md: 1 e.g. "keep the rest of the outfit"
+- heels-for-every-occasion.md <-> minimalist-chic-shoes.md: 9 e.g. "a height you can walk in"
+- heels-for-every-occasion.md <-> street-style-shoes.md: 11 e.g. "a heel height you can walk"
+- minimalist-chic-shoes.md <-> street-style-shoes.md: 12 e.g. "a cushioned insole and a sole"
 Repeated 6-word runs inside one page:
 - home.md: 1
-- boots-outfit-ideas.md: 29
-- elegant-heels.md: 17
-- everyday-shoes.md: 39
-- fall-outfits-and-shoe-trends.md: 25
-- heels-for-every-occasion.md: 23
-- minimalist-chic-shoes.md: 33
-- street-style-shoes.md: 18
+- boots-outfit-ideas.md: 10
+- elegant-heels.md: 11
+- everyday-shoes.md: 26
+- fall-outfits-and-shoe-trends.md: 1
+- heels-for-every-occasion.md: 10
+- minimalist-chic-shoes.md: 13
+- street-style-shoes.md: 15
 Skeleton warnings:
-- {'skeleton': 'X ballet flats loafers pointed heels mules and slingbacks each paired with an outfit', 'pages': ['home.md', 'minimalist-chic-shoes.md'], 'example': '25 ballet flats, loafers, pointed heels, mules and slingbacks, each paired with an outfit.'}
-- {'skeleton': 'X for X', 'pages': ['elegant-heels.md', 'heels-for-every-occasion.md'], 'example': '25 Elegant Heels & Classy Shoes for Every Occasion'}
-- {'skeleton': 'X to X', 'pages': ['everyday-shoes.md', 'minimalist-chic-shoes.md', 'street-style-shoes.md'], 'example': '25 Comfy Everyday Shoes to Wear With Everything'}
 - {'skeleton': 'for seasonal pairings see X', 'pages': ['elegant-heels.md', 'street-style-shoes.md'], 'example': 'For seasonal pairings, see Fall Outfits & Shoe Trends.'}
-- {'skeleton': 'see the X outfit ideas on the blog', 'pages': ['everyday-shoes.md', 'minimalist-chic-shoes.md'], 'example': 'See the 25 outfit ideas on the blog.'}
 Known limitation (sk-config.json reason, decision D-012): the hub must quote guide titles, articles share Pinterest Pack labels and template advice, and eliminating every shared 6-word run requires rewriting the articles, which the operator forbade. Findings are recorded, not eliminated; release always enforces sk-check.
-Worst pair: everyday-shoes.md <-> minimalist-chic-shoes.md, 278 shared runs, including two whole duplicated item passages (an 88-word loafers + pleated-skirt paragraph and a 30-word Mary Jane strap paragraph) plus shared capsule wording. Next largest cross-article pair: boots <-> heels, 29 runs, including one identical 27-word capsule handoff sentence.
+Note (Dec 9, 2026, commit d4ddaa1): the internal Pinterest Pack sections are gone from the articles, so the 'share Pinterest Pack labels' part of the limitation above is stale; the remaining overlap comes from quoted guide titles and shared template advice. Three pairs dropped to 0 shared runs (home <-> fall, elegant-heels <-> fall, everyday-shoes <-> fall) after the H1 shortening and Pack removal. The H1 shortening also added new findings elsewhere in this run (linkgraph boots-anchor 3x error; meta_lint 7 'title equals H1' warnings + 1 'first focus word fall not in title' warning) — recorded here, not fixed.
+Worst pair: everyday-shoes.md <-> minimalist-chic-shoes.md, 267 shared runs, including two whole duplicated item passages (an 88-word loafers + pleated-skirt paragraph and a 30-word Mary Jane strap paragraph) plus shared capsule wording. Next largest cross-article pair: boots <-> heels, 22 runs, including one identical 27-word capsule handoff sentence.

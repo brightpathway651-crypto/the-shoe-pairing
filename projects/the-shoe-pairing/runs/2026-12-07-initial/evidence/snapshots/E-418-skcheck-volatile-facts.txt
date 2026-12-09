@@ -1,19 +1,17 @@
-Phase 4 sk-check volatile_facts run — the-shoe-pairing — Dec 9, 2026, worktree commit 7dd2f5c
+Phase 4 sk-check volatile_facts run — the-shoe-pairing — Dec 9, 2026, worktree commit d4ddaa1
 Command: node scripts/sk-check.mjs the-shoe-pairing (mode report, decision D-012). Status: pass, errors: 0, warnings: 6.
 Log: projects/the-shoe-pairing/runs/2026-12-07-initial/test-logs/sk/volatile_facts.json
 Findings:
-- [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md line 169: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
-  evidence: | A | 25+ Boots Outfit Ideas for Women: Knee-High, Ankle & Winter Boots | Knee-high boots, suede ankle boots and chunky winter boots. Boots you'll love this season — outfit ideas for fall and winter. 
-- [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/elegant-heels.md line 143: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+- [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md line 1: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+  evidence: # 25+ Boots Outfit Ideas for Women
+- [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/elegant-heels.md line 141: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
   evidence: For the street-style side of the wardrobe, see 25 Street Style Shoes: Chunky Sneakers & Ankle Boots. For boots, see 25+ Boots Outfit Ideas for Women. For seasonal pairings, see Fall Outfits & Shoe Tre
-- [info] FACT-VOLATILE-NONOWNER src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md line 211: date 'Dec 7, 2026' found; no owner page declared for date
-  evidence: In-article pin images (3-pin pack — placement from competitor research Dec 7, 2026):
+- [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md line 1: '25+ Women' is vaguer than an exact figure; state the owner's value or link to it
+  evidence: # 25+ Women's Shoe Trends
 - [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/home.md line 9: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
-  evidence: - 25+ Boots Outfit Ideas for Women: Knee-High, Ankle & Winter Boots — Knee-high boots, suede ankle boots and chunky winter boots styled for fall and winter. 25 outfits to copy.
+  evidence: - 25+ Boots Outfit Ideas for Women — Knee-high boots, suede ankle boots and chunky winter boots styled for fall and winter. 25 outfits to copy.
 - [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/home.md line 12: '25+ Women' is vaguer than an exact figure; state the owner's value or link to it
-  evidence: - 25+ Women's Shoe Trends: Fall Outfits That Make Them Work — 27 cute fall outfits built around top shoe trends: loafers, boots, ballet flats and sneakers, with colors, layers and easy styling tips.
-- [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md line 176: '25+ trending' is vaguer than an exact figure; state the owner's value or link to it
-  evidence: | A | 25 Minimalist Chic Shoes: Beige Flats, Loafers & Pointed Heels | 25+ trending women's shoes for every season! Minimalist chic flats, loafers and pointed-toe heels in beige and cream. Must-have s
-- [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/street-style-shoes.md line 132: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+  evidence: - 25+ Women's Shoe Trends — 27 cute fall outfits built around top shoe trends: loafers, boots, ballet flats and sneakers, with colors, layers and easy styling tips.
+- [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/street-style-shoes.md line 131: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
   evidence: For more outfit-first ideas, see the boots guide 25+ Boots Outfit Ideas for Women and the occasion-led heel guide 25 Elegant Heels & Classy Shoes for Every Occasion. For seasonal pairings, see Fall Ou
-Reading: 5 warnings + 1 info. Three '25+' vague-quantifier warnings (boots title, elegant-heels cross-link text, minimalist pin description, plus home '25+ Women') trace to titles claiming '25+' for guides with exactly 25 items (fall, with 27, is the exception). The fall 'Dec 7, 2026' info item is the stated research date in the pin-pack line, not a volatile product fact. No {{fact:}} tokens exist in any article.
+Reading: 6 warnings, all '25+' vague-quantifier warnings. Two fire on the articles' own H1 lines (boots '25+ Boots', fall '25+ Women' — the shortened titles still carry '+'); the rest trace to cross-link texts quoting the boots/fall titles (elegant-heels, street-style-shoes, home x2). The fall 'Dec 7, 2026' info item is gone with the removed Pinterest Pack section. No {{fact:}} tokens exist in any article.

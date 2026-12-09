@@ -1,23 +1,28 @@
 boots-outfit-ideas Phase 5 technical checks — measured from the built site (Dec 9, 2026)
 ============================================================================
-Method: draft build in worktree wt-articles-p5 (base commit 7dd2f5c) with the new
-section plans, `node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
-dist/the-shoe-pairing/blog/boots-outfit-ideas/index.html (46749 bytes, sha256 2fdec9c9b5985a2242311a0182357510cc0f68fb63474a411f1c95ac6ac085af),
+Method: draft build from commit d4ddaa1 (built 08:41 UTC Dec 9, 2026),
+`node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
+dist/the-shoe-pairing/blog/boots-outfit-ideas/index.html (45126 bytes, sha256 56c8776f4d49a19e5c0c7356e16807d5c9188f7ff3360a7f41985df21dfd1417),
 dist/the-shoe-pairing/sitemap.xml and robots.txt, plus the article content file and
 its Phase 2/3 receipts. No browser render was available on this VM.
+Section word counts use the calibrated method (body after frontmatter,
+whitespace-split; per-section counts include the H2 heading words excluding the
+`##` token and exclude `{{image:}}` tokens; see E-400). The Dec 9 (7dd2f5c) 'md, approx' figures used
+an unrecorded approximation and do not reproduce, so they are replaced here by
+the calibrated figures.
 
 Content facts (read from the content file and Phase 3 receipt, not re-measured)
-- Title: 25+ Boots Outfit Ideas for Women: Knee-High, Ankle & Winter Boots
+- Title: 25+ Boots Outfit Ideas for Women
 - Primary keyword: boots outfit ideas women
 - Search task (Phase 3): which boots go with which fall/winter outfit — pick from 25 complete boot outfits, then narrow to the pairs worth owning. [E-100]
-- Items: 25 numbered H2 items; total H2 sections: 28
-- Total words (md, approx): 3349; FAQ section words: 328
-- Section word counts (longest first): Pinterest Pack (378), Frequently Asked Questions (328), 25. Over-the-Knee Boots + Evening Coat Dress (158), 1. Knee-High Boots + Knit Midi Dress (113)
+- Items: 25 numbered H2 items; total H2 sections: 27
+- Total words (md): 2812; FAQ section words: 325
+- Section word counts (longest first): Frequently Asked Questions (325), 25. Over-the-Knee Boots + Evening Coat Dress (135), 1. Knee-High Boots + Knit Midi Dress (103), 2. Suede Ankle Boots + Straight-Leg Jeans (100)
 
 Crawl / index
 - canonical: https://the-shoe-pairing-site.pages.dev/blog/boots-outfit-ideas/
 - meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
-- og:title: 25+ Boots Outfit Ideas for Women: Knee-High, Ankle &amp; Winter Boots
+- og:title: 25+ Boots Outfit Ideas for Women
 - og:description present: True; og:url: https://the-shoe-pairing-site.pages.dev/blog/boots-outfit-ideas/
 - og:type: article; og:site_name: The Shoe Pairing; og:locale: en
 - og:image: https://the-shoe-pairing-site.pages.dev/images/boots-outfit-ideas-hero-960.webp (960x1707)
@@ -33,17 +38,19 @@ Routing / links
 
 Structured data
 - JSON-LD blocks: 5, types: Organization, WebSite, Article, BreadcrumbList, FAQPage; every block parses as valid JSON (python json).
-- Article: headline '25+ Boots Outfit Ideas for Women: Knee-High, Ankle & Winter Boots'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/boots-outfit-ideas-hero-960.webp
+- Article: headline '25+ Boots Outfit Ideas for Women'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/boots-outfit-ideas-hero-960.webp
 - BreadcrumbList: 2 items
 - FAQPage: 6 questions (from the faq-planned section); first: 'What boots go with a midi dress in fall?'
 - No page-level structuredData in frontmatter; all blocks are engine-emitted.
 
 Headings / images
-- Exactly 1 <h1>: Boots outfit ideas for women: knee-high boots, suede ankle boots and chunky winter boots styled for fall and winter. 25 outfits to copy.
-- Content H2s: 28 (matches the section plan); footer H2s: Guides, Legal
+- Exactly 1 <h1>: 25+ Boots Outfit Ideas for Women
+- Content H2s: 27 (matches the section plan); footer H2s: Guides, Legal
 - Hero image tag: <img src="/images/boots-outfit-ideas-hero-960.webp" width="960" height="1707" alt="Knee-high boots fall outfit" fetchpriority="high" decoding="async" data-z0>
-- <figure> elements: 26 (hero + one per item)
+- Hero image link: https://www.pinterest.com/pin/267119821647492190/ (Pin A live pin; matches the hero manifest href)
+- <figure> elements: 28 (hero + one per item + pin B + pin C)
 - Co-locate markers: 25 of 25 numbered item sections keep their figure inside the same H2 chunk
+- Pin B figure is in the '8. Chunky Winter Boots + Puffer Jacket' section; pin C figure is in the 'The Takeaway' section
 - FAQ accordions: 6 <details> elements in the FAQ section
 
 NOT measured here (no browser render on this VM)

@@ -1,11 +1,41 @@
-Phase 4 word-count measurement — everyday-shoes — Dec 9, 2026, worktree commit 7dd2f5c
+Phase 4 word-count measurement — everyday-shoes — Dec 9, 2026, worktree commit d4ddaa1
 File: src/content/pages/the-shoe-pairing/en/everyday-shoes.md
-Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
-Primary body words: 3370 (Phase 3 measured the same figure).
-Cross-check (heading markers stripped): 3335.
-Reconciliation with Phase 3 per-section figures: intro 134 + numbered items 2385 + other sections 822 + 29 '##' marker tokens = 3370.
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used. Cross-check strips the '##' markers (home Phase 4 method). Re-measured Dec 9, 2026 after the d4ddaa1 content fix (internal Pinterest Pack / Publishing Notes sections removed, H1s shortened, pin B/C images embedded); Phase 3 measured 3370 for the earlier file version.
+Primary body words: 2955 (re-measured; Phase 3 measured 3370 for the earlier file version).
+Cross-check (heading markers stripped): 2927.
+Per-section word counts (receipt style): each section counts its H2 heading words excluding the `##` token, plus its body words excluding `{{image:}}` tokens. Intro is the text before the first H2.
+- (intro): 42
+- 1. Classic White Leather Sneakers + Straight-Leg Jeans: 102
+- 2. White Ballet Flats + Floral Midi Dress: 100
+- 3. Tan Leather Loafers + Chinos: 98
+- 4. Chunky Retro Sneakers + Wide-Leg Jeans: 95
+- 5. Cream Canvas Sneakers + Sundress: 97
+- 6. Black Ballet Flats + Black Trousers: 94
+- 7. White Platform Sneakers + Pleated Mini Skirt: 100
+- 8. Brown Suede Loafers + Knit Co-ord: 81
+- 9. Slip-On Knit Sneakers + Leggings and Oversized Tee: 99
+- 10. Beige Ballet Flats + Cropped Jeans: 95
+- 11. White High-Top Sneakers + Cargo Trousers: 96
+- 12. Nude Loafers + Linen Trousers: 89
+- 13. Retro Running Sneakers + Tracksuit: 89
+- 14. Mary Jane Flats + A-Line Dress: 84
+- 15. White Sneakers + Tailored Blazer and Jeans: 92
+- 16. Comfort Loafers + Wide-Leg Trousers: 93
+- 17. Canvas Slip-Ons + Denim Midi Skirt: 97
+- 18. Ballet Flats + Shirt Dress: 97
+- 19. Chunky Sneakers + Midi Skirt and Tee: 86
+- 20. Everyday White Trainers + Athleisure Set: 112
+- 21. Leather Loafers + Pleated Skirt: 103
+- 22. Suede Sneakers + Corduroy Trousers: 86
+- 23. Pointed-Toe Ballet Flats + Cropped Trousers: 87
+- 24. Sporty Sneakers + Midi Dress: 92
+- 25. Classic Loafers + Jeans and Knit Sweater: 96
+- The 5-Pair Everyday Capsule: 112
+- Frequently Asked Questions: 311
+- The Takeaway: 75
+Reconciliation: per-section words 2900 + 27 {{image:}} tokens = 2927 (cross-check total, heading markers stripped); + 28 '##' marker tokens = 2955 primary body words.
 Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 25 (25, or 27 for fall), inside the 7-32 band.
-H2 count: 29. H2s:
+H2 count: 28. H2s:
 - 1. Classic White Leather Sneakers + Straight-Leg Jeans
 - 2. White Ballet Flats + Floral Midi Dress
 - 3. Tan Leather Loafers + Chinos
@@ -34,7 +64,6 @@ H2 count: 29. H2s:
 - The 5-Pair Everyday Capsule
 - Frequently Asked Questions
 - The Takeaway
-- Pinterest Pack
-Image tokens {{image:...}}: 25 (one per numbered item).
+Image tokens {{image:...}}: 27 (25 item images + pin B + pin C).
 Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
 Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.

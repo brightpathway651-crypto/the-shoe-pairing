@@ -20,7 +20,7 @@ Each "Shoe guides" item is a one-line summary of its article plus a link to that
 Internal 6-word check across all 12 English content files [E-015]: the home page shares 6-grams with about (11), boots-outfit-ideas (11), elegant-heels (8), everyday-shoes (12), heels-for-every-occasion (6), minimalist-chic-shoes (11) and street-style-shoes (10), and none with fall-outfits-and-shoe-trends, contact, disclaimer or privacy-policy. Every shared sequence is the site's own tagline ("the right shoes for every outfit — what shoes to wear with every dress, jeans and occasion") or a guide title/description the hub links to — not copied external text. The 4 picking rules share no 6-gram with any other page. External check: a web search for the page's most distinctive sentence ("Repeat one detail instead of matching exactly") returned 5 topically similar pages and no verbatim reproduction; the closest is the Kobex heading "Repeat Instead of Matching Exactly", already a known source the brief attributes Rule 3 to, and our sentence is a paraphrase of it, not a copy [E-019]. No structural skeleton or same-claim rewording from an external source was found.
 
 ## Claims register
-- "25 outfits to copy" (boots guide) — 25 counted {{image:}} items in boots-outfit-ideas [E-016].
+- "25 outfits to copy" (boots guide) — 27 counted {{image:}} tokens in boots-outfit-ideas (25 item images + pin B + pin C) [E-016].
 - "25 classy heels, loafers and flats" (elegant-heels guide) — 25 counted items [E-016].
 - "25 white sneakers, ballet flats, loafers and comfy casual shoes" (everyday-shoes guide) — 25 counted items [E-016].
 - "27 cute fall outfits" (fall guide) — 27 counted items [E-016].

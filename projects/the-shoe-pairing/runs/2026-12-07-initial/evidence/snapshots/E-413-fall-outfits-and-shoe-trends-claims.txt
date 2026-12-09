@@ -1,16 +1,10 @@
 Claims + handoff + external-similarity audit — fall-outfits-and-shoe-trends — Dec 9, 2026.
-Title "25+ Women's Shoe Trends" with 27 items: the "+" is substantiated (27 > 25). Description/hero claim "27 cute fall outfits": verified — 27 numbered items, 27 {{image:}} tokens.
+Title "25+ Women's Shoe Trends" with 27 items: the "+" is substantiated (27 > 25). Description/hero claim "27 cute fall outfits": verified — 27 numbered items, 29 {{image:}} tokens (27 item images + pin B + pin C).
 Capsule "six" pairs: named in the capsule paragraph — black chunky loafers, tan knee-high boots, clean white sneakers, black ankle boots, one fun flat (red/leopard/metallic), one weather pair. "6 Shoes, 27 Fall Outfits" pin title matches.
 "Three color formulas that never miss": 3 formulas listed, each mapped to outfit numbers that exist in the list (1/8/11/27; 2/15/26; 3/12/17).
 FAQ "Two or three" trends to buy into: advice, not a measured claim. FAQ: 6 questions (H3s).
 "75 degrees" (item 20, espadrille wedges for warm fall days): Fahrenheit is assumed for the US audience; no unit is stated — flagged as an ambiguous unit.
-"Primary keyword 'fall outfits' appears in the title, first 100 words, one H2, and the conclusion" (Publishing Notes checklist): verified — title contains it; it occurs once in the first 100 body words; H2 "Why Shoes Decide Your Fall Outfits This Year"; takeaway opens "The best fall outfits are not ...".
-"2-3 weeks" posting schedule, "one pin per outfit", "1000 x 1500 px" vertical image: Publishing Notes instructions, not claims about existing assets. The notes themselves distinguish the per-outfit pins from the 3-pin pack.
-"6-title table": 6 data rows counted in the Pinterest Pack table.
-Visible date "Dec 7, 2026" in the pin-pack line ("placement from competitor research Dec 7, 2026"): the research date, stated as such; sk-check volatile_facts notes no owner page is declared for the date (informational).
-Publishing Notes H2 ("From the PDF draft — not article body") is author-facing meta content (alt-text suggestions, publish checklist, illustration note) sitting in the article body file; it will render with the article unless excluded — needs an owner/design decision (keep, move or drop).
-Source HTML comment at the end claims the PDF draft body was "approximately 2,600 words"; measured body is 3,600 words — the comment is stale (the Pinterest Pack tables, Publishing Notes and pin metadata were added after the PDF draft) and is not visible copy.
 No {{fact:}} tokens. No prices, product links or affiliate URLs in the body. No SHOP THE LOOK section exists in this file (only frontmatter affiliateDisclosure: true); prices/links pending, no affiliate programme joined — carried gap.
-Pinterest Pack: 3 pins (A published pin reused, no live pin URL in the file; B many-pair flat-lay; C PinnerPic 8-photo collage).
+Pin pack: lives in projects/the-shoe-pairing/pins/article-pin-packs.md (3 pins: A published pin reused, live pin https://www.pinterest.com/pin/267119821647492034/ ; B many-pair flat-lay; C PinnerPic 8-photo collage). The article embeds the 3 pin images (hero = pin A, linked to its live pin; pin B after item 9, pin C after The Takeaway); pin B/C links are pending.
 Handoff: no handoff-marked section to another site page in the brief, and this article has zero outbound links to other site pages — it is the most-linked-to guide (7 inbound) and links out to none.
 External check: web search for "The anchor of casual fall outfits this season" + "black chunky loafers" returned no verbatim reproduction; topically similar chunky-loafer guides only (e.g. https://voguefashionblog.com/chunky-loafer-outfits/). Search is one distinctive sentence only, not a full-web plagiarism check.

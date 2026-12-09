@@ -1,11 +1,11 @@
-Phase 4 sk-check voice_lint run — the-shoe-pairing — Dec 9, 2026, worktree commit 7dd2f5c
+Phase 4 sk-check voice_lint run — the-shoe-pairing — Dec 9, 2026, worktree commit d4ddaa1
 Command: node scripts/sk-check.mjs the-shoe-pairing (mode report, decision D-012). Status: pass, errors: 0, warnings: 3.
 Log: projects/the-shoe-pairing/runs/2026-12-07-initial/test-logs/sk/voice_lint.json
 Findings:
-- [warning] VOICE-BANNED src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md line 58: 'elevates' (banned): Filler verbs and certainty-inflaters; fine only as a literal, precise action (banned-words.md note).
+- [warning] VOICE-BANNED src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md line 59: 'elevates' (banned): Filler verbs and certainty-inflaters; fine only as a literal, precise action (banned-words.md note).
   evidence: Skinny jeans tucked into knee-high boots are a fall staple because the pairing is simple and the proportions are clear. The jeans should be slim enough to sit smoothly inside the shaft without bunchin
-- [warning] VOICE-HEDGE-WORD src/content/pages/the-shoe-pairing/en/heels-for-every-occasion.md line 166: 'tend to' (hedge): Hedges cede authority; state the verified fact or attribute it to a named source. Keep the hedge only if removing it would assert something unverified (banned-words.md guardrail).
+- [warning] VOICE-HEDGE-WORD src/content/pages/the-shoe-pairing/en/heels-for-every-occasion.md line 165: 'tend to' (hedge): Hedges cede authority; state the verified fact or attribute it to a named source. Keep the hedge only if removing it would assert something unverified (banned-words.md guardrail).
   evidence: Block heels are usually kinder to wide feet, because they tend to come with a roomier toe box and a more stable base. If you prefer pointed-toe pumps, look for a style with a slightly wider fit or a s
-- [warning] VOICE-BANNED src/content/pages/the-shoe-pairing/en/street-style-shoes.md line 146: 'streamlined' (banned): Filler verbs and certainty-inflaters; fine only as a literal, precise action (banned-words.md note).
+- [warning] VOICE-BANNED src/content/pages/the-shoe-pairing/en/street-style-shoes.md line 145: 'streamlined' (banned): Filler verbs and certainty-inflaters; fine only as a literal, precise action (banned-words.md note).
   evidence: Keep the rest of the outfit streamlined: straight-leg jeans, a midi skirt or a long coat in one clean line. A block heel and a slim or almond toe also help, since a very round, heavy sole is what usua
 Reading: all 3 findings are warnings, not errors. 'elevates' (boots) is a literal styling verb; 'tend to' (heels) is the guardrail-allowed hedge case (removing it would assert an unverified universal fit fact); 'streamlined' (street) is literal styling language for one clean line. Kept as written; content is final and rewrites are forbidden.

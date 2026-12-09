@@ -1,23 +1,28 @@
 minimalist-chic-shoes Phase 5 technical checks — measured from the built site (Dec 9, 2026)
 ============================================================================
-Method: draft build in worktree wt-articles-p5 (base commit 7dd2f5c) with the new
-section plans, `node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
-dist/the-shoe-pairing/blog/minimalist-chic-shoes/index.html (48036 bytes, sha256 25aab91ad91757c63dde50846ba22f479c75dd12e699cace59c2f5cf5f8d3026),
+Method: draft build from commit d4ddaa1 (built 08:41 UTC Dec 9, 2026),
+`node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
+dist/the-shoe-pairing/blog/minimalist-chic-shoes/index.html (46416 bytes, sha256 915ee2b52db96d9ee4e970371bff8a1ebd20cebb2c7cc56684db36c56713f0b7),
 dist/the-shoe-pairing/sitemap.xml and robots.txt, plus the article content file and
 its Phase 2/3 receipts. No browser render was available on this VM.
+Section word counts use the calibrated method (body after frontmatter,
+whitespace-split; per-section counts include the H2 heading words excluding the
+`##` token and exclude `{{image:}}` tokens; see E-405). The Dec 9 (7dd2f5c) 'md, approx' figures used
+an unrecorded approximation and do not reproduce, so they are replaced here by
+the calibrated figures.
 
 Content facts (read from the content file and Phase 3 receipt, not re-measured)
-- Title: 25 Minimalist Chic Shoes: Beige Flats, Loafers & Pointed Heels
+- Title: 25 Minimalist Chic Shoes
 - Primary keyword: minimalist chic shoes
 - Search task (Phase 3): which neutral shoe fits a minimalist wardrobe — pick from 25 minimalist shoe-and-outfit pairings, then narrow to a 5-pair capsule. [E-100]
-- Items: 25 numbered H2 items; total H2 sections: 29
-- Total words (md, approx): 3520; FAQ section words: 305
-- Section word counts (longest first): Pinterest Pack (364), Frequently Asked Questions (305), The 5-Pair Minimalist Capsule (132), 10. Beige Loafers + Pleated Midi Skirt (111)
+- Items: 25 numbered H2 items; total H2 sections: 28
+- Total words (md): 2919; FAQ section words: 306
+- Section word counts (longest first): Frequently Asked Questions (306), The 5-Pair Minimalist Capsule (120), 10. Beige Loafers + Pleated Midi Skirt (104), 11. Nude Slingback Pumps + Sheath Dress (103)
 
 Crawl / index
 - canonical: https://the-shoe-pairing-site.pages.dev/blog/minimalist-chic-shoes/
 - meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
-- og:title: 25 Minimalist Chic Shoes: Beige Flats, Loafers &amp; Pointed Heels
+- og:title: 25 Minimalist Chic Shoes
 - og:description present: True; og:url: https://the-shoe-pairing-site.pages.dev/blog/minimalist-chic-shoes/
 - og:type: article; og:site_name: The Shoe Pairing; og:locale: en
 - og:image: https://the-shoe-pairing-site.pages.dev/images/minimalist-chic-shoes-hero-960.webp (960x1707)
@@ -33,17 +38,19 @@ Routing / links
 
 Structured data
 - JSON-LD blocks: 5, types: Organization, WebSite, Article, BreadcrumbList, FAQPage; every block parses as valid JSON (python json).
-- Article: headline '25 Minimalist Chic Shoes: Beige Flats, Loafers & Pointed Heels'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/minimalist-chic-shoes-hero-960.webp
+- Article: headline '25 Minimalist Chic Shoes'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/minimalist-chic-shoes-hero-960.webp
 - BreadcrumbList: 2 items
 - FAQPage: 6 questions (from the faq-planned section); first: 'What colours go with beige minimalist shoes?'
 - No page-level structuredData in frontmatter; all blocks are engine-emitted.
 
 Headings / images
-- Exactly 1 <h1>: Minimalist chic shoes in beige and cream: 25 ballet flats, loafers, pointed heels, mules and slingbacks, each paired with an outfit.
-- Content H2s: 29 (matches the section plan); footer H2s: Guides, Legal
+- Exactly 1 <h1>: 25 Minimalist Chic Shoes
+- Content H2s: 28 (matches the section plan); footer H2s: Guides, Legal
 - Hero image tag: <img src="/images/minimalist-chic-shoes-hero-960.webp" width="960" height="1707" alt="Beige minimalist chic shoes flat lay" fetchpriority="high" decoding="async" data-z0>
-- <figure> elements: 26 (hero + one per item)
+- Hero image link: https://www.pinterest.com/pin/267119821647267173/ (Pin A live pin; matches the hero manifest href)
+- <figure> elements: 28 (hero + one per item + pin B + pin C)
 - Co-locate markers: 25 of 25 numbered item sections keep their figure inside the same H2 chunk
+- Pin B figure is in the '8. Nude Kitten-Heel Mules + Linen Trousers' section; pin C figure is in the 'The Takeaway' section
 - FAQ accordions: 6 <details> elements in the FAQ section
 
 NOT measured here (no browser render on this VM)

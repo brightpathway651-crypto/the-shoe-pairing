@@ -1,11 +1,43 @@
-Phase 4 word-count measurement — heels-for-every-occasion — Dec 9, 2026, worktree commit 7dd2f5c
+Phase 4 word-count measurement — heels-for-every-occasion — Dec 9, 2026, worktree commit d4ddaa1
 File: src/content/pages/the-shoe-pairing/en/heels-for-every-occasion.md
-Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
-Primary body words: 3094 (Phase 3 measured the same figure).
-Cross-check (heading markers stripped): 3057.
-Reconciliation with Phase 3 per-section figures: intro 94 + numbered items 2138 + other sections 831 + 31 '##' marker tokens = 3094.
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used. Cross-check strips the '##' markers (home Phase 4 method). Re-measured Dec 9, 2026 after the d4ddaa1 content fix (internal Pinterest Pack / Publishing Notes sections removed, H1s shortened, pin B/C images embedded); Phase 3 measured 3094 for the earlier file version.
+Primary body words: 2721 (re-measured; Phase 3 measured 3094 for the earlier file version).
+Cross-check (heading markers stripped): 2691.
+Per-section word counts (receipt style): each section counts its H2 heading words excluding the `##` token, plus its body words excluding `{{image:}}` tokens. Intro is the text before the first H2.
+- (intro): 55
+- Pointed-Toe Pumps: 39
+- 1. Nude Pointed-Toe Pumps + Tailored Work Suit: 91
+- 2. Black Pointed-Toe Pumps + Sheath Dress: 71
+- 3. Pointed-Toe Pumps + Wide-Leg Trousers: 82
+- 4. Pointed-Toe Pumps + Wedding-Guest Midi Dress: 95
+- 5. Pointed-Toe Pumps + Evening Slip Dress: 81
+- 6. Pointed-Toe Pumps + Date-Night Skinny Jeans: 80
+- 7. Pointed-Toe Pumps + Pleated Midi Skirt: 81
+- 8. Pointed-Toe Pumps + Party Sequin Dress: 76
+- 9. Pointed-Toe Pumps + Daytime Wrap Dress: 89
+- Stilettos: 39
+- 10. Black Stilettos + Little Black Dress: 77
+- 11. Stilettos + Floor-Length Evening Gown: 87
+- 12. Stilettos + Cocktail Dress for a Party: 87
+- 13. Red Stilettos + Neutral Evening Outfit: 73
+- 14. Stilettos + Wedding-Guest Formal Dress: 82
+- 15. Stilettos + Date-Night Satin Dress: 83
+- 16. Stilettos + Tailored Jumpsuit: 82
+- 17. Stilettos + Work Suit for a Big Meeting: 87
+- Block Heels: 48
+- 18. Nude Block Heels + Work Trousers: 79
+- 19. Block Heels + Wedding-Guest Floral Dress: 83
+- 20. Block Heels + Evening Midi Dress: 81
+- 21. Block Heels + Party Mini Dress: 75
+- 22. Block Heels + Date-Night Jeans and Blouse: 83
+- 23. Block Heels + Office Pencil Skirt: 80
+- 24. Block Heels + Garden Party Dress: 90
+- 25. Block Heels + Night-Out Wide-Leg Jumpsuit: 138
+- Frequently Asked Questions: 314
+- The Takeaway: 56
+Reconciliation: per-section words 2664 + 27 {{image:}} tokens = 2691 (cross-check total, heading markers stripped); + 30 '##' marker tokens = 2721 primary body words.
 Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 25 (25, or 27 for fall), inside the 7-32 band.
-H2 count: 31. H2s:
+H2 count: 30. H2s:
 - Pointed-Toe Pumps
 - 1. Nude Pointed-Toe Pumps + Tailored Work Suit
 - 2. Black Pointed-Toe Pumps + Sheath Dress
@@ -36,7 +68,6 @@ H2 count: 31. H2s:
 - 25. Block Heels + Night-Out Wide-Leg Jumpsuit
 - Frequently Asked Questions
 - The Takeaway
-- Pinterest Pack
-Image tokens {{image:...}}: 25 (one per numbered item).
+Image tokens {{image:...}}: 27 (25 item images + pin B + pin C).
 Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
 Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.

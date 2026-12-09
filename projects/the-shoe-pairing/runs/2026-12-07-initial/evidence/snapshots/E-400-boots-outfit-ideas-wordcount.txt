@@ -1,11 +1,40 @@
-Phase 4 word-count measurement — boots-outfit-ideas — Dec 9, 2026, worktree commit 7dd2f5c
+Phase 4 word-count measurement — boots-outfit-ideas — Dec 9, 2026, worktree commit d4ddaa1
 File: src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md
-Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
-Primary body words: 3156 (Phase 3 measured the same figure).
-Cross-check (heading markers stripped): 3122.
-Reconciliation with Phase 3 per-section figures: intro 52 + numbered items 2339 + other sections 737 + 28 '##' marker tokens = 3156.
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used. Cross-check strips the '##' markers (home Phase 4 method). Re-measured Dec 9, 2026 after the d4ddaa1 content fix (internal Pinterest Pack / Publishing Notes sections removed, H1s shortened, pin B/C images embedded); Phase 3 measured 3156 for the earlier file version.
+Primary body words: 2812 (re-measured; Phase 3 measured 3156 for the earlier file version).
+Cross-check (heading markers stripped): 2785.
+Per-section word counts (receipt style): each section counts its H2 heading words excluding the `##` token, plus its body words excluding `{{image:}}` tokens. Intro is the text before the first H2.
+- (intro): 52
+- 1. Knee-High Boots + Knit Midi Dress: 103
+- 2. Suede Ankle Boots + Straight-Leg Jeans: 100
+- 3. Chunky Winter Boots + Oversized Knit Sweater: 97
+- 4. Chelsea Boots + Pleated Midi Skirt: 89
+- 5. Over-the-Knee Boots + Sweater Dress: 92
+- 6. Knee-High Boots + Tailored Wool Coat: 97
+- 7. Suede Ankle Boots + Leather Leggings: 90
+- 8. Chunky Winter Boots + Puffer Jacket: 90
+- 9. Chelsea Boots + Wide-Leg Trousers: 89
+- 10. Over-the-Knee Boots + Long Wool Coat: 100
+- 11. Knee-High Boots + Skinny Jeans: 87
+- 12. Suede Ankle Boots + Floral Midi Dress: 83
+- 13. Chunky Winter Boots + Snow-Day Knit Set: 100
+- 14. Chelsea Boots + Blazer and Jeans: 80
+- 15. Over-the-Knee Boots + Mini Skirt and Tights: 84
+- 16. Knee-High Boots + Slip Dress and Cardigan: 95
+- 17. Suede Ankle Boots + Denim Skirt: 87
+- 18. Chunky Winter Boots + Faux Fur Coat: 90
+- 19. Chelsea Boots + Midi Dress and Tights: 91
+- 20. Over-the-Knee Boots + Oversized Shirt Dress: 87
+- 21. Knee-High Boots + Leather Skirt: 91
+- 22. Suede Ankle Boots + Wide-Leg Jeans: 86
+- 23. Chunky Winter Boots + Ski-Lodge Knit Set: 89
+- 24. Chelsea Boots + Trench Coat: 82
+- 25. Over-the-Knee Boots + Evening Coat Dress: 135
+- Frequently Asked Questions: 325
+- The Takeaway: 67
+Reconciliation: per-section words 2758 + 27 {{image:}} tokens = 2785 (cross-check total, heading markers stripped); + 27 '##' marker tokens = 2812 primary body words.
 Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 25 (25, or 27 for fall), inside the 7-32 band.
-H2 count: 28. H2s:
+H2 count: 27. H2s:
 - 1. Knee-High Boots + Knit Midi Dress
 - 2. Suede Ankle Boots + Straight-Leg Jeans
 - 3. Chunky Winter Boots + Oversized Knit Sweater
@@ -33,7 +62,6 @@ H2 count: 28. H2s:
 - 25. Over-the-Knee Boots + Evening Coat Dress
 - Frequently Asked Questions
 - The Takeaway
-- Pinterest Pack
-Image tokens {{image:...}}: 25 (one per numbered item).
+Image tokens {{image:...}}: 27 (25 item images + pin B + pin C).
 Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
 Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.

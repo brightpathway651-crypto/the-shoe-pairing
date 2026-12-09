@@ -1,11 +1,40 @@
-Phase 4 word-count measurement — street-style-shoes — Dec 9, 2026, worktree commit 7dd2f5c
+Phase 4 word-count measurement — street-style-shoes — Dec 9, 2026, worktree commit d4ddaa1
 File: src/content/pages/the-shoe-pairing/en/street-style-shoes.md
-Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used, so the count reproduces the Phase 3 figure exactly. Cross-check strips the '##' markers (home Phase 4 method).
-Primary body words: 2576 (Phase 3 measured the same figure).
-Cross-check (heading markers stripped): 2543.
-Reconciliation with Phase 3 per-section figures: intro 65 + numbered items 1909 + other sections 574 + 28 '##' marker tokens = 2576.
+Method: body is everything after the YAML frontmatter; whitespace-split token count. Primary figure keeps '##' heading markers as tokens, which is the method Phase 3 used. Cross-check strips the '##' markers (home Phase 4 method). Re-measured Dec 9, 2026 after the d4ddaa1 content fix (internal Pinterest Pack / Publishing Notes sections removed, H1s shortened, pin B/C images embedded); Phase 3 measured 2576 for the earlier file version.
+Primary body words: 2291 (re-measured; Phase 3 measured 2576 for the earlier file version).
+Cross-check (heading markers stripped): 2264.
+Per-section word counts (receipt style): each section counts its H2 heading words excluding the `##` token, plus its body words excluding `{{image:}}` tokens. Intro is the text before the first H2.
+- (intro): 44
+- 1. White Chunky Sneakers With Wide-Leg Jeans: 91
+- 2. Black Ankle Boots With a Long Coat: 77
+- 3. Platform Trainers With a Slip Dress: 77
+- 4. Chunky Sneakers With a Blazer and Jeans: 73
+- 5. Tan Ankle Boots With Straight-Leg Jeans: 74
+- 6. Statement Heels With Wide-Leg Trousers: 80
+- 7. Retro Trainers With a Midi Skirt: 73
+- 8. Black Platform Boots With an Oversized Coat: 76
+- 9. White Trainers With a Leather Jacket: 77
+- 10. Chunky Loafers With Cropped Trousers: 66
+- 11. Ankle Boots With a Denim Mini Skirt: 73
+- 12. Colourful Sneakers With Neutral Basics: 67
+- 13. Platform Sandals With Wide-Leg Jeans: 69
+- 14. Suede Ankle Boots With a Knit Dress: 72
+- 15. High-Top Sneakers With Cargo Trousers: 68
+- 16. Kitten-Heel Ankle Boots With a Slip Skirt: 78
+- 17. Chunky Sneakers With a Co-ord Set: 70
+- 18. Statement Boots With a Mini Dress: 77
+- 19. Classic Trainers With Tailored Shorts: 70
+- 20. Platform Loafers With Wide-Leg Jeans: 74
+- 21. Ankle Boots With a Leather Mini Skirt: 75
+- 22. Mesh Trainers With Athleisure: 63
+- 23. Heeled Mules With Straight-Leg Jeans: 77
+- 24. Combat Boots With a Floral Dress: 69
+- 25. Sock Boots With a Midi Dress: 118
+- Frequently Asked Questions: 262
+- The Takeaway: 47
+Reconciliation: per-section words 2237 + 27 {{image:}} tokens = 2264 (cross-check total, heading markers stripped); + 27 '##' marker tokens = 2291 primary body words.
 Brief band (Phase 3): section-count band 7-32 numbered ideas; word-count band N/A — no competitor word count was measured in this run, so no word-count band is claimed. Numbered ideas in this article: 25 (25, or 27 for fall), inside the 7-32 band.
-H2 count: 28. H2s:
+H2 count: 27. H2s:
 - 1. White Chunky Sneakers With Wide-Leg Jeans
 - 2. Black Ankle Boots With a Long Coat
 - 3. Platform Trainers With a Slip Dress
@@ -33,7 +62,6 @@ H2 count: 28. H2s:
 - 25. Sock Boots With a Midi Dress
 - Frequently Asked Questions
 - The Takeaway
-- Pinterest Pack
-Image tokens {{image:...}}: 25 (one per numbered item).
+Image tokens {{image:...}}: 27 (25 item images + pin B + pin C).
 Fact tokens {{fact:...}}: 0. No TODO or placeholder markers in the body.
 Frontmatter: pubDate 2026-12-07 (fall: 2026-12-05), status draft, role landing, affiliateDisclosure true.

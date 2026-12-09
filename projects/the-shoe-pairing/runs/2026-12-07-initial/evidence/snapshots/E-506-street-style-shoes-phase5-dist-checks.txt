@@ -1,23 +1,28 @@
 street-style-shoes Phase 5 technical checks — measured from the built site (Dec 9, 2026)
 ============================================================================
-Method: draft build in worktree wt-articles-p5 (base commit 7dd2f5c) with the new
-section plans, `node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
-dist/the-shoe-pairing/blog/street-style-shoes/index.html (42282 bytes, sha256 f6752bd591bd340c778129deaee103ba6818deeec7ea892ee7f582dc1e0af9c1),
+Method: draft build from commit d4ddaa1 (built 08:41 UTC Dec 9, 2026),
+`node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
+dist/the-shoe-pairing/blog/street-style-shoes/index.html (41619 bytes, sha256 0fcb72db11ca87f1ea88d9d83bda7d20e8029cfe6d037b221015492c1e247692),
 dist/the-shoe-pairing/sitemap.xml and robots.txt, plus the article content file and
 its Phase 2/3 receipts. No browser render was available on this VM.
+Section word counts use the calibrated method (body after frontmatter,
+whitespace-split; per-section counts include the H2 heading words excluding the
+`##` token and exclude `{{image:}}` tokens; see E-406). The Dec 9 (7dd2f5c) 'md, approx' figures used
+an unrecorded approximation and do not reproduce, so they are replaced here by
+the calibrated figures.
 
 Content facts (read from the content file and Phase 3 receipt, not re-measured)
-- Title: 25 Street Style Shoes: Chunky Sneakers & Ankle Boots
+- Title: 25 Street Style Shoes
 - Primary keyword: street style shoes women
 - Search task (Phase 3): which statement shoe carries a street-style outfit — pick from 25 chunky-sneaker, boot and platform pairings. [E-100]
-- Items: 25 numbered H2 items; total H2 sections: 28
-- Total words (md, approx): 2690; FAQ section words: 261
-- Section word counts (longest first): Pinterest Pack (262), Frequently Asked Questions (261), 25. Sock Boots With a Midi Dress (137), 1. White Chunky Sneakers With Wide-Leg Jeans (98)
+- Items: 25 numbered H2 items; total H2 sections: 27
+- Total words (md): 2291; FAQ section words: 262
+- Section word counts (longest first): Frequently Asked Questions (262), 25. Sock Boots With a Midi Dress (118), 1. White Chunky Sneakers With Wide-Leg Jeans (91), 6. Statement Heels With Wide-Leg Trousers (80)
 
 Crawl / index
 - canonical: https://the-shoe-pairing-site.pages.dev/blog/street-style-shoes/
 - meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
-- og:title: 25 Street Style Shoes: Chunky Sneakers &amp; Ankle Boots
+- og:title: 25 Street Style Shoes
 - og:description present: True; og:url: https://the-shoe-pairing-site.pages.dev/blog/street-style-shoes/
 - og:type: article; og:site_name: The Shoe Pairing; og:locale: en
 - og:image: https://the-shoe-pairing-site.pages.dev/images/street-style-shoes-hero-960.webp (960x1707)
@@ -33,17 +38,19 @@ Routing / links
 
 Structured data
 - JSON-LD blocks: 5, types: Organization, WebSite, Article, BreadcrumbList, FAQPage; every block parses as valid JSON (python json).
-- Article: headline '25 Street Style Shoes: Chunky Sneakers & Ankle Boots'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/street-style-shoes-hero-960.webp
+- Article: headline '25 Street Style Shoes'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/street-style-shoes-hero-960.webp
 - BreadcrumbList: 2 items
 - FAQPage: 5 questions (from the faq-planned section); first: 'What shoes go with street style outfits?'
 - No page-level structuredData in frontmatter; all blocks are engine-emitted.
 
 Headings / images
-- Exactly 1 <h1>: Street style shoes women love: 25 chunky sneakers, ankle boots, platforms and statement heels paired with easy street looks.
-- Content H2s: 28 (matches the section plan); footer H2s: Guides, Legal
+- Exactly 1 <h1>: 25 Street Style Shoes
+- Content H2s: 27 (matches the section plan); footer H2s: Guides, Legal
 - Hero image tag: <img src="/images/street-style-shoes-hero-960.webp" width="960" height="1707" alt="Chunky white sneakers street style" fetchpriority="high" decoding="async" data-z0>
-- <figure> elements: 26 (hero + one per item)
+- Hero image link: https://www.pinterest.com/pin/267119821647365393/ (Pin A live pin; matches the hero manifest href)
+- <figure> elements: 28 (hero + one per item + pin B + pin C)
 - Co-locate markers: 25 of 25 numbered item sections keep their figure inside the same H2 chunk
+- Pin B figure is in the '8. Black Platform Boots With an Oversized Coat' section; pin C figure is in the 'The Takeaway' section
 - FAQ accordions: 5 <details> elements in the FAQ section
 
 NOT measured here (no browser render on this VM)

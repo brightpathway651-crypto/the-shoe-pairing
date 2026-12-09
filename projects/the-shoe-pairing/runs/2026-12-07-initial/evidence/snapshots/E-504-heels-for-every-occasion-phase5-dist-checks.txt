@@ -1,23 +1,28 @@
 heels-for-every-occasion Phase 5 technical checks — measured from the built site (Dec 9, 2026)
 ============================================================================
-Method: draft build in worktree wt-articles-p5 (base commit 7dd2f5c) with the new
-section plans, `node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
-dist/the-shoe-pairing/blog/heels-for-every-occasion/index.html (47888 bytes, sha256 58cfddf978ce23c79a8a293fdde0c5fe35d71b6263fadfbf6304725333b456e0),
+Method: draft build from commit d4ddaa1 (built 08:41 UTC Dec 9, 2026),
+`node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
+dist/the-shoe-pairing/blog/heels-for-every-occasion/index.html (46295 bytes, sha256 d11eef6ce876eeb0b3f0e644659d0d02b8cc4d9b0afbba370b13c19ae3b5d75f),
 dist/the-shoe-pairing/sitemap.xml and robots.txt, plus the article content file and
 its Phase 2/3 receipts. No browser render was available on this VM.
+Section word counts use the calibrated method (body after frontmatter,
+whitespace-split; per-section counts include the H2 heading words excluding the
+`##` token and exclude `{{image:}}` tokens; see E-404). The Dec 9 (7dd2f5c) 'md, approx' figures used
+an unrecorded approximation and do not reproduce, so they are replaced here by
+the calibrated figures.
 
 Content facts (read from the content file and Phase 3 receipt, not re-measured)
-- Title: 25 Elegant Heels for Every Occasion: Pointed-Toe, Stiletto & Block Heels
+- Title: 25 Elegant Heels for Every Occasion
 - Primary keyword: elegant heels for every occasion
 - Search task (Phase 3): which heel type for each occasion — pick from 25 heel-and-occasion pairings grouped by heel family. [E-100]
-- Items: 25 numbered H2 items; total H2 sections: 31
-- Total words (md, approx): 3293; FAQ section words: 315
-- Section word counts (longest first): Pinterest Pack (365), Frequently Asked Questions (315), 25. Block Heels + Night-Out Wide-Leg Jumpsuit (159), 4. Pointed-Toe Pumps + Wedding-Guest Midi Dress (105)
+- Items: 25 numbered H2 items; total H2 sections: 30
+- Total words (md): 2721; FAQ section words: 314
+- Section word counts (longest first): Frequently Asked Questions (314), 25. Block Heels + Night-Out Wide-Leg Jumpsuit (138), 4. Pointed-Toe Pumps + Wedding-Guest Midi Dress (95), 1. Nude Pointed-Toe Pumps + Tailored Work Suit (91)
 
 Crawl / index
 - canonical: https://the-shoe-pairing-site.pages.dev/blog/heels-for-every-occasion/
 - meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
-- og:title: 25 Elegant Heels for Every Occasion: Pointed-Toe, Stiletto &amp; Block Heels
+- og:title: 25 Elegant Heels for Every Occasion
 - og:description present: True; og:url: https://the-shoe-pairing-site.pages.dev/blog/heels-for-every-occasion/
 - og:type: article; og:site_name: The Shoe Pairing; og:locale: en
 - og:image: https://the-shoe-pairing-site.pages.dev/images/heels-for-every-occasion-hero-960.webp (960x1707)
@@ -33,17 +38,19 @@ Routing / links
 
 Structured data
 - JSON-LD blocks: 5, types: Organization, WebSite, Article, BreadcrumbList, FAQPage; every block parses as valid JSON (python json).
-- Article: headline '25 Elegant Heels for Every Occasion: Pointed-Toe, Stiletto & Block Heels'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/heels-for-every-occasion-hero-960.webp
+- Article: headline '25 Elegant Heels for Every Occasion'; datePublished 2026-12-07; dateModified 2026-12-07; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/heels-for-every-occasion-hero-960.webp
 - BreadcrumbList: 2 items
 - FAQPage: 6 questions (from the faq-planned section); first: 'Which heel type is most comfortable for a wedding?'
 - No page-level structuredData in frontmatter; all blocks are engine-emitted.
 
 Headings / images
-- Exactly 1 <h1>: Elegant heels for every occasion: pointed-toe pumps, stilettos and block heels styled for work, weddings, evenings and parties. 25 looks.
-- Content H2s: 31 (matches the section plan); footer H2s: Guides, Legal
+- Exactly 1 <h1>: 25 Elegant Heels for Every Occasion
+- Content H2s: 30 (matches the section plan); footer H2s: Guides, Legal
 - Hero image tag: <img src="/images/heels-for-every-occasion-hero-960.webp" width="960" height="1707" alt="Elegant pointed-toe heels outfit" fetchpriority="high" decoding="async" data-z0>
-- <figure> elements: 26 (hero + one per item)
+- Hero image link: https://www.pinterest.com/pin/267119821647492399/ (Pin A live pin; matches the hero manifest href)
+- <figure> elements: 28 (hero + one per item + pin B + pin C)
 - Co-locate markers: 25 of 25 numbered item sections keep their figure inside the same H2 chunk
+- Pin B figure is in the '8. Pointed-Toe Pumps + Party Sequin Dress' section; pin C figure is in the 'The Takeaway' section
 - FAQ accordions: 6 <details> elements in the FAQ section
 
 NOT measured here (no browser render on this VM)

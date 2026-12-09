@@ -1,10 +1,10 @@
 Imported draft measurement — fall-outfits-and-shoe-trends — Dec 9, 2026.
 Content file: src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md (read only, not edited).
-Frontmatter title (H1): 25+ Women's Shoe Trends: Fall Outfits That Make Them Work
-Method: body text after frontmatter, whitespace-split word count; H2 count by '^## ' regex; item sections counted separately. Tool: python3, run Dec 9, 2026.
-Body words: 3600. H2 count: 33 (27 numbered items).
-Intro words (before first H2): 121. Numbered-item sections: 1809 words across 27 H2s (avg 67 words per item). Other sections (capsule/FAQ/takeaway/pack etc.): 1637 words.
-Item share of body: 50.2%.
-Non-item H2s in order: Why Shoes Decide Your Fall Outfits This Year; Build a 6-Pair Fall Shoe Capsule Instead of Buying All 27; Frequently Asked Questions; The Takeaway: One Good Pair, Worn Five Ways; Pinterest Pack; Publishing Notes
-First numbered H2: Why Shoes Decide Your Fall Outfits This Year. Last numbered H2: none.
+Frontmatter title (H1): 25+ Women's Shoe Trends
+Method: body text after frontmatter, whitespace-split word count; H2 count by '^## ' regex; item sections counted separately. Per-section counts include the H2 heading words excluding the `##` token and exclude `{{image:}}` tokens (receipt style; see E-403). Re-measured Dec 9, 2026 after the d4ddaa1 content fix (internal Pinterest Pack / Publishing Notes sections removed, H1s shortened, pin B/C images embedded). Tool: python3, run Dec 9, 2026.
+Body words: 2737. H2 count: 31 (27 numbered items).
+Intro words (before first H2): 83. Numbered-item sections: 1782 words across 27 H2s (avg 66 words per item). Other sections (capsule/FAQ/takeaway etc.): 812 words.
+Item share of body: 65.1%.
+Non-item H2s in order: Why Shoes Decide Your Fall Outfits This Year; Build a 6-Pair Fall Shoe Capsule Instead of Buying All 27; Frequently Asked Questions; The Takeaway: One Good Pair, Worn Five Ways
+First numbered H2: 1. Chunky Loafers With a Trench Coat and Straight-Leg Jeans. Last numbered H2: none.
 This measures only the imported draft's length and structure. It does not establish search demand, ranking, or content quality (Phase 4).

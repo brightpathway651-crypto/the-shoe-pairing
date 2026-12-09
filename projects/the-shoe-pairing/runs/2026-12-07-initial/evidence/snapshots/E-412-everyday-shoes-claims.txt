@@ -1,11 +1,11 @@
 Claims + handoff + external-similarity audit — everyday-shoes — Dec 9, 2026.
-Title/description/hero claim "25 everyday shoes" / "25 white sneakers, ballet flats, loafers and comfy casual shoes": verified — 25 numbered items, 25 {{image:}} tokens.
+Title/description/hero claim "25 everyday shoes" / "25 white sneakers, ballet flats, loafers and comfy casual shoes": verified — 25 numbered items, 27 {{image:}} tokens (25 item images + pin B + pin C).
 "Five pairs cover almost every everyday outfit" (FAQ + capsule): the five are named in capsule order — classic white leather sneakers, white ballet flats, tan leather loafers, chunky retro sneakers, black ballet flats.
 "this list includes five ballet flats and six loafers" (FAQ): verified by counting item headings — ballet flats 5 (items 2, 6, 10, 18, 23), loafers 6 (items 3, 8, 12, 16, 21, 25).
 Takeaway "Five good pairs in white, black and tan": the same five capsule pairs.
 FAQ: 6 questions (H3s). No prices, dates or measurements in visible copy.
 No {{fact:}} tokens. No prices, product links or affiliate URLs in the body. No SHOP THE LOOK section exists in this file (only frontmatter affiliateDisclosure: true); prices/links pending, no affiliate programme joined — carried gap.
-Pinterest Pack: 3 pins (A published pin reused, live pin https://www.pinterest.com/pin/267119821647365269/ ; B photo-only; C bottom-panel).
+Pin pack: lives in projects/the-shoe-pairing/pins/article-pin-packs.md (3 pins: A published pin reused, live pin https://www.pinterest.com/pin/267119821647365269/ ; B photo-only; C bottom-panel). The article embeds the 3 pin images (hero = pin A, linked to its live pin; pin B after item 8, pin C after The Takeaway); pin B/C links are pending.
 Handoff: no handoff-marked section to another site page in the brief. The 5-Pair Everyday Capsule closes with one clause + link each to the minimalist guide and the fall guide — summary + link, not a restatement.
 External check: web search for "Classic white leather sneakers are the single most useful everyday shoe" returned no verbatim reproduction. Closest same-claim pattern: fitlyfast.com "A pair of crisp all-white sneakers is the single most versatile piece in a man's wardrobe" (https://fitlyfast.com/best-all-white-sneakers-for-men/) — same claim, different wording. Search is one distinctive sentence only, not a full-web plagiarism check.
 Similarity note: this article shares 278 six-word runs with minimalist-chic-shoes (see E-408), including two whole duplicated item passages (88-word loafers + pleated-skirt paragraph; 30-word Mary Jane strap paragraph) and shared capsule wording. Recorded honestly; rewriting is forbidden by the operator, so it is flagged, not fixed.

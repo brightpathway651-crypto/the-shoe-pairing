@@ -23,10 +23,10 @@ Table stakes from Phase 2, mapped to the imported draft:
 - 3-pin pack per article, one board per article — planned per the masterclass. [E-117]
 - Distinct URL per pin per day; no heavy link repetition — publishing rule, not a content change. [E-116] [E-117]
 - Number + power word in pin titles — the frontmatter title carries the count (25). [E-116]
-- SHOP THE LOOK item list at the end of every post — section present in the draft; prices and links pending (no affiliate programme yet), deliberately carried, not dropped. [E-104]
+- SHOP THE LOOK item list at the end of every post — section removed Dec 9, 2026 (commit d4ddaa1) with the other internal sections; prices and links remain pending (no affiliate programme yet), deliberately carried, not dropped. [E-104]
 
 ## Heading and evidence map
-H1 (frontmatter title, read from the content file, not invented): "25+ Boots Outfit Ideas for Women: Knee-High, Ankle & Winter Boots"
+H1 (frontmatter title, read from the content file, not invented): "25+ Boots Outfit Ideas for Women" (shortened Dec 9, 2026, commit d4ddaa1; the frontmatter hero renders the H1)
 
 Ordered H2s as written in the imported draft (read from src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md):
 
@@ -64,18 +64,17 @@ Other H2s:
 
 - "Frequently Asked Questions" — format: faq — question + answer pairs, keep each pair together; action: keep as imported, no rewrite.
 - "The Takeaway" — format: statement — closing summary, keep as imported; action: keep as imported, no rewrite.
-- "Pinterest Pack" — format: evidence — the 3-pin pack for this article, keep as imported; action: keep as imported, no rewrite.
 
 ## Depth target copied from Phase 2
-Section-count band: 7–32 numbered ideas per guide, from at least 3 measured niche competitors: the Dec 9 boots query returned guides of 7, 11, 31 and 32 ideas; the Dec 9 jeans query returned a 10-style guide; ShoeTease listicles run 9, 12, 15 and 21 styles. [E-107] [E-108] [E-101] Word-count band: N/A — no competitor word count was measured in this run; the Dec 9 observations recorded idea counts and update ages only, so no word-count band is claimed rather than estimated. Calibration source: the Dec 9, 2026 boots-query observation plus the ShoeTease listicle counts. Reader-need sanity check: a 25-idea guide sits in the middle of the 7–32 band — longer than the quick 7–15-idea lists and shorter than the 31–32-idea mega-lists — and matches the ShoeTease listicle norm this project copies. Our imported draft: 3156 body words and 28 H2s, measured from the content file Dec 9, 2026. [E-109]
+Section-count band: 7–32 numbered ideas per guide, from at least 3 measured niche competitors: the Dec 9 boots query returned guides of 7, 11, 31 and 32 ideas; the Dec 9 jeans query returned a 10-style guide; ShoeTease listicles run 9, 12, 15 and 21 styles. [E-107] [E-108] [E-101] Word-count band: N/A — no competitor word count was measured in this run; the Dec 9 observations recorded idea counts and update ages only, so no word-count band is claimed rather than estimated. Calibration source: the Dec 9, 2026 boots-query observation plus the ShoeTease listicle counts. Reader-need sanity check: a 25-idea guide sits in the middle of the 7–32 band — longer than the quick 7–15-idea lists and shorter than the 31–32-idea mega-lists — and matches the ShoeTease listicle norm this project copies. Our imported draft: 2812 body words and 27 H2s, re-measured from the content file Dec 9, 2026 after the d4ddaa1 content fix (Phase 2 measured 3156 body words and 28 H2s for the earlier file version). [E-109]
 
-Per-section targets (measured from the imported draft, same counts as Phase 2): intro before the first H2, 52 words; each numbered item averages 94 words (2339 words across 25 items); capsule, FAQ, takeaway, Pinterest Pack and any other sections together, 737 words. Reconciled sum: 3156 body words across 28 H2s. [E-109]
+Per-section targets (re-measured Dec 9, 2026 after the d4ddaa1 content fix; Phase 2 measured the earlier file version): intro before the first H2, 52 words; each numbered item averages 93 words (2314 words across 25 items); FAQ and takeaway together, 392 words. Reconciled sum: per-section words 2758 + 27 {{image:}} tokens + 27 "##" marker tokens = 2812 body words across 27 H2s. [E-109]
 
 ## Macro/micro budget and handoffs
-Macro (the numbered-items block): 74.1% of body words (2339 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway + Pinterest Pack): the remainder (789 words). Handoffs: none to another site page — the imported draft is self-contained and no "summary + handoff" marker to an owner page is specified in it; the Pinterest Pack hands off to Pinterest (3 pins per article [E-117]), not to a site page. [E-109] [E-117]
+Macro (the numbered-items block): 82.3% of body words (2314 words) — the page-owned task. Micro (intro + FAQ + takeaway): 444 words. The remaining 444 words are the 27 {{image:}} tokens and 27 "##" marker tokens. Handoffs: none to another site page — the imported draft is self-contained and no "summary + handoff" marker to an owner page is specified in it; the pin pack hands off to Pinterest (3 pins per article [E-117]), not to a site page. [E-109] [E-117]
 
 ## Co-locate markers
-Keep in one semantic block — the designer must not split these: each numbered H2 + its designed collage image + its pairing paragraph (and shop line where present) [E-106]; each FAQ question + its answer; the capsule heading + its pair list; the Pinterest Pack heading + its 3 pin entries [E-117]. [E-106]
+Keep in one semantic block — the designer must not split these: each numbered H2 + its designed collage image + its pairing paragraph (and shop line where present) [E-106]; each FAQ question + its answer; the capsule heading + its pair list. [E-106]
 
 ## Reconciliation
 Every Phase 2 need and gap, allocated or omitted with reason:
@@ -87,7 +86,7 @@ Every Phase 2 need and gap, allocated or omitted with reason:
 - 3-pin pack — planned per the masterclass. [E-117]
 - Distinct-URL discipline — publishing rule, allocated to publishing, not a content change. [E-116] [E-117]
 - Number + power-word titles — present (title carries the count). [E-116]
-- SHOP THE LOOK — section present; prices omitted, reason: no affiliate programme joined yet, so no verified prices exist to publish. [E-104]
+- SHOP THE LOOK — section removed Dec 9, 2026 (commit d4ddaa1); prices and links remain pending (no affiliate programme joined yet), so no verified prices exist to publish. [E-104]
 - Per-query SERP gap — not closed in this run; the coordinator decides whether to fill it later. [E-107] [E-108]
 - Search-volume verification — omitted, reason: Pinterest publishes no exact search volume. [E-116]
 - Test-lab framing ("I tried 30+ pairs") — omitted, reason: the imported draft was written without wear-testing. [E-104]

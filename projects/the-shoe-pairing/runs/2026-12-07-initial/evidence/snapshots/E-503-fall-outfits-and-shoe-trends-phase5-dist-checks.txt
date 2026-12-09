@@ -1,23 +1,28 @@
 fall-outfits-and-shoe-trends Phase 5 technical checks — measured from the built site (Dec 9, 2026)
 ============================================================================
-Method: draft build in worktree wt-articles-p5 (base commit 7dd2f5c) with the new
-section plans, `node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
-dist/the-shoe-pairing/blog/fall-outfits-and-shoe-trends/index.html (54417 bytes, sha256 a685b3164b874c6c72dc59e44915d6757f43980c73a7eafb5600f5138bd46b34),
+Method: draft build from commit d4ddaa1 (built 08:41 UTC Dec 9, 2026),
+`node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
+dist/the-shoe-pairing/blog/fall-outfits-and-shoe-trends/index.html (49803 bytes, sha256 7018bc584f5ae8494abc034859529e990d5b03bf9994b752a18391c4e101a745),
 dist/the-shoe-pairing/sitemap.xml and robots.txt, plus the article content file and
 its Phase 2/3 receipts. No browser render was available on this VM.
+Section word counts use the calibrated method (body after frontmatter,
+whitespace-split; per-section counts include the H2 heading words excluding the
+`##` token and exclude `{{image:}}` tokens; see E-403). The Dec 9 (7dd2f5c) 'md, approx' figures used
+an unrecorded approximation and do not reproduce, so they are replaced here by
+the calibrated figures.
 
 Content facts (read from the content file and Phase 3 receipt, not re-measured)
-- Title: 25+ Women's Shoe Trends: Fall Outfits That Make Them Work
+- Title: 25+ Women's Shoe Trends
 - Primary keyword: fall outfits
 - Search task (Phase 3): which shoes make fall outfits work — pick from 27 fall shoe-and-outfit pairings, then narrow to a 6-pair fall capsule. [E-100]
-- Items: 27 numbered H2 items; total H2 sections: 33
-- Total words (md, approx): 3861; FAQ section words: 303
-- Section word counts (longest first): Pinterest Pack (549), Publishing Notes (318), Frequently Asked Questions (303), Build a 6-Pair Fall Shoe Capsule Instead of Buying All 27 (234)
+- Items: 27 numbered H2 items; total H2 sections: 31
+- Total words (md): 2737; FAQ section words: 300
+- Section word counts (longest first): Frequently Asked Questions (300), Build a 6-Pair Fall Shoe Capsule Instead of Buying All 27 (233), Why Shoes Decide Your Fall Outfits This Year (168), The Takeaway: One Good Pair, Worn Five Ways (111)
 
 Crawl / index
 - canonical: https://the-shoe-pairing-site.pages.dev/blog/fall-outfits-and-shoe-trends/
 - meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
-- og:title: 25+ Women's Shoe Trends: Fall Outfits That Make Them Work
+- og:title: 25+ Women's Shoe Trends
 - og:description present: True; og:url: https://the-shoe-pairing-site.pages.dev/blog/fall-outfits-and-shoe-trends/
 - og:type: article; og:site_name: The Shoe Pairing; og:locale: en
 - og:image: https://the-shoe-pairing-site.pages.dev/images/fall-outfits-and-shoe-trends-hero-960.webp (960x1707)
@@ -33,17 +38,19 @@ Routing / links
 
 Structured data
 - JSON-LD blocks: 5, types: Organization, WebSite, Article, BreadcrumbList, FAQPage; every block parses as valid JSON (python json).
-- Article: headline "25+ Women's Shoe Trends: Fall Outfits That Make Them Work"; datePublished 2026-12-05; dateModified 2026-12-05; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/fall-outfits-and-shoe-trends-hero-960.webp
+- Article: headline '25+ Women's Shoe Trends'; datePublished 2026-12-05; dateModified 2026-12-05; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/fall-outfits-and-shoe-trends-hero-960.webp
 - BreadcrumbList: 2 items
 - FAQPage: 6 questions (from the faq-planned section); first: 'What shoes are most versatile for fall outfits?'
 - No page-level structuredData in frontmatter; all blocks are engine-emitted.
 
 Headings / images
-- Exactly 1 <h1>: 27 cute fall outfits for women built around top shoe trends — loafers, boots, ballet flats and sneakers — with colors, layers and easy styling tips.
-- Content H2s: 33 (matches the section plan); footer H2s: Guides, Legal
+- Exactly 1 <h1>: 25+ Women's Shoe Trends
+- Content H2s: 31 (matches the section plan); footer H2s: Guides, Legal
 - Hero image tag: <img src="/images/fall-outfits-and-shoe-trends-hero-960.webp" width="960" height="1707" alt="Women's fall shoe trends flat lay" fetchpriority="high" decoding="async" data-z0>
-- <figure> elements: 28 (hero + one per item)
+- Hero image link: https://www.pinterest.com/pin/267119821647492034/ (Pin A live pin; matches the hero manifest href)
+- <figure> elements: 30 (hero + one per item + pin B + pin C)
 - Co-locate markers: 27 of 27 numbered item sections keep their figure inside the same H2 chunk
+- Pin B figure is in the '9. Platform Loafers With a Blazer and Bermuda Shorts' section; pin C figure is in the 'The Takeaway: One Good Pair, Worn Five Ways' section
 - FAQ accordions: 6 <details> elements in the FAQ section
 
 NOT measured here (no browser render on this VM)
