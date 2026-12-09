@@ -1,0 +1,15 @@
+MODEL ACCOUNT SNAPSHOT — ShoeTease (for home hub Phase 2/3), from the Dec 4 2026 research report
+Source report: ~/workspace/research_notes/shoetease-pinterest-analysis-20261204-1638/report.md (retrieved Dec 4, 2026)
+Source URL for the evidence record: https://shoetease.com
+
+Verified facts reused for the home hub:
+- ShoeTease (@shoetease, Cristina Ehm, shoe-tease.com) is a shoe-first styling account launched in 2010: "a hub where women could learn how to style their outfits starting with their footwear" (ScottMax case study, 2024-03-15).
+- Its repeatable formula: "what shoes to wear with [garment]" and "what colour shoes to wear with [dress colour]", plus capsule shoe wardrobes and shoe-type guides (loafers, boots, sneakers, mules, slides) and seasonal shoe trends.
+- Case-study figures (third-party, 2024): about 14,000 Pinterest followers and over 8 million monthly Pinterest views (ScottMax); site around half a million page views, $14k+/month from ads alone (NichePursuits). Current Dec 2026 follower/monthly-view counts could NOT be confirmed — the direct profile returned 403 on 2026-12-04.
+- Boards (indexed mirror crawl 2026-09-05): 20 boards, including "Shoes to Wear With" (308 pins), "Shoes and Dresses" (204), "Boots Outfit Ideas for Women" (79), "Capsule Wardrobe Shoes for Women" (23), "Women's Jeans and Shoes Guide" (51).
+- Title formula observed: "What Shoes to Wear with [garment] [for Women]", "What Color Shoes to Wear with a [colour] Dress", "Best Shoes to Wear with [garment]", "How to Wear [shoe type] Outfits", "[Number] Best / Chic / Perfect Shoes …".
+- Numbered listicles are the norm: 9, 11, 12, 14, 15, 21, 50, 55 items.
+- No exact Pinterest search volume, competition score, CPC or RPM was found for any keyword — none is invented in the report.
+- Copyable pattern for a new blog: one garment or one dress colour per post/pin, a numbered list, and a board named for that exact pairing.
+
+Limitations carried over: profile facts are index/crawl-based, not live-verified; pin image dimensions, aspect ratio, text-overlay design and video vs static could NOT be confirmed from the text crawls.

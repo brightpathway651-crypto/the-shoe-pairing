@@ -1,0 +1,13 @@
+MODEL BLOGS SNAPSHOT — Mediavine + Pinterest model blogs (for home hub Phase 2/3), from the Dec 5 2026 research report
+Source report: ~/workspace/research_notes/model-fashion-blogs-mediavine-pinterest-20261205-1550/report.md (retrieved Dec 5, 2026)
+Source URL for the evidence record: https://wardrobeoxygen.com
+
+Verified facts reused for the home hub:
+- 10 blogs verified Dec 5 2026. Four run Mediavine (Sagely Chic — Mediavine Journey; Wardrobe Oxygen, Style by Savina, Over 50 Feeling 40 — full Mediavine); six run Raptive. Ad-network claims rest on each site's live ads.txt, read 2026-12-05.
+- Traffic (third-party estimates, labelled): Wardrobe Oxygen ~173k monthly visits (HypeStat, Mar 2026) — the traffic leader; My Chic Obsession ~125k/mo (HypeStat, Feb 2026); Putting Me Together ~57k/mo; Sagely Chic ~8.3k/mo (domain created 2026-05-21).
+- Pinterest headline: no blog has a verified current Pinterest monthly-views figure above 100k. Strongest verifiable Pinterest numbers are follower counts: Classy Yet Trendy 163.3k followers (live, 2026-12-05), My Chic Obsession ~205k followers (indexed pin page, ~Oct 2026), Wardrobe Oxygen 60.5k followers (live), Style by Savina 13.3k followers (live).
+- Ranked top 3 to copy: 1) Wardrobe Oxygen, 2) Classy Yet Trendy, 3) My Chic Obsession.
+- Pin formats replicable for a shoe blog: the number-led capsule/listicle pin ("23 pieces → 100 outfits", "9 pieces / 10 outfits", "19-piece capsule", "100 outfit ideas"); the split flat-lay + modelled look (My Chic Obsession); Wardrobe Oxygen's serif-title + italic-subtitle + photo collage + "WO" footer template and its "THE FORMULA" split (photo left, flat-lay right).
+- Wardrobe Oxygen has a dedicated "Shoes + Bags" category (honest shoe reviews — comfort/quality/support) and an "As Seen In" press bar (The Guardian, Redbook, Washington Post, Today Show, New York Times, BuzzFeed, MSNBC, Who What Wear, Refinery29, Washingtonian).
+
+Limitations carried over: monthly views are not shown on signed-out Pinterest profiles and were not verifiable; Savina's often-cited 2.4M monthly views comes from an old audit (~2022) and must not be presented as current; traffic figures are third-party estimates, not the blogs' own analytics.
