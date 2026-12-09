@@ -1,12 +1,12 @@
 # Anatomy and Content Intelligence
 
-STATUS: not-started
+STATUS: complete
 
-- Page/type/sub-type: NOT_RESEARCHED
-- Reader intent: NOT_RESEARCHED
-- Rank-1 proof point and evidence: NOT_RESEARCHED
-- Centerpiece above fold: NOT_RESEARCHED
-- Co-locate markers honored: NOT_TESTED
-- Section plan with composition/background/padding: NOT_IMPLEMENTED
-- Volume sequence and adjacent-composition check: NOT_TESTED
-- Cross-page variance check: NOT_TESTED
+- Page/type/sub-type: article / guide / listicle — 25 complete shoe-and-outfit pairings with one designed image per item, a capsule-style close, and an FAQ. [E-504]
+- Reader intent: which heel type for each occasion — pick from 25 heel-and-occasion pairings grouped by heel family. [E-504]
+- Rank-1 proof point and evidence: the only page on the site targeting "elegant heels for every occasion" with 25 complete pairings, each naming the shoe and the full outfit in its H2, one designed per-item image, and a 6-question FAQ answering the query's follow-ups. [E-504]
+- Centerpiece above fold: the hero — H1 hero line "Elegant heels for every occasion: pointed-toe pumps, stilettos and block heels styled for work, weddings, evenings and parties. 25 looks." with the hero image (960x1707, alt "Elegant pointed-toe heels outfit"), followed by the intro promise. [E-504]
+- Co-locate markers honored: verified in the built HTML — each of the 25 numbered item sections keeps its figure inside the same H2 chunk (25 of 25); each FAQ question renders as one <details> accordion with its answer (6 accordions); the closing prose keeps its links in one block. [E-504]
+- Section plan with composition/background/padding: 31 sections — 29 prose (3 heel-family group headings, 25 numbered item sections and The Takeaway), Frequently Asked Questions → faq (6 Q&A), Pinterest Pack → table (the pin-placement table). Backgrounds and padding follow the Design Profile defaults (section: standard rhythm, surface #ffffff on background #f7f9fc); no per-page overrides. [E-504]
+- Volume sequence and adjacent-composition check: total ~3293 words; the longest sections are Pinterest Pack and the FAQ (~315 words for the FAQ); item sections run 79–159 words each. The 25 item sections share the prose composition — the correct mapping, since each item is a prose block with a figure, not a card grid or a numbered procedure — and rhythm comes from the per-item figure alternating with the text; the run ends with the faq accordions and the table, which read differently. [E-504]
+- Cross-page variance check: the 7 article pages share one section-plan signature (prose items + faq + table pack) because they are the same listicle type; this page is distinguished by its own keyword, item set and heel-family group headings. The home hub differs (cards + steps). No two pages share the same keyword or item set. [E-504]

@@ -1,0 +1,52 @@
+fall-outfits-and-shoe-trends Phase 5 technical checks — measured from the built site (Dec 9, 2026)
+============================================================================
+Method: draft build in worktree wt-articles-p5 (base commit 7dd2f5c) with the new
+section plans, `node scripts/run-astro.mjs build the-shoe-pairing --draft`; read
+dist/the-shoe-pairing/blog/fall-outfits-and-shoe-trends/index.html (54417 bytes, sha256 a685b3164b874c6c72dc59e44915d6757f43980c73a7eafb5600f5138bd46b34),
+dist/the-shoe-pairing/sitemap.xml and robots.txt, plus the article content file and
+its Phase 2/3 receipts. No browser render was available on this VM.
+
+Content facts (read from the content file and Phase 3 receipt, not re-measured)
+- Title: 25+ Women's Shoe Trends: Fall Outfits That Make Them Work
+- Primary keyword: fall outfits
+- Search task (Phase 3): which shoes make fall outfits work — pick from 27 fall shoe-and-outfit pairings, then narrow to a 6-pair fall capsule. [E-100]
+- Items: 27 numbered H2 items; total H2 sections: 33
+- Total words (md, approx): 3861; FAQ section words: 303
+- Section word counts (longest first): Pinterest Pack (549), Publishing Notes (318), Frequently Asked Questions (303), Build a 6-Pair Fall Shoe Capsule Instead of Buying All 27 (234)
+
+Crawl / index
+- canonical: https://the-shoe-pairing-site.pages.dev/blog/fall-outfits-and-shoe-trends/
+- meta robots: noindex,nofollow,noarchive (expected: production is false, pages are draft)
+- og:title: 25+ Women's Shoe Trends: Fall Outfits That Make Them Work
+- og:description present: True; og:url: https://the-shoe-pairing-site.pages.dev/blog/fall-outfits-and-shoe-trends/
+- og:type: article; og:site_name: The Shoe Pairing; og:locale: en
+- og:image: https://the-shoe-pairing-site.pages.dev/images/fall-outfits-and-shoe-trends-hero-960.webp (960x1707)
+- sitemap.xml contains 0 <url> entries (empty <urlset>): draft pages are
+  excluded while production is false, so /blog/fall-outfits-and-shoe-trends/ is not in the sitemap.
+- robots.txt: 'User-agent: *\nAllow: /'
+
+Routing / links
+- Route: /blog/fall-outfits-and-shoe-trends/ (clean, trailing-slash, matches the site tree)
+- Internal /blog/ links on the page (7): /blog/boots-outfit-ideas/, /blog/elegant-heels/, /blog/everyday-shoes/, /blog/fall-outfits-and-shoe-trends/, /blog/heels-for-every-occasion/, /blog/minimalist-chic-shoes/, /blog/street-style-shoes/
+- All distinct internal hrefs (14): /, /_astro/BaseLayout.D-b6z6OK.25beb703.css, /_astro/_..DAMNvzX8.a604c8af.css, /about/, /blog/boots-outfit-ideas/, /blog/elegant-heels/, /blog/everyday-shoes/, /blog/fall-outfits-and-shoe-trends/, /blog/heels-for-every-occasion/, /blog/minimalist-chic-shoes/, /blog/street-style-shoes/, /contact/, /disclaimer/, /privacy-policy/
+- No redirects needed for this page.
+
+Structured data
+- JSON-LD blocks: 5, types: Organization, WebSite, Article, BreadcrumbList, FAQPage; every block parses as valid JSON (python json).
+- Article: headline "25+ Women's Shoe Trends: Fall Outfits That Make Them Work"; datePublished 2026-12-05; dateModified 2026-12-05; author {'@id': 'https://the-shoe-pairing-site.pages.dev/#organization'}; image https://the-shoe-pairing-site.pages.dev/images/fall-outfits-and-shoe-trends-hero-960.webp
+- BreadcrumbList: 2 items
+- FAQPage: 6 questions (from the faq-planned section); first: 'What shoes are most versatile for fall outfits?'
+- No page-level structuredData in frontmatter; all blocks are engine-emitted.
+
+Headings / images
+- Exactly 1 <h1>: 27 cute fall outfits for women built around top shoe trends — loafers, boots, ballet flats and sneakers — with colors, layers and easy styling tips.
+- Content H2s: 33 (matches the section plan); footer H2s: Guides, Legal
+- Hero image tag: <img src="/images/fall-outfits-and-shoe-trends-hero-960.webp" width="960" height="1707" alt="Women's fall shoe trends flat lay" fetchpriority="high" decoding="async" data-z0>
+- <figure> elements: 28 (hero + one per item)
+- Co-locate markers: 27 of 27 numbered item sections keep their figure inside the same H2 chunk
+- FAQ accordions: 6 <details> elements in the FAQ section
+
+NOT measured here (no browser render on this VM)
+- Horizontal overflow, responsive rendering, keyboard focus, axe results, tap targets,
+  CLS/LCP. These come only from framework-captured screenshots, which are skipped by
+  owner decision D-013 (see E-021).
