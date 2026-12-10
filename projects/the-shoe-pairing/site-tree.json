@@ -94,6 +94,15 @@
    "contentFile": "src/content/pages/the-shoe-pairing/en/kitten-heels-with-tights.md"
   },
   {
+   "translationKey": "zebra-print-flats",
+   "path": "/blog/zebra-print-flats/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "zebra print flats",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/zebra-print-flats.md"
+  },
+  {
    "translationKey": "plaid-tartan-shoes",
    "path": "/blog/plaid-tartan-shoes/",
    "locale": "en",

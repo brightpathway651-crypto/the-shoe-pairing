@@ -6278,6 +6278,644 @@
           "sha256": "d8193e2cfa1a8434fe81b24399309b0a815e3eac4068a07be6778fac0fe298a4"
         }
       ]
+    },
+    {
+      "id": "zebra-print-flats-hero",
+      "path": "images/zebra-print-flats-hero-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 87118,
+      "sha256": "0e9072e26ebc1aec5ac80e84ddf56315755fd03752e25b6504c762d642bf5179",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra print flats with jeans flat lay"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-hero-640.webp",
+          "bytes": 54606,
+          "sha256": "2d2ad55f761bccbe720c4a71c865e7112530994215c4e441a726740167e97c5f"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-01",
+      "path": "images/zebra-print-flats-item-01-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 116552,
+      "sha256": "bfee35e8a8bf7f581f4261c380d082abb136c91862baf87639b7dee23f0ad70d",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra ballet flats with straight-leg jeans"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-01-640.webp",
+          "bytes": 65314,
+          "sha256": "1aaa01580545ce16e8acd3866e7da1c3fcec958d4da4ffb52b712d2e6ea7bf02"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-02",
+      "path": "images/zebra-print-flats-item-02-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 62154,
+      "sha256": "171db41a29f3850fc0b818d0b41bdedcbddaa146480ab73819deb22368990edb",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra loafers with black tailored trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-02-640.webp",
+          "bytes": 38808,
+          "sha256": "03de7252bab76412a99648e2d87dc23c9696ec5b0ee87b52b67b22e90fbb489b"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-03",
+      "path": "images/zebra-print-flats-item-03-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 65462,
+      "sha256": "fce55979b9aa6b3c5d3aa625df2269c6b06a46d4e6368df2074d8953acd94da7",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra pointed-toe flats with a black midi dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-03-640.webp",
+          "bytes": 38978,
+          "sha256": "eadc266cebaa5220edab96c7ca9b7419ba175d3fdb7c37527ed99f607c1754b3"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-04",
+      "path": "images/zebra-print-flats-item-04-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 109752,
+      "sha256": "06a07406480a96cd426c6bf22535ac155ec08f5243533b03561d37f6571047a2",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra Mary Jane flats with a cream knit and jeans"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-04-640.webp",
+          "bytes": 61914,
+          "sha256": "b43b4cd2440c81f4cca24b9ab8bda43e04f74aa3d4540ea0a7563a923df5becb"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-05",
+      "path": "images/zebra-print-flats-item-05-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 88020,
+      "sha256": "c7d150e45d61e37867a5e04f6242a3400051b3eb1b89d0977952942050440a02",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra ballet flats with a long camel coat"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-05-640.webp",
+          "bytes": 48518,
+          "sha256": "659e06da48c5a9b937f96e94659a27789355d9f67c9578ea3421900a47283fd6"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-06",
+      "path": "images/zebra-print-flats-item-06-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 83186,
+      "sha256": "9c3799ee71a2145f81436973179c091b663c6b41fa1b3b85f787fa9a7396b514",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra loafers with a white shirt and wide-leg trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-06-640.webp",
+          "bytes": 49504,
+          "sha256": "5bdca7b1f09a718bc8c3c28d520d9478daaee38aff45969c87f5d6f16d45f6a5"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-07",
+      "path": "images/zebra-print-flats-item-07-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 87790,
+      "sha256": "631be240aac6e8ecb8756bba57d83328d6b4944cd141b5b23ec3a1b689127a59",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra pointed flats with a red midi skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-07-640.webp",
+          "bytes": 50862,
+          "sha256": "ad02d905a11662919566d132e119b71b77e0b9bda8841cf29e7e9dd267ecc074"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-08",
+      "path": "images/zebra-print-flats-item-08-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 122402,
+      "sha256": "f0e6203a70bf23fb6bfb876880adab0e8da768099871606ce46f7c824c7fbb23",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra ballet flats with a denim midi skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-08-640.webp",
+          "bytes": 64718,
+          "sha256": "96d46ac0aa70370d4a10fe30729a102726ecc4eccdeca89849eeefdcb1eeac22"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-09",
+      "path": "images/zebra-print-flats-item-09-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 76276,
+      "sha256": "522d842c9b27e591c5f32a4f62b625550c8d27293f7a68e8b82c6b84be081d38",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra Mary Jane flats with a pleated midi skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-09-640.webp",
+          "bytes": 46246,
+          "sha256": "80efaf794817af0d74ea9b0a6372542042720f515a679e983da25942e69337b2"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-10",
+      "path": "images/zebra-print-flats-item-10-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 89412,
+      "sha256": "71550f8f875e15218210d803620f1b48fd625fbc2267dc1937a664ef2db34154",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra loafers with grey wool trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-10-640.webp",
+          "bytes": 51098,
+          "sha256": "5773f1e2a5b451a52a9b6f88d19149fe567719073f30234e45c4b734b641cfa6"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-11",
+      "path": "images/zebra-print-flats-item-11-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 67742,
+      "sha256": "10f5d5285627af22f3ecf6a69b0a7227a628747236637984e20bb9a860f17e8e",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra ballet flats with a black slip dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-11-640.webp",
+          "bytes": 40360,
+          "sha256": "b3b21c37069303ccd7b5689e19eec4904bac8430ad98268b023d1a62abd8b558"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-12",
+      "path": "images/zebra-print-flats-item-12-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 78488,
+      "sha256": "8216fda2a32917618952170b3c8ae122a9019b4e94aa3a5eef64a7c9a865a8f1",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra pointed flats with khaki chino trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-12-640.webp",
+          "bytes": 46814,
+          "sha256": "29d8f515299d2edbeea5ceef5be5eea74ebf5f0b5b34f22a5d09c66bae974e28"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-13",
+      "path": "images/zebra-print-flats-item-13-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 87858,
+      "sha256": "69016685768b4720fbc1e70ea4750d745c3251a6b271f068b043e0fb8aaf64e0",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra flats with a leather jacket and black jeans"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-13-640.webp",
+          "bytes": 51468,
+          "sha256": "8da7adee7ea64e5a75774111fa393c26b37768da302bc9522ce97186e182ec96"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-14",
+      "path": "images/zebra-print-flats-item-14-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 114198,
+      "sha256": "841ab2909833cf3331c4c8c9c381d60c656fd1cce89fdcb5facfc3f09c79baf4",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra ballet flats with white linen trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-14-640.webp",
+          "bytes": 67672,
+          "sha256": "acc2de7641d01fc8335fe1a23b9c35539a7bc5b203de7302cc4ff8738e02ad74"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-15",
+      "path": "images/zebra-print-flats-item-15-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 88232,
+      "sha256": "d5b7a03fea690b826842f9e318bf4ef7e121c83d31180ca53e531d8e1925b437",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra loafers with a plaid blazer"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-15-640.webp",
+          "bytes": 50370,
+          "sha256": "604fde8b6181725d866fb9d1fb598a2c1edcc8f92e92afd3a4694e5f4e9caf22"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-16",
+      "path": "images/zebra-print-flats-item-16-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 94722,
+      "sha256": "369e3a046b6a93e0b44843265cbe2cf609b1164202f14b299a91b76a547d933b",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra Mary Jane flats with black tights and a wool skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-16-640.webp",
+          "bytes": 52580,
+          "sha256": "602bb7bb73bec44ae207b7f5480d8e6b13be034846840c0d356300368f7eb704"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-17",
+      "path": "images/zebra-print-flats-item-17-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 84598,
+      "sha256": "87f43ede2734d2a43d51018306741785969099aece592dc14d5110940423566b",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra pointed flats with a cream knit dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-17-640.webp",
+          "bytes": 48356,
+          "sha256": "dff8ffac78d63d9db5b1da174030da037346a0ed9ad96a482c888c82fca38c0c"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-18",
+      "path": "images/zebra-print-flats-item-18-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 88364,
+      "sha256": "01d8c272b2b80e4b3741a9c781c8ab034c49d608b0bf98e0d28221bee7a9935f",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra ballet flats with olive cargo trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-18-640.webp",
+          "bytes": 50212,
+          "sha256": "bdf0332ec3759767e706bdcd6dbc46a5dc313a19c779dea44d814d88e97ce4ad"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-19",
+      "path": "images/zebra-print-flats-item-19-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 90424,
+      "sha256": "11069bb100cbb6de949734960521fd7a3f797f684f1915a9626b9aedd105916c",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra flats with a trench coat and jeans"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-19-640.webp",
+          "bytes": 50170,
+          "sha256": "a454eb7750512e4fc311085440e0cac44103a664ce8f202dc30b2668096ff6c1"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-20",
+      "path": "images/zebra-print-flats-item-20-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 81082,
+      "sha256": "f550be4722c71e92d6d51ecb00f640886b87a4fd09b5b1be3991fc4fbcc49763",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra loafers with navy tailored trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-20-640.webp",
+          "bytes": 48492,
+          "sha256": "984a5fd6f78691624c991e15a75ab1fbd609c72c54cce23f7921ffd31fcea61b"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-21",
+      "path": "images/zebra-print-flats-item-21-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 108760,
+      "sha256": "46fa200561cad71cf88a8b65c14b9e2eae36263ba4763625c771f790bb9b82cb",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra ballet flats with a floral midi dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-21-640.webp",
+          "bytes": 60678,
+          "sha256": "ee956aca760e4dd94cc473da221f8f533aabba5e86cb9d4e2e18cb085c047403"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-22",
+      "path": "images/zebra-print-flats-item-22-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 75140,
+      "sha256": "182e8cfa04c2c74128ff826df2fcff563e097b0c5997d5a1d4fd93e29c9d92a5",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra pointed flats with a satin slip skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-22-640.webp",
+          "bytes": 45806,
+          "sha256": "34a6505d564f75a5cf789e63e94c065510e5bcf2ad6c40fba3588dbf979a339c"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-23",
+      "path": "images/zebra-print-flats-item-23-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 89716,
+      "sha256": "704138b083fa921b909ca1ac17c097055d04156d8630cb33829febf8d862f639",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra flats with a denim jacket and white dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-23-640.webp",
+          "bytes": 51426,
+          "sha256": "5aba6240403efeb3ad108a872b68b0ac579fe4ba08dac379c3baadd028ad9578"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-24",
+      "path": "images/zebra-print-flats-item-24-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 122914,
+      "sha256": "2c6a6b17678aa425ac5e3d29a484385896bda20e92321935298d3d6d21ca6d51",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra Mary Jane flats with corduroy trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-24-640.webp",
+          "bytes": 73158,
+          "sha256": "07264e4b8267452f812fc2c8fac512916be11b9d15acf2f13a728bdf50e31851"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-item-25",
+      "path": "images/zebra-print-flats-item-25-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 79178,
+      "sha256": "e3b59290f9a58c74a0cfe91c38e135c08f920ee176b119f2716ad7476d71bc7a",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra flats under fifty dollars with a black outfit"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-item-25-640.webp",
+          "bytes": 46272,
+          "sha256": "34afb1c118abdc7cb4d1891cbff42b4f51f969d2c147f555b1aa06a98b4cb266"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-pin-a",
+      "path": "images/zebra-print-flats-pin-a-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 131542,
+      "sha256": "6ff15f700e03af3d1588f456c3a6542ee8c6480273f3336c110d9a831e5e4f7e",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra print flats with jeans pin collage"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-pin-a-640.webp",
+          "bytes": 77882,
+          "sha256": "d428590a44b4e7edfc589acd07275c4cb1f749c3849c7b44857a6046f698a103"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-pin-b",
+      "path": "images/zebra-print-flats-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 50070,
+      "sha256": "fc0ffed56915d2550b7b3f2a24cd8a3ced32d2c419f8f42cf9fdabc6fc3717df",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra flats with a black dress pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-pin-b-640.webp",
+          "bytes": 30868,
+          "sha256": "95317e076ebfc58edecdec293d368d8848b0b6acbd4a1a3691516ad3e93a3e9c"
+        }
+      ]
+    },
+    {
+      "id": "zebra-print-flats-pin-c",
+      "path": "images/zebra-print-flats-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 51150,
+      "sha256": "f8f18fe2a2808ab927eaaa6d17faba9caf301cb676702050631f2707550215e4",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Zebra vs leopard flats pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/zebra-print-flats-pin-c-640.webp",
+          "bytes": 31526,
+          "sha256": "b532a624ee23deed4d4fa5477a2965d9cff2405f308e0754b67d339ad6f3f94a"
+        }
+      ]
     }
   ]
 }
