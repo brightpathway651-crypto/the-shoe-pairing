@@ -5640,6 +5640,644 @@
           "sha256": "b02641be0007db52724319513ab0395b50a5da9fd4a13efb486a704e1769075f"
         }
       ]
+    },
+    {
+      "id": "kitten-heels-with-tights-hero",
+      "path": "images/kitten-heels-with-tights-hero-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 61102,
+      "sha256": "9900f6c749eaa39e94dfb2563580a0b21222683f755773fdbb41071be2d37106",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with black tights flat lay"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-hero-640.webp",
+          "bytes": 38218,
+          "sha256": "94571ba4585cd2d042a484601ea5fa1a116159e61830444e12062a251b169cd8"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-01",
+      "path": "images/kitten-heels-with-tights-item-01-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 51574,
+      "sha256": "40e50ed249cbba39a664bf536520e498e7d6c74577be189117c309939febc211",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Black kitten heels with black tights and a pencil skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-01-640.webp",
+          "bytes": 29754,
+          "sha256": "89fa232d5f6b15e75f36d47bf0d31aa4bb67d7b2c63228f98e745ce590571827"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-02",
+      "path": "images/kitten-heels-with-tights-item-02-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 58836,
+      "sha256": "cd7baca587c341849f51a10478cf1f79f8fa72c83eda7fe04fdd077178ede3c5",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Nude kitten heels with sheer black tights and a little black dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-02-640.webp",
+          "bytes": 36282,
+          "sha256": "ee2fec52e1465ec8b7a65d43f5de8c82416d4446d30c49bccf2b7778799377fc"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-03",
+      "path": "images/kitten-heels-with-tights-item-03-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 87704,
+      "sha256": "43dbef6d9b03c34197009aa6d812d1c867b601a2f8a8f45ffd15794207f1123d",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Burgundy kitten heels with black tights and a plaid mini skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-03-640.webp",
+          "bytes": 50976,
+          "sha256": "bb6cffe1cc6952759dfc9290f879075d72833c2d4fe40f133cb5969e9012244f"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-04",
+      "path": "images/kitten-heels-with-tights-item-04-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 66090,
+      "sha256": "29b2971f2a8984ab642bbafee03fdb1f1cc5053e42da2d8c93f1843319a42949",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Pointed-toe kitten heels with sheer tights and a blazer dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-04-640.webp",
+          "bytes": 39350,
+          "sha256": "d070b472c8fb95795e8ba09ebd9577bc3fe48b1ac9f760e7171d4e92c9551431"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-05",
+      "path": "images/kitten-heels-with-tights-item-05-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 54136,
+      "sha256": "33735adfd3384c499803ab097068dd5114c9d760f94bae9873e324f0d06d9740",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Slingback kitten heels with black tights and an A-line dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-05-640.webp",
+          "bytes": 32208,
+          "sha256": "bac4383492546237991cbd6df4771d091badb5a9facfab153f6761407174f9a6"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-06",
+      "path": "images/kitten-heels-with-tights-item-06-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 58156,
+      "sha256": "ca8e8b1a72b199a8c533b414bf134196c74aa48d76cac375a3561899e8fe6872",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Patent kitten heels with sheer tights and a slip dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-06-640.webp",
+          "bytes": 35314,
+          "sha256": "7c9f27626d7a96bebe0a4b0e95bfee0b2f39a097f83b0f1db3ac7e53149b5fcd"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-07",
+      "path": "images/kitten-heels-with-tights-item-07-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 120228,
+      "sha256": "0ad8c1d3ea8ea1a0bb5e3cdfb6db6c6b02e1b1ee1e0aff5e97930ac0f29eec23",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with fishnet tights and a denim mini skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-07-640.webp",
+          "bytes": 65052,
+          "sha256": "54168aa670935219bfe7d94a5594269ec21769d0b64fa95edc464ba0fa0e1a32"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-08",
+      "path": "images/kitten-heels-with-tights-item-08-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 101076,
+      "sha256": "e9a96470c67e2e6feb5688a1845079121cf5a69319ea6f153b3aeb6873d904fa",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Suede kitten heels with opaque tights and a sweater dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-08-640.webp",
+          "bytes": 55624,
+          "sha256": "4218d2f92d2d08d7c3e034fa5bf3b9b705ea8706b25650c56a9577e1d4cd1dac"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-09",
+      "path": "images/kitten-heels-with-tights-item-09-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 62870,
+      "sha256": "9ade62c0af557fb71cdcac79451ef353222d6bca74b13184f847924a3551db4c",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with patterned tights and a pleated midi skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-09-640.webp",
+          "bytes": 38490,
+          "sha256": "833b039c9b3b6023788138104274cbff0797967f5848afd40663edfaa696cc2d"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-10",
+      "path": "images/kitten-heels-with-tights-item-10-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 49032,
+      "sha256": "e406389cea7201cefe779f8045be184ace413b9c206ea1f821aa5ec2618e0f99",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "White kitten heels with black tights and a shift dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-10-640.webp",
+          "bytes": 29010,
+          "sha256": "03e207ce9264d8455543f78d4dfc9f17759c3ab878f804437dd49d53ad31fc8f"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-11",
+      "path": "images/kitten-heels-with-tights-item-11-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 114064,
+      "sha256": "92d73a4a00f28c4a27db583b4814ec18f2c85112d2cc27d280d6d51778afb996",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with burgundy tights and a neutral knit dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-11-640.webp",
+          "bytes": 59386,
+          "sha256": "60e7a21c8d68ef2d3a504e969193a6af0be96458668d991817ce93d73aa85f82"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-12",
+      "path": "images/kitten-heels-with-tights-item-12-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 64762,
+      "sha256": "9c8caff9c321361943fb5a75a90e75698570046095f9550ee2426352af70a3a5",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Mary Jane kitten heels with black tights and a knee-length skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-12-640.webp",
+          "bytes": 36354,
+          "sha256": "7ba272a88e8baf5586d960de28f7292ec8334878bb4127342168f1683972bf23"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-13",
+      "path": "images/kitten-heels-with-tights-item-13-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 54978,
+      "sha256": "3e18a798622c5c0b4971607e02380f1898e60a54d4a0969ddfaf63f28a3d6253",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with black tights and cropped wide-leg trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-13-640.webp",
+          "bytes": 30902,
+          "sha256": "86ed964f636fab4160e0752611daa2dbb2b4387b6ce95c08bd28531d167673a0"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-14",
+      "path": "images/kitten-heels-with-tights-item-14-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 68412,
+      "sha256": "b2cd325777e11ac4aef3f59b80bc838dfad101ef5d885eadd09e244dc606de0a",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with sheer tights and a satin midi dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-14-640.webp",
+          "bytes": 41246,
+          "sha256": "11f72410030bf5fc2d01be955e230e68025966ecc40296b0ba13c80d93b6d797"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-15",
+      "path": "images/kitten-heels-with-tights-item-15-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 111938,
+      "sha256": "c946dce82a1d716ed92725970c7245f4836706a28dd1b13675d451e0d7086681",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with black tights and a denim skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-15-640.webp",
+          "bytes": 65556,
+          "sha256": "c62b373548100cef3ccd13ded9875cd65ca01c40d3f69f30a7c921f4ae0a38fd"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-16",
+      "path": "images/kitten-heels-with-tights-item-16-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 79472,
+      "sha256": "f9663f6a45b92ba545ed7454f1f0216d0a73d5a428d17406a87cbd0bd3fbf0b5",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with opaque tights and a wool coat dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-16-640.webp",
+          "bytes": 44550,
+          "sha256": "81a2d83953c0bddd2b886cae4ee0da1b3427c36cba0a72af21dd578cd9db2165"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-17",
+      "path": "images/kitten-heels-with-tights-item-17-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 57208,
+      "sha256": "f38519a8bcdca63d9858f72d39bd3f7e2e1a6f548fecef324ec83b1efd878ba0",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with black tights and a leather mini skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-17-640.webp",
+          "bytes": 33082,
+          "sha256": "92f6b3d4c85aabf9b33116b26537eff095a06dd06d5d6ad30fbb312d1d206eae"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-18",
+      "path": "images/kitten-heels-with-tights-item-18-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 125704,
+      "sha256": "40028b727d4ca3604f50999e5e86eb6bd5971905b6ea994a4e61127d7b8da90d",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with sheer tights and a floral midi dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-18-640.webp",
+          "bytes": 73584,
+          "sha256": "9d6fde146c9d2380f22d7a9de4fab149339b419e586b6aa6a5c6a0dc13e75880"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-19",
+      "path": "images/kitten-heels-with-tights-item-19-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 57262,
+      "sha256": "1f20580f8d7e56aed000ce4ec4db19277eb0b75c01b263919d6059c8504df394",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with black tights and a tailored pencil dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-19-640.webp",
+          "bytes": 34726,
+          "sha256": "97320a57ada6b8c95fa9041b5a2acf7df69cca28dd8323664c2fedb3ca8d17f2"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-20",
+      "path": "images/kitten-heels-with-tights-item-20-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 76028,
+      "sha256": "2d7a993b291ee9ba72e4e48857f25b1f11defe3178055007a436ad616037f2bd",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with sheer tights and a velvet mini dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-20-640.webp",
+          "bytes": 43110,
+          "sha256": "02cb3e24236f14fcf848b72447c8d4c30fe7dfcb6995b17b33bd7ca01e220861"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-21",
+      "path": "images/kitten-heels-with-tights-item-21-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 90444,
+      "sha256": "5ee999c27921279f5637dd1b33997e28ecb341238eaff79b345aaaeb9a6c4f45",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with black tights and a tweed jacket outfit"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-21-640.webp",
+          "bytes": 52342,
+          "sha256": "48d9d46f2d8c56440777e02aa05e1807334df3628fe4ddf7a9ff6e58f35cbe98"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-22",
+      "path": "images/kitten-heels-with-tights-item-22-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 56902,
+      "sha256": "fb28a2cd557d37201f1ab832176057e6b2eaa458e143fe38c3a845ab6666498c",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with opaque tights and a wrap dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-22-640.webp",
+          "bytes": 33858,
+          "sha256": "6e1ad71e9cfbc5515e86623e47df72922a7c72c0846c941d3ad7b1affc636064"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-23",
+      "path": "images/kitten-heels-with-tights-item-23-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 83684,
+      "sha256": "aad9c2b96f075802c352aebcc48b5953b20d41a3fcc2405c2e1b438072f845b5",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with black tights and a midi skirt for women over 50"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-23-640.webp",
+          "bytes": 47868,
+          "sha256": "5b0e577b500f88a59f1d33e2df26cbc7cfa126c0b913ed2d7dca63edc2173a80"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-24",
+      "path": "images/kitten-heels-with-tights-item-24-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 62872,
+      "sha256": "46456cc2a848659f4dcc1b29b3b403a6f75274d6f940dd6a2c7c1d97741112c9",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with sheer tights and tailored shorts"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-24-640.webp",
+          "bytes": 36068,
+          "sha256": "8917ab7c56b92a96ffce003d1e7d4411179493744231a1459f155db39c3c2381"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-item-25",
+      "path": "images/kitten-heels-with-tights-item-25-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 52924,
+      "sha256": "25278ad5d23c8e5f1be76d960d3c3642919b450decac89829ce382b196a9cd46",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with tights under fifty dollars and a simple black outfit"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-item-25-640.webp",
+          "bytes": 30410,
+          "sha256": "b844f349925bba75208ae4e0bda806053e4cd6ccf656548d3e3e7c5513743cd2"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-pin-a",
+      "path": "images/kitten-heels-with-tights-pin-a-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 52928,
+      "sha256": "edcf338e124e1e0ff7234a9b3541da531be14dd4907f86174c3b450b2b471994",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Black tights and kitten heels office look pin collage"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-pin-a-640.webp",
+          "bytes": 32934,
+          "sha256": "eb95a94f214f627dd9790d43c79f5a8ccc68176a9701fecf49e24695fcb7f2b8"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-pin-b",
+      "path": "images/kitten-heels-with-tights-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 43970,
+      "sha256": "30bdf8a2fd641021b4516101a40d7bb300c1b1c4326a7646d7b00d44e471cdc4",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Sheer tights and kitten heels date night pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-pin-b-640.webp",
+          "bytes": 28040,
+          "sha256": "dba100484f7c6298739a02314e471fa68bb478c462c4816feb2cab7365863f73"
+        }
+      ]
+    },
+    {
+      "id": "kitten-heels-with-tights-pin-c",
+      "path": "images/kitten-heels-with-tights-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 46164,
+      "sha256": "498b04ea6f25f38005f9fbe4235f40a2e2a757c8cfa9ddd061d54b0a90aaa726",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Kitten heels with tights for women over 50 pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/kitten-heels-with-tights-pin-c-640.webp",
+          "bytes": 28354,
+          "sha256": "d8193e2cfa1a8434fe81b24399309b0a815e3eac4068a07be6778fac0fe298a4"
+        }
+      ]
     }
   ]
 }

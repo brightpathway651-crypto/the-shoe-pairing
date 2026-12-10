@@ -85,6 +85,15 @@
    "contentFile": "src/content/pages/the-shoe-pairing/en/purple-red-shoes.md"
   },
   {
+   "translationKey": "kitten-heels-with-tights",
+   "path": "/blog/kitten-heels-with-tights/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "kitten heels with tights",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/kitten-heels-with-tights.md"
+  },
+  {
    "translationKey": "plaid-tartan-shoes",
    "path": "/blog/plaid-tartan-shoes/",
    "locale": "en",
