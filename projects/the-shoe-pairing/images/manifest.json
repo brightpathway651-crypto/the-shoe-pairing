@@ -8192,6 +8192,644 @@
           "sha256": "c5bd24e1d5caa6d9bb7c8b8a78ab11891a24ef40d49b0d937fd4bf19edb8503e"
         }
       ]
+    },
+    {
+      "id": "hotel-style-slippers-hero",
+      "path": "images/hotel-style-slippers-hero-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 72992,
+      "sha256": "c2fc0dea70998a21925e2e320e277992315f12bc3ea35cdc9f12fad2df613524",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "White hotel-style slippers with a robe flat lay"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-hero-640.webp",
+          "bytes": 43696,
+          "sha256": "f2c862489f28552c66ad1487e2093870fa25fd4c965ef6fed9962699f0bf051e"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-01",
+      "path": "images/hotel-style-slippers-item-01-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 96786,
+      "sha256": "d706b463e74f2e19255d6f0e3e71dae23c76c9613940c245c4de473179917cca",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Classic white terry hotel slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-01-640.webp",
+          "bytes": 53346,
+          "sha256": "cbced309af363b5431510b125a849c8d38484666b4d2446ec6901d4006823cf7"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-02",
+      "path": "images/hotel-style-slippers-item-02-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 130298,
+      "sha256": "c0838b7e414f0d34a62e878382a6c81f6d1f49689134435dd80e2e3ddbab7564",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Monogrammed waffle-knit slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-02-640.webp",
+          "bytes": 75062,
+          "sha256": "bef147e21ca4437e8c9bcadc6443d0eba643e44657b0312df42ecc9a14ec2b37"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-03",
+      "path": "images/hotel-style-slippers-item-03-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 93964,
+      "sha256": "8a7162caf9c8014e05173b8baf09de9293a7213dad8a26af2a8af925c1e37cc7",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plush velvet slippers with a bow"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-03-640.webp",
+          "bytes": 56610,
+          "sha256": "764bb81f64ea4e4c17fa45896edc12711c4bb34863a7e3cd18d88fe741dc773a"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-04",
+      "path": "images/hotel-style-slippers-item-04-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 64154,
+      "sha256": "9375eef9dd71ca6a27ac66a3e3710a11cdf6112bd840476e9ac342cad6586020",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Satin hotel slippers with piping"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-04-640.webp",
+          "bytes": 38436,
+          "sha256": "067b5d42de8ae98c24b80b76d42184ddde5591c0270257c768b6bfc903c629df"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-05",
+      "path": "images/hotel-style-slippers-item-05-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 150118,
+      "sha256": "b8e53737449f76eab5b762f0d1febc12031c7fecaed31bec86779c972ed93d17",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Faux-fur lined hotel slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-05-640.webp",
+          "bytes": 90170,
+          "sha256": "6db4c083a0f72802bb16c5f7ca7196f1a5dcbd901f3121148134b9f03c6869be"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-06",
+      "path": "images/hotel-style-slippers-item-06-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 135904,
+      "sha256": "c300640db30f8e218aa7d63f6d644a9f9285b84a3112097d06ade43f109f4155",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Open-toe spa hotel slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-06-640.webp",
+          "bytes": 73808,
+          "sha256": "6d6fb402a578365407399a88a5902f24d9f65433528a92585e583d5a1d54bf17"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-07",
+      "path": "images/hotel-style-slippers-item-07-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 155466,
+      "sha256": "7c3a41e5d8280e68a6f59f9b9b7c4932fef7e3560108f302066e258dd42e285d",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Closed-toe memory foam hotel slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-07-640.webp",
+          "bytes": 86686,
+          "sha256": "5b4cdcf08a69dd7c53a223e8882570f84c775ff74d90da507d0617b0edca0e22"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-08",
+      "path": "images/hotel-style-slippers-item-08-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 111002,
+      "sha256": "7e8883d56bb8f9fae0432b307da1865f0172b409a6f4bed3ddc4c95c355cd0f7",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Quilted cotton hotel slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-08-640.webp",
+          "bytes": 59600,
+          "sha256": "4a09eb320b14ba3532ec9ab1117081461b48e4f2633d025c6147d3bd69a3be3a"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-09",
+      "path": "images/hotel-style-slippers-item-09-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 89846,
+      "sha256": "9ae0b778e65677dc2c1fa2c50295c421c09add3cdc8a0b9192422ab840b40a23",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Embroidered initial hotel slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-09-640.webp",
+          "bytes": 55224,
+          "sha256": "7e6e0a0287d0fcc65144e3a566faab7bf00e94300d0628bab1543756d050b58f"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-10",
+      "path": "images/hotel-style-slippers-item-10-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 153664,
+      "sha256": "a81f05cd2e356affffb34b6691e484b19aeb9c497fca080d8f73c3e6b42acd42",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Suede moccasin hotel slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-10-640.webp",
+          "bytes": 88702,
+          "sha256": "a3644229dc01b8df0e855cf594e16fb0676e1dbd33060338f1410172a74e72ab"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-11",
+      "path": "images/hotel-style-slippers-item-11-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 211728,
+      "sha256": "2340b89b4fbce8b10c864a36f0e093610ad384242097704ea48a86c1a969109c",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Sherpa-lined slide hotel slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-11-640.webp",
+          "bytes": 116640,
+          "sha256": "36855e599ac15f33ebfe4518706e401623cf3784b69dfa1094061c126f40967b"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-12",
+      "path": "images/hotel-style-slippers-item-12-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 109074,
+      "sha256": "8fa10e1befb7337ffe3f016acdfd6e68adb07a03b2dfe4110d370e0d8a372750",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Linen hotel slippers for summer"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-12-640.webp",
+          "bytes": 57636,
+          "sha256": "fcaa03467b0ff9f3cce3b48fa4161c06bcf72669c8a23ad275330c00e2b9f33a"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-13",
+      "path": "images/hotel-style-slippers-item-13-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 93392,
+      "sha256": "ee2aac24acb6bada23b30e158927e2c4944eefdaebe548d9713c5d764f72d668",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Cashmere-blend hotel slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-13-640.webp",
+          "bytes": 53782,
+          "sha256": "7c685add3599c706590452fdf7026636a08a1f5853f94c6787d84752968ce603"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-14",
+      "path": "images/hotel-style-slippers-item-14-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 90872,
+      "sha256": "14f9d082d8da460c8da29c80c52ab85fd45ba171c8fff80acba302358792a2f7",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Hotel slippers with a matching robe"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-14-640.webp",
+          "bytes": 52288,
+          "sha256": "475ea09cb01a2d24e6607a524ced0b68bad64038c5f64b64b11170804e9d6de3"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-15",
+      "path": "images/hotel-style-slippers-item-15-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 139882,
+      "sha256": "da34c77283d5281dfc48eb26e50a361e46365748477840731b7133729e9a6f1f",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Hotel slippers with a non-slip sole"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-15-640.webp",
+          "bytes": 82276,
+          "sha256": "b9cbb02fbc343deecd8134d56aa734e4f3ba4cb5ec5e8b4733891ef4d033749e"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-16",
+      "path": "images/hotel-style-slippers-item-16-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 187588,
+      "sha256": "01515115e3adc978a4395b71206c9a534ede0e2615002d2c04e4f83a590f9360",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Knitted hotel slippers for cold mornings"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-16-640.webp",
+          "bytes": 103914,
+          "sha256": "41dfad900d785b42928c994ce43e5f3469eae878d8b0aefcaa2982f4be78f3d1"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-17",
+      "path": "images/hotel-style-slippers-item-17-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 117714,
+      "sha256": "8f4c8b138e1a1026635420ea8a9fc497b4a834d513d54379f2a9cff7502233d9",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Hotel slippers for a sleepover night"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-17-640.webp",
+          "bytes": 65850,
+          "sha256": "a9abcc21e7a910543cc23b21b7a87b1a4f84186c824e4b4efe4a97b724605772"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-18",
+      "path": "images/hotel-style-slippers-item-18-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 84078,
+      "sha256": "4b51911050ad0804edac22f0b1a3bcc7827af7ebcee83d827bb79102def4a703",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Bridal hotel slippers for bridesmaids"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-18-640.webp",
+          "bytes": 51192,
+          "sha256": "1b293259da3513fdafaa9a997ab09e772db0e60f28c74a34a752091c08a7c1c7"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-19",
+      "path": "images/hotel-style-slippers-item-19-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 134016,
+      "sha256": "e8ef50135f56b00dd9ff3e2c3ad78712abcb3e768fa3907bfe1147a62a6b1458",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Hotel slippers with arch support"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-19-640.webp",
+          "bytes": 77754,
+          "sha256": "1519a89f759f80fc87bb808443c7cd478516445dadeaba788b43c1304937eb06"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-20",
+      "path": "images/hotel-style-slippers-item-20-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 85778,
+      "sha256": "71259960b435d0e2de1fba488d2ca45a0c91ff94245f12cd498e1fd5da1ea708",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Washable machine-friendly hotel slippers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-20-640.webp",
+          "bytes": 49696,
+          "sha256": "218c2b4af03c55af0c5b43380d8f2ea3f24b1c4048a90db665f62dfe63cc1e9f"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-21",
+      "path": "images/hotel-style-slippers-item-21-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 97256,
+      "sha256": "a130ad25c1a33d5901b2dcb2fffd7bbd309ad2c5ab245dec0e266acabf7bba27",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Satin hotel slippers with a feather trim"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-21-640.webp",
+          "bytes": 58348,
+          "sha256": "bc1b8024b7d78639463e691f0d8a2c1b2552cbb0ffacc8d6e717eb073abec3be"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-22",
+      "path": "images/hotel-style-slippers-item-22-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 139756,
+      "sha256": "b263d89877db808d1a61e1c7fca3f08903e18641a58f04a00ecb596695eb7aa7",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Hotel slippers for working from home"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-22-640.webp",
+          "bytes": 84006,
+          "sha256": "178a0ae592036fa4c35a331081f47816a088b70c0350d0062e52976a097638a3"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-23",
+      "path": "images/hotel-style-slippers-item-23-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 153846,
+      "sha256": "6ecd8a5354ea0c66e37a723ec9596ec325f5b20ada11d812af62f03e0c797ab3",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Hotel slippers as a housewarming gift"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-23-640.webp",
+          "bytes": 88760,
+          "sha256": "b0997c78418ffaf32671d6175094d0169263f67bfc7adbfff8c5c380ce2fd4e9"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-24",
+      "path": "images/hotel-style-slippers-item-24-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 169440,
+      "sha256": "6cfe8ec34323f39a3e734238edf9fadde05140386a9b3280b0580f1d04e9a413",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Hotel slippers with loungewear sets"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-24-640.webp",
+          "bytes": 95914,
+          "sha256": "8fba7aee19b0f52351c3dabc4f5b958ea2388b9da847bd8eed141eabdc55761f"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-item-25",
+      "path": "images/hotel-style-slippers-item-25-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 69140,
+      "sha256": "d19a1d0da2e5b923a020f5d3bc50e9ce94c8971ebd92f12b96d4b64d01adcc42",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Hotel-style slippers under thirty dollars"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-item-25-640.webp",
+          "bytes": 35932,
+          "sha256": "266264632285d2d52de34087125d05a394935bbb5d734b68faa44dee558cbeb8"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-pin-a",
+      "path": "images/hotel-style-slippers-pin-a-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 164838,
+      "sha256": "873d7132a30225f39c71d1e7aba3d4c08dcc8afb4a73339f57a7d78fac1d11b8",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Monogrammed slippers gift guide pin collage"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-pin-a-640.webp",
+          "bytes": 81088,
+          "sha256": "08a035876b4f33a80e22435d84df0e2db7019a9d680c479973d7da165a4d9bcf"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-pin-b",
+      "path": "images/hotel-style-slippers-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 97048,
+      "sha256": "df16a9661bd9ffe94f63e8e1eb3e5ba88f6c4eea0454e0b90c29aab65aa36b7c",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Hotel-style slippers for a sleepover night pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-pin-b-640.webp",
+          "bytes": 55788,
+          "sha256": "bd08265190d5954c61cc9167365ee35fca62df12908c93d17ab1686b4ab875c6"
+        }
+      ]
+    },
+    {
+      "id": "hotel-style-slippers-pin-c",
+      "path": "images/hotel-style-slippers-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 69100,
+      "sha256": "c42b696371fe1c4d2f196973da31bd54f838f4dd23f3eb95047b5b626f3f8496",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Hotel-style slippers with loungewear pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/hotel-style-slippers-pin-c-640.webp",
+          "bytes": 42250,
+          "sha256": "31d4187a6f16e52e6bbcb6cfc9bccacda00ebe9084a76e1f8388e478654a6c06"
+        }
+      ]
     }
   ]
 }

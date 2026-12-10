@@ -130,6 +130,15 @@
    "contentFile": "src/content/pages/the-shoe-pairing/en/feather-heels.md"
   },
   {
+   "translationKey": "hotel-style-slippers",
+   "path": "/blog/hotel-style-slippers/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "hotel slippers",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/hotel-style-slippers.md"
+  },
+  {
    "translationKey": "about",
    "path": "/about/",
    "locale": "en",
