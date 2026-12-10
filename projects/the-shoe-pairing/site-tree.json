@@ -121,6 +121,15 @@
    "contentFile": "src/content/pages/the-shoe-pairing/en/plaid-tartan-shoes.md"
   },
   {
+   "translationKey": "feather-heels",
+   "path": "/blog/feather-heels/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "feather heels",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/feather-heels.md"
+  },
+  {
    "translationKey": "about",
    "path": "/about/",
    "locale": "en",
