@@ -28,6 +28,13 @@ Every guide here starts with the outfit and works out which shoes make it work �
 - [25 Elegant Heels for Every Occasion](/blog/heels-for-every-occasion/) — Pointed-toe pumps, stilettos and block heels styled for work, weddings, evenings and parties. 25 looks.
 - [25 Minimalist Chic Shoes](/blog/minimalist-chic-shoes/) — Minimalist chic shoes in beige and cream: 25 ballet flats, loafers, pointed heels, mules and slingbacks, each paired with an outfit.
 - [25 Street Style Shoes](/blog/street-style-shoes/) — 25 chunky sneakers, ankle boots, platforms and statement heels paired with easy street looks.
+- [25 Purple & Red Shoe Outfits to Wear in 2027](/blog/purple-red-shoes/) — 25 purple heels, red sneakers, plum boots and cherry flats — the boldest colour pairing of 2027.
+- [25 Kitten Heels with Tights Outfits for 2027](/blog/kitten-heels-with-tights/) — 25 kitten heels with tights for the office, date night and women over 50.
+- [25 Zebra Print Flat Outfits to Wear in 2027](/blog/zebra-print-flats/) — 25 zebra print flats with jeans, black dresses and more — the breakout shoe of winter 2026.
+- [25 Gorpcore Shoes to Wear Beyond the Trail in 2027](/blog/gorpcore-shoes/) — 25 gorpcore shoes beyond the trail — hiking shoes with skirts, everyday sneakers and alpine looks.
+- [25 Plaid & Tartan Shoe Outfits for 2027](/blog/plaid-tartan-shoes/) — 25 plaid and tartan shoes — heels, flats and boots for school, work and winter.
+- [25 Feather Heel Outfits for Parties in 2027](/blog/feather-heels/) — 25 feather heel outfits for parties — bridal whites, black-tie blacks and looks under $40.
+- [25 Hotel-Style Slippers to Wear at Home in 2027](/blog/hotel-style-slippers/) — 25 hotel-style slippers for home — monogrammed gifts, sleepover nights and loungewear pairs.
 
 ## How to pick the right shoes
 
