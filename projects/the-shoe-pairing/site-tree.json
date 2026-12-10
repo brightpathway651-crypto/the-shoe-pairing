@@ -103,6 +103,15 @@
    "contentFile": "src/content/pages/the-shoe-pairing/en/zebra-print-flats.md"
   },
   {
+   "translationKey": "gorpcore-shoes",
+   "path": "/blog/gorpcore-shoes/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "gorpcore shoes",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/gorpcore-shoes.md"
+  },
+  {
    "translationKey": "plaid-tartan-shoes",
    "path": "/blog/plaid-tartan-shoes/",
    "locale": "en",
