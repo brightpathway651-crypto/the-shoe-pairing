@@ -5002,6 +5002,644 @@
           "sha256": "b8b073f33e4bd2204d5eeba2b538e1b1ec3ef8e9a0824a0b3d18efee4828aa3b"
         }
       ]
+    },
+    {
+      "id": "plaid-tartan-shoes-hero",
+      "path": "images/plaid-tartan-shoes-hero-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 90366,
+      "sha256": "d2777a53b4a6758a8b5021ffd21342b15deb708d299779770cc1f5563b83f37b",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid heels with a black outfit flat lay"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-hero-640.webp",
+          "bytes": 55992,
+          "sha256": "ee0c77810cb4a6cfeb1037cbcf8de581883605f673f256e1694f992433c59717"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-01",
+      "path": "images/plaid-tartan-shoes-item-01-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 75826,
+      "sha256": "0ea1286d835e29c93fecf52b9b8ac364b7f3bcd3fbee3157df726cbf4c34c2dc",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid block heels with a black midi dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-01-640.webp",
+          "bytes": 45008,
+          "sha256": "12714e7c3279bd19c2611bfa33dee99912480cdc784d4deecf167a587ce83246"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-02",
+      "path": "images/plaid-tartan-shoes-item-02-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 84942,
+      "sha256": "ea2ebac6ee728cf92d46880b048fbf64b32034830a2beb62c00a897bc89a19f4",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tartan ballet flats with a white shirt and blue jeans"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-02-640.webp",
+          "bytes": 47542,
+          "sha256": "286d837e06fadf27fb465a4445a61a90f372eb34661a26c4877274e76f442350"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-03",
+      "path": "images/plaid-tartan-shoes-item-03-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 78452,
+      "sha256": "d4759394eb8a132b915158d73a683592aae709cbfc84996f128f2e55124132a5",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid ankle boots with black skinny jeans"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-03-640.webp",
+          "bytes": 45086,
+          "sha256": "ded4ad016cf889495963be910539ac003de297441423db0832c20881f3638186"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-04",
+      "path": "images/plaid-tartan-shoes-item-04-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 85064,
+      "sha256": "eca7bae7c9d9e9b386bedfdc868204cf4a3bc6469baa45b9f066b1b23e07972c",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red tartan stiletto heels with a black cocktail dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-04-640.webp",
+          "bytes": 49804,
+          "sha256": "52d4feacea00051fd453b433058be66fe564fff324a97bbb77b3a9b677ceffe8"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-05",
+      "path": "images/plaid-tartan-shoes-item-05-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 98458,
+      "sha256": "60ba49cbf760dd1706fc969f67709e46e87037265bb2ab7055e2a84607abcbb5",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid loafers with a grey pleated skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-05-640.webp",
+          "bytes": 55428,
+          "sha256": "40b9419ab01af84403055431bbf145820514a0d98de59805f7e9b93d0ef07922"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-06",
+      "path": "images/plaid-tartan-shoes-item-06-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 89966,
+      "sha256": "7b77a676bfda732a0f9cefff5ef444bb8c0c79eb1760b0d5f4d9162d13b78c46",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tartan knee-high boots with a black wool coat"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-06-640.webp",
+          "bytes": 51282,
+          "sha256": "1ff10d9142bc9f1e8050efe1e0f895555cf74b07747e7a7a47dc22afcc2bc72a"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-07",
+      "path": "images/plaid-tartan-shoes-item-07-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 116748,
+      "sha256": "ec32e6e13d8c97415f882daec6f5eb56cf1028db5e14fd05a229d9695fbc4a9a",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid sneakers with black leggings and an oversized sweater"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-07-640.webp",
+          "bytes": 70010,
+          "sha256": "9c5f81855a5d45d037fbe10fb3c52c4c835d44704e3876b6d42f02883549405a"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-08",
+      "path": "images/plaid-tartan-shoes-item-08-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 74136,
+      "sha256": "811c1add02034cdbb201aec26fd4c1cfaaf4dd0622fb00e0f2a4f984294cade0",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Green tartan Mary Jane flats with navy work trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-08-640.webp",
+          "bytes": 43060,
+          "sha256": "d98e775d9742da592898ec815176ac20f75e4e9e3cb019565f096264c3223355"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-09",
+      "path": "images/plaid-tartan-shoes-item-09-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 60712,
+      "sha256": "8cea5efaff7015126df9b1d92088645cf44a8215c19bb2c64008080a26a330de",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid mules with black wide-leg trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-09-640.webp",
+          "bytes": 35798,
+          "sha256": "f708f7683fae7cf1857ef12470ad30d81508c3b02f96b75732dc1562da817b4d"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-10",
+      "path": "images/plaid-tartan-shoes-item-10-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 94116,
+      "sha256": "5970e8f1ba25be168d2479cae8af50b32f425f806a2a665348b0faa62c28fec6",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tartan Chelsea boots with a black puffer jacket"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-10-640.webp",
+          "bytes": 54374,
+          "sha256": "5bbd5983da39fc3201e358a8f33d0dbe0054a1e5e660bd28bf9f81fbb7f9f8d0"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-11",
+      "path": "images/plaid-tartan-shoes-item-11-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 60604,
+      "sha256": "8c54eab170a6e3c686455bdd11b9a6b9d645e4382bf9032f24271122368c8971",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid pointed-toe pumps with a black blazer and trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-11-640.webp",
+          "bytes": 35384,
+          "sha256": "1b9305f009c1e50db2edc7aafe0ebda1e5e67a289f4669404f319b07ad3c779b"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-12",
+      "path": "images/plaid-tartan-shoes-item-12-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 112884,
+      "sha256": "564fda80316cb44ec2afdd3e7dd9651540d0617b197f4f0564cc02dc598e2ec8",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tartan flats with a camel trench coat"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-12-640.webp",
+          "bytes": 62986,
+          "sha256": "9469b0e5cbcdb4a8f54005fc5f9f7e5f31aa1b3f654f3b356d98d5dfa1de7c26"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-13",
+      "path": "images/plaid-tartan-shoes-item-13-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 83224,
+      "sha256": "af1b64ff7cccfa3597e8b821b7039d4488961882e908286005f0be9037397487",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid slingback heels with a black slip dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-13-640.webp",
+          "bytes": 48436,
+          "sha256": "624b568fc04d85c06c0d2b611721530f5414eff9cfcc1966af4f1cac4dbb289c"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-14",
+      "path": "images/plaid-tartan-shoes-item-14-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 93634,
+      "sha256": "32cd43302cf7afca2e0a072b990ab94f0e2cadfd817139782702205c2aa229d7",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tartan platform loafers with a black mini skirt and tights"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-14-640.webp",
+          "bytes": 54272,
+          "sha256": "0234b47b6303f1cccca1cba34214d31e25fbe49cf87bdaede37dad9085ae819f"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-15",
+      "path": "images/plaid-tartan-shoes-item-15-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 108666,
+      "sha256": "d40a1f0c61e1dca82a195eb5671cafe26c3f05dfc120da32a432f9d8f23d2843",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid wedge boots with a black knit dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-15-640.webp",
+          "bytes": 58576,
+          "sha256": "cc17a59a0af647513b4dba1f30db40a442e1db3a3c529953172fa2729a01ceba"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-16",
+      "path": "images/plaid-tartan-shoes-item-16-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 86854,
+      "sha256": "c46036a1861965dbc8d1ead9934be9fd5ff39dcbc444f8513a475efb36f78b62",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red tartan ballet flats with a black A-line skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-16-640.webp",
+          "bytes": 48766,
+          "sha256": "ba2b8f3e913de308cf0ae0a16b9c58f278639864e9daf80fb230cf53ba928614"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-17",
+      "path": "images/plaid-tartan-shoes-item-17-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 64836,
+      "sha256": "ba6b197e1ad5f37c60c6b558c49f3f74e37f0b7196e43aa539cd03166ab0c9e2",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid stiletto boots with black leather trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-17-640.webp",
+          "bytes": 37314,
+          "sha256": "fce566fa0091af54b39f4d9409331892fbf5e799f35ecba642547920e8031ae4"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-18",
+      "path": "images/plaid-tartan-shoes-item-18-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 159108,
+      "sha256": "4de99633fb093002b5eea4aedc0057ac2d6244b906726697f303a5777f04ed85",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tartan sneakers with a denim jacket and white tee"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-18-640.webp",
+          "bytes": 85862,
+          "sha256": "4643c6dd7f14651511502ed4faced73cad8cd6cdd23678806e19bb59c3b8fae5"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-19",
+      "path": "images/plaid-tartan-shoes-item-19-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 61238,
+      "sha256": "51a13bce3d3a2d9e06ea264b29ffbd1788eb521c371ed58a7c595968fa7a4f5a",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid kitten heels with a black pencil skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-19-640.webp",
+          "bytes": 36270,
+          "sha256": "6427be9c39a833b3701d606f88ea7f39650673de5655982f752ddbad262c1e1e"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-20",
+      "path": "images/plaid-tartan-shoes-item-20-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 107026,
+      "sha256": "f2b6b4959f367622b32e8e7aba8ab61bcb1b1fc05dd1d7cff8300ac323f7da6c",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tartan rain boots with a black trench and jeans"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-20-640.webp",
+          "bytes": 59368,
+          "sha256": "8c485f4d641690b90c320452fe61b08efce58c0d8c2b657c9ec5c8ff3e1ab368"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-21",
+      "path": "images/plaid-tartan-shoes-item-21-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 108170,
+      "sha256": "61fd10d503df7df24fbd7574b542d9d4c04dfb14332dc50140df7e8599aa251d",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid espadrille flats with a white linen dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-21-640.webp",
+          "bytes": 62946,
+          "sha256": "bb7848fe5053d126f923c5526ae16ff7d0245b78cc5b366ef53435589505421a"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-22",
+      "path": "images/plaid-tartan-shoes-item-22-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 84698,
+      "sha256": "adb83270ca82b8553482398d3e25730d40afffe34a48c2d37fc106f1fc4bfcd4",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tartan over-the-knee boots with a black sweater dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-22-640.webp",
+          "bytes": 48558,
+          "sha256": "d68321f0ff00589454d8a382c529adc7749975536742d5655eee6050f13c6bf7"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-23",
+      "path": "images/plaid-tartan-shoes-item-23-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 79458,
+      "sha256": "f8968e4b56085af4bae0a5792f61e2e3f01314143f6307e6c717be065f72ede2",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid oxford shoes with a black tailored suit"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-23-640.webp",
+          "bytes": 44856,
+          "sha256": "a43452245275728019d02bfe7f83a825d4a3d70741ea94620bc8b6d020abcb2f"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-24",
+      "path": "images/plaid-tartan-shoes-item-24-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 86054,
+      "sha256": "4ca671f173e91f5167a2e055b3638c6af0704158718ff50a7c14778d7b13399c",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tartan heeled sandals with a black maxi dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-24-640.webp",
+          "bytes": 51164,
+          "sha256": "8f4d6f9ff43712a2dcf1ba746d73c3a72326bd83689907cb7018105eca7f8a22"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-item-25",
+      "path": "images/plaid-tartan-shoes-item-25-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 70752,
+      "sha256": "614d6c4864b705ca1d15dffca7652ac96338d22067ec1d2845eb0521a394b0e0",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid and tartan shoes under fifty dollars with a black outfit"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-item-25-640.webp",
+          "bytes": 40546,
+          "sha256": "a2bc26a68f125c72b835092aef4bb859a93c369bc855b1cfd5c58560e3e41b3b"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-pin-a",
+      "path": "images/plaid-tartan-shoes-pin-a-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 102954,
+      "sha256": "867905fdd356f49022976e160d539c43548c5b08df72b3834e737c6e4ff2187d",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid heels with a black outfit pin collage"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-pin-a-640.webp",
+          "bytes": 61370,
+          "sha256": "4309af56acbc9ea3c43211c5b28a346b9db48bd0d9955e4c09ec4d8b0432821e"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-pin-b",
+      "path": "images/plaid-tartan-shoes-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 123024,
+      "sha256": "c8b32c3c3ba90bd0f86669da7e85a5c6a6119dc5ce439861c332a53bfecca8be",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Tartan flats for school and work pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-pin-b-640.webp",
+          "bytes": 67542,
+          "sha256": "908ec29cb5dd516136378539d2556ec8f2de9fc6ba3e9eb39f1185d4d4f3d475"
+        }
+      ]
+    },
+    {
+      "id": "plaid-tartan-shoes-pin-c",
+      "path": "images/plaid-tartan-shoes-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 117174,
+      "sha256": "ad122c0d5424c19e7dc744db45b7dc5f44c9d77beab102b5eb1aec14ba541450",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Plaid boots for winter pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/plaid-tartan-shoes-pin-c-640.webp",
+          "bytes": 69568,
+          "sha256": "b02641be0007db52724319513ab0395b50a5da9fd4a13efb486a704e1769075f"
+        }
+      ]
     }
   ]
 }
