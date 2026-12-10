@@ -4364,6 +4364,644 @@
           "sha256": "f0bf0e379290f1dacccc137e5f51282766647627493b677505d5fa080a4ca903"
         }
       ]
+    },
+    {
+      "id": "purple-red-shoes-hero",
+      "path": "images/purple-red-shoes-hero-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 91018,
+      "sha256": "dcfd002e978aea8c3167c8a88b85c4e1055886a1215b3a7301c66b0e8f57b4be",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple heels with a red dress flat lay"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-hero-640.webp",
+          "bytes": 53354,
+          "sha256": "dec0bea7a5d64173df2847d93bab5b2505ca90998b07556d012e9d49f781d23e"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-01",
+      "path": "images/purple-red-shoes-item-01-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 85486,
+      "sha256": "e5c9fc420dd202b49c38e34f9c3ebe7b3b01d0683ed07e8d53e05fa3f35c5378",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple block heels with a red midi dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-01-640.webp",
+          "bytes": 52792,
+          "sha256": "d2b68e8c73e5b5d2e09dfe11e26a37e46983665aca9a02d1589a9f19a60dde15"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-02",
+      "path": "images/purple-red-shoes-item-02-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 85126,
+      "sha256": "b9f3a92114a36f51097308479f6019fb20573412db79b9a4e3a4046e3e401a99",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red sneakers with purple wide-leg trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-02-640.webp",
+          "bytes": 49018,
+          "sha256": "3c46aaf7dad2a3fe9ba23e6df71262293e8aafb2de60926b2fe83a0e8d6f249d"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-03",
+      "path": "images/purple-red-shoes-item-03-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 77120,
+      "sha256": "edac2c43a86d08f7b6cbd06374bd875762bf2f4392552580d811185cc49af939",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple ballet flats with a red A-line skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-03-640.webp",
+          "bytes": 41908,
+          "sha256": "bae92c3188aee87cf14726792c9ebdaa62ceffa852a1e96422c1138597f636e6"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-04",
+      "path": "images/purple-red-shoes-item-04-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 72546,
+      "sha256": "41634957e8c7f521314d042cc97de42178e7add66670cdbb2b28a5ce388a2383",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red pointed-toe pumps with a purple satin dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-04-640.webp",
+          "bytes": 40948,
+          "sha256": "408b8b342cc968c80ab1831f9cc863622a892440af3b1eea484238bb58de01c7"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-05",
+      "path": "images/purple-red-shoes-item-05-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 140688,
+      "sha256": "d669e213b9f484d585ede01e52a8b29ab0a12c6197796a9bec417766bc91c36d",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple suede boots with a red knit dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-05-640.webp",
+          "bytes": 74824,
+          "sha256": "2d02a824187a7dcb15c1648e6bf089c2d16d73a5d81bfbe98bcaf18eadac3042"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-06",
+      "path": "images/purple-red-shoes-item-06-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 81882,
+      "sha256": "111d36ad1aad765ce070d02788f6cedf61025703733c92ae0a4ee8abe00a0587",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red loafers with a purple tailored suit"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-06-640.webp",
+          "bytes": 46728,
+          "sha256": "8fd5ff3b4dbe9a4ef1908801e119917d2621e05377e692e0ad71ab978ebe5156"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-07",
+      "path": "images/purple-red-shoes-item-07-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 80218,
+      "sha256": "a14b6cb50dee5a55c21e0106499b20ce8741843f14fb4dd7a6745f5f19b7c1e2",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple kitten heels with a red slip dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-07-640.webp",
+          "bytes": 47334,
+          "sha256": "72659f8d84833a90dc2e9fe7ef6b626f220d45aa2854a51b2ef4a8cace45b719"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-08",
+      "path": "images/purple-red-shoes-item-08-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 152592,
+      "sha256": "3d090c7f61d8159e470f94a7863116bb8e52a34fa494ae3c93a571d8af478f40",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red ballet flats with a purple floral dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-08-640.webp",
+          "bytes": 87372,
+          "sha256": "cb2bb1ea7e1ea7d3f84fe39048a55e9c004f567c17e40f357f205477a0a3290c"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-09",
+      "path": "images/purple-red-shoes-item-09-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 120086,
+      "sha256": "75471bf4f005472894d3b0fffdf0e5acfed781cf4e2cbb582d01b7191ed3623e",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple platform sneakers with red denim jeans"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-09-640.webp",
+          "bytes": 61426,
+          "sha256": "32a930fbb967f8b25adc7cd4e325caa7db6495912acac833e65ca7938a997339"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-10",
+      "path": "images/purple-red-shoes-item-10-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 79530,
+      "sha256": "e271e81307ee9a9eb9d1bff0c3a0a66c93aa92db6769ea7678ab2dd69090a4d2",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red ankle boots with a purple midi skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-10-640.webp",
+          "bytes": 45482,
+          "sha256": "55a82f6dca2fac28db43d746cf2f4c5847711649467f4ce229d3391fb34cd5c0"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-11",
+      "path": "images/purple-red-shoes-item-11-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 91110,
+      "sha256": "1d9958e99011eb7f0fbd05a779805b88393cf07a60534a1c1adc40c177e7f1d5",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple slingback heels with a red blazer outfit"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-11-640.webp",
+          "bytes": 53102,
+          "sha256": "f05c0c88feefee828d700a3dcb496b191d172bf771a3847504a2e7e2ea72816e"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-12",
+      "path": "images/purple-red-shoes-item-12-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 70842,
+      "sha256": "396b14209ae7fe4df083207ea0f718a38d9c0cf82f3a360a03bca39a8eb0462a",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red Mary Jane flats with a purple pleated skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-12-640.webp",
+          "bytes": 41692,
+          "sha256": "14df8421c932b9e4c6cea358ef2b9cea55100c5563fb04eab16be2323c8fde8d"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-13",
+      "path": "images/purple-red-shoes-item-13-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 88502,
+      "sha256": "82fd251a71e3b45c5559bee178cb61af37b1eee9a5934fa7b8d1da59d6f55a9e",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple stiletto heels with a red evening gown"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-13-640.webp",
+          "bytes": 52364,
+          "sha256": "c5f69f08a3c676c75aa2a61c5bdbe7c0052b98f59eb1a53122f0484e7233b7f4"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-14",
+      "path": "images/purple-red-shoes-item-14-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 125198,
+      "sha256": "e1d2543c46ba7e85c82dc95d4361cd14a769dfe9bab3f83d2a31a95288e5aec9",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red chunky sneakers with a purple athleisure set"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-14-640.webp",
+          "bytes": 68926,
+          "sha256": "f5fb44f17af173026ed26c45388dbec52ea991ce3460403297f5656f576569bf"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-15",
+      "path": "images/purple-red-shoes-item-15-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 98204,
+      "sha256": "b030a235fde869c6fbf10f1d4a134114d2b7e492d4d1ba8ac177308f48d73a4f",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple loafers with red corduroy trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-15-640.webp",
+          "bytes": 53290,
+          "sha256": "59d499e4e3194cf3c9ae972b6435f2c14db1b81938f801e550273f99e1b40cf4"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-16",
+      "path": "images/purple-red-shoes-item-16-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 72454,
+      "sha256": "86ff6da479ac714c4319a601fb478b8469d98b533a0d7018bc54226adb8c2c12",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red mules with a purple satin midi skirt"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-16-640.webp",
+          "bytes": 40734,
+          "sha256": "6860c3f930f75d4e77fc8adec9d14f98417b89e92b4f501efd2c64fa24ef019f"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-17",
+      "path": "images/purple-red-shoes-item-17-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 113700,
+      "sha256": "0ed153a64ec398e2b7b5156512621f395e2ea5032d0cd0b2aabdf39dc3440411",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple wedge sandals with a red sundress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-17-640.webp",
+          "bytes": 66520,
+          "sha256": "b49273b0dc01a6fa51782bf062b3bfb5ed45e9102540c8035d101cc660d5339a"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-18",
+      "path": "images/purple-red-shoes-item-18-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 109896,
+      "sha256": "40281d71ca02961ef310dc05c41accc6e39c6586224f3301b38f07ff2e1cc807",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red knee-high boots with a purple sweater dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-18-640.webp",
+          "bytes": 59840,
+          "sha256": "af8c11ba522e63f1e9207e6597cb245218746c12fa4baa41b1ee540763e37e04"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-19",
+      "path": "images/purple-red-shoes-item-19-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 123038,
+      "sha256": "4e467248f5c34c0c189941c7af18bd4861d6a598fdd67238ce3f5f1988f9ac9f",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple pointed-toe flats with a red tweed jacket outfit"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-19-640.webp",
+          "bytes": 72620,
+          "sha256": "4b301edad8fe0bc7180dc3c3fd7d314b7963b3934cbb4719248b620d9b6e9101"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-20",
+      "path": "images/purple-red-shoes-item-20-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 106630,
+      "sha256": "289d116ac125d9c060855dc557ce4eebb7bb48aefdab97ff40ee7fc65139ef23",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red slingback kitten heels with a purple wrap dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-20-640.webp",
+          "bytes": 53358,
+          "sha256": "274e92194507040546c85d91c8ebbc1b89a9ebfb6d51dfe4c02ea00c0ee83f58"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-21",
+      "path": "images/purple-red-shoes-item-21-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 91456,
+      "sha256": "7c58f8e1525675396d3be90af5404f6cc3831716c35b4d709a2ea1439b5f4644",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple over-the-knee boots with a red mini dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-21-640.webp",
+          "bytes": 51384,
+          "sha256": "01a3e5d5fdb4abb5af5e8f671df459d177321ca059af6faec54c8cac182b9662"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-22",
+      "path": "images/purple-red-shoes-item-22-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 102904,
+      "sha256": "1249b28e91d46e83631df7a92872634d120f73144c1ac751c2c72a8034acc5d1",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red espadrille flats with purple linen trousers"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-22-640.webp",
+          "bytes": 55410,
+          "sha256": "12d7a923ab7efc4ed0a8d9bf68d9d9bb89ab7b44ab32682f97559580f9448adf"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-23",
+      "path": "images/purple-red-shoes-item-23-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 70414,
+      "sha256": "61e21c55b8cc4059a24c730182a9a7af92b493bbcfcf97b312a9421456c2e968",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple ankle-strap heels with a red cocktail dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-23-640.webp",
+          "bytes": 42136,
+          "sha256": "970533b82f75d8c3020d33a03d913fdd2f807256e4887db60fd0e629acd84388"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-24",
+      "path": "images/purple-red-shoes-item-24-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 103274,
+      "sha256": "004b8b324828c3c093a0912b87ffac72fb39190dd8dce462fe83953b0e816864",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red block-heel sandals with a purple maxi dress"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-24-640.webp",
+          "bytes": 58822,
+          "sha256": "50668266d817d068a13e3b36dd8a9eccb7ed394614161c7aba86b2c8b87cae9c"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-item-25",
+      "path": "images/purple-red-shoes-item-25-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 105564,
+      "sha256": "7da30cce5009c8dd55080146784d4d6b6dd8183b40c0a67f0ca2534b41823f73",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple and red shoes under fifty dollars with a black outfit"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-item-25-640.webp",
+          "bytes": 61358,
+          "sha256": "0372da16e14fc32cf4f2a33bd29a221fdbe110b61750892bee28887103a13f6f"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-pin-a",
+      "path": "images/purple-red-shoes-pin-a-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 137610,
+      "sha256": "3df1d3b7f02d75f5c27d2882e55f7b8ec47442494452cf85f69fccb1c53ebbc4",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple heels with a red dress pin collage"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-pin-a-640.webp",
+          "bytes": 85556,
+          "sha256": "4f57609e948eea052a21c64cfe74aa13f75f71b9637e22a68899bc0ab7d1e885"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-pin-b",
+      "path": "images/purple-red-shoes-pin-b-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 100810,
+      "sha256": "66ce895126462e6dd7ab515ef845a1957d95f03a7d71de37a6c086212861dc70",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Red sneakers with a purple outfit pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-pin-b-640.webp",
+          "bytes": 62296,
+          "sha256": "13fbee3f6146e1300d3eb7803107f7aab18033aba7186b6dd381900f00aadc80"
+        }
+      ]
+    },
+    {
+      "id": "purple-red-shoes-pin-c",
+      "path": "images/purple-red-shoes-pin-c-960.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 84762,
+      "sha256": "fd1cc023a78bb5f87d45f6bf4f0725ba4ee51c06f8187cdac1ffc9e3ea0b524f",
+      "mime": "image/webp",
+      "kind": "photo",
+      "status": "draft",
+      "alt": {
+        "en": "Purple and red shoes under fifty dollars pin"
+      },
+      "variants": [
+        {
+          "width": 640,
+          "path": "images/purple-red-shoes-pin-c-640.webp",
+          "bytes": 48072,
+          "sha256": "b8b073f33e4bd2204d5eeba2b538e1b1ec3ef8e9a0824a0b3d18efee4828aa3b"
+        }
+      ]
     }
   ]
 }

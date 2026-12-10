@@ -76,6 +76,15 @@
       "contentFile": "src/content/pages/the-shoe-pairing/en/street-style-shoes.md"
     },
     {
+      "translationKey": "purple-red-shoes",
+      "path": "/blog/purple-red-shoes/",
+      "locale": "en",
+      "role": "landing",
+      "parent": null,
+      "canonicalQuery": "purple and red shoes",
+      "contentFile": "src/content/pages/the-shoe-pairing/en/purple-red-shoes.md"
+    },
+    {
       "translationKey": "about",
       "path": "/about/",
       "locale": "en",
