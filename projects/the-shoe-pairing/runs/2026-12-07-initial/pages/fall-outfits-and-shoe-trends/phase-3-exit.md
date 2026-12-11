@@ -28,7 +28,7 @@ Table stakes from Phase 2, mapped to the imported draft:
 ## Heading and evidence map
 H1 (frontmatter title, read from the content file, not invented): "25+ Women's Shoe Trends" (shortened Dec 9, 2026, commit d4ddaa1; the frontmatter hero renders the H1)
 
-Ordered H2s as written in the imported draft (read from src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md):
+Numbered H2s in written order, with the non-numbered H2s grouped under "Other H2s" below (read from src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md — note "Why Shoes Decide Your Fall Outfits This Year" is the first H2 in the file, before item 1):
 
 Numbered items (27):
 
@@ -75,7 +75,7 @@ Section-count band: 7–32 numbered ideas per guide, from at least 3 measured ni
 Per-section targets (re-measured Dec 9, 2026 after the d4ddaa1 content fix; Phase 2 measured the earlier file version): intro before the first H2, 83 words; each numbered item averages 66 words (1782 words across 27 items); intro H2, capsule, FAQ and takeaway together, 812 words. Reconciled sum: per-section words 2677 + 29 {{image:}} tokens + 31 "##" marker tokens = 2737 body words across 31 H2s. [E-112]
 
 ## Macro/micro budget and handoffs
-Macro (the numbered-items block): 65.1% of body words (1782 words) — the page-owned task. Micro (intro + intro H2 + capsule + FAQ + takeaway): 895 words. The remaining 895 words are the 29 {{image:}} tokens and 31 "##" marker tokens. Handoffs: none to another site page — the imported draft is self-contained and no "summary + handoff" marker to an owner page is specified in it; the pin pack hands off to Pinterest (3 pins per article [E-117]), not to a site page. [E-112] [E-117]
+Macro (the numbered-items block): 65.1% of body words (1782 words) — the page-owned task. Micro (intro + intro H2 + capsule + FAQ + takeaway): 895 words. The remaining 60 words are the 29 {{image:}} tokens and 31 "##" marker tokens. Handoffs: none to another site page — the imported draft is self-contained and no "summary + handoff" marker to an owner page is specified in it; the pin pack hands off to Pinterest (3 pins per article [E-117]), not to a site page. [E-112] [E-117]
 
 ## Co-locate markers
 Keep in one semantic block — the designer must not split these: each numbered H2 + its designed collage image + its pairing paragraph (and shop line where present) [E-106]; each FAQ question + its answer; the capsule heading + its pair list. [E-106]
@@ -94,3 +94,7 @@ Every Phase 2 need and gap, allocated or omitted with reason:
 - Per-query SERP gap — not closed in this run; the coordinator decides whether to fill it later. [E-107] [E-108]
 - Search-volume verification — omitted, reason: Pinterest publishes no exact search volume. [E-116]
 - Test-lab framing ("I tried 30+ pairs") — omitted, reason: the imported draft was written without wear-testing. [E-104]
+
+## Re-review (Dec 11, 2026)
+
+Re-checked Dec 11, 2026 by splitting the current content-file body on its H2 headings: intro 83 words; the 27 numbered items total 1782 words (average 66); intro H2, capsule, FAQ and takeaway together 812 words; reconciled sum 2677 + 29 {{image:}} tokens + 31 "##" markers = 2737 body words across 31 H2s — every figure matching this receipt. The H2 list matches the content file and section-plan.json in full as a set; corrected: the heading map lists the numbered items in written order, but the non-numbered H2s are grouped under "Other H2s" after them, not in written position — "Why Shoes Decide Your Fall Outfits This Year" is the first H2 in the file, before item 1. Corrected: the macro/micro sentence overstated the remainder — the remaining words are the 29 {{image:}} tokens and 31 "##" markers (60 words), not 895 words. [E-112]
