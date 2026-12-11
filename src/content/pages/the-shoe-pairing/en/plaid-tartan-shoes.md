@@ -22,7 +22,7 @@ role: landing
 parent: null
 canonicalQuery: "plaid shoes"
 status: draft
-navOrder: 84
+navOrder: 104
 navLabel: "Plaid Shoes"
 published: 2026-12-10
 ---

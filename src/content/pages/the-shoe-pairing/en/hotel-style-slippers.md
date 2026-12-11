@@ -22,7 +22,7 @@ role: landing
 parent: null
 canonicalQuery: "hotel slippers"
 status: draft
-navOrder: 86
+navOrder: 106
 navLabel: "Slippers"
 published: 2026-12-10
 ---

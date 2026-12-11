@@ -22,7 +22,7 @@ role: landing
 parent: null
 canonicalQuery: "purple and red shoes"
 status: draft
-navOrder: 80
+navOrder: 100
 navLabel: "Purple & Red"
 published: 2026-12-10
 ---

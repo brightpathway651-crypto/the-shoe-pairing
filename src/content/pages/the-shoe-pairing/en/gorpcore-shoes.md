@@ -22,7 +22,7 @@ role: landing
 parent: null
 canonicalQuery: "gorpcore shoes"
 status: draft
-navOrder: 83
+navOrder: 103
 navLabel: "Gorpcore"
 published: 2026-12-10
 ---

@@ -22,7 +22,7 @@ role: landing
 parent: null
 canonicalQuery: "zebra print flats"
 status: draft
-navOrder: 82
+navOrder: 102
 navLabel: "Zebra Flats"
 published: 2026-12-10
 ---

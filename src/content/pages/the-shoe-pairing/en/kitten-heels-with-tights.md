@@ -22,7 +22,7 @@ role: landing
 parent: null
 canonicalQuery: "kitten heels with tights"
 status: draft
-navOrder: 81
+navOrder: 101
 navLabel: "Kitten Heels"
 published: 2026-12-10
 ---
