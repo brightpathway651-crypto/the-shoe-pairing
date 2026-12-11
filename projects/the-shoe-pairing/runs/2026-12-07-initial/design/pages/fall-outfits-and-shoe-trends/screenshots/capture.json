@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/fall-outfits-and-shoe-trends/",
-  "capturedAt": "2026-12-11T06:55:25.247Z",
+  "capturedAt": "2026-12-11T17:38:18.287Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/fall-outfits-and-shoe-trends/index.html",
-    "sha256": "aa07e03cdfa351eede2958d01e35c1ccc5fab9358bd1d2442cb48fc4a2bf67ae"
+    "sha256": "129c4d3bcaa1d927de82c365a54bdcafef94992b75b6a06372d9ccffa4dbd3d7"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "558a3903da3ae0ec04bd5288b157e2e986ae9d6aca0c70668736fb06503e5d7e",
+      "sha256": "25db77636526a0a34aa5b4b5c7cad431aadc19ec2acb26060ba1e37e76af7f78",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 240,
+        "ms": 404,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 260,
+        "ms": 96,
         "element": "img"
       },
       "tapTargets": [],

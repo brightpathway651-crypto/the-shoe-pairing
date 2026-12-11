@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/boots-outfit-ideas/",
-  "capturedAt": "2026-12-11T06:55:29.353Z",
+  "capturedAt": "2026-12-11T17:36:33.491Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/boots-outfit-ideas/index.html",
-    "sha256": "b3c9fb8bdf27ec396674c8eafb21574a79388f42111b0622000937c6e04178fa"
+    "sha256": "4f8f292f86253ca54cea7635ece9d4622e0c21d859bda32c2fbf8b2b196f3f04"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "8cfdc4222c9f1e96650da99e34aec3d27cbb8aa2d6bdb19a640b5964769039a6",
+      "sha256": "4f3076af8a887d1644a57ccf16adf8ce698d3bcb8e8ec14b8152886706135d71",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 432,
+        "ms": 600,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 68,
+        "ms": 464,
         "element": "img"
       },
       "tapTargets": [],

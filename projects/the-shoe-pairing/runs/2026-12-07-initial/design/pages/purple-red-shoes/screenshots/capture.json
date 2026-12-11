@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/purple-red-shoes/",
-  "capturedAt": "2026-12-11T08:44:24.679Z",
+  "capturedAt": "2026-12-11T17:37:18.887Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/purple-red-shoes/index.html",
-    "sha256": "aef925c4329774e3408de719772a52d5d6fa45eca9da068e8fe10984127e6e67"
+    "sha256": "c33515bbb7b81804ce3fddf3401644f180198a33115d135cb0db07325b43a3e6"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "1387bd38b465579a3222f791377ee42e0eb8166b4072b194b15b6d701777ca9e",
+      "sha256": "3ab1b5b4c8d742556b44489302bc6c9ee3c9afe40319121298a4e94f5aca334a",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 368,
+        "ms": 384,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 108,
+        "ms": 176,
         "element": "img"
       },
       "tapTargets": [],

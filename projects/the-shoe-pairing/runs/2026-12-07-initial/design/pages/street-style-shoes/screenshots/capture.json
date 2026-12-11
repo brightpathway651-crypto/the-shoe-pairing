@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/street-style-shoes/",
-  "capturedAt": "2026-12-11T06:56:36.865Z",
+  "capturedAt": "2026-12-11T17:36:40.006Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/street-style-shoes/index.html",
-    "sha256": "77b3648fb88337472983b31cad576ecb17438a756afe38547bf9bf2a8b1ea211"
+    "sha256": "5be348cc1a2548f5a3db1f14bb3c35431fbad3d20f7969e06b47070dfef90cd4"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "756af08482e031bb16e5687d3efb75a11efa4565939bb3cdfe679366f1a978d0",
+      "sha256": "d1afcea4116a56ae0435dec56a5a5a3d00f6a8b98cc85319a4e52ff0c9c85289",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 76,
+        "ms": 168,
         "element": "img"
       },
       "tapTargets": [],

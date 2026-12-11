@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/hotel-style-slippers/",
-  "capturedAt": "2026-12-11T08:42:41.876Z",
+  "capturedAt": "2026-12-11T17:40:10.898Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/hotel-style-slippers/index.html",
-    "sha256": "aafdc096dc72db9044bf16908cf0ebedd0bccd34d6730d5e1f0a41d65f22c015"
+    "sha256": "e68a4fac57a943f68c4e6a4d8d4f46a1dc47806fa31cf85dd6e0203e2f7d261f"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "b50b89108185a24059c59c5bf4d501c60fb0bfdc3b1807a77ec65fbb60a38b32",
+      "sha256": "7f9ba74ae313c9b3cb8f851d61f13a5deb0821867d84d08b27090353dd3bf3d0",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 276,
+        "ms": 324,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 96,
+        "ms": 88,
         "element": "img"
       },
       "tapTargets": [],

@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/minimalist-chic-shoes/",
-  "capturedAt": "2026-12-11T06:53:55.483Z",
+  "capturedAt": "2026-12-11T17:35:59.885Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/minimalist-chic-shoes/index.html",
-    "sha256": "3461de7b9ef1b3a72bebb7221adffbd9ef56303e7fd314ab840f08c39ec644e4"
+    "sha256": "05c9bd5d3511c32866304773a413dde0f40f9f2564f93b232323833383644b45"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "af27729644cef11d761eeaf881886f5dae2a2b3c6a352849059ac6564ebeaf8b",
+      "sha256": "a8813c3732fade5d90e1d273e1bcab2bceca21bc2c4dce253fa79a5e2efdfc1d",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 236,
+        "ms": 1012,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 80,
+        "ms": 280,
         "element": "img"
       },
       "tapTargets": [],

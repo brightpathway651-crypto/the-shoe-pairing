@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/feather-heels/",
-  "capturedAt": "2026-12-11T08:42:48.432Z",
+  "capturedAt": "2026-12-11T17:39:34.964Z",
   "browser": {
-    "name": "chrome-shim.sh",
+    "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/feather-heels/index.html",
-    "sha256": "c2d6d97c9593b58df223860efc217462131d1d6aa58bafff1a7626d9c69687af"
+    "sha256": "15849584e81c0c8f5fb65b4f16d0adadbc93e9ba8d3c6edde22daa9a8dffec12"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "96ea1c9216b6353ac910959a659b061cd477fb35bb4ea9bf41e13c8a8bb7d9b8",
+      "sha256": "2b7acc2366b9fff85423bf49efbd1a79ef197b507f9d8741a9beb84a484170af",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 264,
+        "ms": 252,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 88,
+        "ms": 104,
         "element": "img"
       },
       "tapTargets": [],

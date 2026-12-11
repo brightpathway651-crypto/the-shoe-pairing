@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/",
-  "capturedAt": "2026-12-11T06:52:37.553Z",
+  "capturedAt": "2026-12-11T17:35:54.817Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/index.html",
-    "sha256": "06aae3d99181ce83e85d79ac8e9c4b627b4bdebbfacbe93c68603a7c4267c2a0"
+    "sha256": "022c894e41f3648e96f8e0bd2d45d46507f2097d5fb670f4a40fe0aecddbdbf3"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "65e593123d6de11785facdd27c41592360cffcff3cd383e87038b70a4aa321f0",
+      "sha256": "3771e6cbee3ab1cdcec8c746dfabdbe537c0fa762699527c84551710b3ba506d",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 236,
+        "ms": 816,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 112,
+        "ms": 408,
         "element": "img"
       },
       "tapTargets": [],

@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/plaid-tartan-shoes/",
-  "capturedAt": "2026-12-11T08:42:26.912Z",
+  "capturedAt": "2026-12-11T17:38:59.061Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/plaid-tartan-shoes/index.html",
-    "sha256": "3eed729d14e8d9df53a14fa0c714e6f7fd90c358a4cd9be5df4c10cb2f9399c8"
+    "sha256": "8b7d67b53fe12c283e3850c3c32ddafac0917c4ea77f4f50b9ee90d35888b74b"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "2ad9807f2898dab30fc6d6bf74bd22ca022e2f4f6b778d87c18168fa5daafcfc",
+      "sha256": "7f3e1253f1b8e78eda79543d0506de08ff2fbc5f430b171b4e4c40d43623f367",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 500,
+        "ms": 328,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 180,
+        "ms": 108,
         "element": "img"
       },
       "tapTargets": [],

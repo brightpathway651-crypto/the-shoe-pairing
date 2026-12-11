@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/gorpcore-shoes/",
-  "capturedAt": "2026-12-11T08:43:23.102Z",
+  "capturedAt": "2026-12-11T17:38:22.885Z",
   "browser": {
-    "name": "chrome-shim.sh",
+    "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/gorpcore-shoes/index.html",
-    "sha256": "53d3944e434598891fbeb9e4012f3b3fad7d1fdaf2d1959c17f0abb3869d14e3"
+    "sha256": "3c3c65bc20564f863f39ee537910437ea9134719c7597f7739d27b0410497b60"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "466eb457325e705f980b6466d527520c7dec0fcd27f876ac3d43c7ea2c1f5e40",
+      "sha256": "1d86651180fc888d9c01cd39543ada7695e5f9c3f3f860a36d226b0c3c0d3af5",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 272,
+        "ms": 200,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 68,
+        "ms": 96,
         "element": "img"
       },
       "tapTargets": [],
