@@ -1,0 +1,103 @@
+Fresh sk-check run, Dec 11, 2026 (node scripts/sk-check.mjs the-shoe-pairing, report mode, after header-nav fix commit 601ab74; logs projects/the-shoe-pairing/runs/2026-12-07-initial/test-logs/sk/).
+Mode report (sk-config.json mode=report, decision D-012): findings are recorded, not enforced, until release; release always enforces.
+OVERLAP: 113 errors (98 OVERLAP-PAIR + 15 OVERLAP-REPEAT), 3 warnings — up from 33 errors in the Dec 9 logs, because the Dec 10-11 batch added 7 Predicts articles sharing template phrasing. Worst pair: purple-red-shoes <-> plaid-tartan-shoes, 452 shared six-word runs (duplicated template passages across the batch articles).
+Per-page OVERLAP-PAIR shared-run counts (page -> {other page: runs}):
+ boots-outfit-ideas: {"elegant-heels": 3, "everyday-shoes": 8, "fall-outfits-and-shoe-trends": 4, "feather-heels": 3, "gorpcore-shoes": 8, "heels-for-every-occasion": 22, "hotel-style-slippers": 1, "kitten-heels-with-tights": 5, "minimalist-chic-shoes": 11, "plaid-tartan-shoes": 10, "purple-red-shoes": 9, "street-style-shoes": 4, "zebra-print-flats": 4}
+ elegant-heels: {"everyday-shoes": 14, "feather-heels": 5, "gorpcore-shoes": 7, "heels-for-every-occasion": 17, "hotel-style-slippers": 5, "kitten-heels-with-tights": 4, "minimalist-chic-shoes": 13, "plaid-tartan-shoes": 8, "purple-red-shoes": 8, "street-style-shoes": 18, "zebra-print-flats": 3}
+ everyday-shoes: {"feather-heels": 26, "gorpcore-shoes": 49, "heels-for-every-occasion": 5, "hotel-style-slippers": 22, "kitten-heels-with-tights": 20, "minimalist-chic-shoes": 267, "plaid-tartan-shoes": 42, "purple-red-shoes": 74, "street-style-shoes": 23, "zebra-print-flats": 23}
+ fall-outfits-and-shoe-trends: {"heels-for-every-occasion": 1, "minimalist-chic-shoes": 2, "plaid-tartan-shoes": 2, "purple-red-shoes": 2, "street-style-shoes": 1, "zebra-print-flats": 2}
+ feather-heels: {"hotel-style-slippers": 42}
+ gorpcore-shoes: {"feather-heels": 99, "hotel-style-slippers": 41, "plaid-tartan-shoes": 147}
+ heels-for-every-occasion: {"feather-heels": 14, "gorpcore-shoes": 4, "hotel-style-slippers": 2, "kitten-heels-with-tights": 3, "minimalist-chic-shoes": 9, "plaid-tartan-shoes": 4, "purple-red-shoes": 10, "street-style-shoes": 11, "zebra-print-flats": 3}
+ home: {"boots-outfit-ideas": 2, "elegant-heels": 2, "everyday-shoes": 3, "feather-heels": 7, "gorpcore-shoes": 6, "heels-for-every-occasion": 3, "hotel-style-slippers": 6, "kitten-heels-with-tights": 8, "minimalist-chic-shoes": 7, "plaid-tartan-shoes": 3, "purple-red-shoes": 4, "street-style-shoes": 4, "zebra-print-flats": 5}
+ kitten-heels-with-tights: {"feather-heels": 63, "gorpcore-shoes": 40, "hotel-style-slippers": 22, "plaid-tartan-shoes": 42, "zebra-print-flats": 42}
+ minimalist-chic-shoes: {"feather-heels": 38, "gorpcore-shoes": 65, "hotel-style-slippers": 22, "kitten-heels-with-tights": 32, "plaid-tartan-shoes": 99, "purple-red-shoes": 210, "street-style-shoes": 12, "zebra-print-flats": 29}
+ plaid-tartan-shoes: {"feather-heels": 102, "hotel-style-slippers": 43}
+ purple-red-shoes: {"feather-heels": 143, "gorpcore-shoes": 271, "hotel-style-slippers": 49, "kitten-heels-with-tights": 103, "plaid-tartan-shoes": 452, "zebra-print-flats": 211}
+ street-style-shoes: {"feather-heels": 10, "gorpcore-shoes": 10, "hotel-style-slippers": 6, "kitten-heels-with-tights": 7, "plaid-tartan-shoes": 20, "purple-red-shoes": 19, "zebra-print-flats": 7}
+ zebra-print-flats: {"feather-heels": 94, "gorpcore-shoes": 137, "hotel-style-slippers": 33, "plaid-tartan-shoes": 128}
+OVERLAP-REPEAT self-repeat findings per page (finding count, not run count):
+ boots-outfit-ideas: 1
+ elegant-heels: 1
+ everyday-shoes: 1
+ fall-outfits-and-shoe-trends: 1
+ feather-heels: 1
+ gorpcore-shoes: 1
+ heels-for-every-occasion: 1
+ home: 1
+ hotel-style-slippers: 1
+ kitten-heels-with-tights: 1
+ minimalist-chic-shoes: 1
+ plaid-tartan-shoes: 1
+ purple-red-shoes: 1
+ street-style-shoes: 1
+ zebra-print-flats: 1
+LINKGRAPH: 4 errors, 4 warnings.
+  [error] LINKGRAPH boots-outfit-ideas.md: anchor '25+ boots outfit ideas for women' used 5x (max 2)
+  [error] LINKGRAPH elegant-heels.md: anchor '25 elegant heels & classy shoes for every occasion' used 6x (max 2)
+  [error] LINKGRAPH minimalist-chic-shoes.md: anchor '25 minimalist chic shoes' used 4x (max 2)
+  [error] LINKGRAPH purple-red-shoes.md: anchor '25 purple & red shoe outfits to wear in 2027' used 3x (max 2)
+  [warning] LINKGRAPH boots-outfit-ideas.md: anchor '25+ boots outfit ideas for women' is 83% of 6 inbound links
+  [warning] LINKGRAPH elegant-heels.md: anchor '25 elegant heels & classy shoes for every occasion' is 85% of 7 inbound links
+  [warning] LINKGRAPH everyday-shoes.md: anchor '25 everyday shoes' is 50% of 4 inbound links
+  [warning] LINKGRAPH minimalist-chic-shoes.md: anchor '25 minimalist chic shoes' is 57% of 7 inbound links
+VOICE_LINT: 0 errors, 4 warnings.
+  [warning] VOICE-BANNED boots-outfit-ideas.md: 'elevates' (banned): Filler verbs and certainty-inflaters; fine only as a literal, precise action (banned-words.md note).
+  [warning] VOICE-BANNED gorpcore-shoes.md: 'streamlined' (banned): Filler verbs and certainty-inflaters; fine only as a literal, precise action (banned-words.md note).
+  [warning] VOICE-HEDGE-WORD heels-for-every-occasion.md: 'tend to' (hedge): Hedges cede authority; state the verified fact or attribute it to a named source. Keep the hedge only if removing it would assert something unverified (banned-words.md guardrail).
+  [warning] VOICE-BANNED street-style-shoes.md: 'streamlined' (banned): Filler verbs and certainty-inflaters; fine only as a literal, precise action (banned-words.md note).
+VOLATILE_FACTS: 0 errors, 8 warnings.
+  [warning] FACT-VAGUE-QUANTIFIER boots-outfit-ideas.md: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+  [warning] FACT-VAGUE-QUANTIFIER elegant-heels.md: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+  [warning] FACT-VAGUE-QUANTIFIER fall-outfits-and-shoe-trends.md: '25+ Women' is vaguer than an exact figure; state the owner's value or link to it
+  [info] FACT-VOLATILE-NONOWNER feather-heels.md: price '$40,' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER feather-heels.md: price '$40' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER feather-heels.md: price '$40' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER feather-heels.md: price '$40' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER feather-heels.md: price '$40' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER feather-heels.md: statistic '35%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER feather-heels.md: statistic '45%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER feather-heels.md: statistic '35%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER feather-heels.md: statistic '45%' found; no owner page declared for statistic
+  [warning] FACT-VAGUE-QUANTIFIER gorpcore-shoes.md: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+  [info] FACT-VOLATILE-NONOWNER gorpcore-shoes.md: price '$50' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER gorpcore-shoes.md: price '$50' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER gorpcore-shoes.md: statistic '35%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER gorpcore-shoes.md: statistic '115%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER gorpcore-shoes.md: statistic '35%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER gorpcore-shoes.md: statistic '115%' found; no owner page declared for statistic
+  [warning] FACT-VAGUE-QUANTIFIER home.md: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+  [warning] FACT-VAGUE-QUANTIFIER home.md: '25+ Women' is vaguer than an exact figure; state the owner's value or link to it
+  [info] FACT-VOLATILE-NONOWNER home.md: price '$40.' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER hotel-style-slippers.md: price '$30' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER hotel-style-slippers.md: price '$30' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER hotel-style-slippers.md: statistic '105%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER hotel-style-slippers.md: statistic '340%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER hotel-style-slippers.md: statistic '340%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER hotel-style-slippers.md: statistic '340%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER kitten-heels-with-tights.md: price '$50' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER kitten-heels-with-tights.md: price '$50' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER kitten-heels-with-tights.md: statistic '50%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER kitten-heels-with-tights.md: statistic '125%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER kitten-heels-with-tights.md: statistic '80%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER kitten-heels-with-tights.md: statistic '50%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER kitten-heels-with-tights.md: statistic '125%' found; no owner page declared for statistic
+  [warning] FACT-VAGUE-QUANTIFIER plaid-tartan-shoes.md: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+  [info] FACT-VOLATILE-NONOWNER plaid-tartan-shoes.md: price '$50' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER plaid-tartan-shoes.md: price '$50' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER plaid-tartan-shoes.md: statistic '50%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER plaid-tartan-shoes.md: statistic '40%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER purple-red-shoes.md: price '$50' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER purple-red-shoes.md: price '$50' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER purple-red-shoes.md: statistic '245%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER purple-red-shoes.md: statistic '50%' found; no owner page declared for statistic
+  [warning] FACT-VAGUE-QUANTIFIER street-style-shoes.md: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+  [info] FACT-VOLATILE-NONOWNER zebra-print-flats.md: price '$50' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER zebra-print-flats.md: price '$50' found; no owner page declared for price
+  [info] FACT-VOLATILE-NONOWNER zebra-print-flats.md: statistic '981%' found; no owner page declared for statistic
+  [info] FACT-VOLATILE-NONOWNER zebra-print-flats.md: statistic '981%' found; no owner page declared for statistic
+META_LINT: 3 errors, 20 warnings.
+  [error] META gorpcore-shoes.md: description 185 > 160
+  [error] META feather-heels.md: description 165 > 160
+  [error] META hotel-style-slippers.md: description 187 > 160
+CONTENT LINT (separate script, node scripts/lint-content.mjs the-shoe-pairing, Dec 11, 2026): 0 errors, 0 warnings.
