@@ -1,10 +1,11 @@
-Home Phase 5 technical checks — measured from the built site (Dec 9, 2026)
+Home Phase 5 technical checks — measured from the built site (Dec 11, 2026)
 ============================================================================
-Method: read dist/the-shoe-pairing/index.html (built from commit 6821639; verified
-byte-identical to the live homepage HTML, sha256
-55a0a9dd113772ebae62f4e72af86dc3e4ac77f337d0a704008594a96c034d4f, 13419 bytes),
+Method: read dist/the-shoe-pairing/index.html (draft build Dec 11 06:47 UTC;
+verified byte-identical to the live homepage HTML, sha256
+06aae3d99181ce83e85d79ac8e9c4b627b4bdebbfacbe93c68603a7c4267c2a0, 13934 bytes),
 dist/the-shoe-pairing/sitemap.xml, dist/the-shoe-pairing/robots.txt, and
-src/components/SeoHead.astro. No browser render was available on this VM.
+src/components/SeoHead.astro. Browser render: framework-captured screenshots
+exist (Dec 11, file+intercept transport, E-831).
 
 Crawl / index
 - canonical: https://the-shoe-pairing-site.pages.dev/
@@ -15,30 +16,24 @@ Crawl / index
 - robots.txt: "User-agent: * / Allow: /"
 
 Routing / links
-- All 7 guide links present on the home page: /blog/boots-outfit-ideas/,
+- All 14 guide links present on the home page: /blog/boots-outfit-ideas/,
   /blog/elegant-heels/, /blog/everyday-shoes/, /blog/fall-outfits-and-shoe-trends/,
   /blog/heels-for-every-occasion/, /blog/minimalist-chic-shoes/,
-  /blog/street-style-shoes/ (all trailing-slash clean URLs, matching the site tree).
-- No redirects needed: home route is "/".
+  /blog/street-style-shoes/, /blog/purple-red-shoes/,
+  /blog/kitten-heels-with-tights/, /blog/zebra-print-flats/,
+  /blog/gorpcore-shoes/, /blog/plaid-tartan-shoes/, /blog/feather-heels/,
+  /blog/hotel-style-slippers/ — clean trailing-slash URLs, no redirects needed.
 
 Structured data
-- No page-level structuredData in home.md frontmatter.
-- Engine emits one JSON-LD block (Organization, @id .../#organization, name "The Shoe
-  Pairing", url https://the-shoe-pairing-site.pages.dev) from
-  src/components/SeoHead.astro line 23 (built from site.name/origin). The block parses
-  as valid JSON (verified with python json).
-- No FAQPage (no faq section on the hub), no Article markup on the hub.
+- One Organization JSON-LD block (@type Organization, name "The Shoe Pairing",
+  url https://the-shoe-pairing-site.pages.dev) from src/components/SeoHead.astro;
+  parses as valid JSON. No FAQPage (no faq section on the hub) and no Article
+  markup on the hub.
 
-Headings / images
-- Exactly 1 <h1> ("The Shoe Pairing").
-- Hero image: /images/minimalist-chic-shoes-hero-960.webp, width 960 height 1707,
-  alt "Beige minimalist chic shoes flat lay", fetchpriority high.
-- Co-locate markers verified in the built HTML: each of the 7 guide items keeps its
-  link and one-line description in a single <li>; the 4 picking rules are one <ul>
-  block; the intro's first sentence repeats the hero line, so hero lead and intro
-  panel read as one promise.
-
-NOT measured here (no browser render on this VM)
-- Horizontal overflow, responsive rendering, keyboard focus, axe results, tap targets,
-  CLS/LCP. These come only from framework-captured screenshots, which are skipped by
-  owner decision D-013 (see E-021).
+Render (framework capture, E-831)
+- H1 count at DOM level: 1 ("The right shoes for every outfit.")
+- Horizontal overflow: 0 px desktop (1440), 0 px mobile (390)
+- CLS 0 both viewports; LCP img 236 ms desktop / 112 ms mobile
+- axe violations 0, a11y violations 0, keyboard 40 stops / 0 violations
+- axe incomplete: color-contrast, 3 nodes (manual WCAG review still required)
+- Hero image: 960x1707, alt "Beige minimalist chic shoes flat lay", fetchpriority high
