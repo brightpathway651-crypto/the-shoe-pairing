@@ -62,3 +62,7 @@ Information gain over the measured niche: the draft's 25-idea depth sits above t
 
 ## Dimensional-blindness check
 N/A — this page has no operating-system, device/OEM, or product-version dimension: it is a women's shoe/outfit guide, not software or hardware. The one real dimension is region: the market is the United States (Pinterest Trends region United States per the course keyword method [E-116]), and the guide is written in English for that market. No other dimensional split applies, so no further check was run.
+
+## Re-review (Dec 11, 2026)
+
+Re-checked Dec 11, 2026 against the current content file: 2812 body words and 27 H2s re-measured (whitespace-split body after the frontmatter) — identical to the Dec 9 figures quoted here, so no count changed; the frontmatter-only navOrder change did not touch the body. Exact query "boots outfit ideas women" matches the frontmatter canonicalQuery, and the capsule finding (not present in this draft) matches the H2 list. The Dec 9 SERP observations, competitor idea counts and community-language phrases were not re-run Dec 11 and stand as Dec 9 observations [E-107] [E-108] [E-101] [E-116]. No correction to this receipt was needed.
