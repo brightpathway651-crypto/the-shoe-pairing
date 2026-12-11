@@ -1,0 +1,98 @@
+---
+phase: 3
+scope: page
+status: complete
+date: 2026-12-11
+page: "/blog/purple-red-shoes/"
+---
+# Phase 3 Exit — Content Brief
+
+## Research reopened
+Phase 2 for this page was re-read in full on Dec 11, 2026, together with the Pinterest Predicts 2027 article plan. No new SERP was run in Phase 3. The brief maps the existing imported draft only; no content was retyped or rewritten. [E-838]
+
+## Search task and table stakes
+What the page must help the visitor decide: which purple or red shoe goes with which outfit — pick from 25 complete purple-and-red shoe outfits for work, parties, evenings and cold weather, then narrow to the five pairs worth owning. [E-832]
+
+Table stakes from Phase 2, mapped to the imported draft:
+
+- Numbered outfit list (25 ideas) — present. [E-832]
+- One shoe + one complete outfit per item, garment named — present in every item heading. [E-832]
+- Capsule summary — PRESENT: "The 5-Pair Purple & Red Capsule" (122 words), five pairs to buy first plus links to two other guides. [E-832]
+- One designed per-item image under every H2 — planned on the per-item collage pattern: 25 item images plus pin B and pin C, 27 {{image:}} tokens, all registered in the images manifest. [E-834]
+- 3-pin pack per article, one board per article — pack recorded, all HELD (not published; hero image NOT linked to a live pin). [E-835]
+- Distinct URL per pin per day; no heavy link repetition — publishing rule, not a content change. [E-838]
+- Number + power word in pin titles — pins A and B carry the count (25); pin C carries the count (5). [E-835]
+- SHOP THE LOOK item list at the end of every post — ABSENT: no SHOP THE LOOK section and no shopping links exist in the file; prices and links remain pending (no affiliate programme yet), deliberately carried, not dropped. [E-838] [E-832]
+
+## Heading and evidence map
+H1 (frontmatter title, read from the content file, not invented): "25 Purple & Red Shoe Outfits to Wear in 2027" (the frontmatter hero renders the H1)
+
+Ordered H2s as written in the imported draft (read from src/content/pages/the-shoe-pairing/en/purple-red-shoes.md):
+
+Numbered items (25):
+
+1. 1. Purple Block Heels + Red Midi Dress
+2. 2. Red Sneakers + Purple Wide-Leg Trousers
+3. 3. Purple Ballet Flats + Red A-Line Skirt
+4. 4. Red Pointed-Toe Pumps + Purple Satin Dress
+5. 5. Purple Suede Boots + Red Knit Dress
+6. 6. Red Loafers + Purple Tailored Suit
+7. 7. Purple Kitten Heels + Red Slip Dress
+8. 8. Red Ballet Flats + Purple Floral Dress
+9. 9. Purple Platform Sneakers + Red Denim Jeans
+10. 10. Red Ankle Boots + Purple Midi Skirt
+11. 11. Purple Slingback Heels + Red Blazer Outfit
+12. 12. Red Mary Jane Flats + Purple Pleated Skirt
+13. 13. Purple Stiletto Heels + Red Evening Gown
+14. 14. Red Chunky Sneakers + Purple Athleisure Set
+15. 15. Purple Loafers + Red Corduroy Trousers
+16. 16. Red Mules + Purple Satin Midi Skirt
+17. 17. Purple Wedge Sandals + Red Sundress
+18. 18. Red Knee-High Boots + Purple Sweater Dress
+19. 19. Purple Pointed-Toe Flats + Red Tweed Jacket Outfit
+20. 20. Red Slingback Kitten Heels + Purple Wrap Dress
+21. 21. Purple Over-the-Knee Boots + Red Mini Dress
+22. 22. Red Espadrille Flats + Purple Linen Trousers
+23. 23. Purple Ankle-Strap Heels + Red Cocktail Dress
+24. 24. Red Block-Heel Sandals + Purple Maxi Dress
+25. 25. Purple & Red Shoes Under $50 + Simple Black Outfit
+
+Mapping for the numbered-item block: format — per-item outfit block (designed collage image + pairing paragraph); evidence — the plan file's 25-item listicle format rule [E-838] and the measured article file [E-832]; required action — keep as imported, no rewrite.
+
+Other H2s:
+
+- "The 5-Pair Purple & Red Capsule" — format: prose — five-pair capsule list plus links to two other guides; action: keep as imported, no rewrite.
+- "Frequently Asked Questions" — format: faq — question + answer pairs, keep each pair together; action: keep as imported, no rewrite. Questions (5):
+- "Do purple and red really go together?"
+- "What shade of purple works best with red?"
+- "Can I wear purple and red shoes to work?"
+- "Which is the easiest purple-red pairing to start with?"
+- "How do I keep purple suede shoes clean?"
+- "The Takeaway" — format: statement — closing summary, keep as imported; action: keep as imported, no rewrite.
+
+## Depth target copied from Phase 2
+Section-count band: N/A — no competitor band was measured in this run, so no band is claimed rather than estimated; the 25-item depth follows the plan file's format rule (25-item listicle, matching the existing 7 articles). [E-838] Reader-need sanity check: the guide's 25 items match the site's established listicle depth (the original 7 articles are also 25-item guides), and each item carries one designed image. Our imported draft: 3161 body words and 28 H2s, counted directly from the content file Dec 11, 2026. [E-832]
+
+Per-section targets (measured Dec 11, 2026 from the content file): intro before the first H2, 71 words; each numbered item averages 95.9 words (2398 words across 25 items, range 91–107); capsule 122 words; FAQ 260 words; takeaway 69 words. Reconciled sum: intro 71 + numbered items 2398 + capsule 122 + FAQ 260 + takeaway 69 + 28 H2-line words (241) = 3161 body words across 28 H2s. [E-832]
+
+## Macro/micro budget and handoffs
+Macro (the numbered-items block): 75.9% of body words (2398 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 522 words. The remaining 241 words are the 28 H2 heading lines; the 27 {{image:}} tokens are already counted inside the per-section word counts. Handoffs: the capsule section hands off to two other site guides (/blog/elegant-heels/, /blog/minimalist-chic-shoes/); the pin pack hands off to Pinterest (3 pins per article, all HELD), not to a site page. [E-832] [E-835]
+
+## Co-locate markers
+Keep in one semantic block — the designer must not split these: each numbered H2 + its designed collage image + its pairing paragraph; each FAQ question + its answer; the capsule heading + its pair list + its two guide links. [E-832]
+
+## Reconciliation
+Every Phase 2 need and gap, allocated or omitted with reason:
+
+- Numbered list — present in the draft. [E-832]
+- Per-item shoe + outfit pairing — present in the draft. [E-832]
+- Capsule summary — present in the draft. [E-832]
+- Per-item designed image — present as 27 {{image:}} tokens, all registered in the manifest. [E-834]
+- 3-pin pack — recorded and HELD (not published). [E-835]
+- Distinct-URL discipline — publishing rule, allocated to publishing, not a content change. [E-838]
+- Number + power-word titles — present (title and pins A/B carry the count 25; pin C carries 5). [E-835]
+- SHOP THE LOOK — absent from the draft; prices and links remain pending (no affiliate programme joined yet), so no verified prices exist to publish. [E-838] [E-832]
+- Per-query SERP gap — not closed in this run; the coordinator decides whether to fill it later.
+- US Trends validation — not closed in this run; the keyword is flagged NOT yet Trends-verified in the pin-pack file. [E-838] [E-835]
+- Search-volume verification — omitted, reason: Pinterest publishes no exact search volume. [E-838]
+- Test-lab framing ("I tried 30+ pairs") — omitted, reason: the imported draft was written without wear-testing. [E-832]

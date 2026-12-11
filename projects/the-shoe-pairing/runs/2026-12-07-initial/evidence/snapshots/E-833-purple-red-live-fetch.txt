@@ -1,0 +1,8 @@
+Live fetch of the purple-red-shoes article page
+URL: https://the-shoe-pairing-site.pages.dev/blog/purple-red-shoes/
+HTTP status: 200
+Response size: 46,411 bytes
+Fetched: Dec 11, 2026 ~08:43 UTC
+Tool: curl
+Market: US
+Note: staging-time re-check on Dec 11, 2026 (~16:19 UTC) also returned HTTP 200 with 46,411 bytes.

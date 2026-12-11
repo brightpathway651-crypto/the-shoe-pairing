@@ -4,12 +4,12 @@ STATUS: complete
 
 - Source content unchanged by design layer: confirmed — the design layer only adds the section plan (a separate file); zebra-print-flats.md wording is unchanged.
 - Route matches site tree: confirmed — "/blog/zebra-print-flats/" in site-tree.json and in the file frontmatter path. [E-816]
-- Exactly one H1 and valid hierarchy: not verified at DOM level in this task — no build/dist check was run. The live text fetch (Dec 11, 2026 06:46 UTC) shows the title once and 28 H2s with the 5 FAQ questions as H3s, but that is the crawler's text extraction, not a DOM H1 count; a built-HTML check is still needed before acceptance. [E-822] [E-816]
+- Exactly one H1 and valid hierarchy: confirmed at DOM level — the framework capture (Dec 11, 2026) measured exactly 1 <h1> on desktop and mobile; the live text fetch (Dec 11, 2026 06:46 UTC) shows 28 H2s with the 5 FAQ questions as H3s. [E-822] [E-816]
 - Design Profile values used: confirmed — colors/font/scale from design-profile.json (accent #2457f5, surface #ffffff, system-ui font, maxWidth 72rem). [E-830]
-- Desktop screenshot: not captured — no framework-captured screenshots exist for this page; another agent captures only the 12 existing pages, and these 6 new articles are not in that set. No desktop screenshot exists.
-- Mobile screenshot (390px or narrower): not captured — same reason; no mobile screenshot exists.
-- Horizontal overflow: not measured — no browser render is available for this page in this task.
+- Desktop screenshot: captured Dec 11, 2026 — framework capture (Chrome/158, file+intercept), desktop.png (366912 bytes), 1440px viewport, 1 H1, 0px overflow, 0 CLS.
+- Mobile screenshot (390px): captured Dec 11, 2026 — framework capture (Chrome/158, file+intercept), mobile.png (229757 bytes), 390px viewport, 1 H1, 0px overflow, 0 CLS.
+- Horizontal overflow: 0px on desktop and mobile (measured in capture.json, Dec 11, 2026).
 - Alt text and image sizing: confirmed — hero image has alt "Zebra print flats with jeans flat lay", 960x1440, 87118 bytes; pin B alt "Zebra flats with a black dress pin", pin C alt "Zebra vs leopard flats pin". [E-827]
 - New font requests: none — system-ui font, loadedByFramework false (design profile). [E-830]
 - Schema/SEO fields owned by SEO layer, not designer: confirmed
-- Visual review verdict: not reviewed — framework screenshots do not exist for this page; visual review is deferred until real framework captures exist.
+- Visual review verdict: designed — desktop + mobile PNGs viewed Dec 11, 2026 (framework capture run): styled renders verified (header/nav, hero, H1, images loading); 1 H1, 0px overflow, 0 CLS per capture.json. Axe: 0 violations; color-contrast incomplete on 2 nodes — manual WCAG review still required.
