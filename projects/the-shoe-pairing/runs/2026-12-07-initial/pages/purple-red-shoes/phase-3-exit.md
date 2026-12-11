@@ -96,3 +96,6 @@ Every Phase 2 need and gap, allocated or omitted with reason:
 - US Trends validation — not closed in this run; the keyword is flagged NOT yet Trends-verified in the pin-pack file. [E-838] [E-835]
 - Search-volume verification — omitted, reason: Pinterest publishes no exact search volume. [E-838]
 - Test-lab framing ("I tried 30+ pairs") — omitted, reason: the imported draft was written without wear-testing. [E-832]
+
+## Re-review (Dec 11, 2026)
+Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 100): the ordered H2 list was re-read against the content file and matches all 28 H2s; per-section figures re-measured — intro 71, numbered items 2,398 across 25 items (average 95.9, range 91-107), capsule 122, FAQ 260, takeaway 69, 28 H2-line words 241, reconciled total 3,161 body words; macro 75.9% (2,398 words), micro 522 words; capsule handoff to /blog/elegant-heels/ and /blog/minimalist-chic-shoes/ verified in the file; pin pack (3 pins, board "Purple & Red Shoes") still HELD, hero NOT linked. [E-832] [E-834] [E-835] No correction to the Phase 3 text was needed.
