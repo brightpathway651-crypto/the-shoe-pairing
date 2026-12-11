@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/capture-screenshots.mjs",
+  "transport": "file+intercept",
+  "site": "the-shoe-pairing",
+  "route": "/blog/gorpcore-shoes/",
+  "capturedAt": "2026-12-11T08:43:23.102Z",
+  "browser": {
+    "name": "chrome-shim.sh",
+    "version": "Chrome/158.0.8127.123"
+  },
+  "build": {
+    "file": "dist/the-shoe-pairing/blog/gorpcore-shoes/index.html",
+    "sha256": "53d3944e434598891fbeb9e4012f3b3fad7d1fdaf2d1959c17f0abb3869d14e3"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "file": "desktop.png",
+      "sha256": "466eb457325e705f980b6466d527520c7dec0fcd27f876ac3d43c7ea2c1f5e40",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "25 Gorpcore Shoes to Wear Beyond the Trail in 2027",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 272,
+        "element": "img"
+      },
+      "tapTargets": [],
+      "emptyGrid": []
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "file": "mobile.png",
+      "sha256": "438649634040412a391fdd05b66dfb1f9a3b8334e84c84d4c591b5f9e1c6c3e2",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "25 Gorpcore Shoes to Wear Beyond the Trail in 2027",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 68,
+        "element": "img"
+      },
+      "tapTargets": [],
+      "emptyGrid": []
+    }
+  },
+  "checks": {
+    "a11y": {
+      "violations": [],
+      "unverifiedContrast": 2
+    },
+    "axe": {
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "blockImpacts": [
+        "serious",
+        "critical"
+      ]
+    },
+    "keyboard": {
+      "stops": 40,
+      "violations": []
+    },
+    "locales": [],
+    "primaryAction": null,
+    "note": "Automated floor only; manual WCAG review remains required."
+  },
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md. File mode: root-relative asset requests (/_astro/*, /images/*, /fonts/*, /tools/*) were intercepted via the CDP Fetch domain and served from dist/the-shoe-pairing with the correct MIME type; the page HTML was not modified."
+}

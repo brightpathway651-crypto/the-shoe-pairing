@@ -60,6 +60,856 @@
       "path": "src/content/pages/the-shoe-pairing/en/disclaimer.md",
       "evidence": "E-001",
       "reason": "Utility page written Dec 9, 2026 during the compliance update, before its Phase 4 acceptance; content audited in Phase 4."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/boots-outfit-ideas/phase-2-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/boots-outfit-ideas/phase-3-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/boots-outfit-ideas/phase-4-exit.md",
+      "evidence": "E-017",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/boots-outfit-ideas/phase-5-exit.md",
+      "evidence": "E-500",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/boots-outfit-ideas/section-plan.json",
+      "evidence": "E-500",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/boots-outfit-ideas/anatomy.md",
+      "evidence": "E-500",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/boots-outfit-ideas/design-exit.md",
+      "evidence": "E-500",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/boots-outfit-ideas/screenshots/capture.json",
+      "evidence": "E-500",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/boots-outfit-ideas/screenshots/desktop.png",
+      "evidence": "E-500",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/boots-outfit-ideas/screenshots/mobile.png",
+      "evidence": "E-500",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/elegant-heels/phase-2-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/elegant-heels/phase-3-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/elegant-heels/phase-4-exit.md",
+      "evidence": "E-017",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/elegant-heels/phase-5-exit.md",
+      "evidence": "E-501",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/elegant-heels/section-plan.json",
+      "evidence": "E-501",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/elegant-heels/anatomy.md",
+      "evidence": "E-501",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/elegant-heels/design-exit.md",
+      "evidence": "E-501",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/elegant-heels/screenshots/capture.json",
+      "evidence": "E-501",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/elegant-heels/screenshots/desktop.png",
+      "evidence": "E-501",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/elegant-heels/screenshots/mobile.png",
+      "evidence": "E-501",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/everyday-shoes/phase-2-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/everyday-shoes/phase-3-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/everyday-shoes/phase-4-exit.md",
+      "evidence": "E-017",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/everyday-shoes/phase-5-exit.md",
+      "evidence": "E-502",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/everyday-shoes/section-plan.json",
+      "evidence": "E-502",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/everyday-shoes/anatomy.md",
+      "evidence": "E-502",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/everyday-shoes/design-exit.md",
+      "evidence": "E-502",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/everyday-shoes/screenshots/capture.json",
+      "evidence": "E-502",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/everyday-shoes/screenshots/desktop.png",
+      "evidence": "E-502",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/everyday-shoes/screenshots/mobile.png",
+      "evidence": "E-502",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/fall-outfits-and-shoe-trends/phase-2-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/fall-outfits-and-shoe-trends/phase-3-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/fall-outfits-and-shoe-trends/phase-4-exit.md",
+      "evidence": "E-017",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/fall-outfits-and-shoe-trends/phase-5-exit.md",
+      "evidence": "E-503",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/fall-outfits-and-shoe-trends/section-plan.json",
+      "evidence": "E-503",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/fall-outfits-and-shoe-trends/anatomy.md",
+      "evidence": "E-503",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/fall-outfits-and-shoe-trends/design-exit.md",
+      "evidence": "E-503",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/fall-outfits-and-shoe-trends/screenshots/capture.json",
+      "evidence": "E-503",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/fall-outfits-and-shoe-trends/screenshots/desktop.png",
+      "evidence": "E-503",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/fall-outfits-and-shoe-trends/screenshots/mobile.png",
+      "evidence": "E-503",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/heels-for-every-occasion/phase-2-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/heels-for-every-occasion/phase-3-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/heels-for-every-occasion/phase-4-exit.md",
+      "evidence": "E-017",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/heels-for-every-occasion/phase-5-exit.md",
+      "evidence": "E-504",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/heels-for-every-occasion/section-plan.json",
+      "evidence": "E-504",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/heels-for-every-occasion/anatomy.md",
+      "evidence": "E-504",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/heels-for-every-occasion/design-exit.md",
+      "evidence": "E-504",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/heels-for-every-occasion/screenshots/capture.json",
+      "evidence": "E-504",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/heels-for-every-occasion/screenshots/desktop.png",
+      "evidence": "E-504",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/heels-for-every-occasion/screenshots/mobile.png",
+      "evidence": "E-504",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/minimalist-chic-shoes/phase-2-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/minimalist-chic-shoes/phase-3-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/minimalist-chic-shoes/phase-4-exit.md",
+      "evidence": "E-017",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/minimalist-chic-shoes/phase-5-exit.md",
+      "evidence": "E-505",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/minimalist-chic-shoes/section-plan.json",
+      "evidence": "E-505",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/minimalist-chic-shoes/anatomy.md",
+      "evidence": "E-505",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/minimalist-chic-shoes/design-exit.md",
+      "evidence": "E-505",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/minimalist-chic-shoes/screenshots/capture.json",
+      "evidence": "E-505",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/minimalist-chic-shoes/screenshots/desktop.png",
+      "evidence": "E-505",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/minimalist-chic-shoes/screenshots/mobile.png",
+      "evidence": "E-505",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/street-style-shoes/phase-2-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/street-style-shoes/phase-3-exit.md",
+      "evidence": "E-107",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/street-style-shoes/phase-4-exit.md",
+      "evidence": "E-017",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/street-style-shoes/phase-5-exit.md",
+      "evidence": "E-506",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/street-style-shoes/section-plan.json",
+      "evidence": "E-506",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/street-style-shoes/anatomy.md",
+      "evidence": "E-506",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/street-style-shoes/design-exit.md",
+      "evidence": "E-506",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/street-style-shoes/screenshots/capture.json",
+      "evidence": "E-506",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/street-style-shoes/screenshots/desktop.png",
+      "evidence": "E-506",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/street-style-shoes/screenshots/mobile.png",
+      "evidence": "E-506",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/kitten-heels-with-tights/phase-2-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/kitten-heels-with-tights/phase-3-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/kitten-heels-with-tights/phase-4-exit.md",
+      "evidence": "E-829",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/kitten-heels-with-tights.md",
+      "evidence": "E-815",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/kitten-heels-with-tights/phase-5-exit.md",
+      "evidence": "E-815",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/kitten-heels-with-tights/section-plan.json",
+      "evidence": "E-815",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/kitten-heels-with-tights/anatomy.md",
+      "evidence": "E-815",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/kitten-heels-with-tights/design-exit.md",
+      "evidence": "E-815",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/kitten-heels-with-tights/screenshots/capture.json",
+      "evidence": "E-815",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/kitten-heels-with-tights/screenshots/desktop.png",
+      "evidence": "E-815",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/kitten-heels-with-tights/screenshots/mobile.png",
+      "evidence": "E-815",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/zebra-print-flats/phase-2-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/zebra-print-flats/phase-3-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/zebra-print-flats/phase-4-exit.md",
+      "evidence": "E-829",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/zebra-print-flats.md",
+      "evidence": "E-816",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/zebra-print-flats/phase-5-exit.md",
+      "evidence": "E-816",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/zebra-print-flats/section-plan.json",
+      "evidence": "E-816",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/zebra-print-flats/anatomy.md",
+      "evidence": "E-816",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/zebra-print-flats/design-exit.md",
+      "evidence": "E-816",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/zebra-print-flats/screenshots/capture.json",
+      "evidence": "E-816",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/zebra-print-flats/screenshots/desktop.png",
+      "evidence": "E-816",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/zebra-print-flats/screenshots/mobile.png",
+      "evidence": "E-816",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/gorpcore-shoes/phase-2-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/gorpcore-shoes/phase-3-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/gorpcore-shoes/phase-4-exit.md",
+      "evidence": "E-829",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/gorpcore-shoes.md",
+      "evidence": "E-817",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/gorpcore-shoes/phase-5-exit.md",
+      "evidence": "E-817",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/gorpcore-shoes/section-plan.json",
+      "evidence": "E-817",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/gorpcore-shoes/anatomy.md",
+      "evidence": "E-817",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/gorpcore-shoes/design-exit.md",
+      "evidence": "E-817",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/gorpcore-shoes/screenshots/capture.json",
+      "evidence": "E-817",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/gorpcore-shoes/screenshots/desktop.png",
+      "evidence": "E-817",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/gorpcore-shoes/screenshots/mobile.png",
+      "evidence": "E-817",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/plaid-tartan-shoes/phase-2-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/plaid-tartan-shoes/phase-3-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/plaid-tartan-shoes/phase-4-exit.md",
+      "evidence": "E-829",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/plaid-tartan-shoes.md",
+      "evidence": "E-818",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/plaid-tartan-shoes/phase-5-exit.md",
+      "evidence": "E-818",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/plaid-tartan-shoes/section-plan.json",
+      "evidence": "E-818",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/plaid-tartan-shoes/anatomy.md",
+      "evidence": "E-818",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/plaid-tartan-shoes/design-exit.md",
+      "evidence": "E-818",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/plaid-tartan-shoes/screenshots/capture.json",
+      "evidence": "E-818",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/plaid-tartan-shoes/screenshots/desktop.png",
+      "evidence": "E-818",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/plaid-tartan-shoes/screenshots/mobile.png",
+      "evidence": "E-818",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/feather-heels/phase-2-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/feather-heels/phase-3-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/feather-heels/phase-4-exit.md",
+      "evidence": "E-829",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/feather-heels.md",
+      "evidence": "E-819",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/feather-heels/phase-5-exit.md",
+      "evidence": "E-819",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/feather-heels/section-plan.json",
+      "evidence": "E-819",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/feather-heels/anatomy.md",
+      "evidence": "E-819",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/feather-heels/design-exit.md",
+      "evidence": "E-819",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/feather-heels/screenshots/capture.json",
+      "evidence": "E-819",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/feather-heels/screenshots/desktop.png",
+      "evidence": "E-819",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/feather-heels/screenshots/mobile.png",
+      "evidence": "E-819",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/hotel-style-slippers/phase-2-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/hotel-style-slippers/phase-3-exit.md",
+      "evidence": "E-813",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/hotel-style-slippers/phase-4-exit.md",
+      "evidence": "E-829",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "src/content/pages/the-shoe-pairing/en/hotel-style-slippers.md",
+      "evidence": "E-820",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/hotel-style-slippers/phase-5-exit.md",
+      "evidence": "E-820",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/hotel-style-slippers/section-plan.json",
+      "evidence": "E-820",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/hotel-style-slippers/anatomy.md",
+      "evidence": "E-820",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/hotel-style-slippers/design-exit.md",
+      "evidence": "E-820",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/hotel-style-slippers/screenshots/capture.json",
+      "evidence": "E-820",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/hotel-style-slippers/screenshots/desktop.png",
+      "evidence": "E-820",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/hotel-style-slippers/screenshots/mobile.png",
+      "evidence": "E-820",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/about/phase-4-exit.md",
+      "evidence": "E-201",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/about/phase-5-exit.md",
+      "evidence": "E-602",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/about/section-plan.json",
+      "evidence": "E-602",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/about/anatomy.md",
+      "evidence": "E-202",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/about/design-exit.md",
+      "evidence": "E-602",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/about/screenshots/capture.json",
+      "evidence": "E-602",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/about/screenshots/desktop.png",
+      "evidence": "E-602",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/about/screenshots/mobile.png",
+      "evidence": "E-602",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/contact/phase-4-exit.md",
+      "evidence": "E-201",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/contact/phase-5-exit.md",
+      "evidence": "E-603",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/contact/section-plan.json",
+      "evidence": "E-603",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/contact/anatomy.md",
+      "evidence": "E-203",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/contact/design-exit.md",
+      "evidence": "E-603",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/contact/screenshots/capture.json",
+      "evidence": "E-603",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/contact/screenshots/desktop.png",
+      "evidence": "E-603",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/contact/screenshots/mobile.png",
+      "evidence": "E-603",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/privacy-policy/phase-4-exit.md",
+      "evidence": "E-201",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/privacy-policy/phase-5-exit.md",
+      "evidence": "E-604",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/privacy-policy/section-plan.json",
+      "evidence": "E-604",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/privacy-policy/anatomy.md",
+      "evidence": "E-200",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/privacy-policy/design-exit.md",
+      "evidence": "E-604",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/privacy-policy/screenshots/capture.json",
+      "evidence": "E-604",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/privacy-policy/screenshots/desktop.png",
+      "evidence": "E-604",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/privacy-policy/screenshots/mobile.png",
+      "evidence": "E-604",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/disclaimer/phase-4-exit.md",
+      "evidence": "E-201",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/pages/disclaimer/phase-5-exit.md",
+      "evidence": "E-605",
+      "reason": "Pre-existing receipt drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence; audited content, not retyped."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/disclaimer/section-plan.json",
+      "evidence": "E-605",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/disclaimer/anatomy.md",
+      "evidence": "E-200",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/disclaimer/design-exit.md",
+      "evidence": "E-605",
+      "reason": "Pre-existing design file drafted Dec 9-11, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/disclaimer/screenshots/capture.json",
+      "evidence": "E-605",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/disclaimer/screenshots/desktop.png",
+      "evidence": "E-605",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/disclaimer/screenshots/mobile.png",
+      "evidence": "E-605",
+      "reason": "Framework-captured Dec 11, 2026 with the file+intercept engine fix, before this task's acceptance; verified against the build."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/site/phase-6-exit.md",
+      "evidence": "E-607",
+      "reason": "Pre-existing receipt drafted Dec 9, 2026 during the framework rounds, before this acceptance sequence."
+    },
+    {
+      "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/site/phase-7-exit.md",
+      "evidence": "E-612",
+      "reason": "Pre-existing receipt drafted Dec 9, 2026 during the framework rounds, before this acceptance sequence."
     }
   ]
 }

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/capture-screenshots.mjs",
+  "transport": "file+intercept",
+  "site": "the-shoe-pairing",
+  "route": "/blog/hotel-style-slippers/",
+  "capturedAt": "2026-12-11T08:42:41.876Z",
+  "browser": {
+    "name": "chrome-wrapper.sh",
+    "version": "Chrome/158.0.8127.123"
+  },
+  "build": {
+    "file": "dist/the-shoe-pairing/blog/hotel-style-slippers/index.html",
+    "sha256": "aafdc096dc72db9044bf16908cf0ebedd0bccd34d6730d5e1f0a41d65f22c015"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "file": "desktop.png",
+      "sha256": "b50b89108185a24059c59c5bf4d501c60fb0bfdc3b1807a77ec65fbb60a38b32",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "25 Hotel-Style Slippers to Wear at Home in 2027",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 276,
+        "element": "img"
+      },
+      "tapTargets": [],
+      "emptyGrid": []
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "file": "mobile.png",
+      "sha256": "ae81c723818d0fa1d5623c2308810cbdae676cf1204310708160faa0060be54d",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "25 Hotel-Style Slippers to Wear at Home in 2027",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 96,
+        "element": "img"
+      },
+      "tapTargets": [],
+      "emptyGrid": []
+    }
+  },
+  "checks": {
+    "a11y": {
+      "violations": [],
+      "unverifiedContrast": 2
+    },
+    "axe": {
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "blockImpacts": [
+        "serious",
+        "critical"
+      ]
+    },
+    "keyboard": {
+      "stops": 40,
+      "violations": []
+    },
+    "locales": [],
+    "primaryAction": null,
+    "note": "Automated floor only; manual WCAG review remains required."
+  },
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md. File mode: root-relative asset requests (/_astro/*, /images/*, /fonts/*, /tools/*) were intercepted via the CDP Fetch domain and served from dist/the-shoe-pairing with the correct MIME type; the page HTML was not modified."
+}
