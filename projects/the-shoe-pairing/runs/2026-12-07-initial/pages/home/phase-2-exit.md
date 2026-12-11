@@ -2,10 +2,12 @@
 phase: 2
 scope: page
 status: complete
-date: 2026-12-09
+date: 2026-12-11
 page: "/"
 ---
 # Phase 2 Exit — Per-page Research
+
+Revised Dec 11, 2026: the hub grew from 7 guides to 14 with the Dec 10–11 additions (Purple & Red + 6 Pinterest Predicts 2027 guides); the depth target, table stakes and information gain are re-derived for the 14-guide hub. The research itself (brand search, result set, community language) is unchanged from Dec 9, 2026. [E-009] [E-300]
 
 ## Exact query and market
 Canonical query "the shoe pairing" — brand-navigational: the searcher is looking for a site or guide by that name. Market United States, language English, all devices. Collected Dec 9, 2026. Rank order is presence-based as observed in the search results, not a rank-verified scrape. [E-300]
@@ -26,7 +28,7 @@ No site using the exact name "The Shoe Pairing" was found in the top results, an
 ## Measured depth band
 Competitor guide band (results 1–4, the actual guides): 501–1,499 words, 4–10 H2 sections. Result 5 (2,256 words, 11 H2s) is a tag archive of ten old recap posts, not a guide, and is excluded from the band. Calibration source: word/H2 counts measured Dec 9, 2026 from the browser-fetched page text of each result, saved in snapshots home-autumlove.txt, home-kobexshoes.txt, home-macys.txt and home-arqs.txt. [E-301] [E-302] [E-303] [E-304]
 
-Hub depth target derived from that band: the home page is a hub, not a guide — it states the site's promise, hands the visitor to one of the 7 guides, and gives 3–4 picking rules, so it sits well below the guide band at 350–500 words with 2 H2 sections plus intro and closing line. Reader-need sanity check: a brand-navigational visitor wants to know what the site is and pick a guide, not read another full guide on the hub; the depth lives in the 7 linked guides (25–27 items each). [E-300] [E-306]
+Hub depth target derived from that band: the home page is a hub, not a guide — it states the site's promise, hands the visitor to one of the 14 guides, and gives 3–4 picking rules. The Dec 9 target (350–500 words) was set for a 7-guide index; the index has doubled to 14 guides, so the hub now totals ~540 words (measured Dec 11, 2026: intro ~60, guide index ~350, rules ~110, closing ~20). Revised target: 500–600 words. The hub still sits at the very bottom of the guide band (501–1,499 words) because its word count is driven by the index length, not by guide-depth content — it is a link index plus 4 rules, not a guide. Reader-need sanity check: a brand-navigational visitor wants to know what the site is and pick a guide, not read another full guide on the hub; the depth lives in the 14 linked guides (25–27 items each). [E-009] [E-300] [E-306]
 
 ## Query expansion and community language
 Observed wording only — taken verbatim from the result titles, headings and FAQ text fetched Dec 9, 2026; no PAA or autocomplete panel was collected in this run, so none is claimed. From the brand-search results: "what shoes to wear with wide leg pants", "chelsea boots outfits", "UGG looks", "combat boots", "what shoes to wear with grey pants", "what shoes go with a red dress", "what's the most versatile shoe to own", "how to match shoes with different clothing styles", "shoe pairing rules", "the art of shoe pairing", "shoe-pairing guide", "shoes that go with everything", "match the energy" (Autum Love's "golden rule of shoe pairing isn't about matching colors — it's about matching energy"). [E-301] [E-302] [E-303] [E-304]
@@ -36,7 +38,7 @@ From the ShoeTease model research (Dec 4, 2026): the dominant community formulas
 ## Required answers, actions and evidence
 Table-stakes sections for this hub, ranked by visitor need:
 1. The site's promise in one line — what "The Shoe Pairing" is and what the visitor gets (what shoes to wear with every dress, jeans and occasion). [E-300]
-2. A guide index the visitor can scan by shoe type and occasion — all 7 guides, each with a one-line description of what it covers, so the visitor picks the right one without opening each. [E-306]
+2. A guide index the visitor can scan by shoe type and occasion — all 14 guides, each with a one-line description of what it covers, so the visitor picks the right one without opening each. [E-009] [E-306]
 3. A short "how to pick" section — 3–4 practical rules drawn from the guides' shared ground (match the outfit's mood/energy, balance proportions, repeat one detail instead of matching exactly, occasion before trends). The same four rules recur across the independent results, which is why they are table stakes. [E-302] [E-303] [E-304]
 4. A closing line that sends the visitor into a guide. [E-300]
 
@@ -46,12 +48,12 @@ Ranked visitor needs: (a) find the guide for their outfit/shoe, (b) learn the 3�
 Included attributes (observed across the results and the model research): shoe types — boots (knee-high, ankle, Chelsea, combat), sneakers (white, chunky), loafers, ballet flats, sandals, heels (pointed-toe, stiletto, block); garments — jeans, dresses (by length and by colour), trousers, wide-leg pants, skirts; occasions — work/office, wedding guest, evening/party, everyday casual; colours — neutrals (black, white, beige/nude, brown, grey) and statement colours; seasons — fall/winter (boots) vs summer (sandals). [E-301] [E-302] [E-303] [E-306]
 
 Excluded attributes and gaps, each with its named structural cause:
-- Shoes by dress colour (ShoeTease's core formula, "what colour shoes to wear with a [colour] dress") — gap caused by the site's existing structure: the 7 guides are organised by shoe type and occasion, and no dress-colour guide exists yet, so the hub cannot hand off to one. [E-306]
+- Shoes by dress colour (ShoeTease's core formula, "what colour shoes to wear with a [colour] dress") — gap narrowed Dec 10, 2026 but not closed: a colour-pairing guide now exists (purple-red shoes), so the hub hands off to one colour pairing, but no general dress-colour guide exists yet, so the hub cannot hand off to one for an arbitrary dress colour. [E-009] [E-306]
 - Shoe care (Macy's has a full care section: leather, suede, canvas, storage) — gap caused by scope: no care article exists on the site, and care is a guide-level topic, not hub content. [E-303]
 - Men's shoes (Macy's and Arqs both cover men's dress shoes) — excluded by design: the site is women's fashion only. [E-303] [E-304]
 - Prices, products and shopping links — excluded by design: the hub is editorial, not a shop; no affiliate links exist yet. [E-307]
 
-Information gain over the result set: the hub is the only page that gathers all 7 pairing angles (boots, heels, everyday, fall trends, occasion heels, minimalist, street style) under one brand promise with 25–27-item guides behind each link; the competitors each cover one angle (rules post, retailer guide, thin retailer blog, or an empty hub). [E-300] [E-306]
+Information gain over the result set: the hub is the only page that gathers all 14 pairing angles (boots, heels, everyday, fall trends, occasion heels, minimalist, street style, purple-red colour pairing, kitten heels with tights, zebra print flats, gorpcore, plaid and tartan, feather heels, hotel slippers) under one brand promise with 25–27-item guides behind each link; the competitors each cover one angle (rules post, retailer guide, thin retailer blog, or an empty hub). [E-009] [E-300] [E-306]
 
 ## Dimensional-blindness check
 N/A — the brand-navigational query "the shoe pairing" has no operating-system, device, OEM, region, product or version dimension: the same hub page serves every device and the answer does not change with any of those dimensions, so no dimensional split applies. [E-300]
