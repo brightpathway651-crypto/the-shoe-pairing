@@ -72,7 +72,7 @@ Section-count band: 7–32 numbered ideas per guide, from at least 3 measured ni
 Per-section targets (re-measured Dec 9, 2026 after the d4ddaa1 content fix; Phase 2 measured the earlier file version): intro before the first H2, 45 words; each numbered item averages 93 words (2320 words across 25 items); capsule, FAQ and takeaway together, 499 words. Reconciled sum: per-section words 2864 + 27 {{image:}} tokens + 28 "##" marker tokens = 2919 body words across 28 H2s. [E-114]
 
 ## Macro/micro budget and handoffs
-Macro (the numbered-items block): 79.5% of body words (2320 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 544 words. The remaining 544 words are the 27 {{image:}} tokens and 28 "##" marker tokens. Handoffs: none to another site page — the imported draft is self-contained and no "summary + handoff" marker to an owner page is specified in it; the pin pack hands off to Pinterest (3 pins per article [E-117]), not to a site page. [E-114] [E-117]
+Macro (the numbered-items block): 79.5% of body words (2320 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 544 words. The remaining 55 words are the 27 {{image:}} tokens and 28 "##" marker tokens. Handoffs: none to another site page — the imported draft is self-contained and no "summary + handoff" marker to an owner page is specified in it; the pin pack hands off to Pinterest (3 pins per article [E-117]), not to a site page. [E-114] [E-117]
 
 ## Co-locate markers
 Keep in one semantic block — the designer must not split these: each numbered H2 + its designed collage image + its pairing paragraph (and shop line where present) [E-106]; each FAQ question + its answer; the capsule heading + its pair list. [E-106]
@@ -91,3 +91,7 @@ Every Phase 2 need and gap, allocated or omitted with reason:
 - Per-query SERP gap — not closed in this run; the coordinator decides whether to fill it later. [E-107] [E-108]
 - Search-volume verification — omitted, reason: Pinterest publishes no exact search volume. [E-116]
 - Test-lab framing ("I tried 30+ pairs") — omitted, reason: the imported draft was written without wear-testing. [E-104]
+
+## Re-review (Dec 11, 2026)
+
+Re-checked Dec 11, 2026 by splitting the current content-file body on its H2 headings: intro 45 words; the 25 numbered items total 2320 words (average 93); capsule, FAQ and takeaway together 499 words; reconciled sum 2864 + 27 {{image:}} tokens + 28 "##" markers = 2919 body words across 28 H2s — every figure matching this receipt. The H2 list matches the content file and section-plan.json in full as a set (section-plan.json writes "D'Orsay" with a curly apostrophe where the content file uses a straight one — the same heading). Corrected: the macro/micro sentence overstated the remainder — the remaining words are the 27 {{image:}} tokens and 28 "##" markers (55 words), not 544 words. [E-114]
