@@ -1,8 +1,13 @@
-Phase 4 sk-check linkgraph run — the-shoe-pairing — Dec 9, 2026, worktree commit d4ddaa1
-Command: node scripts/sk-check.mjs the-shoe-pairing (mode report, decision D-012). Status: fail, errors: 1, warnings: 2.
+Phase 4 sk-check linkgraph run — the-shoe-pairing — Dec 11, 2026, fresh run on the 19-page site
+Command: node scripts/sk-check.mjs the-shoe-pairing (mode strict, decision D-012). Status: fail, errors: 4, warnings: 4.
 Log: projects/the-shoe-pairing/runs/2026-12-07-initial/test-logs/sk/linkgraph.json
 Findings:
-- [error] LINKGRAPH src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md line None: anchor '25+ boots outfit ideas for women' used 3x (max 2)
-- [warning] LINKGRAPH src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md line None: anchor '25+ boots outfit ideas for women' is 75% of 4 inbound links
-- [warning] LINKGRAPH src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md line None: anchor 'capsule wardrobe shoes guide' is 50% of 4 inbound links
-Reading: 1 error + 2 warnings. The error is new in this run: the boots anchor '25+ boots outfit ideas for women' is used 3x (max 2) — a consequence of the Dec 9 H1 shortening, which made the short boots title the anchor text on three pages; recorded, not fixed. The warnings are anchor-concentration notes (boots anchor 75% of 4 inbound links; minimalist 'capsule wardrobe shoes guide' 50% of 4). No broken, orphan or placeholder links. Fall has 0 outbound and 7 inbound; every article is linked from the hub and from at least one other article.
+- [error] LINKGRAPH src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md: anchor '25+ boots outfit ideas for women' used 5x (max 2)
+- [error] LINKGRAPH src/content/pages/the-shoe-pairing/en/elegant-heels.md: anchor '25 elegant heels & classy shoes for every occasion' used 6x (max 2)
+- [error] LINKGRAPH src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md: anchor '25 minimalist chic shoes' used 4x (max 2)
+- [error] LINKGRAPH src/content/pages/the-shoe-pairing/en/purple-red-shoes.md: anchor '25 purple & red shoe outfits to wear in 2027' used 3x (max 2)
+- [warning] LINKGRAPH src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md: anchor '25+ boots outfit ideas for women' is 83% of 6 inbound links
+- [warning] LINKGRAPH src/content/pages/the-shoe-pairing/en/elegant-heels.md: anchor '25 elegant heels & classy shoes for every occasion' is 85% of 7 inbound links
+- [warning] LINKGRAPH src/content/pages/the-shoe-pairing/en/everyday-shoes.md: anchor '25 everyday shoes' is 50% of 4 inbound links
+- [warning] LINKGRAPH src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md: anchor '25 minimalist chic shoes' is 57% of 7 inbound links
+Reading: 4 errors + 4 warnings. All four errors are anchor overuse from the Dec 10–11 batch articles' shared line-189 closing template, which quotes full guide titles as link text; the boots error grew from 3x (Dec 9) to 5x with 2 new uses (plaid-tartan-shoes.md, gorpcore-shoes.md). Varying one anchor no longer fixes it — at least 4 anchors need varying, which needs the operator's decision (anchor changes forbidden without approval). No broken, orphan or placeholder links.

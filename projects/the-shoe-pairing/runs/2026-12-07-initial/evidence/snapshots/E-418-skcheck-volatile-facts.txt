@@ -1,17 +1,21 @@
-Phase 4 sk-check volatile_facts run — the-shoe-pairing — Dec 9, 2026, worktree commit d4ddaa1
-Command: node scripts/sk-check.mjs the-shoe-pairing (mode report, decision D-012). Status: pass, errors: 0, warnings: 6.
+Phase 4 sk-check volatile_facts run — the-shoe-pairing — Dec 11, 2026, fresh run on the 19-page site
+Command: node scripts/sk-check.mjs the-shoe-pairing (mode strict, decision D-012). Status: pass, errors: 0, warnings: 8.
 Log: projects/the-shoe-pairing/runs/2026-12-07-initial/test-logs/sk/volatile_facts.json
-Findings:
+Findings (warnings only; 41 info-level FACT-VOLATILE-NONOWNER findings omitted):
 - [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md line 1: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
   evidence: # 25+ Boots Outfit Ideas for Women
 - [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/elegant-heels.md line 141: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
   evidence: For the street-style side of the wardrobe, see 25 Street Style Shoes: Chunky Sneakers & Ankle Boots. For boots, see 25+ Boots Outfit Ideas for Women. For seasonal pairings, see Fall Outfits & Shoe Tre
 - [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md line 1: '25+ Women' is vaguer than an exact figure; state the owner's value or link to it
   evidence: # 25+ Women's Shoe Trends
+- [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/gorpcore-shoes.md line 133: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+  evidence: If you buy only five pairs from this list, buy them in this order: chunky hiking boots, trail sneakers, lug-sole loafers, waterproof sneakers, and trail sandals. Those five cover skirts, jeans, work o
 - [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/home.md line 9: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
   evidence: - 25+ Boots Outfit Ideas for Women — Knee-high boots, suede ankle boots and chunky winter boots styled for fall and winter. 25 outfits to copy.
 - [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/home.md line 12: '25+ Women' is vaguer than an exact figure; state the owner's value or link to it
   evidence: - 25+ Women's Shoe Trends — 27 cute fall outfits built around top shoe trends: loafers, boots, ballet flats and sneakers, with colors, layers and easy styling tips.
+- [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/plaid-tartan-shoes.md line 133: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
+  evidence: If you buy only five pairs from this list, buy them in this order: plaid block heels, tartan ballet flats, plaid ankle boots, tartan loafers, and plaid pointed-toe pumps. Those five cover dresses, jea
 - [warning] FACT-VAGUE-QUANTIFIER src/content/pages/the-shoe-pairing/en/street-style-shoes.md line 131: '25+ Boots' is vaguer than an exact figure; state the owner's value or link to it
   evidence: For more outfit-first ideas, see the boots guide 25+ Boots Outfit Ideas for Women and the occasion-led heel guide 25 Elegant Heels & Classy Shoes for Every Occasion. For seasonal pairings, see Fall Ou
-Reading: 6 warnings, all '25+' vague-quantifier warnings. Two fire on the articles' own H1 lines (boots '25+ Boots', fall '25+ Women' — the shortened titles still carry '+'); the rest trace to cross-link texts quoting the boots/fall titles (elegant-heels, street-style-shoes, home x2). The fall 'Dec 7, 2026' info item is gone with the removed Pinterest Pack section. No {{fact:}} tokens exist in any article.
+Reading: 8 warnings, all '25+' vague-quantifier warnings. Two fire on the articles' own H1 lines (boots '25+ Boots', fall '25+ Women'); the rest trace to cross-link texts quoting the boots/fall titles (elegant-heels, street-style-shoes, home x2) plus 2 new in the Dec 10–11 batch (gorpcore-shoes.md line 133, plaid-tartan-shoes.md line 133). The 41 FACT-VOLATILE-NONOWNER findings are info-level, not warnings — they record prices ($30/$40/$50) and Predicts statistics on the 7 new articles with no owner page declared for price/statistic. No {{fact:}} tokens exist in any article.

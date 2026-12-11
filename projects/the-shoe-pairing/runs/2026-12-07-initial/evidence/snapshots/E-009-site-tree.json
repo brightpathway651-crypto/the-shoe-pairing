@@ -1,115 +1,178 @@
 {
-  "schemaVersion": 1,
-  "status": "current",
-  "site": "the-shoe-pairing",
-  "pages": [
-    {
-      "translationKey": "home",
-      "path": "/",
-      "locale": "en",
-      "role": "hub",
-      "parent": null,
-      "canonicalQuery": "the shoe pairing",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/home.md"
-    },
-    {
-      "translationKey": "boots-outfit-ideas",
-      "path": "/blog/boots-outfit-ideas/",
-      "locale": "en",
-      "role": "landing",
-      "parent": null,
-      "canonicalQuery": "boots outfit ideas women",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md"
-    },
-    {
-      "translationKey": "elegant-heels",
-      "path": "/blog/elegant-heels/",
-      "locale": "en",
-      "role": "landing",
-      "parent": null,
-      "canonicalQuery": "elegant heels for women",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/elegant-heels.md"
-    },
-    {
-      "translationKey": "everyday-shoes",
-      "path": "/blog/everyday-shoes/",
-      "locale": "en",
-      "role": "landing",
-      "parent": null,
-      "canonicalQuery": "everyday shoes women",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/everyday-shoes.md"
-    },
-    {
-      "translationKey": "fall-outfits-and-shoe-trends",
-      "path": "/blog/fall-outfits-and-shoe-trends/",
-      "locale": "en",
-      "role": "landing",
-      "parent": null,
-      "canonicalQuery": "fall outfits",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md"
-    },
-    {
-      "translationKey": "heels-for-every-occasion",
-      "path": "/blog/heels-for-every-occasion/",
-      "locale": "en",
-      "role": "landing",
-      "parent": null,
-      "canonicalQuery": "elegant heels for every occasion",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/heels-for-every-occasion.md"
-    },
-    {
-      "translationKey": "minimalist-chic-shoes",
-      "path": "/blog/minimalist-chic-shoes/",
-      "locale": "en",
-      "role": "landing",
-      "parent": null,
-      "canonicalQuery": "minimalist chic shoes",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md"
-    },
-    {
-      "translationKey": "street-style-shoes",
-      "path": "/blog/street-style-shoes/",
-      "locale": "en",
-      "role": "landing",
-      "parent": null,
-      "canonicalQuery": "street style shoes women",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/street-style-shoes.md"
-    },
-    {
-      "translationKey": "about",
-      "path": "/about/",
-      "locale": "en",
-      "role": "utility",
-      "parent": null,
-      "canonicalQuery": "about the shoe pairing",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/about.md"
-    },
-    {
-      "translationKey": "contact",
-      "path": "/contact/",
-      "locale": "en",
-      "role": "utility",
-      "parent": null,
-      "canonicalQuery": "contact the shoe pairing",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/contact.md"
-    },
-    {
-      "translationKey": "privacy-policy",
-      "path": "/privacy-policy/",
-      "locale": "en",
-      "role": "utility",
-      "parent": null,
-      "canonicalQuery": "privacy policy the shoe pairing",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/privacy-policy.md"
-    },
-    {
-      "translationKey": "disclaimer",
-      "path": "/disclaimer/",
-      "locale": "en",
-      "role": "utility",
-      "parent": null,
-      "canonicalQuery": "disclaimer the shoe pairing",
-      "contentFile": "src/content/pages/the-shoe-pairing/en/disclaimer.md"
-    }
-  ]
+ "schemaVersion": 1,
+ "status": "current",
+ "site": "the-shoe-pairing",
+ "pages": [
+  {
+   "translationKey": "home",
+   "path": "/",
+   "locale": "en",
+   "role": "hub",
+   "parent": null,
+   "canonicalQuery": "the shoe pairing",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/home.md"
+  },
+  {
+   "translationKey": "boots-outfit-ideas",
+   "path": "/blog/boots-outfit-ideas/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "boots outfit ideas women",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/boots-outfit-ideas.md"
+  },
+  {
+   "translationKey": "elegant-heels",
+   "path": "/blog/elegant-heels/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "elegant heels for women",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/elegant-heels.md"
+  },
+  {
+   "translationKey": "everyday-shoes",
+   "path": "/blog/everyday-shoes/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "everyday shoes women",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/everyday-shoes.md"
+  },
+  {
+   "translationKey": "fall-outfits-and-shoe-trends",
+   "path": "/blog/fall-outfits-and-shoe-trends/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "fall outfits",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/fall-outfits-and-shoe-trends.md"
+  },
+  {
+   "translationKey": "heels-for-every-occasion",
+   "path": "/blog/heels-for-every-occasion/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "elegant heels for every occasion",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/heels-for-every-occasion.md"
+  },
+  {
+   "translationKey": "minimalist-chic-shoes",
+   "path": "/blog/minimalist-chic-shoes/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "minimalist chic shoes",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md"
+  },
+  {
+   "translationKey": "street-style-shoes",
+   "path": "/blog/street-style-shoes/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "street style shoes women",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/street-style-shoes.md"
+  },
+  {
+   "translationKey": "purple-red-shoes",
+   "path": "/blog/purple-red-shoes/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "purple and red shoes",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/purple-red-shoes.md"
+  },
+  {
+   "translationKey": "kitten-heels-with-tights",
+   "path": "/blog/kitten-heels-with-tights/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "kitten heels with tights",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/kitten-heels-with-tights.md"
+  },
+  {
+   "translationKey": "zebra-print-flats",
+   "path": "/blog/zebra-print-flats/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "zebra print flats",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/zebra-print-flats.md"
+  },
+  {
+   "translationKey": "gorpcore-shoes",
+   "path": "/blog/gorpcore-shoes/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "gorpcore shoes",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/gorpcore-shoes.md"
+  },
+  {
+   "translationKey": "plaid-tartan-shoes",
+   "path": "/blog/plaid-tartan-shoes/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "plaid shoes",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/plaid-tartan-shoes.md"
+  },
+  {
+   "translationKey": "feather-heels",
+   "path": "/blog/feather-heels/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "feather heels",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/feather-heels.md"
+  },
+  {
+   "translationKey": "hotel-style-slippers",
+   "path": "/blog/hotel-style-slippers/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "hotel slippers",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/hotel-style-slippers.md"
+  },
+  {
+   "translationKey": "about",
+   "path": "/about/",
+   "locale": "en",
+   "role": "utility",
+   "parent": null,
+   "canonicalQuery": "about the shoe pairing",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/about.md"
+  },
+  {
+   "translationKey": "contact",
+   "path": "/contact/",
+   "locale": "en",
+   "role": "utility",
+   "parent": null,
+   "canonicalQuery": "contact the shoe pairing",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/contact.md"
+  },
+  {
+   "translationKey": "privacy-policy",
+   "path": "/privacy-policy/",
+   "locale": "en",
+   "role": "utility",
+   "parent": null,
+   "canonicalQuery": "privacy policy the shoe pairing",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/privacy-policy.md"
+  },
+  {
+   "translationKey": "disclaimer",
+   "path": "/disclaimer/",
+   "locale": "en",
+   "role": "utility",
+   "parent": null,
+   "canonicalQuery": "disclaimer the shoe pairing",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/disclaimer.md"
+  }
+ ]
 }

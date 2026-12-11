@@ -1,6 +1,6 @@
-Phase 4 sk-check overlap run — the-shoe-pairing — Dec 9, 2026, worktree commit d4ddaa1
-Command: node scripts/sk-check.mjs the-shoe-pairing (mode report per projects/the-shoe-pairing/sk-config.json, decision D-012)
-Result: overlap check 33 error-level findings (25 OVERLAP-PAIR + 8 OVERLAP-REPEAT), 1 warning (OVERLAP-SKELETON); placeholders, heading_lint, voice_lint (3 warnings), volatile_facts (6 warnings), meta_lint (13 warnings) and names_lint pass; linkgraph FAILS with 1 error (boots anchor '25+ boots outfit ideas for women' used 3x, max 2) + 2 warnings. Log: projects/the-shoe-pairing/runs/2026-12-07-initial/test-logs/sk/overlap.json
+Phase 4 sk-check overlap run — the-shoe-pairing — Dec 11, 2026, fresh run on the 19-page site (14 articles + home + 4 utilities)
+Command: node scripts/sk-check.mjs the-shoe-pairing (mode strict per projects/the-shoe-pairing/sk-config.json, decision D-012)
+Result: overlap check 113 error-level findings (98 OVERLAP-PAIR + 15 OVERLAP-REPEAT), 3 warnings (OVERLAP-SKELETON); placeholders, heading_lint pass; voice_lint (4 warnings), volatile_facts (8 warnings) pass; meta_lint FAILS with 3 errors + 20 warnings; names_lint FAILS with 7 errors; linkgraph FAILS with 4 errors + 4 warnings. Log: projects/the-shoe-pairing/runs/2026-12-07-initial/test-logs/sk/overlap.json
 Pair counts (shared 6-word runs):
 - home.md <-> boots-outfit-ideas.md: 2 e.g. "25 boots outfit ideas for women"
 - home.md <-> elegant-heels.md: 2 e.g. "25 boots outfit ideas for women"
@@ -8,27 +8,100 @@ Pair counts (shared 6-word runs):
 - home.md <-> heels-for-every-occasion.md: 3 e.g. "25 elegant heels for every occasion"
 - home.md <-> minimalist-chic-shoes.md: 7 e.g. "and slingbacks each paired with an"
 - home.md <-> street-style-shoes.md: 4 e.g. "25 boots outfit ideas for women"
+- home.md <-> purple-red-shoes.md: 4 e.g. "25 purple red shoe outfits to"
+- home.md <-> kitten-heels-with-tights.md: 8 e.g. "25 kitten heels with tights outfits"
+- home.md <-> zebra-print-flats.md: 5 e.g. "25 zebra print flat outfits to"
+- home.md <-> gorpcore-shoes.md: 6 e.g. "25 boots outfit ideas for women"
+- home.md <-> plaid-tartan-shoes.md: 3 e.g. "25 boots outfit ideas for women"
+- home.md <-> feather-heels.md: 7 e.g. "25 feather heel outfits for parties"
+- home.md <-> hotel-style-slippers.md: 6 e.g. "25 hotel style slippers to wear"
 - boots-outfit-ideas.md <-> elegant-heels.md: 3 e.g. "25 boots outfit ideas for women"
 - boots-outfit-ideas.md <-> everyday-shoes.md: 8 e.g. "and the outfit loses its shape"
 - boots-outfit-ideas.md <-> fall-outfits-and-shoe-trends.md: 4 e.g. "over the knee boots with a"
 - boots-outfit-ideas.md <-> heels-for-every-occasion.md: 22 e.g. "a smaller wardrobe that still covers"
 - boots-outfit-ideas.md <-> minimalist-chic-shoes.md: 11 e.g. "keeps the outfit comfortable for a"
 - boots-outfit-ideas.md <-> street-style-shoes.md: 4 e.g. "25 boots outfit ideas for women"
+- boots-outfit-ideas.md <-> purple-red-shoes.md: 9 e.g. "ends exactly at the top of"
+- boots-outfit-ideas.md <-> kitten-heels-with-tights.md: 5 e.g. "just above the knee is the"
+- boots-outfit-ideas.md <-> zebra-print-flats.md: 4 e.g. "and the outfit loses its focus"
+- boots-outfit-ideas.md <-> gorpcore-shoes.md: 8 e.g. "25 boots outfit ideas for women"
+- boots-outfit-ideas.md <-> plaid-tartan-shoes.md: 10 e.g. "25 boots outfit ideas for women"
+- boots-outfit-ideas.md <-> feather-heels.md: 3 e.g. "mistake to avoid is adding a"
+- boots-outfit-ideas.md <-> hotel-style-slippers.md: 1 e.g. "the mistake to avoid is a"
 - elegant-heels.md <-> everyday-shoes.md: 14 e.g. "a ballet flat that is too"
 - elegant-heels.md <-> heels-for-every-occasion.md: 17 e.g. "a stiletto so high you cannot"
 - elegant-heels.md <-> minimalist-chic-shoes.md: 13 e.g. "a mid height heel is the"
 - elegant-heels.md <-> street-style-shoes.md: 18 e.g. "25 boots outfit ideas for women"
+- elegant-heels.md <-> purple-red-shoes.md: 8 e.g. "a mid height heel is the"
+- elegant-heels.md <-> kitten-heels-with-tights.md: 4 e.g. "mistake to avoid is a slingback"
+- elegant-heels.md <-> zebra-print-flats.md: 3 e.g. "the mistake to avoid is a"
+- elegant-heels.md <-> gorpcore-shoes.md: 7 e.g. "25 boots outfit ideas for women"
+- elegant-heels.md <-> plaid-tartan-shoes.md: 8 e.g. "25 boots outfit ideas for women"
+- elegant-heels.md <-> feather-heels.md: 5 e.g. "mistake to avoid is a stiletto"
+- elegant-heels.md <-> hotel-style-slippers.md: 5 e.g. "the mistake to avoid is a"
 - everyday-shoes.md <-> heels-for-every-occasion.md: 5 e.g. "the fall outfits and shoe trends"
 - everyday-shoes.md <-> minimalist-chic-shoes.md: 267 e.g. "a bad combination so keep these"
 - everyday-shoes.md <-> street-style-shoes.md: 23 e.g. "a cushioned insole and a sole"
+- everyday-shoes.md <-> purple-red-shoes.md: 74 e.g. "a flexible sole because a stiff"
+- everyday-shoes.md <-> kitten-heels-with-tights.md: 20 e.g. "add the rest slowly one pair"
+- everyday-shoes.md <-> zebra-print-flats.md: 23 e.g. "a skirt that ends exactly at"
+- everyday-shoes.md <-> gorpcore-shoes.md: 49 e.g. "a flexible sole because a stiff"
+- everyday-shoes.md <-> plaid-tartan-shoes.md: 42 e.g. "a flexible sole because a stiff"
+- everyday-shoes.md <-> feather-heels.md: 26 e.g. "a time only when you have"
+- everyday-shoes.md <-> hotel-style-slippers.md: 22 e.g. "a time only when you have"
 - fall-outfits-and-shoe-trends.md <-> heels-for-every-occasion.md: 1 e.g. "keep the rest of the outfit"
 - fall-outfits-and-shoe-trends.md <-> minimalist-chic-shoes.md: 2 e.g. "jeans a white tee and a"
 - fall-outfits-and-shoe-trends.md <-> street-style-shoes.md: 1 e.g. "keep the rest of the outfit"
+- fall-outfits-and-shoe-trends.md <-> purple-red-shoes.md: 2 e.g. "keep the rest of the outfit"
+- fall-outfits-and-shoe-trends.md <-> zebra-print-flats.md: 2 e.g. "a white tee and a black"
+- fall-outfits-and-shoe-trends.md <-> plaid-tartan-shoes.md: 2 e.g. "over the knee boots with a"
 - heels-for-every-occasion.md <-> minimalist-chic-shoes.md: 9 e.g. "a height you can walk in"
 - heels-for-every-occasion.md <-> street-style-shoes.md: 11 e.g. "a heel height you can walk"
+- heels-for-every-occasion.md <-> purple-red-shoes.md: 10 e.g. "a height you can walk in"
+- heels-for-every-occasion.md <-> kitten-heels-with-tights.md: 3 e.g. "a little black dress are the"
+- heels-for-every-occasion.md <-> zebra-print-flats.md: 3 e.g. "keep the rest of the outfit"
+- heels-for-every-occasion.md <-> gorpcore-shoes.md: 4 e.g. "and the dress keeps the outfit"
+- heels-for-every-occasion.md <-> plaid-tartan-shoes.md: 4 e.g. "the mistake to avoid is a"
+- heels-for-every-occasion.md <-> feather-heels.md: 14 e.g. "a block heel or a mid"
+- heels-for-every-occasion.md <-> hotel-style-slippers.md: 2 e.g. "the mistake to avoid is a"
 - minimalist-chic-shoes.md <-> street-style-shoes.md: 12 e.g. "a cushioned insole and a sole"
+- minimalist-chic-shoes.md <-> purple-red-shoes.md: 210 e.g. "a flexible sole because a stiff"
+- minimalist-chic-shoes.md <-> kitten-heels-with-tights.md: 32 e.g. "a slingback with a small elastic"
+- minimalist-chic-shoes.md <-> zebra-print-flats.md: 29 e.g. "a skirt that ends exactly at"
+- minimalist-chic-shoes.md <-> gorpcore-shoes.md: 65 e.g. "a flexible sole because a stiff"
+- minimalist-chic-shoes.md <-> plaid-tartan-shoes.md: 99 e.g. "a flexible sole because a stiff"
+- minimalist-chic-shoes.md <-> feather-heels.md: 38 e.g. "a time only when you have"
+- minimalist-chic-shoes.md <-> hotel-style-slippers.md: 22 e.g. "a time only when you have"
+- street-style-shoes.md <-> purple-red-shoes.md: 19 e.g. "25 elegant heels classy shoes for"
+- street-style-shoes.md <-> kitten-heels-with-tights.md: 7 e.g. "25 elegant heels classy shoes for"
+- street-style-shoes.md <-> zebra-print-flats.md: 7 e.g. "25 elegant heels classy shoes for"
+- street-style-shoes.md <-> gorpcore-shoes.md: 10 e.g. "25 boots outfit ideas for women"
+- street-style-shoes.md <-> plaid-tartan-shoes.md: 20 e.g. "25 boots outfit ideas for women"
+- street-style-shoes.md <-> feather-heels.md: 10 e.g. "25 elegant heels classy shoes for"
+- street-style-shoes.md <-> hotel-style-slippers.md: 6 e.g. "a colour that clashes with the"
+- purple-red-shoes.md <-> kitten-heels-with-tights.md: 103 e.g. "25 elegant heels classy shoes for"
+- purple-red-shoes.md <-> zebra-print-flats.md: 211 e.g. "25 elegant heels classy shoes for"
+- purple-red-shoes.md <-> gorpcore-shoes.md: 271 e.g. "50 against black jeans and a"
+- purple-red-shoes.md <-> plaid-tartan-shoes.md: 452 e.g. "2010s inspired pairing that fits the"
+- purple-red-shoes.md <-> feather-heels.md: 143 e.g. "2027 says the world is about"
+- purple-red-shoes.md <-> hotel-style-slippers.md: 49 e.g. "25 minimalist chic shoes guide shows"
+- kitten-heels-with-tights.md <-> zebra-print-flats.md: 42 e.g. "25 elegant heels classy shoes for"
+- kitten-heels-with-tights.md <-> gorpcore-shoes.md: 40 e.g. "a big budget to try this"
+- kitten-heels-with-tights.md <-> plaid-tartan-shoes.md: 42 e.g. "25 elegant heels classy shoes for"
+- kitten-heels-with-tights.md <-> feather-heels.md: 63 e.g. "2027 the 25 purple red shoe"
+- kitten-heels-with-tights.md <-> hotel-style-slippers.md: 22 e.g. "add the rest slowly one pair"
+- zebra-print-flats.md <-> gorpcore-shoes.md: 137 e.g. "50 against black jeans and a"
+- zebra-print-flats.md <-> plaid-tartan-shoes.md: 128 e.g. "25 elegant heels classy shoes for"
+- zebra-print-flats.md <-> feather-heels.md: 94 e.g. "25 elegant heels classy shoes for"
+- zebra-print-flats.md <-> hotel-style-slippers.md: 33 e.g. "add the rest slowly one pair"
+- gorpcore-shoes.md <-> plaid-tartan-shoes.md: 147 e.g. "25 boots outfit ideas for women"
+- gorpcore-shoes.md <-> feather-heels.md: 99 e.g. "a big budget to try this"
+- gorpcore-shoes.md <-> hotel-style-slippers.md: 41 e.g. "a time only when you have"
+- plaid-tartan-shoes.md <-> feather-heels.md: 102 e.g. "2027 says the world is about"
+- plaid-tartan-shoes.md <-> hotel-style-slippers.md: 43 e.g. "a moment and pinterest predicts 2027"
+- feather-heels.md <-> hotel-style-slippers.md: 42 e.g. "a time only when you have"
 Repeated 6-word runs inside one page:
-- home.md: 1
+- home.md: 3
 - boots-outfit-ideas.md: 10
 - elegant-heels.md: 11
 - everyday-shoes.md: 26
@@ -36,8 +109,17 @@ Repeated 6-word runs inside one page:
 - heels-for-every-occasion.md: 10
 - minimalist-chic-shoes.md: 13
 - street-style-shoes.md: 15
+- purple-red-shoes.md: 21
+- kitten-heels-with-tights.md: 26
+- zebra-print-flats.md: 45
+- gorpcore-shoes.md: 45
+- plaid-tartan-shoes.md: 14
+- feather-heels.md: 38
+- hotel-style-slippers.md: 23
 Skeleton warnings:
+- {'skeleton': 'X to X in X', 'pages': ['purple-red-shoes.md', 'zebra-print-flats.md'], 'example': '25 Purple & Red Shoe Outfits to Wear in 2027'}
 - {'skeleton': 'for seasonal pairings see X', 'pages': ['elegant-heels.md', 'street-style-shoes.md'], 'example': 'For seasonal pairings, see Fall Outfits & Shoe Trends.'}
-Known limitation (sk-config.json reason, decision D-012): the hub must quote guide titles, articles share Pinterest Pack labels and template advice, and eliminating every shared 6-word run requires rewriting the articles, which the operator forbade. Findings are recorded, not eliminated; release always enforces sk-check.
-Note (Dec 9, 2026, commit d4ddaa1): the internal Pinterest Pack sections are gone from the articles, so the 'share Pinterest Pack labels' part of the limitation above is stale; the remaining overlap comes from quoted guide titles and shared template advice. Three pairs dropped to 0 shared runs (home <-> fall, elegant-heels <-> fall, everyday-shoes <-> fall) after the H1 shortening and Pack removal. The H1 shortening also added new findings elsewhere in this run (linkgraph boots-anchor 3x error; meta_lint 7 'title equals H1' warnings + 1 'first focus word fall not in title' warning) — recorded here, not fixed.
-Worst pair: everyday-shoes.md <-> minimalist-chic-shoes.md, 267 shared runs, including two whole duplicated item passages (an 88-word loafers + pleated-skirt paragraph and a 30-word Mary Jane strap paragraph) plus shared capsule wording. Next largest cross-article pair: boots <-> heels, 22 runs, including one identical 27-word capsule handoff sentence.
+- {'skeleton': 'red X', 'pages': ['plaid-tartan-shoes.md', 'purple-red-shoes.md'], 'example': 'Red Mary Jane Flats + Purple Pleated Skirt'}
+Known limitation (sk-config.json reason, decision D-012): Content-overlap findings (sk-check overlap, 113 errors in the Dec 11 fresh run — 98 OVERLAP-PAIR + 15 OVERLAP-REPEAT errors, up from 33 in the Dec 9 logs) are a known limitation: the hub must quote guide titles, the articles share template advice and cross-link phrasing, and the worst pair (purple-red-shoes ↔ plaid-tartan-shoes, 452 shared six-word runs) is duplicated template passages across the Dec 10–11 batch articles; eliminating the shared runs requires rewriting the articles, which the operator forbade. The Pinterest Pack sections are not a cause — they were removed from all articles on Dec 9. H1 duplication on the 4 utility pages was fixed in commit 28d34b9 and the fall-anchor overuse it also fixed is gone (fall anchors now max 2x), but linkgraph now fails with 4 errors — boots anchor 5x, elegant-heels anchor 6x, minimalist anchor 4x, purple-red anchor 3x — which 28d34b9 did not touch. Findings remain in the sk logs and are reported to the operator; release always enforces sk-check.
+Note (Dec 11, 2026): re-run on the 19-page site after the 7 articles added Dec 10–11. The worst pair is now purple-red-shoes <-> plaid-tartan-shoes (452 shared runs) — the Dec 10–11 batch articles share near-identical closing-template lines (item-25 budget paragraph, capsule, takeaway). The Dec 9 worst pair (everyday-shoes <-> minimalist-chic-shoes, 267 runs) is still present. Seven pairs in the log have 0 shared runs (no error). The Pinterest Pack sections remain gone; the overlap comes from quoted guide titles, shared template advice, and the batch articles' duplicated template passages.
+Worst pair: purple-red-shoes.md <-> plaid-tartan-shoes.md, 452 shared runs, including "2010s inspired pairing that fits the" and "2027 says the world is about". Next largest pair: purple-red-shoes.md <-> gorpcore-shoes.md, 271 runs.
