@@ -2,12 +2,26 @@
 // Chromium (Chrome or Edge) driven over the DevTools protocol (true device
 // emulation, no extra npm dependency) and writes screenshots/capture.json that
 // binds each PNG to the exact built HTML it shows, plus measured layout facts.
-//   node scripts/capture-screenshots.mjs <site> [--route /path/] [--locale es]
+//   node scripts/capture-screenshots.mjs <site> [--route /path/] [--locale es] [--file]
 // Set CHROME_PATH to choose a browser binary. Nothing is uploaded or deployed.
+// --file loads pages straight from dist/<site> over file:// instead of the
+// 127.0.0.1 static server: Chrome 158 blocks navigation from about:blank to the
+// local server (ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS) on this VM and no
+// flag disables it; file:// navigation works. Root-relative asset URLs
+// (/_astro/*.css, /images/*, /fonts/*, /tools/*) resolve to file:///… under
+// file://, so the Fetch domain intercepts them and serves the matching file
+// from dist/<site> with the correct MIME type — transport-layer only, the page
+// HTML is never modified. Viewports, device emulation, measured facts,
+// axe/keyboard checks and the capture.json binding are identical in both modes,
+// and capture.json records the transport ("file+intercept") so a render is
+// never misdescribed. (Engine change Dec 10, 2026 — Jaffar chose the file://
+// route; fixture-tested on the fixtures site before use on any real site.
+// Interception added Dec 11, 2026 after fixture PNGs rendered unstyled.)
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import http from 'node:http';
+import {pathToFileURL,fileURLToPath} from 'node:url';
 import {spawn,spawnSync} from 'node:child_process';
 import {createRequire} from 'node:module';
 import {readJson,writeJson,sha256File,siteAssetRoutes,requireSiteKey} from './lib.mjs';
@@ -29,16 +43,29 @@ const candidates=[process.env.CHROME_PATH,
 const browserPath=candidates.find(p=>fs.existsSync(p));
 if(!browserPath){console.error('No Chrome/Chromium/Edge found. Set CHROME_PATH.');process.exit(1)}
 
-// --- static server for dist/<site> ------------------------------------------
+// --- static server for dist/<site> (http mode only) ---------------------------
+// --file skips the server entirely: pages load over file:// from dist/<site>.
+const useFile=args.includes('--file');
 const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.avif':'image/avif','.woff2':'font/woff2','.xml':'application/xml','.txt':'text/plain','.ico':'image/x-icon'};
-const server=http.createServer((req,res)=>{
-  let p;try{p=decodeURIComponent(new URL(req.url,'http://x').pathname)}catch{res.writeHead(400);return res.end()}
-  let file=path.join(dist,p);if(!file.startsWith(dist)){res.writeHead(403);return res.end()}
-  if(fs.existsSync(file)&&fs.statSync(file).isDirectory())file=path.join(file,'index.html');
-  if(!fs.existsSync(file)){res.writeHead(404,{'content-type':types['.html']});return res.end(fs.existsSync(path.join(dist,'404.html'))?fs.readFileSync(path.join(dist,'404.html')):'')}
-  res.writeHead(200,{'content-type':types[path.extname(file)]||'application/octet-stream'});fs.createReadStream(file).pipe(res);
-});
-await new Promise(r=>server.listen(0,'127.0.0.1',r));const base=`http://127.0.0.1:${server.address().port}`;
+let server=null;let base=null;
+if(!useFile){
+  server=http.createServer((req,res)=>{
+    let p;try{p=decodeURIComponent(new URL(req.url,'http://x').pathname)}catch{res.writeHead(400);return res.end()}
+    let file=path.join(dist,p);if(!file.startsWith(dist)){res.writeHead(403);return res.end()}
+    if(fs.existsSync(file)&&fs.statSync(file).isDirectory())file=path.join(file,'index.html');
+    if(!fs.existsSync(file)){res.writeHead(404,{'content-type':types['.html']});return res.end(fs.existsSync(path.join(dist,'404.html'))?fs.readFileSync(path.join(dist,'404.html')):'')}
+    res.writeHead(200,{'content-type':types[path.extname(file)]||'application/octet-stream'});fs.createReadStream(file).pipe(res);
+  });
+  await new Promise(r=>server.listen(0,'127.0.0.1',r));base=`http://127.0.0.1:${server.address().port}`;
+}
+// In file mode a site-root-relative href ("/guides/x/") must resolve against
+// dist/<site>, not the filesystem root (new URL() on a file:// base would do
+// the latter). Relative hrefs resolve against the page file itself.
+function resolveLocal(href,pageUrl){
+  if(/^https?:\/\//i.test(href))return null; // external — not a local file
+  if(href.startsWith('/'))return path.join(dist,decodeURI(href));
+  return fileURLToPath(new URL(href,pageUrl));
+}
 
 // --- minimal DevTools protocol client -----------------------------------------
 const profile=fs.mkdtempSync(path.join(os.tmpdir(),'caf-shot-'));
@@ -49,11 +76,43 @@ const port=await devtoolsPort();
 const version=(await (await fetch(`http://127.0.0.1:${port}/json/version`)).json()).Browser;
 const target=(await (await fetch(`http://127.0.0.1:${port}/json/list`)).json()).find(t=>t.type==='page');
 const ws=new WebSocket(target.webSocketDebuggerUrl);await new Promise((r,j)=>{ws.onopen=r;ws.onerror=j});
-let nextId=1;const pending=new Map();const waiters=[];
-ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id&&pending.has(m.id)){const {resolve,reject}=pending.get(m.id);pending.delete(m.id);m.error?reject(Error(m.error.message)):resolve(m.result)}else if(m.method){for(const w of waiters.filter(w=>w.method===m.method)){waiters.splice(waiters.indexOf(w),1);w.resolve(m.params)}}};
+let nextId=1;const pending=new Map();const waiters=[];const methodHandlers=new Map();
+const onMethod=(method,fn)=>{if(!methodHandlers.has(method))methodHandlers.set(method,[]);methodHandlers.get(method).push(fn)};
+ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id&&pending.has(m.id)){const {resolve,reject}=pending.get(m.id);pending.delete(m.id);m.error?reject(Error(m.error.message)):resolve(m.result)}else if(m.method){for(const w of waiters.filter(w=>w.method===m.method)){waiters.splice(waiters.indexOf(w),1);w.resolve(m.params)}const hs=methodHandlers.get(m.method);if(hs)for(const h of hs){try{h(m.params)}catch(err){console.error(err)}}}};
 const send=(method,params={})=>new Promise((resolve,reject)=>{const id=nextId++;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}))});
 const once=(method,ms=30000)=>new Promise((resolve,reject)=>{const w={method,resolve};waiters.push(w);setTimeout(()=>{if(waiters.includes(w)){waiters.splice(waiters.indexOf(w),1);reject(Error(`timeout waiting for ${method}`))}},ms)});
 await send('Page.enable');
+
+// --- file-mode request interception (file:// only) ---------------------------
+// A file:// page resolves root-relative asset URLs (/_astro/*.css, /images/*,
+// /fonts/*, /tools/*) to file:///… — outside dist/<site> — so the browser
+// would 404 them and render unstyled. The Fetch domain pauses every request;
+// root-relative ones are served from the matching file under dist/<site> with
+// the correct MIME type, everything else (page files under dist, external
+// https://, data:) continues untouched. A paused request is always answered
+// (continue / fulfill / fail), so enabling Fetch can never hang a navigation.
+// The page HTML is never modified — interception is transport-layer only.
+if(useFile){
+  onMethod('Fetch.requestPaused',async({requestId,request})=>{
+    try{
+      if(!request.url.startsWith('file://')){await send('Fetch.continueRequest',{requestId});return}
+      const fsPath=decodeURIComponent(new URL(request.url).pathname);
+      if(fsPath===dist||fsPath.startsWith(dist+path.sep)){await send('Fetch.continueRequest',{requestId});return}
+      const candidate=path.join(dist,fsPath.replace(/^\/+/,''));
+      if(!candidate.startsWith(dist+path.sep)){await send('Fetch.failRequest',{requestId,errorReason:'Failed'});return}
+      if(fs.existsSync(candidate)&&fs.statSync(candidate).isFile()){
+        await send('Fetch.fulfillRequest',{requestId,responseCode:200,
+          responseHeaders:[{name:'Content-Type',value:types[path.extname(candidate)]||'application/octet-stream'}],
+          body:fs.readFileSync(candidate).toString('base64')});
+      }else{
+        await send('Fetch.fulfillRequest',{requestId,responseCode:404,
+          responseHeaders:[{name:'Content-Type',value:'text/plain; charset=utf-8'}],
+          body:Buffer.from('Not found: '+fsPath).toString('base64')});
+      }
+    }catch{try{await send('Fetch.failRequest',{requestId,errorReason:'Failed'})}catch{}}
+  });
+  await send('Fetch.enable');
+}
 
 async function capture(url,file,vp,mobile){
   await send('Emulation.setDeviceMetricsOverride',{width:vp.width,height:vp.height,deviceScaleFactor:1,mobile});
@@ -141,11 +200,33 @@ async function browserChecks(url){
   if(!steps.length)kbd.push('no element receives keyboard focus');else if(!String(steps[0].cls).includes('skip'))kbd.push('first Tab stop is not the skip link');
   const links=(await send('Runtime.evaluate',{returnByValue:true,expression:`({langs:[...document.querySelectorAll('header a[hreflang]')].map(a=>({hreflang:a.hreflang,href:a.getAttribute('href')})),cta:document.querySelector('a.cta')?.getAttribute('href')||null})`})).result.value;
   const locales=[];
-  for(const l of links.langs){const r=await fetch(new URL(l.href,url));const html=await r.text();const lang=(html.match(/<html[^>]*\blang="([^"]+)"/)||[])[1];locales.push({...l,status:r.status,lang,ok:r.status===200&&lang===l.hreflang})}
+  for(const l of links.langs){
+    if(url.startsWith('file://')){
+      const fp=resolveLocal(l.href,url);
+      if(fp===null){locales.push({...l,status:0,lang:undefined,ok:false});continue}
+      let target=fp;if(fs.existsSync(target)&&fs.statSync(target).isDirectory())target=path.join(target,'index.html');
+      const ok=fs.existsSync(target);const html=ok?fs.readFileSync(target,'utf8'):'';
+      const lang=(html.match(/<html[^>]*\blang="([^"]+)"/)||[])[1];
+      locales.push({...l,status:ok?200:404,lang,ok:ok&&lang===l.hreflang});
+      continue;
+    }
+    const r=await fetch(new URL(l.href,url));const html=await r.text();const lang=(html.match(/<html[^>]*\blang="([^"]+)"/)||[])[1];locales.push({...l,status:r.status,lang,ok:r.status===200&&lang===l.hreflang});
+  }
   let cta=null;
-  if(links.cta){const target=new URL(links.cta,url);const asset=target.origin===new URL(url).origin?siteAssetRoutes(key).get(decodeURI(target.pathname)):null;
+  if(links.cta){const target=new URL(links.cta,url);
+    if(url.startsWith('file://')){
+      const fp=resolveLocal(links.cta,url);
+      if(fp===null)cta={href:links.cta,ok:true,note:'external target not fetched — verify in the smoke check after deployment'};
+      else{
+        const rel=path.relative(dist,fp).split(path.sep).join('/');
+        const asset=siteAssetRoutes(key).get('/'+rel);
+        if(asset)cta={href:links.cta,ok:true,asset:asset.id,sha256:asset.sha256,note:'registered download (assets/manifest.json); shipped with the deployment, not the static build — verify it is served in the smoke check'};
+        else{let f=fp;if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f=path.join(f,'index.html');const ok=fs.existsSync(f);cta={href:links.cta,status:ok?200:404,ok}}
+      }
+    }else{const asset=target.origin===new URL(url).origin?siteAssetRoutes(key).get(decodeURI(target.pathname)):null;
     if(asset)cta={href:links.cta,ok:true,asset:asset.id,sha256:asset.sha256,note:'registered download (assets/manifest.json); shipped with the deployment, not the static build — verify it is served in the smoke check'};
     else if(target.origin===new URL(url).origin){const r=await fetch(target,{redirect:'manual'});cta={href:links.cta,status:r.status,ok:r.status===200}}else cta={href:links.cta,ok:true,note:'external target not fetched — verify in the smoke check after deployment'}}
+  }
   return{a11y,axe:{...axeResult,blockImpacts:BLOCK_IMPACTS},keyboard:{stops:steps.length,violations:kbd},locales,primaryAction:cta,note:'Automated floor only; manual WCAG review remains required.'};
 }
 
@@ -159,21 +240,22 @@ try{
   for(const page of pages){
     const route=routeFor(page.path,page.locale,site);const html=distFileFor(key,route);
     if(!fs.existsSync(html)){console.error(`SKIP ${route}: not in dist`);failed++;continue}
+    const pageUrl=useFile?pathToFileURL(html).href:base+encodeURI(route);
     const dir=path.join(run,'design','pages',artifactId(page,site),'screenshots');fs.mkdirSync(dir,{recursive:true});
     const viewports={};
     for(const [name,vp] of Object.entries(VIEWPORTS)){
       const file=path.join(dir,`${name}.png`);fs.rmSync(file,{force:true});
-      const facts=await capture(base+encodeURI(route),file,vp,name==='mobile');
+      const facts=await capture(pageUrl,file,vp,name==='mobile');
       const size=pngSize(file);
       if(!size||size.width!==vp.width)throw Error(`${route} ${name}: browser returned ${size?.width}px instead of ${vp.width}px`);
       viewports[name]={width:size.width,height:size.height,file:`${name}.png`,sha256:sha256File(file),...facts};
       if(facts.horizontalOverflowPx>0)console.warn(`OVERFLOW ${route} ${name}: page is ${facts.scrollWidth}px wide in a ${facts.clientWidth}px viewport`);
     }
-    const checks=await browserChecks(base+encodeURI(route));
+    const checks=await browserChecks(pageUrl);
     for(const x of [...checks.axe.violations.filter(v=>BLOCK_IMPACTS.includes(v.impact)).map(v=>`axe ${v.id} (${v.impact}) ×${v.nodes}: ${v.help}`),...checks.a11y.violations,...checks.keyboard.violations,...checks.locales.filter(l=>!l.ok).map(l=>`language link ${l.href} → HTTP ${l.status}, lang=${l.lang}`),...(checks.primaryAction&&!checks.primaryAction.ok?[`primary action ${checks.primaryAction.href} → HTTP ${checks.primaryAction.status}`]:[])])console.warn(`CHECK ${route}: ${x}`);
-    writeJson(path.join(dir,'capture.json'),{schemaVersion:1,tool:CAPTURE_TOOL,site:key,route,capturedAt:new Date().toISOString(),browser:{name:path.basename(browserPath),version},build:{file:path.relative('.',html).replaceAll('\\','/'),sha256:sha256File(html)},viewports,checks,note:'Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md.'});
+    writeJson(path.join(dir,'capture.json'),{schemaVersion:1,tool:CAPTURE_TOOL,transport:useFile?'file+intercept':'http',site:key,route,capturedAt:new Date().toISOString(),browser:{name:path.basename(browserPath),version},build:{file:path.relative('.',html).replaceAll('\\','/'),sha256:sha256File(html)},viewports,checks,note:'Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md.'+(useFile?' File mode: root-relative asset requests (/_astro/*, /images/*, /fonts/*, /tools/*) were intercepted via the CDP Fetch domain and served from dist/'+key+' with the correct MIME type; the page HTML was not modified.':'')});
     console.log(`CAPTURED ${route} → ${path.relative('.',dir)}`);
   }
 }catch(error){console.error(error.message);failed++}
-finally{try{await send('Browser.close')}catch{}ws.close();browser.kill();server.close();await sleep(300);try{fs.rmSync(profile,{recursive:true,force:true,maxRetries:5,retryDelay:200})}catch{/* Windows can still hold a browser file; a leftover temp profile must not fail a finished capture */}}
+finally{try{await send('Browser.close')}catch{}ws.close();browser.kill();if(server)server.close();await sleep(300);try{fs.rmSync(profile,{recursive:true,force:true,maxRetries:5,retryDelay:200})}catch{/* Windows can still hold a browser file; a leftover temp profile must not fail a finished capture */}}
 if(failed)process.exit(1);

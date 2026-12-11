@@ -1,66 +1,102 @@
 {
   "schemaVersion": 1,
   "tool": "scripts/capture-screenshots.mjs",
+  "transport": "file+intercept",
   "site": "fixtures",
   "route": "/",
-  "capturedAt": "2026-11-09T18:03:39.436Z",
+  "capturedAt": "2026-12-11T06:51:40.494Z",
   "browser": {
-    "name": "chrome.exe",
-    "version": "Chrome/156.0.8078.80"
+    "name": "chrome-wrapper.sh",
+    "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/fixtures/index.html",
-    "sha256": "f9d235980d165af003267ce04f4cbc8f30464872fe12c253847ca74d4e4808c2"
+    "sha256": "5eb9cd6e430a170a6c5dce30210a7573ef7201f02393e1a7248cb5f688b0151a"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "db27cc56e1ff54c23832f28b604f0ff5198cb8355a8d266b00527c0479d02433",
+      "sha256": "b151167c8ca4de1d8ec8f90a14fb838c70d4ab0c9dd160e3aba386c338f4b80c",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
       "dir": "ltr",
       "h1": 1,
-      "title": "Fixture unit converter | Capability Fixtures",
-      "horizontalOverflowPx": 0
+      "title": "Fixture unit converter",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 220,
+        "element": "p"
+      },
+      "tapTargets": [],
+      "emptyGrid": [
+        "SECTION 76% uncovered"
+      ]
     },
     "mobile": {
       "width": 390,
       "height": 844,
       "file": "mobile.png",
-      "sha256": "34be8fd0b90391e1807b42bab6787c7c24771306eff11c47e48eae0ad7dc0a3d",
+      "sha256": "877052555524ab8d00efa9f2e961434884520c607782e90c2d20c2121fe01889",
       "scrollWidth": 390,
       "clientWidth": 390,
       "lang": "en",
       "dir": "ltr",
       "h1": 1,
-      "title": "Fixture unit converter | Capability Fixtures",
-      "horizontalOverflowPx": 0
+      "title": "Fixture unit converter",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 72,
+        "element": "p"
+      },
+      "tapTargets": [
+        "INPUT 185x21",
+        "Show a table 93x21"
+      ],
+      "emptyGrid": []
     }
   },
   "checks": {
     "a11y": {
       "violations": [],
-      "unverifiedContrast": 0
+      "unverifiedContrast": 2
     },
     "axe": {
       "version": "4.14.0",
-      "violations": [],
-      "incomplete": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2,
+          "targets": [
+            "aside[data-ad-slot-id=\"after-first\"] > .ad-label",
+            "aside[data-ad-slot-id=\"page-end\"] > .ad-label"
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ],
       "blockImpacts": [
         "serious",
         "critical"
       ]
     },
     "keyboard": {
-      "stops": 7,
+      "stops": 18,
       "violations": []
     },
     "locales": [],
     "primaryAction": null,
     "note": "Automated floor only; manual WCAG review remains required."
   },
-  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md."
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md. File mode: root-relative asset requests (/_astro/*, /images/*, /fonts/*, /tools/*) were intercepted via the CDP Fetch domain and served from dist/fixtures with the correct MIME type; the page HTML was not modified."
 }

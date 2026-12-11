@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/capture-screenshots.mjs",
+  "transport": "file+intercept",
+  "site": "the-shoe-pairing",
+  "route": "/blog/elegant-heels/",
+  "capturedAt": "2026-12-11T06:56:12.322Z",
+  "browser": {
+    "name": "chrome-wrapper.sh",
+    "version": "Chrome/158.0.8127.123"
+  },
+  "build": {
+    "file": "dist/the-shoe-pairing/blog/elegant-heels/index.html",
+    "sha256": "e6cf84954c2dcc8bd6795cb06e31c11dbf4aa1f2fa7adaa134f11d0c58f96fb3"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "file": "desktop.png",
+      "sha256": "f38a8f2baa09b5686683dfe484b3bd7add02739c5a7b3755edd98f9fb15e64e0",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "25 Elegant Heels",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 276,
+        "element": "img"
+      },
+      "tapTargets": [],
+      "emptyGrid": []
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "file": "mobile.png",
+      "sha256": "beb5518d2180ebfd5d8bf18a6a3e69d6d03a79e3c383508892d9fdaf542f7e56",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "25 Elegant Heels",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 92,
+        "element": "img"
+      },
+      "tapTargets": [],
+      "emptyGrid": []
+    }
+  },
+  "checks": {
+    "a11y": {
+      "violations": [],
+      "unverifiedContrast": 2
+    },
+    "axe": {
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "blockImpacts": [
+        "serious",
+        "critical"
+      ]
+    },
+    "keyboard": {
+      "stops": 40,
+      "violations": []
+    },
+    "locales": [],
+    "primaryAction": null,
+    "note": "Automated floor only; manual WCAG review remains required."
+  },
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md. File mode: root-relative asset requests (/_astro/*, /images/*, /fonts/*, /tools/*) were intercepted via the CDP Fetch domain and served from dist/the-shoe-pairing with the correct MIME type; the page HTML was not modified."
+}

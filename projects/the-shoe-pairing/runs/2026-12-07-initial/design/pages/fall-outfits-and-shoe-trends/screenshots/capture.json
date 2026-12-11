@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/capture-screenshots.mjs",
+  "transport": "file+intercept",
+  "site": "the-shoe-pairing",
+  "route": "/blog/fall-outfits-and-shoe-trends/",
+  "capturedAt": "2026-12-11T06:55:25.247Z",
+  "browser": {
+    "name": "chrome-wrapper.sh",
+    "version": "Chrome/158.0.8127.123"
+  },
+  "build": {
+    "file": "dist/the-shoe-pairing/blog/fall-outfits-and-shoe-trends/index.html",
+    "sha256": "aa07e03cdfa351eede2958d01e35c1ccc5fab9358bd1d2442cb48fc4a2bf67ae"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "file": "desktop.png",
+      "sha256": "558a3903da3ae0ec04bd5288b157e2e986ae9d6aca0c70668736fb06503e5d7e",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "25+ Women's Shoe Trends",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 240,
+        "element": "img"
+      },
+      "tapTargets": [],
+      "emptyGrid": []
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "file": "mobile.png",
+      "sha256": "182fe8e6ffef646335f4655faee2ba25083730c1b50cca0f83c55163c3b3ef4b",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "25+ Women's Shoe Trends",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 260,
+        "element": "img"
+      },
+      "tapTargets": [],
+      "emptyGrid": []
+    }
+  },
+  "checks": {
+    "a11y": {
+      "violations": [],
+      "unverifiedContrast": 2
+    },
+    "axe": {
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "blockImpacts": [
+        "serious",
+        "critical"
+      ]
+    },
+    "keyboard": {
+      "stops": 40,
+      "violations": []
+    },
+    "locales": [],
+    "primaryAction": null,
+    "note": "Automated floor only; manual WCAG review remains required."
+  },
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md. File mode: root-relative asset requests (/_astro/*, /images/*, /fonts/*, /tools/*) were intercepted via the CDP Fetch domain and served from dist/the-shoe-pairing with the correct MIME type; the page HTML was not modified."
+}

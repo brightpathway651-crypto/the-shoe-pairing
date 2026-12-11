@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "tool": "scripts/capture-screenshots.mjs",
+  "transport": "file+intercept",
+  "site": "the-shoe-pairing",
+  "route": "/contact/",
+  "capturedAt": "2026-12-11T06:55:59.237Z",
+  "browser": {
+    "name": "chrome-wrapper.sh",
+    "version": "Chrome/158.0.8127.123"
+  },
+  "build": {
+    "file": "dist/the-shoe-pairing/contact/index.html",
+    "sha256": "64a3238604acf3dd62044fed03ac7bbcdbcf32002e69ddaba2c5a7b85c79aa99"
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "file": "desktop.png",
+      "sha256": "fa57a800245ae58f0f0b1c6694414bcfef8cd04d38dd35e8e84c84c45aa39ba1",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Contact The Shoe Pairing",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 328,
+        "element": "h1"
+      },
+      "tapTargets": [],
+      "emptyGrid": []
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "file": "mobile.png",
+      "sha256": "e31a75262e82d25e60bf0d63bb4b3927ab69bb6741ce35dedaf24fc4efa2099c",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "h1": 1,
+      "title": "Contact The Shoe Pairing",
+      "horizontalOverflowPx": 0,
+      "cls": 0,
+      "lcp": {
+        "ms": 248,
+        "element": "h1"
+      },
+      "tapTargets": [],
+      "emptyGrid": []
+    }
+  },
+  "checks": {
+    "a11y": {
+      "violations": [],
+      "unverifiedContrast": 2
+    },
+    "axe": {
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "blockImpacts": [
+        "serious",
+        "critical"
+      ]
+    },
+    "keyboard": {
+      "stops": 38,
+      "violations": []
+    },
+    "locales": [],
+    "primaryAction": null,
+    "note": "Automated floor only; manual WCAG review remains required."
+  },
+  "note": "Viewport (above-the-fold) captures with device emulation. Visual review is still a judgement recorded in design-exit.md. File mode: root-relative asset requests (/_astro/*, /images/*, /fonts/*, /tools/*) were intercepted via the CDP Fetch domain and served from dist/the-shoe-pairing with the correct MIME type; the page HTML was not modified."
+}
