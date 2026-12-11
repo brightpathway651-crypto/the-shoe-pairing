@@ -36,3 +36,7 @@ Internal 6-word check across all 11 English content files [E-206]: the privacy p
 
 ## Content lint
 `node scripts/lint-content.mjs the-shoe-pairing` re-run in the main checkout on Dec 9, 2026 (commit 28d34b9, after the H1 fix) passes: "LINT DONE: the-shoe-pairing — 0 error(s), 0 warning(s). English pages only" [E-020]; the earlier run at ac09f46 [E-012] had the same result before the fix. The lint was re-run in this worktree on Dec 9, 2026 with the same result: 0 error(s), 0 warning(s) [E-600]. No lint findings for this page. The earlier prep-worktree attempt failed before any content check (missing node_modules in the worktree) and contains no content finding [E-208]; that attempt is superseded by the main run.
+
+## Re-review (Dec 11, 2026)
+
+Re-checked Dec 11, 2026 against the current content file: 160 body words re-measured by the receipt's method (markdown link URLs removed, heading markers stripped) — identical to the Dec 9 figure, so no count changed. Similarity checks were NOT refreshed: the fresh Dec 11 sk-check run reports overlap for the 15 articles and the home page only and has no utility-page rows, so the Dec 9 figures quoted here (11-file set [E-206]) stand as Dec 9 observations, not Dec 11 findings. Content lint: the whole-site lint was re-run Dec 11, 2026 with 0 errors, 0 warnings; no lint finding touches this page in either run. No other correction was needed.
