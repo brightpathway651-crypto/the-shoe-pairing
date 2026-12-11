@@ -1,8 +1,15 @@
-Per-article item counts, measured Dec 9, 2026 in the main checkout (commit ee7add3) by counting {{image:}} lines and ^## lines in the content files.
-boots-outfit-ideas: {{image:}} lines=25, hero lines=0, H2s=28
-elegant-heels: {{image:}} lines=25, hero lines=0, H2s=28
-everyday-shoes: {{image:}} lines=25, hero lines=0, H2s=29
-fall-outfits-and-shoe-trends: {{image:}} lines=27, hero lines=0, H2s=33
-heels-for-every-occasion: {{image:}} lines=25, hero lines=0, H2s=31
-minimalist-chic-shoes: {{image:}} lines=25, hero lines=0, H2s=29
-street-style-shoes: {{image:}} lines=25, hero lines=0, H2s=28
+Per-article item counts, measured Dec 11, 2026 in the main checkout (commit 36019ac) by counting {{image:}} lines and ^## lines in the content files. All 14 landing guides.
+boots-outfit-ideas: {{image:}} lines=27, hero lines=0, H2s=27
+elegant-heels: {{image:}} lines=27, hero lines=0, H2s=27
+everyday-shoes: {{image:}} lines=27, hero lines=0, H2s=28
+fall-outfits-and-shoe-trends: {{image:}} lines=29, hero lines=0, H2s=31
+feather-heels: {{image:}} lines=27, hero lines=0, H2s=28
+gorpcore-shoes: {{image:}} lines=27, hero lines=0, H2s=28
+heels-for-every-occasion: {{image:}} lines=27, hero lines=0, H2s=30
+hotel-style-slippers: {{image:}} lines=27, hero lines=0, H2s=28
+kitten-heels-with-tights: {{image:}} lines=27, hero lines=0, H2s=28
+minimalist-chic-shoes: {{image:}} lines=27, hero lines=0, H2s=28
+plaid-tartan-shoes: {{image:}} lines=27, hero lines=0, H2s=28
+purple-red-shoes: {{image:}} lines=27, hero lines=0, H2s=28
+street-style-shoes: {{image:}} lines=27, hero lines=0, H2s=27
+zebra-print-flats: {{image:}} lines=27, hero lines=0, H2s=28
