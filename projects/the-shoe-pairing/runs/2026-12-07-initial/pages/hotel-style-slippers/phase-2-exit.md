@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/hotel-style-slippers/"
 ---
@@ -54,3 +54,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-checked the exact query "hotel slippers" against the current frontmatter canonicalQuery and the Dec 12 measurement: still 25 numbered items, now 2938 body words (intro 50, numbered items 2287, range 76–106), capsule "The 5-Pair Hotel Slipper Capsule" now 88 words, 27 image tokens and the two capsule links to /blog/everyday-shoes/ and /blog/minimalist-chic-shoes/ all still present [E-852]. Corrected the measured-depth and capsule word counts, which were Dec 11 figures superseded by the overlap rewrite. Two wording claims also needed fixing: the item headings name slipper type/use/context rather than a garment in every case, and the rewritten intro no longer states the global scope the receipt claimed for it — it gives +105% in outbound clicks and +340% with no metric or scope stated. What still holds: no per-query SERP was run, no competitor depth band was measured, US Trends validation is still pending for this keyword, and the 25-item depth still rests on the plan format rule rather than a measured band. The Dec 11 re-review section is left as the dated Dec 11 record.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for hotel-style-slippers/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
