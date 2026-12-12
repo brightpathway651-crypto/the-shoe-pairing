@@ -1,7 +1,7 @@
 ---
 phase: 8
 scope: page
-status: draft
+status: complete
 date: 2026-12-12
 page: "/blog/kitten-heels-with-tights/"
 ---
@@ -33,3 +33,5 @@ PASS — Method: sk-check strict logs (overlap, voice_lint, linkgraph, volatile_
 
 ## Verdict
 Publishable: yes — with honest disclosure: this page's preserved title carries 2027, which names_lint flags as NAME-VOLATILE (one of 7 such errors across the Predicts titles); the enforced release check will still flag it, and clearing it would require changing the published H1/pin title, which the operator preserved. Owner publication approval (ownerKey pin, signed approve tag, production:true) remains the owner's step.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for kitten-heels-with-tights/8 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
