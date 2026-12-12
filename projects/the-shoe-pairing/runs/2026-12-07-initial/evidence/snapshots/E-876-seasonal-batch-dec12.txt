@@ -1,0 +1,8 @@
+Evidence E-876 (secondary) recorded Dec 12, 2026 for the seasonal articles batch.
+Source: https://raydarmagazine.com/what-to-wear-with-red-shoes/
+Retrieved: 2026-12-12T11:44:13Z
+Confidence: inference
+Context: 
+Limitations: Search-result observation Dec 12, 2026 (24 outfit ideas); exact-phrase demand signal only, not search volume.
+Supports: red-shoes-outfit-ideas/2, red-shoes-outfit-ideas/3
+Note: Pinterest Trends US scores could not be retrieved (JS/login-gated); validation used the documented fallback (competitor/freshness/suggestion evidence) and no search volume is claimed. Full validation summaries are in workspace/proactivity/seasonal-batch/<slug>/validation.md.

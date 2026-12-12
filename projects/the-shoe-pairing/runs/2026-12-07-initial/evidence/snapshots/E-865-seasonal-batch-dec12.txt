@@ -1,0 +1,8 @@
+Evidence E-865 (secondary) recorded Dec 12, 2026 for the seasonal articles batch.
+Source: https://somanytrends.com/galentines-day-outfits/
+Retrieved: 2026-12-12T11:45:00Z
+Confidence: anecdotal
+Context: 
+Limitations: Competitor article via web search (updated 5 days prior); brunch/dinner/pajama segmentation and pink palette only; no volume, ranking or Trends data.
+Supports: galentines-day-outfit-shoes/2, galentines-day-outfit-shoes/3
+Note: Pinterest Trends US scores could not be retrieved (JS/login-gated); validation used the documented fallback (competitor/freshness/suggestion evidence) and no search volume is claimed. Full validation summaries are in workspace/proactivity/seasonal-batch/<slug>/validation.md.

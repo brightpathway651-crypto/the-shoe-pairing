@@ -35,6 +35,9 @@ Every guide here starts with the outfit and works out which shoes make it work �
 - [Plaid and tartan footwear](/blog/plaid-tartan-shoes/) — Checked heels, flats and boots for classroom, office and cold days, in 25 outfits for 2027.
 - [Feathered heels for parties](/blog/feather-heels/) — Bridal white, black-tie black and options under $40 among 25 party looks planned for 2027.
 - [Hotel slippers at home](/blog/hotel-style-slippers/) — Monogrammed gift pairs, sleepover picks and loungewear companions: 25 cosy options for 2027.
+- [Valentine's date night shoes](/blog/valentines-date-night-shoes/) — Red pumps, blush heels and gold sandals: 25 pairs matched to dinner, drinks and dancing plans.
+- [Galentine's brunch and party shoes](/blog/galentines-day-outfit-shoes/) — Pink heels, red flats and heart details for celebrating with friends, in 25 outfit pairings.
+- [Red shoes styled 25 ways](/blog/red-shoes-outfit-ideas/) — Scarlet heels, flats, sneakers and boots paired with denim, dresses and everything between.
 
 ## How to pick the right shoes
 

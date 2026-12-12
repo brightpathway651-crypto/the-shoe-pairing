@@ -1,0 +1,8 @@
+Evidence E-866 (secondary) recorded Dec 12, 2026 for the seasonal articles batch.
+Source: https://shopbezza.com/blogs/style-edit/galentines-outfit
+Retrieved: 2026-12-12T11:45:00Z
+Confidence: anecdotal
+Context: 
+Limitations: Retailer style edit dated Dec 7, 2026 via search; plan-by-plan outfit formulas including shoes; not independent demand evidence.
+Supports: galentines-day-outfit-shoes/2, galentines-day-outfit-shoes/3
+Note: Pinterest Trends US scores could not be retrieved (JS/login-gated); validation used the documented fallback (competitor/freshness/suggestion evidence) and no search volume is claimed. Full validation summaries are in workspace/proactivity/seasonal-batch/<slug>/validation.md.

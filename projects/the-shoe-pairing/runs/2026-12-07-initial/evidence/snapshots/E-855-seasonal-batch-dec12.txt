@@ -1,0 +1,8 @@
+Evidence E-855 (secondary) recorded Dec 12, 2026 for the seasonal articles batch.
+Source: https://inspiringcharm.com/valentine-shoes-heels-jewelry/
+Retrieved: 2026-12-12T16:42:00+05:00
+Confidence: inference
+Context: 
+Limitations: Fresh competitor listicle (updated 8 days prior, crawled hours prior per search result); snippet-level observation only, no traffic figures.
+Supports: valentines-date-night-shoes/2, valentines-date-night-shoes/3
+Note: Pinterest Trends US scores could not be retrieved (JS/login-gated); validation used the documented fallback (competitor/freshness/suggestion evidence) and no search volume is claimed. Full validation summaries are in workspace/proactivity/seasonal-batch/<slug>/validation.md.

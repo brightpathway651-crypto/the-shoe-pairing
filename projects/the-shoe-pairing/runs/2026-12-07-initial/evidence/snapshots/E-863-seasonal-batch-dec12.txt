@@ -1,0 +1,8 @@
+Evidence E-863 (operator-input) recorded Dec 12, 2026 for the seasonal articles batch.
+Source: operator:Jaffar
+Retrieved: 2026-12-12T11:45:00Z
+Confidence: confirmed
+Context: Jaffar authorised Dec 12 seasonal batch; images Muse-generated, no external photos.
+Limitations: Authorises the Dec 12, 2026 seasonal batch and publication of Muse-generated images for this article; does not authorise Pinterest posting while the account is deactivated, and owner-only release steps remain the owner's.
+Supports: galentines-day-outfit-shoes/2, galentines-day-outfit-shoes/3, galentines-day-outfit-shoes/4, galentines-day-outfit-shoes/5, galentines-day-outfit-shoes/8
+Note: Pinterest Trends US scores could not be retrieved (JS/login-gated); validation used the documented fallback (competitor/freshness/suggestion evidence) and no search volume is claimed. Full validation summaries are in workspace/proactivity/seasonal-batch/<slug>/validation.md.

@@ -1,0 +1,8 @@
+Evidence E-874 (secondary) recorded Dec 12, 2026 for the seasonal articles batch.
+Source: https://trends.pinterest.com/search?q=red%20shoes%20outfit
+Retrieved: 2026-12-12T11:44:13Z
+Confidence: anecdotal
+Context: 
+Limitations: Text fetch returned no extractable content (JS-only); establishes only that no US Trends score could be read this way. No trend score or volume is claimed.
+Supports: red-shoes-outfit-ideas/2
+Note: Pinterest Trends US scores could not be retrieved (JS/login-gated); validation used the documented fallback (competitor/freshness/suggestion evidence) and no search volume is claimed. Full validation summaries are in workspace/proactivity/seasonal-batch/<slug>/validation.md.

@@ -173,6 +173,33 @@
    "parent": null,
    "canonicalQuery": "disclaimer the shoe pairing",
    "contentFile": "src/content/pages/the-shoe-pairing/en/disclaimer.md"
+  },
+  {
+   "translationKey": "valentines-date-night-shoes",
+   "path": "/blog/valentines-date-night-shoes/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "valentine's date night shoes",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/valentines-date-night-shoes.md"
+  },
+  {
+   "translationKey": "galentines-day-outfit-shoes",
+   "path": "/blog/galentines-day-outfit-shoes/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "galentines day outfit shoes",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/galentines-day-outfit-shoes.md"
+  },
+  {
+   "translationKey": "red-shoes-outfit-ideas",
+   "path": "/blog/red-shoes-outfit-ideas/",
+   "locale": "en",
+   "role": "landing",
+   "parent": null,
+   "canonicalQuery": "red shoes outfit",
+   "contentFile": "src/content/pages/the-shoe-pairing/en/red-shoes-outfit-ideas.md"
   }
  ]
 }
