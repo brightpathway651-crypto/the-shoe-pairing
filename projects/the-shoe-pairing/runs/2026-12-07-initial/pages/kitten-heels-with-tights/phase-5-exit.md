@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/kitten-heels-with-tights/"
 ---
@@ -31,3 +31,5 @@ Re-checked Dec 11, 2026 against the Dec 11 dist build from HEAD 601ab74 (dist sh
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the fresh capture: kitten-heels-with-tights was re-captured at 2026-12-12T06:36:18.646Z with build sha256 240cad898e23ed2f897177ec4fd0e1764a499d28a9cdbcda6ddb4aa4ecf33823, desktop overflow 0px, H1 1, CLS 0, LCP 116ms and mobile overflow 0px, H1 1, CLS 0, LCP 92ms, axe 0 violations with 2 incomplete color-contrast nodes, keyboard 40 stops and 0 violations [E-850]; the Responsive section above is corrected to those figures, replacing the Dec 11 LCP values of 288/104ms. The section plan still matches the content exactly — 28 sections, 27 prose plus the FAQ composition, headings identical to the 28 content H2s — and the capsule still links to elegant-heels and purple-red-shoes. The design-exit verdict of designed still stands on the fresh metrics, with its qualifications unchanged: viewport-only captures, manual contrast review outstanding, and no new direct visual inspection of this page recorded in the Dec 12 capture (the inspected renders were home desktop and plaid-tartan mobile). The anatomy volume line is stale after the rewrite — it records 3233 words, a 286-word FAQ and items at 79–114 words, where the article is now 2947 words with a 280-word FAQ and items at 73–100 — while its structure counts (25 items, 5-pair capsule, 5-question FAQ) still hold. Crawl, structured-data and footer/nav claims remain as verified on the Dec 11 build; the Dec 12 capture confirms the title and single H1 but does not re-measure canonical, robots, JSON-LD or figure counts.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for kitten-heels-with-tights/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
