@@ -10,11 +10,13 @@ page: "/blog/minimalist-chic-shoes/"
 ## Voice and source file
 Voice track is editorial, from sites/the-shoe-pairing/site.config.json (voice.track "editorial", thirdPartyBrand false) [E-017] [E-409]. The content file is src/content/pages/the-shoe-pairing/en/minimalist-chic-shoes.md (role: landing, status: draft), read, not retyped, for this audit [E-405]. No voice file from the download/tool/local-services set applies to this site; the editorial track is the applicable voice, as for the home page.
 
+## Counted words vs brief band
 2,741 body words after the Dec 12, 2026 overlap rewrite, counted directly on the file (not estimated): body is everything after the YAML frontmatter, whitespace-split token count — the same method Phase 3 used. Cross-check with the "##" heading markers stripped: 2,713 words; the 28-word difference is the heading markers, not a content difference. The Phase 3 brief sets no word-count band — no competitor word count was measured in this run, so no word-count band is claimed rather than estimated. The section-count band is 7–32 numbered ideas, and this guide has 25, inside the band. Reconciliation with the current per-section figures: intro 44 + numbered items 2,180 + capsule, FAQ and takeaway 462 + 27 {{image:}} tokens + 28 "##" marker tokens = 2,741. All 28 H2s are present: the 25 numbered minimalist-chic items, "The 5-Pair Minimalist Capsule", "Frequently Asked Questions" and "The Takeaway". The "Pinterest Pack" H2 was removed Dec 9, 2026 (commit d4ddaa1); the pin pack now lives in pins/article-pin-packs.md. [E-852]
 
 ## Handoff fidelity
 No handoff-marked section to another site page is specified in the brief, and the article is self-contained [E-415]. The 5-Pair Minimalist Capsule closes with one clause plus a link to each of two guides — the everyday-shoes guide ("our guide to everyday sneakers, flats and loafers") and the fall guide ("cooler-weather outfit ideas with boots and layers") — summary + link, not a restatement of any owner page. The pin pack hands off to Pinterest (3 pins per article; the article embeds the 3 pin images, A linked to its live pin), not to a site page. No guide content is repeated here beyond the linked titles. Note: the capsule wording shared with the everyday capsule was eliminated by the Dec 12, 2026 overlap rewrite (see Similarity checks); the links themselves are summary + link as briefed.
 
+## Similarity checks
 Internal 6-word check after the Dec 12, 2026 operator-authorised overlap rewrite: shared six-word pairs 0 and internally repeated runs 0 across home + 14 guides, so this page no longer shares the 816 runs recorded Dec 11, the 267 runs with everyday-shoes (including the duplicated loafers + pleated-skirt and Mary Jane strap passages and the shared capsule sentences, none of which remains in the current file) are gone, and there is no OVERLAP-REPEAT finding on the page. One structural-skeleton warning remains site-wide, on purple-red-shoes and zebra-print-flats only; no skeleton warning touches this page. External check: the Dec 9 web search was for the old distinctive sentence "Beige ballet flats are the quiet hero of a minimalist wardrobe", which no longer appears in the rewritten intro, so that search does not cover the current wording and was not re-run in this re-review. [E-851]
 
 ## Claims register
@@ -28,6 +30,7 @@ Internal 6-word check after the Dec 12, 2026 operator-authorised overlap rewrite
 - pubDate 2026-12-07 in frontmatter — matches the Dec 7, 2026 writing date [E-405].
 - No {{fact:}} tokens are used (no volatile values in visible copy); no prices, product links, affiliate URLs, dates or other numbers, thresholds or closed-set claims appear on the page [E-405] [E-415].
 
+## Content lint
 Content lint after the Dec 12, 2026 rewrite: 0 errors, 7 warnings site-wide (vague-quantifier / self-narration) [E-851]; the Dec 9 whole-site result of 0 errors, 0 warnings no longer describes the current tree. Linkgraph is now clean site-wide (0 errors, 0 warnings): the anchor "25 minimalist chic shoes" error recorded Dec 11 is gone, anchors to this page are varied (7 inbound, each anchor used once), and the page links out twice [E-851] [E-852]. Meta lint is 0 errors, 20 warnings site-wide; voice lint 0 errors, 16 warnings; volatile facts 0 errors, 2 warnings [E-851].
 
 ## Re-review (Dec 11, 2026)
