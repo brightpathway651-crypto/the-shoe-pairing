@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/"
 ---
@@ -47,3 +47,5 @@ Dec 12, 2026 checks after the rewrite [E-851]: content lint 0 errors / 7 warning
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the rewritten home.md and the Dec 12 evidence. Corrected: body words 539 to 518 by the E-852 whitespace method, still inside the 500-600 band with the same 2 H2s ("Shoe guides", "How to pick the right shoes") and 14 outbound guide links [E-852]; the similarity section now records 0 shared six-word pairs and 0 internally repeated runs instead of the Dec 11 per-page 6-gram counts, with the only skeleton warning confined to purple-red-shoes and zebra-print-flats [E-851]; thirteen claims-register quotes were replaced with the hub wording now on the page (the boots "25 outfits to copy" line and "Every guide here starts with the outfit" still appear verbatim, and Rule 3 "Repeat one detail instead of matching exactly" is unchanged, so the Dec 11 external-sentence search still refers to a sentence on the page); lint figures updated to the Dec 12 run [E-851] [E-852]. What still holds: editorial voice track, role hub / status draft frontmatter, 14 one-line summary-plus-link handoffs, and the 4 picking rules. The under-$40 feather-heels line remains a summary of that guide, not a price verified on the hub itself.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for home/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
