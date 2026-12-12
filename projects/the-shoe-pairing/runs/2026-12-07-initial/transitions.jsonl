@@ -233,3 +233,4 @@
 {"at":"2026-12-12T11:49:04.195Z","task":"site/0","digest":"0cfef6fdb281301851c07b89d6573cc7c00769ff6b7d34b31cecb15f7a76263e","commit":"2efcd49aec984941baf15a666d2eb366a4ac79b6","chronology":"git"}
 {"at":"2026-12-12T11:49:05.279Z","task":"site/1","digest":"6cedab50fabaeab5ada9c465ddfec1de29c25b50a9ac100992d8c5e030718889","commit":"ce5e65df2ed8a5f3c6ab1e434fa441ff5e55fafe","chronology":"git+revision","revision":{"of":"4240e446197be13fb4a1003087a4c7ef295d8604ca000e4aa6527296282b9e9d","files":["projects/the-shoe-pairing/runs/2026-12-07-initial/site/phase-1-exit.md"]}}
 {"at":"2026-12-12T11:49:15.059Z","task":"home/2","digest":"a3ad887a31bc9ddeb1ec8cedf0a1576c6de1986a64986542afc5be21ce281fe6","commit":"1f80eaaeda1e573e789f3ea4d97635adae4baeec","chronology":"git"}
+{"at":"2026-12-12T11:49:16.296Z","task":"home/3","digest":"708f38591634c1b29dc102b56116f6289b3de7510927e0f65dc174fbe2587a4f","commit":"3d8fe024315f59dc5253f049b259762e4e6f5ec5","chronology":"git"}
