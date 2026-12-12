@@ -57,3 +57,5 @@ Information gain over the result set: the hub is the only page that gathers all 
 
 ## Dimensional-blindness check
 N/A — the brand-navigational query "the shoe pairing" has no operating-system, device, OEM, region, product or version dimension: the same hub page serves every device and the answer does not change with any of those dimensions, so no dimensional split applies. [E-300]
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for home/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
