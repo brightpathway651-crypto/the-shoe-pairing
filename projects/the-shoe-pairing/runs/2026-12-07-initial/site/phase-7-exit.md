@@ -1,7 +1,7 @@
 ---
 phase: 7
 scope: site
-status: complete
+status: draft
 date: 2026-12-09
 ---
 # Phase 7 Exit — Freshness
