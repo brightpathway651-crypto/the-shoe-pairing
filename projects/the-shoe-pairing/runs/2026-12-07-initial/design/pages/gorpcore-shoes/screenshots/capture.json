@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/gorpcore-shoes/",
-  "capturedAt": "2026-12-11T17:38:22.885Z",
+  "capturedAt": "2026-12-12T06:36:26.183Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/gorpcore-shoes/index.html",
-    "sha256": "3c3c65bc20564f863f39ee537910437ea9134719c7597f7739d27b0410497b60"
+    "sha256": "5c7eb9e2720006c0f2a8db3d7dc8b8ea4899013429fcca60a363d20fe38cad4a"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "1d86651180fc888d9c01cd39543ada7695e5f9c3f3f860a36d226b0c3c0d3af5",
+      "sha256": "c97ff72bed329d7b46e34579fb033b654daedd8b49d0be60b3abe8889ac76ca0",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 200,
+        "ms": 124,
         "element": "img"
       },
       "tapTargets": [],
@@ -38,7 +38,7 @@
       "width": 390,
       "height": 844,
       "file": "mobile.png",
-      "sha256": "438649634040412a391fdd05b66dfb1f9a3b8334e84c84d4c591b5f9e1c6c3e2",
+      "sha256": "44b9b8792c91d967f82fa1995f22e35f4ad6a43b9df498449ccaea7d47f6ffab",
       "scrollWidth": 390,
       "clientWidth": 390,
       "lang": "en",
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 96,
+        "ms": 60,
         "element": "img"
       },
       "tapTargets": [],

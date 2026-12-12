@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/boots-outfit-ideas/",
-  "capturedAt": "2026-12-11T17:36:33.491Z",
+  "capturedAt": "2026-12-12T06:35:48.737Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/boots-outfit-ideas/index.html",
-    "sha256": "4f8f292f86253ca54cea7635ece9d4622e0c21d859bda32c2fbf8b2b196f3f04"
+    "sha256": "b1b1ab013adb4aeb00b69a2fe77090fa5f4a4a6c159790ff3445e945e87df3d2"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 600,
+        "ms": 128,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 464,
+        "ms": 56,
         "element": "img"
       },
       "tapTargets": [],

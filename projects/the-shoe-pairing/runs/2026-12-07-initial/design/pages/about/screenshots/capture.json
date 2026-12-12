@@ -4,7 +4,7 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/about/",
-  "capturedAt": "2026-12-11T17:35:11.896Z",
+  "capturedAt": "2026-12-12T06:36:40.604Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 768,
+        "ms": 92,
         "element": "h1"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 400,
+        "ms": 48,
         "element": "h1"
       },
       "tapTargets": [],

@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/kitten-heels-with-tights/",
-  "capturedAt": "2026-12-11T17:37:58.169Z",
+  "capturedAt": "2026-12-12T06:36:18.646Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/kitten-heels-with-tights/index.html",
-    "sha256": "e2fbc736dd88ce14ec74443e169081c6b7437c9293ee85144cfddd2c2a7ab54c"
+    "sha256": "240cad898e23ed2f897177ec4fd0e1764a499d28a9cdbcda6ddb4aa4ecf33823"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "fdad15b9c5ddadeaa6229eda81a8e21a015bfb15824b70d814d95c3d248ccf45",
+      "sha256": "0edc4b5a43a5f57796c61ad2b2f204ab67dc866ffa47a9b9abe8cbd6b7f1ff69",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 288,
+        "ms": 116,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 104,
+        "ms": 92,
         "element": "img"
       },
       "tapTargets": [],

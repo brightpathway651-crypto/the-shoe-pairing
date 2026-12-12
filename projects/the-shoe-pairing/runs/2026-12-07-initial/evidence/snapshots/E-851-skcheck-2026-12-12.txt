@@ -1,0 +1,9 @@
+Fresh sk-check run, Dec 12, 2026, after the operator-authorised overlap rewrite (node scripts/sk-check.mjs the-shoe-pairing, report mode).
+Before (Dec 11, E-843): overlap 113 errors (98 OVERLAP-PAIR + 15 OVERLAP-REPEAT), linkgraph 4 errors, meta_lint 3 errors.
+After: overlap shared six-word pairs 0, internally repeated runs 0 — every shared/repeated run eliminated across home + 14 guides. One structural-skeleton warning remains: [{'skeleton': 'X to X in X', 'pages': ['purple-red-shoes.md', 'zebra-print-flats.md'], 'example': '25 Purple & Red Shoe Outfits to Wear in 2027'}] — the preserved series H1 pattern shared by purple-red-shoes and zebra-print-flats; the overlap script exits 1 on skeleton warnings, so overlap.json records 1 error-level wrapper finding and 1 warning(s) with zero pair/repeat errors.
+linkgraph: 0 errors, 0 warnings (boots/elegant/minimalist/purple anchors varied; max anchor use within limit).
+meta_lint: 0 errors, 20 warnings (gorpcore/feather/hotel descriptions shortened to <=160 chars).
+voice_lint: 0 errors, 16 warnings. volatile_facts: 0 errors, 2 warnings.
+names_lint: 7 NAME-VOLATILE errors — year 2027 baked into the seven preserved Predicts titles; recorded, not changed (H1/pin titles preserved per operator instruction).
+Content lint: 0 errors, 7 warnings (vague-quantifier / self-narration). Build: draft build 20 pages exit 0. Design check PASS 19 pages.
+Canonical sync: body lines identical between framework copies and ~/workspace/projects/the-shoe-pairing/posts/ for all 14 articles (frontmatter/image syntax differ by design).

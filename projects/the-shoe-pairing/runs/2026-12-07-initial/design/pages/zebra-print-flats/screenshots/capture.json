@@ -4,21 +4,21 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/zebra-print-flats/",
-  "capturedAt": "2026-12-11T17:37:45.158Z",
+  "capturedAt": "2026-12-12T06:36:22.321Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/zebra-print-flats/index.html",
-    "sha256": "f1f25a7ecb820c53b26fc07ac0dc02f4206282fd6c69d4a4541504009a9f4e30"
+    "sha256": "d157d3f35c719cdafa9dfd8162ade1554673f35b495bd6e32315a9a35bc0f9dd"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
       "height": 900,
       "file": "desktop.png",
-      "sha256": "774efdb770be30c9132469a4a4b14f8ec26f8af028b7dcd19f7c819fa1ef56c0",
+      "sha256": "8e9b988882e70408070daec93aa122395b7cd977adad361666b09a45b27c68c9",
       "scrollWidth": 1440,
       "clientWidth": 1440,
       "lang": "en",
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 452,
+        "ms": 104,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 188,
+        "ms": 68,
         "element": "img"
       },
       "tapTargets": [],

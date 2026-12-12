@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/everyday-shoes/",
-  "capturedAt": "2026-12-11T17:37:43.495Z",
+  "capturedAt": "2026-12-12T06:35:56.216Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/everyday-shoes/index.html",
-    "sha256": "f7e1f7f5855751d4447ec1d3ce030faa2004c89b203664d1a0f2226f596786e1"
+    "sha256": "1fb33a72fd4861181256e02c2473365846903129a6834cd57fbb7764d87c6334"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 792,
+        "ms": 100,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 400,
+        "ms": 80,
         "element": "img"
       },
       "tapTargets": [],

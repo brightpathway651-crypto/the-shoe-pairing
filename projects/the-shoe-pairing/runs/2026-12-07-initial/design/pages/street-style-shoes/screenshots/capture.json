@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/street-style-shoes/",
-  "capturedAt": "2026-12-11T17:36:40.006Z",
+  "capturedAt": "2026-12-12T06:36:11.248Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/street-style-shoes/index.html",
-    "sha256": "5be348cc1a2548f5a3db1f14bb3c35431fbad3d20f7969e06b47070dfef90cd4"
+    "sha256": "28e2953ff32e66675b8a836da424a985e0e3b3f84355b2509c885872634d9693"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 396,
+        "ms": 108,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 168,
+        "ms": 68,
         "element": "img"
       },
       "tapTargets": [],

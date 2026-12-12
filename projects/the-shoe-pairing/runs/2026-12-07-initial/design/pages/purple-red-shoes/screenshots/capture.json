@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/purple-red-shoes/",
-  "capturedAt": "2026-12-11T17:37:18.887Z",
+  "capturedAt": "2026-12-12T06:36:14.958Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/purple-red-shoes/index.html",
-    "sha256": "c33515bbb7b81804ce3fddf3401644f180198a33115d135cb0db07325b43a3e6"
+    "sha256": "a923b215626d6be8c45c72333530b85b46daa3d8915d4a9e3fe40ab1e760cf0b"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 384,
+        "ms": 104,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 176,
+        "ms": 64,
         "element": "img"
       },
       "tapTargets": [],
