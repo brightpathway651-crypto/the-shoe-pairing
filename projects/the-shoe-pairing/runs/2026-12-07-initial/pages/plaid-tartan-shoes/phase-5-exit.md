@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/plaid-tartan-shoes/"
 ---
@@ -31,3 +31,5 @@ Re-checked Dec 11, 2026 against the Dec 11 dist build from HEAD 601ab74 (dist sh
 ## Re-review (Dec 12, 2026)
 
 Re-checked against the fresh Dec 12 capture for this page (E-850 line 17): captured 2026-12-12T06:36:29.963Z, build sha256 7a4d3b0adc161ef4…, desktop overflow 0px/H1 1/CLS 0/LCP 152ms, mobile overflow 0px/H1 1/CLS 0/LCP 92ms, axe 0 violations with 2 incomplete color-contrast nodes, keyboard 40 stops/0 violations [E-850]; the Responsive section was corrected to these figures, superseding the Dec 11 capture. Section-plan.json still matches the content exactly — 28 sections in H2 order, 27 prose plus the FAQ as faq — and design-check passed 19 pages with the 4 known gaps [E-850]. This page's mobile render was also inspected directly in the Dec 12 run (styled real render, 8-link header nav, hero image loaded), with the brand/nav two-line wrap at 1440px recorded as an observation and the nav left unchanged per operator instruction. The design-exit verdict still holds in qualified form: above-the-fold only, header deviation resolved at navOrder 104 with 8 nav links, manual colour-contrast review still required for the 2 incomplete nodes; its Dec 11 screenshot byte counts are superseded by the Dec 12 png sizes in the corrected section. One stale item outside this receipt: anatomy.md still carries the pre-rewrite volume figures (total 3211 words, FAQ 255 words, item sections 88–109 words); the current figures are 2758 body words, FAQ 243 words, item sections 66–99 words, though its 28-section/27-prose/5-question counts still hold. Crawl, structured-data and footer/nav claims remain as verified against the Dec 11 dist build — the Dec 12 capture re-confirms H1/overflow/CLS/LCP/axe/keyboard only, and no external validator was run.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for plaid-tartan-shoes/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
