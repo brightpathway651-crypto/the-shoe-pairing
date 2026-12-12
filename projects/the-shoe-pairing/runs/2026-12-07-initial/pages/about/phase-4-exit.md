@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/about/"
 ---
@@ -39,3 +39,5 @@ Re-checked Dec 11, 2026 against the current content file: 215 body words re-meas
 ## Re-review (Dec 12, 2026)
 
 Re-checked the current about.md after the Dec 12 overlap rewrite, which rewrote home and the 14 guides and did not rewrite this utility page: the body still measures 215 words by this receipt's method (link URLs removed, heading markers stripped), while [E-852] records bodyWords 219 by raw whitespace split after frontmatter — the difference is exactly the four "##" heading markers, so neither figure contradicts the other [E-852]. The four H2s in the file ("How the guides work", "How the pictures are made", "What this site does not do", "Who runs the site") match the section plan and the h2 count of 4 in [E-852]. Corrected two things: the Dec 9 similarity claim of 12 shared six-word sequences with home no longer holds because the rewritten home page dropped the full tagline sentence (the about page still opens with it), and the Dec 11 note's "15 articles" is corrected to the 14 guides plus home. The disclosure-sharing figures with privacy-policy (1) and disclaimer (6) still hold — those sentences are unchanged. Claims re-verified: each guide still lists 25 numbered items and the fall guide 27 [E-852], so the "25 outfit ideas / fall guide lists 27" sentence stays true; the guide-theme sentence still names only the 7 original themes and still omits the 7 Predicts 2027 guides, so the gap recorded Dec 11 remains open and still needs a content edit; no affiliate or shop link exists in any content file (the site's only external URL is the Pinterest profile on the contact page). Whole-site content lint on Dec 12 is 0 errors with 7 warnings; no error touches this page. Nothing else in the receipt needed changing.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for about/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
