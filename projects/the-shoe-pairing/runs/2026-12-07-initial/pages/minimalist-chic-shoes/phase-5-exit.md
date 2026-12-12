@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/minimalist-chic-shoes/"
 ---
@@ -32,3 +32,5 @@ Re-checked Dec 11, 2026 against the Dec 11 draft build (HEAD 601ab74). Routing c
 ## Re-review (Dec 12, 2026)
 
 Re-checked against the Dec 12 re-capture: this page is line 11 of [E-850] — captured 2026-12-12T06:36:07.452Z, overflow 0px and 1 H1 on both viewports, CLS 0, LCP 100 ms desktop / 64 ms mobile, axe 0 violations with 2 incomplete color-contrast nodes, keyboard 40 stops / 0 violations — and capture.json in the design folder carries the same figures and build sha. Corrected the responsive paragraph from the Dec 11 capture (LCP 1012/280 ms) to these; the Dec 11 re-review below stands as a dated record. Section plan versus actual headings: 28 planned sections match the 28 content H2s, with only the curly-versus-straight apostrophe difference in item 22, and the FAQ section is the sole faq composition (6 questions). The design-exit verdict (designed, above-the-fold qualified, manual contrast review outstanding) still holds, but its anatomy volume figures are stale after the rewrite: the body is now 2741 words, not 2919, though the FAQ remains the longest section. Crawl, routing (14 footer guide links) and the five JSON-LD blocks were not re-parsed in this re-review; no external validator was run.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for minimalist-chic-shoes/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
