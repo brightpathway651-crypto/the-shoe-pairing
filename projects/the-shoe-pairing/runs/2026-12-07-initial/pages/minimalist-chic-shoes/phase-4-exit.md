@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/minimalist-chic-shoes/"
 ---
@@ -40,3 +40,5 @@ Re-checked Dec 11, 2026. Body words 2919 and 28 H2s re-measured from the current
 ## Re-review (Dec 12, 2026)
 
 Re-measured the body at 2741 words and 28 H2s and corrected the counted-words paragraph, the capsule handoff anchors (the two quoted anchor texts no longer exist; current anchors are in [E-852]), the similarity section and the lint paragraph [E-851] [E-852]. Claims register re-checked quote by quote against the rewritten file: "25 minimalist chic shoes" and the description list still hold with 25 items and 27 image tokens; the capsule order (beige ballet flats, cream leather loafers, nude pointed-toe pumps, beige suede mules, cream slingback kitten heels) still matches the capsule text; the nude-versus-beige FAQ sentence survives verbatim; only the takeaway quotes needed correction, as above. The 25+ pin-description flag, pubDate 2026-12-07 and the absence of fact tokens, prices and shopping links still hold. Overlap is now 0 shared pairs and 0 internal repeats site-wide [E-851]; the Dec 11 re-review below is superseded on counts, similarity and linkgraph.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for minimalist-chic-shoes/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
