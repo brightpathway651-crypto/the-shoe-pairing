@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/gorpcore-shoes/"
 ---
@@ -54,3 +54,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 after the overlap rewrite: the exact query is still "gorpcore shoes", the canonicalQuery recorded for /blog/gorpcore-shoes/ with hero "25 Gorpcore Shoes to Wear Beyond the Trail in 2027", exactly 3000 body words, 28 H2s, 25 numbered items, 2 outbound internal links and 1 inbound link [E-852]. No competitor band was measured and no per-query SERP was run, so the N/A sections and the plan-format justification for 25 items are unchanged; the corrected figures above are the article's own post-rewrite counts (intro 88, items 2247 at 72–103 words each, capsule 95). The Predicts base still reads correctly in the new intro: Preppy Trekker framing with gorpcore shoes 35% higher and alpine outfits climbing 115% in Pinterest's global figures, repeated in the FAQ, with US Trends validation still pending. The capsule still lists five pairs and links to the boots and everyday-shoes guides, now anchored "guide to styling boots for women" and "everyday shoe guide"; 27 image tokens remain, the item-25 heading now reads "25. Gorpcore Shoes Under $50 With a Simple Black Outfit", and no SHOP THE LOOK section exists. The Dec 11 re-review counts are superseded by this note.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for gorpcore-shoes/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
