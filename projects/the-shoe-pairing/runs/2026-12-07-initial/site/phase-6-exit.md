@@ -1,7 +1,7 @@
 ---
 phase: 6
 scope: site
-status: draft
+status: complete
 date: 2026-12-09
 ---
 # Phase 6 Exit — Entity and AEO
@@ -28,3 +28,5 @@ Re-checked Dec 11, 2026 against the Dec 11 draft build (HEAD 601ab74) and the ex
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the post-rewrite site state [E-852]. Corrected the file-count wording in two places: the site is 14 guides plus home plus 4 utility pages (19 content files), not "15 articles" plus home. Everything else was re-verified and holds. Publisher identity: site.config.json still shows production false, origin the-shoe-pairing-site.pages.dev, voice.track editorial with thirdPartyBrand false, organization.logo null and organization.sameAs an empty array, so no sameAs is emitted and the deactivated @theshoepairing profile (still not restored at the Dec 12 morning check, appeal pending) remains a contact route only, not a corroborating profile. Answer extraction: [E-852] confirms home links all 14 guides with unique descriptive labels and each guide carries 25 numbered items (27 for the fall guide) with 27–31 H2s; the three example item H2s quoted in this receipt still exist verbatim in the rewritten guides, and the home hub still states the same 4 picking rules. Canonical queries are unique per page across all 19 pages [E-852], supporting the distinct-query topical map, and the header nav remains 8 links [E-852]. The FAQPage/Article markup description still matches the content: every guide still has a "Frequently Asked Questions" section with 5–6 questions, and no page carries structuredData frontmatter. The unsupported-claims grep was re-checked over the current 19 files: no guarantee, "#1", top-ranked or AI-markup claim appears. No other correction was needed.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for site/6 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
