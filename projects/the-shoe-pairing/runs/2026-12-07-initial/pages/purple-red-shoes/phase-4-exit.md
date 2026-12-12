@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/purple-red-shoes/"
 ---
@@ -42,3 +42,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-measured the body at 2505 words and 28 H2s and corrected the counted-words paragraph, the similarity section, three claims-register quotes and the lint note [E-851] [E-852]. Claims still holding: exactly 25 items under the preserved 2027 title, Predicts figures +245%/+50% in intro and pinterestDescription, the unsubstantiated "Under $50" budget ceiling in item 25 (still no verified price or affiliate programme), the held 3-pin pack with pin A's recorded smudge, pubDate 2026-12-10, and the unresolved draft: false versus status: draft disagreement. Overlap pairs and internal repeats are now 0; the skeleton warning and the 2027 names finding remain disclosed by design [E-851]. The Dec 11 re-review below, including its 3,471-word pin-pack discrepancy note, is superseded on counts and similarity; the pin-pack count itself was not re-measured in this re-review.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for purple-red-shoes/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
