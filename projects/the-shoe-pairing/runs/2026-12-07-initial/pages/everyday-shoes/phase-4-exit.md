@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/everyday-shoes/"
 ---
@@ -39,3 +39,5 @@ Re-checked Dec 11, 2026. Body words 2955 and 28 H2s re-measured from the current
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the rewritten content [E-851] [E-852]. Corrected: body words 2744 (was 2955; 2716 with heading markers stripped), with the per-section reconciliation re-closed at intro 56 + items 2149 + capsule/FAQ/takeaway 484 + 27 image tokens + 28 markers; the capsule handoff anchors are now "our beige flats, loafers and pointed-heels edit" and "boot-and-layer outfit ideas for autumn", the two outbound internal links E-852 records; similarity is now zero shared six-word pairs and zero repeated runs site-wide, so the 576-run Dec 11 account and the duplicated-passage quotes are superseded; two claims-register quotes were rewritten ("Five pairs handle nearly every daily outfit"; takeaway "A small rotation built on tan, white and black"), while "This list includes five ballet flats and six loafers" and the five capsule pairs in order still verify against the headings and capsule text; and the linkgraph anchor warning is cleared (0 errors, 0 warnings; 4 inbound links with 4 distinct anchors). Still holds: 25 items, 27 image tokens, pubDate 2026-12-07, no SHOP THE LOOK section, no fact tokens, and the external distinctive sentence is still present verbatim. E-851 gives lint totals site-wide only, so which pages carry the 7 content-lint, 16 voice and 20 meta warnings could not be attributed from the snapshot.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for everyday-shoes/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
