@@ -1,7 +1,7 @@
 ---
 phase: 8
 scope: page
-status: draft
+status: complete
 date: 2026-12-12
 page: "/blog/street-style-shoes/"
 ---
@@ -33,3 +33,5 @@ PASS — method: strict sk-check logs re-read for this page, Dec 12 content meas
 
 ## Verdict
 Publishable: yes — all seven gates pass for this page. Honest disclosure: the site-level enforced release check still flags two preserved-title findings on other pages (the structural-skeleton warning shared by purple-red-shoes and zebra-print-flats, and names_lint NAME-VOLATILE for 2027 in the seven Predicts titles); neither finding is on this page. Owner publication approval remains the owner's step.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for street-style-shoes/8 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
