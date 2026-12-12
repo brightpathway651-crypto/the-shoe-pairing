@@ -37,3 +37,5 @@ PASS — Testable advantage (confidence: inference, not yet measured): depth (25
 
 ## Handoffs
 PASS — Authority-driven SERP → offpage-seo-authority-system: no — the measured SERP is winnable on content (independent blogs rank in the top 5), so no separate authority system is needed at this stage. Multilingual SERP → multilingual stage: no — English only, i18n disabled. Local intent → local-seo-rank-and-rent: no — no local intent in any measured query. Tool → web-tool-builder: no — no tool pages exist or are planned. [E-004] [E-005]
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for site/0 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
