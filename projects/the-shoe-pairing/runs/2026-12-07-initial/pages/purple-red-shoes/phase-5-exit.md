@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/purple-red-shoes/"
 ---
@@ -31,3 +31,5 @@ Re-checked Dec 11, 2026 against the Dec 11 dist build from HEAD 601ab74 (dist sh
 ## Re-review (Dec 12, 2026)
 
 Re-checked against the Dec 12 re-capture: this page is line 13 of [E-850] — captured 2026-12-12T06:36:14.958Z, overflow 0px and 1 H1 on both viewports, CLS 0, LCP 104 ms desktop / 64 ms mobile, axe 0 violations with 2 incomplete color-contrast nodes, keyboard 40 stops / 0 violations — matching capture.json in the design folder. Corrected the responsive paragraph from the Dec 11 capture (LCP 384/176 ms, old build sha); the Dec 11 re-review below stands as a dated record, including its live-site byte count, which was not re-fetched in this re-review. Section plan versus actual headings: the 28 planned sections match the 28 content H2s exactly (25 items, capsule, FAQ as the sole faq composition with 5 questions, takeaway). The design-exit verdict (designed, above-the-fold qualified, manual contrast review outstanding, nav deviation resolved) still holds, but its anatomy volume figures are stale: the body is now 2505 words, not 3161, though the FAQ remains the longest section. The five JSON-LD blocks were not re-parsed in this re-review; no external validator was run.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for purple-red-shoes/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
