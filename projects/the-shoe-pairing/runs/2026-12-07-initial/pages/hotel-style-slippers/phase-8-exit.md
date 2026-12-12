@@ -1,7 +1,7 @@
 ---
 phase: 8
 scope: page
-status: complete
+status: draft
 date: 2026-12-12
 page: "/blog/hotel-style-slippers/"
 ---
