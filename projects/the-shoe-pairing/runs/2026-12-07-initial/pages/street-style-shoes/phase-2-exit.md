@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/street-style-shoes/"
 ---
@@ -66,3 +66,5 @@ Re-checked Dec 11, 2026 against the current content file: 2291 body words and 27
 ## Re-review (Dec 12, 2026)
 
 Re-checked the exact query against the current frontmatter and measurement: canonicalQuery is still "street style shoes women", the hero is still "25 Street Style Shoes", and the page still carries 25 numbered items in 27 H2s, inside the measured 7–32 idea band, so the band and sanity check still hold [E-852]. Corrected only the draft size: 2118 body words after the Dec 12 rewrite, not the 2291 quoted from Dec 9 (the Dec 11 re-review below repeats 2291 as a dated measurement and is superseded on counts). The capsule finding still holds — this guide has no capsule H2, ending with FAQ and takeaway — and it now links out with the varied anchors "boot pairings styled for women", "occasion heels with a classy finish" and "seasonal outfit and footwear trends", with 2 inbound links [E-852]. Competitor observations and community language were not re-run; no per-query SERP or search volume is claimed.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for street-style-shoes/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
