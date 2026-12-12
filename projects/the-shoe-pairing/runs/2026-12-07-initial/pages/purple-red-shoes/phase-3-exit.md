@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/purple-red-shoes/"
 ---
@@ -103,3 +103,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-read the ordered H2 list against the rewritten content file: all 28 H2s match in order — 25 numbered items, "The 5-Pair Purple & Red Capsule", "Frequently Asked Questions" (5 H3 questions) and "The Takeaway" — and section-plan.json matches the content headings exactly [E-852]. Brief fidelity holds on structure and item count, and the capsule still hands off to /blog/elegant-heels/ and /blog/minimalist-chic-shoes/, now with the varied anchors "our edit of refined occasion heels" and "minimalist beige and cream shoe styling" [E-852]. The Dec 12 rewrite reworded section bodies while preserving headings, so "keep as imported, no rewrite" is historical. Corrected all depth figures (total 2505, macro 72.4%, micro 449); no competitor band is claimed. The Dec 11 re-review below is superseded on counts.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for purple-red-shoes/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
