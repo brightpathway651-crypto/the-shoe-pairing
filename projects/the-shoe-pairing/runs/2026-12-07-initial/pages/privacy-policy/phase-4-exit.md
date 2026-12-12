@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/privacy-policy/"
 ---
@@ -44,3 +44,5 @@ Re-checked Dec 11, 2026 against the current content file: 160 body words re-meas
 ## Re-review (Dec 12, 2026)
 
 Re-checked the current privacy-policy.md after the Dec 12 overlap rewrite, which did not rewrite this utility page: the body still measures 160 words by this receipt's method, while [E-852] records bodyWords 165 by raw whitespace split after frontmatter — the difference is exactly the five "##" heading markers [E-852]. The five H2s ("What this site collects", "What the host processes", "Links to other sites", "Affiliate links", "Changes") match the section plan and the h2 count of 5 in [E-852]. The only correction is the Dec 11 note's "15 articles", corrected to the 14 guides plus home. Every negative claim was re-checked against the current repo state and still holds: site.config.json carries no analytics keys, no monetization.json exists (so no ads are configured), no form markup exists in any content file, and the only external URL in the whole content set is the Pinterest profile linked from the contact page — consistent with "Pages on this site link to Pinterest" and with there being no affiliate links. The Cloudflare Pages hosting claim matches the site configuration (origin the-shoe-pairing-site.pages.dev, production false). The shared disclosure sequences with about (1) and disclaimer (1) are unchanged because none of the utility pages was rewritten. Whole-site content lint on Dec 12 is 0 errors with 7 warnings; no error touches this page.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for privacy-policy/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
