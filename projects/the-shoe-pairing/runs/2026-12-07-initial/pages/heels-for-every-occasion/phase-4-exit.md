@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/heels-for-every-occasion/"
 ---
@@ -40,3 +40,5 @@ Re-checked Dec 11, 2026. Body words 2721 and 30 H2s re-measured from the current
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the rewritten content [E-851] [E-852]. Corrected: body words 2631 (was 2721; 2601 with heading markers stripped), with the reconciliation re-closed at intro 61 + items 2039 + group headings/FAQ/takeaway 474 + 27 image tokens + 30 markers; the closing handoff anchors are now "guide to autumn outfits and trending shoes", "boot styling ideas for women" and "minimalist capsule picks" (the three outbound links E-852 records), and the formerly identical capsule sentence is gone; similarity is now zero shared six-word pairs and zero repeated runs site-wide, superseding the 108-run Dec 11 account; the claims register drops the rewritten-away second hour quote, keeping "test a new pair at home for an hour"; and lint totals are now the Dec 12 site-wide figures (content 0/7, voice 0/16, volatile 0/2, meta 0/20, linkgraph 0/0). Still holds: 25 items in 9/8/8 heel-family groups, 27 image tokens, "roughly the height of two to three fingers", "One good pair of each covers every occasion", pubDate 2026-12-07, no capsule H2, no SHOP THE LOOK section, and the external distinctive sentence verbatim. E-851 gives lint totals site-wide only, so per-page attribution of the warnings could not be confirmed from the snapshot.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for heels-for-every-occasion/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
