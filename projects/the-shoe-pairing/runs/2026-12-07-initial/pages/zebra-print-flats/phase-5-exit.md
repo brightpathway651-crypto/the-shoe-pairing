@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/zebra-print-flats/"
 ---
@@ -31,3 +31,5 @@ Re-checked Dec 11, 2026 against the Dec 11 dist build from HEAD 601ab74 (dist sh
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the fresh capture: zebra-print-flats was re-captured at 2026-12-12T06:36:22.321Z with build sha256 d157d3f35c719cdafa9dfd8162ade1554673f35b495bd6e32315a9a35bc0f9dd, desktop overflow 0px, H1 1, CLS 0, LCP 104ms and mobile overflow 0px, H1 1, CLS 0, LCP 68ms, axe 0 violations with 2 incomplete color-contrast nodes, keyboard 40 stops and 0 violations [E-850]; the Responsive section above is corrected to those figures, replacing the Dec 11 LCP values of 452/188ms. The section plan still matches the content exactly — 28 sections, 27 prose plus the FAQ composition, headings identical to the 28 content H2s — and the capsule still links to the same two guides, now minimalist-chic-shoes first and elegant-heels second. The design-exit verdict of designed still stands on the fresh metrics, qualifications unchanged: viewport-only captures, manual contrast review outstanding, the minor note that the hero is a 4-panel collage whose alt describes one panel, and no new direct visual inspection of this page in the Dec 12 capture. The anatomy volume line is stale — 3296 words, a 318-word FAQ and items at 91–114 words, where the article is now 2916 words with a 305-word FAQ and items at 74–106 — while its structure counts still hold. Crawl, structured-data and footer/nav claims remain as verified on the Dec 11 build; the Dec 12 capture confirms title and single H1 only.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for zebra-print-flats/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
