@@ -17,7 +17,7 @@ Table stakes from Phase 2, mapped to the imported draft:
 
 - Numbered outfit list (25 ideas) — present. [E-815]
 - One shoe + one complete outfit per item, garment named — present in every item heading. [E-815]
-- Capsule summary — PRESENT: "The 5-Pair Kitten Heels with Tights Capsule" (114 words), five pairs to buy first plus links to two other guides. [E-815]
+- Capsule summary — PRESENT: "The 5-Pair Kitten Heels with Tights Capsule" (99 words), five pairs to buy first plus links to two other guides. [E-815]
 - One designed per-item image under every H2 — planned on the per-item collage pattern: 25 item images plus pin B and pin C, 27 {{image:}} tokens, all registered in the images manifest. [E-815] [E-827]
 - 3-pin pack per article, one board per article — pack recorded, all HELD (not published; hero image NOT linked to a live pin). [E-828]
 - Distinct URL per pin per day; no heavy link repetition — publishing rule, not a content change. [E-813] [E-828]
@@ -71,12 +71,12 @@ Other H2s:
 - "The Takeaway" — format: statement — closing summary, keep as imported; action: keep as imported, no rewrite.
 
 ## Depth target copied from Phase 2
-Section-count band: N/A — no competitor band was measured in this run, so no band is claimed rather than estimated; the 25-item depth follows the plan file's format rule (25-item listicle, matching the existing 7 articles). [E-813] Reader-need sanity check: the guide's 25 items match the site's established listicle depth (the original 7 articles are also 25-item guides), and each item carries one designed image. Our imported draft: 3233 body words and 28 H2s, counted directly from the content file Dec 11, 2026. [E-815]
+Section-count band: N/A — no competitor band was measured in this run, so no band is claimed rather than estimated; the 25-item depth follows the plan file's format rule (25-item listicle, matching the existing 7 articles). [E-813] Reader-need sanity check: the guide's 25 items match the site's established listicle depth (the original 7 articles are also 25-item guides), and each item carries one designed image. Our rewritten draft: 2947 body words and 28 H2s, counted directly from the content file Dec 12, 2026. [E-852]
 
-Per-section targets (measured Dec 11, 2026 from the content file): intro before the first H2, 72 words; each numbered item averages 96 words (2397 words across 25 items, range 79–114); capsule 114 words; FAQ 286 words; takeaway 68 words. Reconciled sum: intro 72 + numbered items 2397 + capsule 114 + FAQ 286 + takeaway 68 + 28 H2-line words (296) = 3233 body words across 28 H2s. [E-815]
+Per-section targets (measured Dec 12, 2026 from the rewritten content file): intro before the first H2, 75 words; each numbered item averages 86 words (2142 words across 25 items, range 73–100); capsule 99 words; FAQ 280 words; takeaway 55 words. Reconciled sum: intro 75 + numbered items 2142 + capsule 99 + FAQ 280 + takeaway 55 + 28 H2-line words (296) = 2947 body words across 28 H2s. [E-852]
 
 ## Macro/micro budget and handoffs
-Macro (the numbered-items block): 74.1% of body words (2397 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 540 words. The remaining 296 words are the 28 H2 heading lines (including the "##" markers); the 27 {{image:}} tokens are already counted inside the per-section word counts. Handoffs: the capsule section hands off to two other site guides (/blog/elegant-heels/, /blog/purple-red-shoes/); the pin pack hands off to Pinterest (3 pins per article [E-828]), not to a site page. [E-815] [E-828]
+Macro (the numbered-items block): 72.7% of body words (2142 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 509 words. The remaining 296 words are the 28 H2 heading lines (including the "##" markers); the 27 {{image:}} tokens are already counted inside the per-section word counts. Handoffs: the capsule section hands off to two other site guides (/blog/elegant-heels/ as "our roundup of polished occasion heels", /blog/purple-red-shoes/ as "bold purple and red shoe outfit ideas for 2027"); the pin pack hands off to Pinterest (3 pins per article [E-828]), not to a site page. [E-852] [E-828]
 
 ## Co-locate markers
 Keep in one semantic block — the designer must not split these: each numbered H2 + its designed collage image + its pairing paragraph [E-827]; each FAQ question + its answer; the capsule heading + its pair list + its two guide links. [E-815]
@@ -99,3 +99,7 @@ Every Phase 2 need and gap, allocated or omitted with reason:
 
 ## Re-review (Dec 11, 2026)
 Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 101): the ordered H2 list was re-read against the content file and matches all 28 H2s; per-section figures re-measured — intro 72, numbered items 2,397 across 25 items (average 96, range 79-114), capsule 114, FAQ 286, takeaway 68, 28 H2-line words 296, reconciled total 3,233 body words; macro 74.1% (2,397 words), micro 540 words; capsule handoff to /blog/elegant-heels/ and /blog/purple-red-shoes/ verified in the file; pin pack (3 pins, board "Kitten Heels with Tights") still HELD, hero NOT linked. [E-815] [E-827] [E-828] No correction to the Phase 3 text was needed.
+
+## Re-review (Dec 12, 2026)
+
+Re-checked Dec 12, 2026 for brief fidelity after the overlap rewrite: the structure the brief mapped is intact — all 28 H2s in the ordered list above still match the content file word for word, from "1. Black Kitten Heels + Black Opaque Tights + Pencil Skirt" through "25. Kitten Heels with Tights Under $50 + Simple Black Outfit", then the capsule, FAQ and takeaway, and the five FAQ questions are unchanged [E-852]. What changed is volume, not shape: the guide is now 2947 body words with 25 numbered items, so the capsule, depth, per-section and macro/micro figures are corrected above (items 2142 words averaging 86, capsule 99, FAQ 280, takeaway 55, macro 72.7%, micro 509). The capsule handoff still goes to the elegant-heels and purple-red guides with the new anchor wording recorded in the corrected budget paragraph, each numbered section still carries its image token with pin B after item 8 and pin C in the takeaway (27 tokens in total), and SHOP THE LOOK remains absent. The brief's "keep as imported, no rewrite" actions are superseded by the authorised Dec 12 rewrite; the Dec 11 re-review numbers are likewise superseded.
