@@ -17,7 +17,7 @@ Table stakes from Phase 2, mapped to the imported draft:
 
 - Numbered outfit list (25 ideas) — present. [E-818]
 - One shoe + one complete outfit per item, garment named — present in every item heading. [E-818]
-- Capsule summary — PRESENT: "The 5-Pair Plaid & Tartan Capsule" (118 words), five pairs to buy first plus links to two other guides. [E-818]
+- Capsule summary — PRESENT: "The 5-Pair Plaid & Tartan Capsule" (97 words), five pairs to buy first plus links to two other guides. [E-818]
 - One designed per-item image under every H2 — planned on the per-item collage pattern: 25 item images plus pin B and pin C, 27 {{image:}} tokens, all registered in the images manifest. [E-818] [E-827]
 - 3-pin pack per article, one board per article — pack recorded, all HELD (not published; hero image NOT linked to a live pin). [E-828]
 - Distinct URL per pin per day; no heavy link repetition — publishing rule, not a content change. [E-813] [E-828]
@@ -34,7 +34,7 @@ Numbered items (25):
 1. 1. Plaid Block Heels + Black Midi Dress
 2. 2. Tartan Ballet Flats + White Shirt & Blue Jeans
 3. 3. Plaid Ankle Boots + Black Skinny Jeans
-4. 4. Red Tartan Stiletto Heels + Black Cocktail Dress
+4. 4. Stiletto Heels in Red Tartan + Black Cocktail Dress
 5. 5. Plaid Loafers + Grey Pleated Skirt
 6. 6. Tartan Knee-High Boots + Black Wool Coat
 7. 7. Plaid Sneakers + Black Leggings & Oversized Sweater
@@ -46,7 +46,7 @@ Numbered items (25):
 13. 13. Plaid Slingback Heels + Black Slip Dress
 14. 14. Tartan Platform Loafers + Black Mini Skirt & Tights
 15. 15. Plaid Wedge Boots + Black Knit Dress
-16. 16. Red Tartan Ballet Flats + Black A-Line Skirt
+16. 16. Ballet Flats in Red Tartan + Black A-Line Skirt
 17. 17. Plaid Stiletto Boots + Black Leather Trousers
 18. 18. Tartan Sneakers + Denim Jacket & White Tee
 19. 19. Plaid Kitten Heels + Black Pencil Skirt
@@ -55,7 +55,7 @@ Numbered items (25):
 22. 22. Tartan Over-the-Knee Boots + Black Sweater Dress
 23. 23. Plaid Oxford Shoes + Black Tailored Suit
 24. 24. Tartan Heeled Sandals + Black Maxi Dress
-25. 25. Plaid & Tartan Shoes Under $50 + Simple Black Outfit
+25. 25. Plaid & Tartan Shoes Under $50, Styled Simply in Black
 
 Mapping for the numbered-item block: format — per-item outfit block (designed collage image + pairing paragraph); evidence — the plan file's 25-item listicle format rule [E-813] and the measured article file [E-818]; required action — keep as imported, no rewrite.
 
@@ -71,12 +71,12 @@ Other H2s:
 - "The Takeaway" — format: statement — closing summary, keep as imported; action: keep as imported, no rewrite.
 
 ## Depth target copied from Phase 2
-Section-count band: N/A — no competitor band was measured in this run, so no band is claimed rather than estimated; the 25-item depth follows the plan file's format rule (25-item listicle, matching the existing 7 articles). [E-813] Reader-need sanity check: the guide's 25 items match the site's established listicle depth (the original 7 articles are also 25-item guides), and each item carries one designed image. Our imported draft: 3211 body words and 28 H2s, counted directly from the content file Dec 11, 2026. [E-818]
+Section-count band: N/A — no competitor band was measured in this run, so no band is claimed rather than estimated; the 25-item depth follows the plan file's format rule (25-item listicle, matching the existing 7 articles). [E-813] Reader-need sanity check: the guide's 25 items match the site's established listicle depth (the original 7 articles are also 25-item guides), and each item carries one designed image. Our current draft: 2758 body words and 28 H2s, counted directly from the content file Dec 12, 2026. [E-852] [E-818]
 
-Per-section targets (measured Dec 11, 2026 from the content file): intro before the first H2, 87 words; each numbered item averages 97 words (2426 words across 25 items, range 88–109); capsule 118 words; FAQ 255 words; takeaway 74 words. Reconciled sum: intro 87 + numbered items 2426 + capsule 118 + FAQ 255 + takeaway 74 + 28 H2-line words (251) = 3211 body words across 28 H2s. [E-818]
+Per-section targets (measured Dec 12, 2026 from the content file): intro before the first H2, 81 words; each numbered item averages 81 words (2027 words across 25 items, range 66–99); capsule 97 words; FAQ 243 words; takeaway 57 words. Reconciled sum: intro 81 + numbered items 2027 + capsule 97 + FAQ 243 + takeaway 57 + 28 H2-line words (253) = 2758 body words across 28 H2s. [E-852] [E-818]
 
 ## Macro/micro budget and handoffs
-Macro (the numbered-items block): 75.6% of body words (2426 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 534 words. The remaining 251 words are the 28 H2 heading lines (including the "##" markers); the 27 {{image:}} tokens are already counted inside the per-section word counts. Handoffs: the capsule section hands off to two other site guides (/blog/boots-outfit-ideas/, /blog/elegant-heels/); the pin pack hands off to Pinterest (3 pins per article [E-828]), not to a site page. [E-818] [E-828]
+Macro (the numbered-items block): 73.5% of body words (2027 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 478 words. The remaining 253 words are the 28 H2 heading lines (including the "##" markers); the 27 {{image:}} tokens are already counted inside the per-section word counts. Handoffs: the capsule section hands off to two other site guides (/blog/boots-outfit-ideas/, /blog/elegant-heels/); the pin pack hands off to Pinterest (3 pins per article [E-828]), not to a site page. [E-818] [E-828]
 
 ## Co-locate markers
 Keep in one semantic block — the designer must not split these: each numbered H2 + its designed collage image + its pairing paragraph [E-827]; each FAQ question + its answer; the capsule heading + its pair list + its two guide links. [E-818]
@@ -99,3 +99,7 @@ Every Phase 2 need and gap, allocated or omitted with reason:
 
 ## Re-review (Dec 11, 2026)
 Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 104): the ordered H2 list was re-read against the content file and matches all 28 H2s; per-section figures re-measured — intro 87, numbered items 2,426 across 25 items (average 97, range 88-109), capsule 118, FAQ 255, takeaway 74, 28 H2-line words 251, reconciled total 3,211 body words; macro 75.6% (2,426 words), micro 534 words; capsule handoff to /blog/boots-outfit-ideas/ and /blog/elegant-heels/ verified in the file; pin pack (3 pins, board "Plaid Shoes") still HELD, hero NOT linked. [E-818] [E-827] [E-828] No correction to the Phase 3 text was needed.
+
+## Re-review (Dec 12, 2026)
+
+Re-read the brief against the rewritten content file: structure still holds — 25 numbered items, capsule, 5-question FAQ and takeaway, 28 H2s in total, 27 image tokens, capsule handoff to /blog/boots-outfit-ideas/ and /blog/elegant-heels/ [E-852]. Three ordered H2s were reworded by the rewrite and are corrected above (item 4 now "Stiletto Heels in Red Tartan + Black Cocktail Dress", item 16 "Ballet Flats in Red Tartan + Black A-Line Skirt", item 25 "Plaid & Tartan Shoes Under $50, Styled Simply in Black"); the other 22 item headings, the capsule/FAQ/takeaway H2s and all 5 FAQ questions match the brief list exactly, and the H2-line word total rose from 251 to 253 on those rewordings. Corrected every Dec 11 word figure to the Dec 12 measurement: 2758 body words, intro 81, items 2027 (average 81, range 66–99), capsule 97, FAQ 243, takeaway 57, macro 73.5%, micro 478 words [E-852]. The depth band remains unmeasured and the 25-item depth still follows the plan format rule; the Dec 11 re-review figures are left as the dated Dec 11 record.
