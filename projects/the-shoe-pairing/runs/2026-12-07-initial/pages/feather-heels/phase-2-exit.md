@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/feather-heels/"
 ---
@@ -54,3 +54,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-checked the exact query "feather heels" against the current frontmatter canonicalQuery and the Dec 12 measurement: still 25 numbered items, now 2950 body words (intro 64, numbered items 2235, range 75–100), capsule "The 5-Pair Feather Heel Capsule" now 82 words, 27 image tokens and the two capsule links to /blog/elegant-heels/ and /blog/purple-red-shoes/ all still present [E-852]. Corrected the measured-depth and capsule word counts, which were Dec 11 figures superseded by the overlap rewrite. The intro still states the figures as worldwide with the September 2025–August 2026 comparison (feather-heel searches rose 35%, bird-inspired outfit searches rose 45%), so the research-base framing holds. What still holds: no per-query SERP was run, no competitor depth band was measured, US Trends validation is still pending for this keyword, and the 25-item depth still rests on the plan format rule rather than a measured band. The Dec 11 re-review section is left as the dated Dec 11 record.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for feather-heels/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
