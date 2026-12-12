@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/fall-outfits-and-shoe-trends/"
 ---
@@ -66,3 +66,5 @@ Re-checked Dec 11, 2026 against the current content file: 2737 body words and 31
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 after the overlap rewrite, and no correction was needed: E-852 measures this page at 2737 body words, 31 H2s and 27 numbered items — identical totals to the Dec 9/11 figures quoted here, so the rewrite changed wording without changing this page's measured size. Exact query "fall outfits" still matches the frontmatter canonicalQuery and is unique site-wide [E-852]; the 27-idea guide still sits inside the 7–32 measured band, and the capsule H2 "Build a 6-Pair Fall Shoe Capsule Instead of Buying All 27" is still present. The Dec 9 SERP observations, competitor idea counts (7, 11, 31, 32; the 10-style jeans guide; ShoeTease 9/12/15/21) and community-language phrases were not re-run and stand as dated Dec 9 observations; the per-query SERP gap recorded above remains open exactly as stated.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for fall-outfits-and-shoe-trends/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
