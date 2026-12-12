@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/minimalist-chic-shoes/"
 ---
@@ -99,3 +99,5 @@ Re-checked Dec 11, 2026 by splitting the current content-file body on its H2 hea
 ## Re-review (Dec 12, 2026)
 
 Re-read the ordered H2 list against the rewritten content file: all 28 H2s still match in order — 25 numbered items, "The 5-Pair Minimalist Capsule", "Frequently Asked Questions" (6 H3 questions) and "The Takeaway" — and section-plan.json still differs only in writing item 22 with a curly apostrophe in "D'Orsay" where the content file uses a straight one [E-852]. Brief fidelity therefore holds on structure and item count; what changed is wording inside the sections, so the "keep as imported, no rewrite" actions are now historical — the Dec 12 overlap rewrite reworded the body while preserving every heading. Corrected the depth figures to the current split (intro 44, items 2180, capsule/FAQ/takeaway 462, total 2741); the 25-item depth still sits inside the 7–32 band. The Dec 11 re-review below is superseded on counts only.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for minimalist-chic-shoes/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
