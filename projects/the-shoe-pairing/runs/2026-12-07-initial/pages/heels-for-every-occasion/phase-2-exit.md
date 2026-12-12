@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/heels-for-every-occasion/"
 ---
@@ -66,3 +66,5 @@ Re-checked Dec 11, 2026 against the current content file: 2721 body words and 30
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 after the overlap rewrite. Exact query "elegant heels for every occasion" still matches the frontmatter canonicalQuery and is unique site-wide [E-852]; the 7–32 section-count band and the Dec 9 competitor observations stand as dated observations, and the guide still carries 25 numbered ideas grouped under the three heel-family headers, inside the band [E-852]. Corrected: the draft size is now 2631 body words (was 2721 on Dec 9/11), still across 30 H2s, and the capsule finding (not present in this draft) still matches the H2 list. No per-query SERP was re-run for this re-review, so the live-result-set gap recorded above remains exactly as stated.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for heels-for-every-occasion/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
