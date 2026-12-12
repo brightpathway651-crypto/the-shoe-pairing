@@ -59,3 +59,5 @@ PASS — URL pattern: /blog/<slug>/ for landing guides, / for the hub, /about/, 
 
 ## Internal-link contract
 PASS — Hub (home) links to all 14 landing guides — verified by reading home.md on Dec 11, 2026 (all 14 /blog/ paths present, lines 24–37). Each landing guide links to the hub and to sibling guides where relevant (spoke-to-sibling-spoke is the only permitted link pattern under the engine's link graph; the engine requires every non-hub, non-utility page to have an in-content inbound link, and the home links satisfy that for all 14). Utility pages are linked from the footer (navOrder 91–94, footer only) and carry no inbound-link requirement. No pillar pages exist in the site tree, so there is no pillar ownership or handoff. [E-009] [E-010]
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for site/1 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
