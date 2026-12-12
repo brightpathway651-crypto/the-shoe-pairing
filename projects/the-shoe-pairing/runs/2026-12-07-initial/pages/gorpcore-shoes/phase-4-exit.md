@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: complete
+status: draft
 date: 2026-12-11
 page: "/blog/gorpcore-shoes/"
 ---
