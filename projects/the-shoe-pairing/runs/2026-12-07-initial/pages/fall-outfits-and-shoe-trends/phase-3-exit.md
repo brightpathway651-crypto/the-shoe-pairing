@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/fall-outfits-and-shoe-trends/"
 ---
@@ -102,3 +102,5 @@ Re-checked Dec 11, 2026 by splitting the current content-file body on its H2 hea
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the rewritten content file. Brief fidelity holds in full: H1 "25+ Women's Shoe Trends", "Why Shoes Decide Your Fall Outfits This Year" still first, the same 27 numbered H2s in written order, then the 6-pair capsule, FAQ and "The Takeaway: One Good Pair, Worn Five Ways" — 31 H2s, matching section-plan.json heading-for-heading [E-852]. The page total is unchanged at 2737 body words, but one word moved between blocks in the rewrite, so the per-section split is corrected to numbered items 1783 words (average still 66) and intro-H2/capsule/FAQ/takeaway 811 words, with micro 894 words; the macro share stays 65.1% and the 29 image tokens plus 31 markers still reconcile. Also corrected a pre-existing slip: the frontmatter title carries "25+", not the count 27 — the exact 27 is in the description. Table stakes, co-locate markers and reconciliation otherwise stand as briefed.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for fall-outfits-and-shoe-trends/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
