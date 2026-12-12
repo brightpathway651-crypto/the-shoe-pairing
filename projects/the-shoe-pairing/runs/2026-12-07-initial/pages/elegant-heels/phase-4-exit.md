@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/elegant-heels/"
 ---
@@ -39,3 +39,5 @@ Re-checked Dec 11, 2026. Body words 2368 and 27 H2s were re-measured from the th
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the rewritten elegant-heels.md [E-851] [E-852]. Corrected: body words 2368 to 2247 (27 H2s, 25 items, inside the 7-32 idea band; no word-count band is claimed), per-section reconciliation, the handoff anchors (the boots-title anchor and its "+" wording are gone), the whole similarity section (107 shared runs, 1 repeat finding and the skeleton sentence to 0, 0 and removed), two claims-register quotes, and lint/linkgraph figures. Claims-register material still present: "One pair of each is a good starting point" in the colour FAQ, the occasion groups (work 6, wedding guest 5, evening 5, party 4, everyday polish 5) in the H2 order, and the external-check sentence "Black pointed-toe pumps are the workhorse of an elegant wardrobe", so the Dec 9 external search still refers to a sentence on the page. What still holds: title exactly 25 with no "+" issue; no SHOP THE LOOK section, only affiliateDisclosure: true with no shopping links; pubDate 2026-12-07; no {{fact:}} tokens, prices, heel heights in inches or dates in visible copy; 27 {{image:}} tokens.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for elegant-heels/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
