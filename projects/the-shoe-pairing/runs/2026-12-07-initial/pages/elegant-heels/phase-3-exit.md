@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/elegant-heels/"
 ---
@@ -98,3 +98,5 @@ Re-checked Dec 11, 2026 by splitting the then-current content-file body on its H
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 for brief fidelity against the rewritten content [E-852]. Corrected: depth-target draft size (2368 to 2247 body words), per-section counts (intro 58 to 48; items 1952 to 1894, average 78 to 76; FAQ and takeaway 304 to 305, split 259 + 46), macro share (82.4% to 84.3%, micro 362 to 353 words), and the handoffs sentence — the brief's "no handoff to another site page" no longer holds, because item 25 now carries 3 outbound internal links with the anchors recorded in E-852. What still holds: the H1 "25 Elegant Heels", all 25 numbered H2s in the order listed in the heading map (work 1-6, wedding guest 7-11, evening 12-16, party 17-20, everyday polish 21-25), "Frequently Asked Questions" and "The Takeaway" as the only other H2s (27 total), no capsule section, and the 7-32 idea band with this guide at 25. The co-locate marker naming a capsule heading remains a generic marker only; this page has no capsule heading to keep together.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for elegant-heels/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
