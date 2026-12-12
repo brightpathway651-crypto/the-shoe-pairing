@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/heels-for-every-occasion/"
 ---
@@ -101,3 +101,5 @@ Re-checked Dec 11, 2026 by splitting the current content-file body on its H2 hea
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the rewritten content file. Brief fidelity holds: H1 "25 Elegant Heels for Every Occasion", the three heel-family group headers still in written position ("Pointed-Toe Pumps" before items 1–9, "Stilettos" before 10–17, "Block Heels" before 18–25), the same 25 numbered H2s in order, then FAQ and "The Takeaway" — 30 H2s and 25 numbered items, matching section-plan.json heading-for-heading, and still no capsule section [E-852]. Corrected the depth figures, which the rewrite shrank: 2631 body words (was 2721), intro 61 words (was 55), numbered items 2039 words averaging 82 (was 2113 averaging 85), group headings/FAQ/takeaway 474 words (was 496), macro share 77.5% (was 77.7%) and micro 535 words (was 551); the 27 image tokens plus 30 heading markers still reconcile the sum. Table stakes, co-locate markers and the reconciliation above need no change.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for heels-for-every-occasion/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
