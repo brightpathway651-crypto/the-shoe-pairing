@@ -17,7 +17,7 @@ Table stakes from Phase 2, mapped to the imported draft:
 
 - Numbered outfit list (25 ideas) — present. [E-820]
 - One shoe + one complete outfit per item, garment named — present in every item heading. [E-820]
-- Capsule summary — PRESENT: "The 5-Pair Hotel Slipper Capsule" (126 words), five pairs to buy first plus links to two other guides. [E-820]
+- Capsule summary — PRESENT: "The 5-Pair Hotel Slipper Capsule" (88 words), five pairs to buy first plus links to two other guides. [E-820]
 - One designed per-item image under every H2 — planned on the per-item collage pattern: 25 item images plus pin B and pin C, 27 {{image:}} tokens, all registered in the images manifest. [E-820] [E-827]
 - 3-pin pack per article, one board per article — pack recorded, all HELD (not published; hero image NOT linked to a live pin). [E-828]
 - Distinct URL per pin per day; no heavy link repetition — publishing rule, not a content change. [E-813] [E-828]
@@ -71,12 +71,12 @@ Other H2s:
 - "The Takeaway" — format: statement — closing summary, keep as imported; action: keep as imported, no rewrite.
 
 ## Depth target copied from Phase 2
-Section-count band: N/A — no competitor band was measured in this run, so no band is claimed rather than estimated; the 25-item depth follows the plan file's format rule (25-item listicle, matching the existing 7 articles). [E-813] Reader-need sanity check: the guide's 25 items match the site's established listicle depth (the original 7 articles are also 25-item guides), and each item carries one designed image. Our imported draft: 3236 body words and 28 H2s, counted directly from the content file Dec 11, 2026. [E-820]
+Section-count band: N/A — no competitor band was measured in this run, so no band is claimed rather than estimated; the 25-item depth follows the plan file's format rule (25-item listicle, matching the existing 7 articles). [E-813] Reader-need sanity check: the guide's 25 items match the site's established listicle depth (the original 7 articles are also 25-item guides), and each item carries one designed image. Our current draft: 2938 body words and 28 H2s, counted directly from the content file Dec 12, 2026. [E-852] [E-820]
 
-Per-section targets (measured Dec 11, 2026 from the content file): intro before the first H2, 68 words; each numbered item averages 101 words (2523 words across 25 items, range 88–111); capsule 126 words; FAQ 281 words; takeaway 68 words. Reconciled sum: intro 68 + numbered items 2523 + capsule 126 + FAQ 281 + takeaway 68 + 28 H2-line words (170) = 3236 body words across 28 H2s. [E-820]
+Per-section targets (measured Dec 12, 2026 from the content file): intro before the first H2, 50 words; each numbered item averages 91 words (2287 words across 25 items, range 76–106); capsule 88 words; FAQ 275 words; takeaway 68 words. Reconciled sum: intro 50 + numbered items 2287 + capsule 88 + FAQ 275 + takeaway 68 + 28 H2-line words (170) = 2938 body words across 28 H2s. [E-852] [E-820]
 
 ## Macro/micro budget and handoffs
-Macro (the numbered-items block): 78.0% of body words (2523 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 543 words. The remaining 170 words are the 28 H2 heading lines (including the "##" markers); the 27 {{image:}} tokens are already counted inside the per-section word counts. Handoffs: the capsule section hands off to two other site guides (/blog/everyday-shoes/, /blog/minimalist-chic-shoes/); the pin pack hands off to Pinterest (3 pins per article [E-828]), not to a site page. [E-820] [E-828]
+Macro (the numbered-items block): 77.8% of body words (2287 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 481 words. The remaining 170 words are the 28 H2 heading lines (including the "##" markers); the 27 {{image:}} tokens are already counted inside the per-section word counts. Handoffs: the capsule section hands off to two other site guides (/blog/everyday-shoes/, /blog/minimalist-chic-shoes/); the pin pack hands off to Pinterest (3 pins per article [E-828]), not to a site page. [E-820] [E-828]
 
 ## Co-locate markers
 Keep in one semantic block — the designer must not split these: each numbered H2 + its designed collage image + its pairing paragraph [E-827]; each FAQ question + its answer; the capsule heading + its pair list + its two guide links. [E-820]
@@ -99,3 +99,7 @@ Every Phase 2 need and gap, allocated or omitted with reason:
 
 ## Re-review (Dec 11, 2026)
 Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 106): the ordered H2 list was re-read against the content file and matches all 28 H2s; per-section figures re-measured — intro 68, numbered items 2,523 across 25 items (average 101, range 88-111), capsule 126, FAQ 281, takeaway 68, 28 H2-line words 170, reconciled total 3,236 body words; macro 78.0% (2,523 words), micro 543 words; capsule handoff to /blog/everyday-shoes/ and /blog/minimalist-chic-shoes/ verified in the file; pin pack (3 pins, board "Hotel Style Slippers") still HELD, hero NOT linked. [E-820] [E-827] [E-828] No correction to the Phase 3 text was needed.
+
+## Re-review (Dec 12, 2026)
+
+Re-read the brief against the rewritten content file: structure still holds — 25 numbered items, capsule, 5-question FAQ and takeaway, 28 H2s in total, 27 image tokens, capsule handoff to /blog/everyday-shoes/ and /blog/minimalist-chic-shoes/ [E-852]. All 25 item headings, the capsule/FAQ/takeaway H2s and all 5 FAQ questions still match the brief list exactly (item 25 remains "Hotel-Style Slippers Under $30"); no heading was reworded on this page, so the H2-line total is unchanged at 170. Corrected every Dec 11 word figure to the Dec 12 measurement: 2938 body words, intro 50, items 2287 (average 91, range 76–106), capsule 88, FAQ 275, takeaway 68, macro 77.8%, micro 481 words [E-852]. The depth band remains unmeasured and the 25-item depth still follows the plan format rule; the Dec 11 re-review figures are left as the dated Dec 11 record.
