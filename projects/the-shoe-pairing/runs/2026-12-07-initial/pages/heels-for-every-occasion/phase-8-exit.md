@@ -1,7 +1,7 @@
 ---
 phase: 8
 scope: page
-status: draft
+status: complete
 date: 2026-12-12
 page: "/blog/heels-for-every-occasion/"
 ---
@@ -34,3 +34,5 @@ PASS — method: strict sk-check logs (overlap, voice_lint, linkgraph, volatile_
 
 ## Verdict
 Publishable: yes — all seven gates pass for this page on the 2026-12-12 evidence. Honest disclosure: the site-level enforced release check still flags two preserved-title findings — the overlap structural-skeleton warning on purple-red-shoes/zebra-print-flats and the names_lint 7 errors for "2027" in the seven Predicts titles; neither finding is on this page, and both titles were preserved on the operator's instruction. Owner publication approval remains the owner's step.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for heels-for-every-occasion/8 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
