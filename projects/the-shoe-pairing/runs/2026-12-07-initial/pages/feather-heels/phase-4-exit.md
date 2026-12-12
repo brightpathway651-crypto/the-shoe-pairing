@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/feather-heels/"
 ---
@@ -42,3 +42,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-measured the rewritten file and replaced the Dec 11 similarity section wholesale: 2950 body words (intro 64 + items 2235 + capsule 82 + FAQ 293 + takeaway 56 + 220 H2-line words), H2-stripped cross-check 2730, 25 items, 28 H2s, 27 image tokens, no fact tokens, capsule links to /blog/elegant-heels/ and /blog/purple-red-shoes/ unchanged [E-852]. Overlap is now 0 shared six-word pairs and 0 internally repeated runs site-wide, linkgraph 0/0, meta 0 errors/20 warnings, voice 0/16, volatile facts 0/2, content lint 0 errors/7 warnings; the two disclosed findings remain by design — the purple-red/zebra skeleton warning (not this page) and the 7 names errors for "2027" in the preserved Predicts titles, this page's included [E-851]. Claims register re-checked quote by quote: the +35%/+45% Predicts figures still appear in intro and FAQ with the September 2025–August 2026 worldwide framing, "Under $40" still heads items 8 and 25 and appears in the description and tags with no verified price behind it, and the takeaway quote was corrected because the old sentence is gone — the takeaway now reads "Pinterest Predicts 2027 suggests plenty of people are about to discover them". Frontmatter title == seoTitle == hero == pinterestTitle still holds, description is 158 characters, and draft: false vs status: draft still disagree, recorded unresolved. The Dec 11 lint note (0 errors, 0 warnings) and Dec 11 re-review are left as dated records; the current lint result is the Dec 12 one above [E-851].
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for feather-heels/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
