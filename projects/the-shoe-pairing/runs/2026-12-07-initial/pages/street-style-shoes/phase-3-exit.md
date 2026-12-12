@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/street-style-shoes/"
 ---
@@ -98,3 +98,5 @@ Re-checked Dec 11, 2026 by splitting the current content-file body on its H2 hea
 ## Re-review (Dec 12, 2026)
 
 Re-read the ordered H2 list against the rewritten content file: all 27 H2s match in order — 25 numbered items, "Frequently Asked Questions" (5 H3 questions) and "The Takeaway", with no capsule H2 — and section-plan.json matches the content headings exactly [E-852]. Brief fidelity holds on structure and item count; the Dec 12 rewrite reworded section bodies while preserving every heading, so "keep as imported, no rewrite" is now historical. Corrected the depth figures (intro 45, items 1728, FAQ/takeaway 291, total 2118; macro 81.6%) and removed the co-locate marker's capsule clause, which never applied to this page. The 25-item depth still sits inside the 7–32 band; the Dec 11 re-review below is superseded on counts.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for street-style-shoes/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
