@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/kitten-heels-with-tights/"
 ---
@@ -103,3 +103,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 for brief fidelity after the overlap rewrite: the structure the brief mapped is intact — all 28 H2s in the ordered list above still match the content file word for word, from "1. Black Kitten Heels + Black Opaque Tights + Pencil Skirt" through "25. Kitten Heels with Tights Under $50 + Simple Black Outfit", then the capsule, FAQ and takeaway, and the five FAQ questions are unchanged [E-852]. What changed is volume, not shape: the guide is now 2947 body words with 25 numbered items, so the capsule, depth, per-section and macro/micro figures are corrected above (items 2142 words averaging 86, capsule 99, FAQ 280, takeaway 55, macro 72.7%, micro 509). The capsule handoff still goes to the elegant-heels and purple-red guides with the new anchor wording recorded in the corrected budget paragraph, each numbered section still carries its image token with pin B after item 8 and pin C in the takeaway (27 tokens in total), and SHOP THE LOOK remains absent. The brief's "keep as imported, no rewrite" actions are superseded by the authorised Dec 12 rewrite; the Dec 11 re-review numbers are likewise superseded.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for kitten-heels-with-tights/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
