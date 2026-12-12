@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/feather-heels/"
 ---
@@ -103,3 +103,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-read the brief against the rewritten content file: structure still holds — 25 numbered items, capsule, 5-question FAQ and takeaway, 28 H2s in total, 27 image tokens, capsule handoff to /blog/elegant-heels/ and /blog/purple-red-shoes/ [E-852]. All 25 item headings, the capsule/FAQ/takeaway H2s and all 5 FAQ questions still match the brief list exactly, including item 17 with its straight apostrophe; the Dec 11 flag about a curly apostrophe in section-plan.json is resolved, as plan and content now agree character for character. Corrected every Dec 11 word figure to the Dec 12 measurement: 2950 body words, intro 64, items 2235 (average 89, range 75–100), capsule 82, FAQ 293, takeaway 56, macro 75.8%, micro 495 words [E-852]. The depth band remains unmeasured and the 25-item depth still follows the plan format rule; the Dec 11 re-review figures are left as the dated Dec 11 record.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for feather-heels/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
