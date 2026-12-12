@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/boots-outfit-ideas/"
 ---
@@ -98,3 +98,5 @@ Re-checked Dec 11, 2026 by splitting the then-current content-file body on its H
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 for brief fidelity against the rewritten content [E-852]. Corrected: depth-target draft size (2812 to 2721 body words), per-section counts (intro 52 to 46; items 2314 to 2277, average 93 to 91; FAQ and takeaway 392 to 398, split 329 + 69), macro share (82.3% to 83.7%, micro still 444 words by coincidence of the new split), and the handoffs sentence — the brief's "no handoff to another site page" no longer holds, because item 25 now carries 3 outbound internal links with the anchors recorded in E-852. What still holds: the H1 "25+ Boots Outfit Ideas for Women", all 25 numbered H2s in the order listed in the heading map, "Frequently Asked Questions" and "The Takeaway" as the only other H2s (27 total), no capsule section, and the 7-32 idea band with this guide at 25. The co-locate marker naming a capsule heading remains a generic marker only; this page has no capsule heading to keep together.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for boots-outfit-ideas/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
