@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/zebra-print-flats/"
 ---
@@ -103,3 +103,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 for brief fidelity after the overlap rewrite: every H2 in the brief's ordered list still matches the content file exactly — 25 numbered zebra-flat outfits from straight-leg jeans to "25. Zebra Flats Under $50 + Simple Black Outfit", then "The 5-Pair Zebra Flats Capsule", the FAQ with its five unchanged questions, and "The Takeaway" — 28 H2s and 25 numbered items in 2916 body words [E-852]. The corrections above update the volume figures (items 2167 words averaging 87 at 74–106 each, capsule 92, FAQ 305, takeaway 28, macro 74.3%, micro 507) and fix the pin-title count claim, since pin C carries no number. One handoff detail changed in the rewrite: the capsule now links to minimalist-chic-shoes first and elegant-heels second, with the anchor wording recorded in the corrected budget paragraph, reversing the order this receipt previously listed. Image placement is unchanged at 27 tokens with pin B after item 8 and pin C in the takeaway, SHOP THE LOOK is still absent, and the "keep as imported" actions plus the Dec 11 re-review numbers are superseded by the authorised rewrite.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for zebra-print-flats/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
