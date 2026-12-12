@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/disclaimer/"
 ---
@@ -32,3 +32,5 @@ Re-checked Dec 11, 2026 against the Dec 11 draft build (HEAD 601ab74). Routing c
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the fresh post-rewrite captures [E-850] and the page's capture.json. Corrected the Responsive and performance section to the Dec 12 capture: 2026-12-12T06:36:50.561Z, build sha256 2ce5efbbb673…, desktop.png 203659 bytes / mobile.png 118925 bytes (byte-identical sizes to Dec 11), 0px overflow and 1 H1 and CLS 0 on both viewports, LCP 72 ms desktop / 48 ms mobile, axe 0 violations with color-contrast incomplete on 2 nodes, keyboard 35 stops / 0 violations [E-850]. The built HTML hash is identical to the Dec 11 capture (2ce5efbbb673…), confirming the utility page itself was untouched by the rewrite; the mobile LCP element is again the paragraph, not the H1. Section plan re-checked against the actual H2s in the current content file: "General guidance, not professional advice" (prose), "No products sold, no affiliate links yet" (evidence), "Pictures" (prose), "External links" (prose) — exact match, in order. Crawl, routing and structured data re-verified in the current build and unchanged: canonical on the-shoe-pairing-site.pages.dev, robots noindex,nofollow,noarchive while production is false, sitemap still 0 <url> entries, footer still carrying 14 distinct /blog/ links plus the 4 utility links, and the same four JSON-LD blocks (Organization, WebSite, WebPage, BreadcrumbList) parsing as valid JSON; external validators still not run. The design-exit verdict ("designed", above-the-fold qualified) still stands on the fresh capture, with one disclosure: [E-850] records that the brand text wraps to two lines at 1440px and the nav wraps (Street Style on row two), so the design-exit's Dec 11 "on one row with no wrapping" line is not borne out by the Dec 12 render — the 8-link count and 0px overflow are unaffected, and the nav was left unchanged per operator instruction. Manual WCAG colour-contrast review remains outstanding (2 nodes incomplete).
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for disclaimer/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
