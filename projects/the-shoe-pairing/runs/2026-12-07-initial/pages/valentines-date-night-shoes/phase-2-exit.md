@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-12
 page: "/blog/valentines-date-night-shoes/"
 ---
@@ -25,3 +25,4 @@ Table stakes: 25 numbered shoe picks by colour and date plan (dinner/drinks/danc
 ## Research base
 Fallback validation summary with sources and labelled caveats (Trends US unverified). [E-860] Operator authorisation for the seasonal batch and Muse-generated images. [E-853]
 
+Re-review (Dec 12, 2026 seasonal batch): re-checked for valentines-date-night-shoes/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
