@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/boots-outfit-ideas/"
 ---
@@ -39,3 +39,5 @@ Re-checked Dec 11, 2026. Body words 2812 and 27 H2s were re-measured from the th
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the rewritten boots-outfit-ideas.md [E-851] [E-852]. Corrected: body words 2812 to 2721 (27 H2s, 25 items, inside the 7-32 idea band; no word-count band is claimed), per-section reconciliation, the handoff anchors and destinations (heels-for-every-occasion replaces elegant-heels; anchors are now descriptive and unique), the whole similarity section (94 shared runs and 1 repeat finding to 0 and 0), the intro claims quote, and lint/linkgraph figures. Claims-register quotes still present verbatim: "Start with one pair from each group" in the takeaway and "slide a finger between the boot and your leg" in the calf-fit FAQ; the external-check sentence "A knit midi dress with knee-high boots is the easiest cold-weather outfit there is" also still appears, so the Dec 9 external search still refers to a sentence on the page. What still holds: the "25+" title remains unsubstantiated by a 26th item (exactly 25 items) and stays flagged; no SHOP THE LOOK section, only affiliateDisclosure: true with no shopping links; pubDate 2026-12-07; no {{fact:}} tokens, prices or affiliate URLs in the body; 27 {{image:}} tokens.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for boots-outfit-ideas/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
