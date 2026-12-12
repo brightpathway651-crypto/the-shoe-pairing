@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/purple-red-shoes/"
 ---
@@ -54,3 +54,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-checked the exact query against the current frontmatter and measurement: canonicalQuery is still "purple and red shoes", unique across the site, the hero is still "25 Purple & Red Shoe Outfits to Wear in 2027", and the guide still carries 25 numbered items in 28 H2s with the capsule present [E-852]. No competitor band was measured for this query and none is claimed now; the 25-item depth still rests on the plan format rule. Corrected the article's own measurements to the post-rewrite state (2505 body words, intro 66, items 1815, capsule 89); the Dec 11 re-review below is superseded on counts. The Predicts figures (+245% royal purple, +50% purple-red) still appear in the intro and pinterestDescription as Pinterest-global figures, US Trends validation is still pending, and the page links out twice with 3 inbound links [E-852].
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for purple-red-shoes/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
