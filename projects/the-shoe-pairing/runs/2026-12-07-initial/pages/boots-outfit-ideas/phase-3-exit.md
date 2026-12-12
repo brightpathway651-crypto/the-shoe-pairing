@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/boots-outfit-ideas/"
 ---
