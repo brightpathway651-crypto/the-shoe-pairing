@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-12
 page: "/blog/valentines-date-night-shoes/"
 ---
