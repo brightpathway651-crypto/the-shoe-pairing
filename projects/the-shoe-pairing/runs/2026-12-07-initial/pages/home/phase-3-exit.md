@@ -41,3 +41,5 @@ Every Phase 2 need and gap is allocated or explicitly omitted:
 - Men's shoes → omitted by design: the site is women's fashion only. [E-303] [E-304]
 - Prices, products and shopping links → omitted by design: the hub is editorial and no affiliate links exist yet. [E-307]
 - Evidence gaps (no search volume, no exact-name competitor, no Pinterest data for the brand query) → carried as stated limits; no figure is invented to fill them. [E-300]
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for home/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
