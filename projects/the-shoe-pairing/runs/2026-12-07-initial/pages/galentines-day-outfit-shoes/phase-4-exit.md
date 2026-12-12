@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-12
 page: "/blog/galentines-day-outfit-shoes/"
 ---
@@ -37,3 +37,5 @@ GROUNDED — Manual lint against the file Dec 12, 2026: description within 160 c
 
 ## Re-review (Dec 12, 2026)
 PASS — Re-checked Dec 12, 2026 for galentines-day-outfit-shoes/4, the day the article was written in the seasonal batch [E-863]: 2,826 body words, 25 items, 28 H2s, capsule "The Five-Pair Galentine's Rotation", 29 images, local 6-word overlap 0 internal and 0 against existing articles, claims register re-checked with no statistics, prices or volumes on the page [E-869] [E-871]. There is no Dec 11 re-review for this page because it did not exist before Dec 12. Outstanding at coordinator merge: framework sk-check, full content lint and build, and reconciling draft: false against status: draft in the article frontmatter [E-869].
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for galentines-day-outfit-shoes/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
