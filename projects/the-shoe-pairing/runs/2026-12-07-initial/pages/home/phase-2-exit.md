@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/"
 ---
