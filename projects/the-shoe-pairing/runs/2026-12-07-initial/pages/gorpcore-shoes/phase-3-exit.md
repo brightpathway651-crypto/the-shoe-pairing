@@ -17,7 +17,7 @@ Table stakes from Phase 2, mapped to the imported draft:
 
 - Numbered outfit list (25 ideas) — present. [E-817]
 - One shoe + one complete outfit per item, garment named — present in every item heading. [E-817]
-- Capsule summary — PRESENT: "The 5-Pair Gorpcore Capsule" (115 words), five pairs to buy first plus links to two other guides. [E-817]
+- Capsule summary — PRESENT: "The 5-Pair Gorpcore Capsule" (95 words), five pairs to buy first plus links to two other guides. [E-817]
 - One designed per-item image under every H2 — planned on the per-item collage pattern: 25 item images plus pin B and pin C, 27 {{image:}} tokens, all registered in the images manifest. [E-817] [E-827]
 - 3-pin pack per article, one board per article — pack recorded, all HELD (not published; hero image NOT linked to a live pin). [E-828]
 - Distinct URL per pin per day; no heavy link repetition — publishing rule, not a content change. [E-813] [E-828]
@@ -55,7 +55,7 @@ Numbered items (25):
 22. 22. Gorpcore Flats + Denim Midi Skirt
 23. 23. Chunky Trail Shoes + Oversized Shirt Dress
 24. 24. Alpine Boots + Fleece and Leggings
-25. 25. Gorpcore Shoes Under $50 + Simple Black Outfit
+25. 25. Gorpcore Shoes Under $50 With a Simple Black Outfit
 
 Mapping for the numbered-item block: format — per-item outfit block (designed collage image + pairing paragraph); evidence — the plan file's 25-item listicle format rule [E-813] and the measured article file [E-817]; required action — keep as imported, no rewrite.
 
@@ -71,12 +71,12 @@ Other H2s:
 - "The Takeaway" — format: statement — closing summary, keep as imported; action: keep as imported, no rewrite.
 
 ## Depth target copied from Phase 2
-Section-count band: N/A — no competitor band was measured in this run, so no band is claimed rather than estimated; the 25-item depth follows the plan file's format rule (25-item listicle, matching the existing 7 articles). [E-813] Reader-need sanity check: the guide's 25 items match the site's established listicle depth (the original 7 articles are also 25-item guides), and each item carries one designed image. Our imported draft: 3363 body words and 28 H2s, counted directly from the content file Dec 11, 2026. [E-817]
+Section-count band: N/A — no competitor band was measured in this run, so no band is claimed rather than estimated; the 25-item depth follows the plan file's format rule (25-item listicle, matching the existing 7 articles). [E-813] Reader-need sanity check: the guide's 25 items match the site's established listicle depth (the original 7 articles are also 25-item guides), and each item carries one designed image. Our rewritten draft: 3000 body words and 28 H2s, counted directly from the content file Dec 12, 2026. [E-852]
 
-Per-section targets (measured Dec 11, 2026 from the content file): intro before the first H2, 83 words; each numbered item averages 103 words (2567 words across 25 items, range 92–115); capsule 115 words; FAQ 323 words; takeaway 67 words. Reconciled sum: intro 83 + numbered items 2567 + capsule 115 + FAQ 323 + takeaway 67 + 28 H2-line words (208) = 3363 body words across 28 H2s. [E-817]
+Per-section targets (measured Dec 12, 2026 from the rewritten content file): intro before the first H2, 88 words; each numbered item averages 90 words (2247 words across 25 items, range 72–103); capsule 95 words; FAQ 311 words; takeaway 50 words. Reconciled sum: intro 88 + numbered items 2247 + capsule 95 + FAQ 311 + takeaway 50 + 28 H2-line words (209) = 3000 body words across 28 H2s. [E-852]
 
 ## Macro/micro budget and handoffs
-Macro (the numbered-items block): 76.3% of body words (2567 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 588 words. The remaining 208 words are the 28 H2 heading lines (including the "##" markers); the 27 {{image:}} tokens are already counted inside the per-section word counts. Handoffs: the capsule section hands off to two other site guides (/blog/boots-outfit-ideas/, /blog/everyday-shoes/); the pin pack hands off to Pinterest (3 pins per article [E-828]), not to a site page. [E-817] [E-828]
+Macro (the numbered-items block): 74.9% of body words (2247 words) — the page-owned task. Micro (intro + capsule + FAQ + takeaway): 544 words. The remaining 209 words are the 28 H2 heading lines (including the "##" markers); the 27 {{image:}} tokens are already counted inside the per-section word counts. Handoffs: the capsule section hands off to two other site guides (/blog/boots-outfit-ideas/ as "guide to styling boots for women", /blog/everyday-shoes/ as "everyday shoe guide"); the pin pack hands off to Pinterest (3 pins per article [E-828]), not to a site page. [E-852] [E-828]
 
 ## Co-locate markers
 Keep in one semantic block — the designer must not split these: each numbered H2 + its designed collage image + its pairing paragraph [E-827]; each FAQ question + its answer; the capsule heading + its pair list + its two guide links. [E-817]
@@ -99,3 +99,7 @@ Every Phase 2 need and gap, allocated or omitted with reason:
 
 ## Re-review (Dec 11, 2026)
 Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 103): the ordered H2 list was re-read against the content file and matches all 28 H2s; per-section figures re-measured — intro 83, numbered items 2,567 across 25 items (average 103, range 92-115), capsule 115, FAQ 323, takeaway 67, 28 H2-line words 208, reconciled total 3,363 body words; macro 76.3% (2,567 words), micro 588 words; capsule handoff to /blog/boots-outfit-ideas/ and /blog/everyday-shoes/ verified in the file; pin pack (3 pins, board "Gorpcore Shoes") still HELD, hero NOT linked. [E-817] [E-827] [E-828] No correction to the Phase 3 text was needed.
+
+## Re-review (Dec 12, 2026)
+
+Re-checked Dec 12, 2026 for brief fidelity after the overlap rewrite: 27 of the brief's 28 H2s still match the content file word for word, and the one change is item 25, whose heading now reads "25. Gorpcore Shoes Under $50 With a Simple Black Outfit" instead of the "+ Simple Black Outfit" form listed above — corrected in the heading map. The page still carries 25 numbered items, the capsule, the five unchanged FAQ questions and the takeaway, at exactly 3000 body words [E-852]. Volume figures are corrected above: intro 88, items 2247 words averaging 90 at 72–103 each, capsule 95, FAQ 311, takeaway 50, heading lines 209 words (one more than before because of the item-25 wording), macro 74.9% and micro 544. The capsule handoff to boots-outfit-ideas and everyday-shoes stands with the new anchors recorded in the budget paragraph, image tokens remain 27 with pin B after item 8 and pin C in the takeaway, and SHOP THE LOOK remains absent. The "keep as imported, no rewrite" actions and the Dec 11 re-review figures are superseded by the authorised Dec 12 rewrite.
