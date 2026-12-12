@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/minimalist-chic-shoes/",
-  "capturedAt": "2026-12-12T06:36:07.452Z",
+  "capturedAt": "2026-12-12T11:49:54.897Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/minimalist-chic-shoes/index.html",
-    "sha256": "cd098cf7a36a4918833d295589a1e4ad26127ab422e6bb61a133a6354ba7fcc0"
+    "sha256": "5d3ad98c69c2724f9f60218b51bb90e2307b18adaff85928fdd79b294d74f209"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 100,
+        "ms": 88,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 64,
+        "ms": 92,
         "element": "img"
       },
       "tapTargets": [],

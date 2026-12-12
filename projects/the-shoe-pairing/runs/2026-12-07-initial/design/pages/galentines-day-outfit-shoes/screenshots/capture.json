@@ -4,7 +4,7 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/galentines-day-outfit-shoes/",
-  "capturedAt": "2026-12-12T11:46:28.627Z",
+  "capturedAt": "2026-12-12T11:50:45.670Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 364,
+        "ms": 104,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 84,
+        "ms": 68,
         "element": "img"
       },
       "tapTargets": [],

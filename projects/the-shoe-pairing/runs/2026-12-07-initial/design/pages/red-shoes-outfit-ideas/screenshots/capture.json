@@ -4,7 +4,7 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/red-shoes-outfit-ideas/",
-  "capturedAt": "2026-12-12T11:47:02.738Z",
+  "capturedAt": "2026-12-12T11:50:49.422Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 268,
+        "ms": 120,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 84,
+        "ms": 60,
         "element": "img"
       },
       "tapTargets": [],

@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/plaid-tartan-shoes/",
-  "capturedAt": "2026-12-12T06:36:29.963Z",
+  "capturedAt": "2026-12-12T11:50:17.571Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/plaid-tartan-shoes/index.html",
-    "sha256": "7a4d3b0adc161ef439e73f38457092a7a8995090618ee35edb59ae0c2928ed47"
+    "sha256": "6ed74aa7222e0800470c0545c132171ae996b9e23ecc54284c0f8d3cf6b1e129"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 152,
+        "ms": 140,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 92,
+        "ms": 80,
         "element": "img"
       },
       "tapTargets": [],

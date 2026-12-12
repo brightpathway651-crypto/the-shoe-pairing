@@ -4,7 +4,7 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/valentines-date-night-shoes/",
-  "capturedAt": "2026-12-12T11:45:54.545Z",
+  "capturedAt": "2026-12-12T11:50:41.964Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 200,
+        "ms": 148,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 92,
+        "ms": 60,
         "element": "img"
       },
       "tapTargets": [],

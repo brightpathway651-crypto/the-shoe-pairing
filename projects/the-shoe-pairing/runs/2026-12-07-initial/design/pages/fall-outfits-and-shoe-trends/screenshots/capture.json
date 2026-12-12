@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/fall-outfits-and-shoe-trends/",
-  "capturedAt": "2026-12-12T06:35:59.964Z",
+  "capturedAt": "2026-12-12T11:49:47.423Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/fall-outfits-and-shoe-trends/index.html",
-    "sha256": "5dd58dbb74afda7ed45cf4133a2f50772d1054bfdefa14a05528bbae7fad0357"
+    "sha256": "6ddf8874d904fbff51ea41c847e4d8484d86eafd249786223b97031a1cc076e2"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 124,
+        "ms": 120,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 76,
+        "ms": 144,
         "element": "img"
       },
       "tapTargets": [],

@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/gorpcore-shoes/",
-  "capturedAt": "2026-12-12T06:36:26.183Z",
+  "capturedAt": "2026-12-12T11:50:13.775Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/gorpcore-shoes/index.html",
-    "sha256": "5c7eb9e2720006c0f2a8db3d7dc8b8ea4899013429fcca60a363d20fe38cad4a"
+    "sha256": "1037764c66a8e229c00f0e2bd5ee7b24379e1acc3034e3158b4ef8c360f149b0"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 124,
+        "ms": 100,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 60,
+        "ms": 80,
         "element": "img"
       },
       "tapTargets": [],

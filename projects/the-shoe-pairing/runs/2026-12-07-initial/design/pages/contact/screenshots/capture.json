@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/contact/",
-  "capturedAt": "2026-12-12T06:36:43.885Z",
+  "capturedAt": "2026-12-12T11:50:31.615Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/contact/index.html",
-    "sha256": "9c397c60a82c8d367615872b8a66f22bed0086bf0053dfaef14941258508e9e8"
+    "sha256": "886477e2fa2d328f4691179cc079d002d4629d09616cef53bbdf95bafacdc545"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 72,
+        "ms": 68,
         "element": "h1"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 56,
+        "ms": 52,
         "element": "h1"
       },
       "tapTargets": [],
@@ -75,7 +75,7 @@
       ]
     },
     "keyboard": {
-      "stops": 31,
+      "stops": 34,
       "violations": []
     },
     "locales": [],

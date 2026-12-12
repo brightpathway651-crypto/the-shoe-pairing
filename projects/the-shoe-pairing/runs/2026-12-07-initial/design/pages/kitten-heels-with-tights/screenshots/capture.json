@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/kitten-heels-with-tights/",
-  "capturedAt": "2026-12-12T06:36:18.646Z",
+  "capturedAt": "2026-12-12T11:50:06.271Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/kitten-heels-with-tights/index.html",
-    "sha256": "240cad898e23ed2f897177ec4fd0e1764a499d28a9cdbcda6ddb4aa4ecf33823"
+    "sha256": "afccb62e30b8454e57d3668b920dca4e7deded22862a9e0d319cb7d8609e8970"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 116,
+        "ms": 148,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 92,
+        "ms": 104,
         "element": "img"
       },
       "tapTargets": [],

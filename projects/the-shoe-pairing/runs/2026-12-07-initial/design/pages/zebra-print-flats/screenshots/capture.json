@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/zebra-print-flats/",
-  "capturedAt": "2026-12-12T06:36:22.321Z",
+  "capturedAt": "2026-12-12T11:50:09.983Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/zebra-print-flats/index.html",
-    "sha256": "d157d3f35c719cdafa9dfd8162ade1554673f35b495bd6e32315a9a35bc0f9dd"
+    "sha256": "15ce66e3bc5a067dfd55c1c899f6e818492549f3cbbee36797a71e9dc1414bd0"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 104,
+        "ms": 124,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 68,
+        "ms": 76,
         "element": "img"
       },
       "tapTargets": [],

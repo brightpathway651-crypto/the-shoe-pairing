@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/heels-for-every-occasion/",
-  "capturedAt": "2026-12-12T06:36:03.654Z",
+  "capturedAt": "2026-12-12T11:49:51.083Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/heels-for-every-occasion/index.html",
-    "sha256": "45b2d5bd6a22f75b50bf36a032d86d951bd6af4cf005affd0219f4b383e00338"
+    "sha256": "b055e1077c36c2bb29a800584cdb81cda30425a4cc59acaa8c88aecddeec30c8"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 120,
+        "ms": 100,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 68,
+        "ms": 64,
         "element": "img"
       },
       "tapTargets": [],

@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/hotel-style-slippers/",
-  "capturedAt": "2026-12-12T06:36:37.312Z",
+  "capturedAt": "2026-12-12T11:50:24.984Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/hotel-style-slippers/index.html",
-    "sha256": "5355e5e6aa21c1d3d8303f7a431b7cee6c2384b7f604e2dafb9bbd669efcf42d"
+    "sha256": "1ca599ced74c520019d75fdf002bc63de5108c45f52d4533695c351c0ee347f2"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 144,
+        "ms": 120,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 56,
+        "ms": 68,
         "element": "img"
       },
       "tapTargets": [],

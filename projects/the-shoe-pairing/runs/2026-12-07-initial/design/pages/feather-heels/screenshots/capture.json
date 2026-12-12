@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/feather-heels/",
-  "capturedAt": "2026-12-12T06:36:33.652Z",
+  "capturedAt": "2026-12-12T11:50:21.245Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/feather-heels/index.html",
-    "sha256": "d1ce65643c3b6e673ff26246bb525b2c2e97856bd46caf653cab0507e199c069"
+    "sha256": "059c9da0b5cea76ae15465d0ecf78accfef32fb6a16601c4ebbb3e25065f6a47"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 120,
+        "ms": 132,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 64,
+        "ms": 60,
         "element": "img"
       },
       "tapTargets": [],

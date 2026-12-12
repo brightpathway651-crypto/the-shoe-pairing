@@ -4,14 +4,14 @@
   "transport": "file+intercept",
   "site": "the-shoe-pairing",
   "route": "/blog/elegant-heels/",
-  "capturedAt": "2026-12-12T06:35:52.503Z",
+  "capturedAt": "2026-12-12T11:49:39.809Z",
   "browser": {
     "name": "chrome-wrapper.sh",
     "version": "Chrome/158.0.8127.123"
   },
   "build": {
     "file": "dist/the-shoe-pairing/blog/elegant-heels/index.html",
-    "sha256": "2841aabf2a1752125d10c823626e183acea6cb88753e31453ca062d34224f5ac"
+    "sha256": "0240eb51edcd2400283437db6ce892b0b9db13bdfadb9cefea795ea131cbebf3"
   },
   "viewports": {
     "desktop": {
@@ -28,7 +28,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 132,
+        "ms": 168,
         "element": "img"
       },
       "tapTargets": [],
@@ -48,7 +48,7 @@
       "horizontalOverflowPx": 0,
       "cls": 0,
       "lcp": {
-        "ms": 64,
+        "ms": 76,
         "element": "img"
       },
       "tapTargets": [],
