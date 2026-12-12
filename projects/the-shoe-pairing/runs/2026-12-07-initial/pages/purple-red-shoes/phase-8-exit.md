@@ -1,7 +1,7 @@
 ---
 phase: 8
 scope: page
-status: draft
+status: complete
 date: 2026-12-12
 page: "/blog/purple-red-shoes/"
 ---
@@ -33,3 +33,5 @@ PASS — method: strict sk-check logs re-read for this page, Dec 12 content meas
 
 ## Verdict
 Publishable: yes — all seven gates pass for this page on pair/repeat originality, voice, linking, depth and sourced claims. Honest disclosure: both preserved-title findings touch this page — the structural-skeleton warning shared with zebra-print-flats, and the names_lint NAME-VOLATILE error for 2027 in its title "25 Purple & Red Shoe Outfits to Wear in 2027" — and the enforced release check will still flag both, because clearing them would require changing the published H1/pin title the operator preserved. Owner publication approval remains the owner's step.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for purple-red-shoes/8 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
