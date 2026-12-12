@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/boots-outfit-ideas/"
 ---
@@ -32,3 +32,5 @@ Re-checked Dec 11, 2026 against the Dec 11 draft build (HEAD 601ab74). Routing c
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against design/pages/boots-outfit-ideas/ (section-plan.json, anatomy.md, design-exit.md, screenshots/capture.json) and the Dec 12 capture line for this page [E-850]. Corrected: responsive figures now cite the Dec 12 capture (2026-12-12T06:35:48.737Z, buildSha256 b1b1ab01..., LCP 128ms desktop / 56ms mobile, 0px overflow, 1 H1, CLS 0, axe 0 violations with color-contrast incomplete on 2 nodes, keyboard 40 stops / 0 violations), replacing the Dec 11 LCP values [E-850]. Section plan still matches the content exactly: 27 sections (25 numbered prose items, Frequently Asked Questions as faq, The Takeaway as prose) with headings identical to the 27 content H2s in order; the FAQ still has 6 questions, first "What boots go with a midi dress in fall?". Anatomy counts that no longer hold: total 2,812 words (now 2,721), longest section FAQ 325 words (now 329 by whitespace count), item sections 80-135 words (now 77-126). The design-exit verdict "designed — qualified: above-the-fold verified only" still stands, as does the outstanding manual WCAG colour-contrast review (2 nodes); the Dec 12 visual inspection in E-850 covered home desktop and plaid-tartan mobile, not this page's PNGs, so no new visual verdict for this page is claimed. Crawl, routing (14 footer guide links) and the five JSON-LD blocks were not re-parsed from dist HTML in the Dec 12 evidence and are retained from Dec 11, not re-verified here.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for boots-outfit-ideas/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
