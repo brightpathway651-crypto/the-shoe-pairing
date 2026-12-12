@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/contact/"
 ---
@@ -37,3 +37,5 @@ Re-checked Dec 11, 2026 against the current content file: 87 body words re-measu
 ## Re-review (Dec 12, 2026)
 
 Re-checked the current contact.md after the Dec 12 overlap rewrite, which did not rewrite this utility page: the body still measures 87 words by this receipt's method, while [E-852] records bodyWords 90 by raw whitespace split after frontmatter — the difference is exactly the three "##" heading markers [E-852]. The three H2s ("Pinterest", "Email", "What to send") match the section plan and the h2 count of 3 in [E-852], and outboundInternalLinks is 0 there because the page's only link is the external Pinterest profile [E-852]. Corrected the brief-band sentence: it called Pinterest "one working contact route", but @theshoepairing was deactivated on Dec 8, 2026 and was still not restored at the Dec 12 morning check, with the appeal pending — so the page names a route that is not established as reachable today, which the claims register already caveated but the summary sentence did not. Also corrected the Dec 11 note's "15 articles" to the 14 guides plus home. The rest still holds: no email address is named anywhere in the content, the domain-email sentence remains a future-state statement, and the no-sales/no-orders sentence matches the site state (no monetization config, no shop links in any content file). Whole-site content lint on Dec 12 is 0 errors with 7 warnings; no error touches this page.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for contact/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
