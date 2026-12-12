@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/street-style-shoes/"
 ---
@@ -39,3 +39,5 @@ Re-checked Dec 11, 2026. Body words 2291 and 27 H2s re-measured from the current
 ## Re-review (Dec 12, 2026)
 
 Re-measured the body at 2118 words and 27 H2s and corrected the counted-words paragraph, the handoff note, the similarity section, one claims-register quote and the lint paragraph [E-851] [E-852]. Claims re-checked against the rewritten file: "25 street style shoes" and the description list still hold with 25 items and 27 image tokens; the takeaway starter-pairs sentence and FAQ "Start with one of those three" survive verbatim; only the shop/heel-duration quotes needed correction. PubDate 2026-12-07, no fact tokens, no prices or shopping links still hold. Overlap is now 0 shared pairs and 0 internal repeats [E-851]; the Dec 11 re-review below is superseded on counts, similarity and the voice/volatile warnings.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for street-style-shoes/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
