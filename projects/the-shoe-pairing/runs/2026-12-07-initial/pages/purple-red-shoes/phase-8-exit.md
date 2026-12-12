@@ -1,35 +1,35 @@
 ---
 phase: 8
 scope: page
-status: not-started
-date: null
+status: complete
+date: 2026-12-12
 page: "/blog/purple-red-shoes/"
 ---
 # Phase 8 Exit — Seven Gates
 
 ## Gate 1 — Cannibalization
-NOT_TESTED — query checked and the URL(s) it resolves to: map-level canonical-query pairs before launch (write "Search Console: not available before launch"; this does not block Publishable), the GSC line after launch. Never invent Search Console data.
+PASS — canonical query "purple and red shoes" is unique across the site; no two pages share a canonicalQuery, and this route is the only URL resolving to that query [E-852]. Nearest sibling query is "plaid shoes" (/blog/plaid-tartan-shoes/), another Predicts colour/pattern trend: that page is about checked footwear, while this page is about pairing two specific colours (purple shoes with red outfits and red shoes with purple outfits), so the searcher intent and outfit content are distinct [E-852]. Search Console: not available before launch.
 
 ## Gate 2 — Similarity and originality
-NOT_TESTED — cite the overlap log (test-logs/sk/overlap.json, internal-artifact evidence; numbers only as logged): set (a) external competitors, set (b) internal handoff siblings, structural-skeleton pass vs same-type siblings (or N/A).
+PASS — internal set: after the December rewrite, shared 6-word pairs are 0 and internally repeated runs are 0 for this page against every sibling, including home; pair and repeat errors are 0 [E-846] [E-851]. External/competitor set: the overlap log records the external set as empty, so no external competitor text was compared in this check and no external similarity claim is made beyond that record [E-846]. Structural-skeleton, disclosed plainly: this page's preserved series H1 "25 Purple & Red Shoe Outfits to Wear in 2027" shares the "X to X in X" skeleton with zebra-print-flats, and the log records this as its 1 warning plus 1 wrapper error (the script exits on skeleton warnings), with 0 pair/repeat errors [E-846]. Clearing it would require changing the published H1/pin title, which the operator preserved, so the finding stands as recorded rather than being edited away [E-845] [E-846].
 
 ## Gate 3 — Neutrality and source voice
-NOT_TESTED — cite the voice_lint log (numbers only as logged): literal strings scanned (found/not-found) plus re-sweep, subject-position result, necessary-use exceptions; N/A only for an own-brand site.
+PASS — own-brand editorial site: voice.track is editorial and thirdPartyBrand is false, so there is no third-party brand to stay neutral about and no "unofficial" disclaimer is required or present; Pinterest Predicts is cited as a named source, not impersonated. The voice_lint log records 0 errors and 16 warnings site-wide [E-847]. This page's warnings, verbatim: line 8, "'plenty of' (hedge): Vague quantifiers; replace with a number or named examples."; line 13, "'streamlined' (banned): Filler verbs and certainty-inflaters; fine only as a literal, precise action (banned-words.md note)."; line 94, "'several' (hedge): Vague quantifiers; replace with a number or named examples." [E-847]. These are warning-level style findings, not neutrality breaches. Literal strings scanned include 'elevates', 'streamlined', 'tends to', 'tend to', 'plenty of' and 'several' [E-847].
 
 ## Gate 4 — Page type, archetype and CTA
-NOT_TESTED — cite the linkgraph log: enumerated internal links incl. CTA labels, inversion-depth check, archetype conformance, primary CTA delivers what the H1 promises.
+PASS — landing guide (role landing) delivering its H1 promise "25 Purple & Red Shoe Outfits to Wear in 2027" with 25 numbered purple/red shoe-and-outfit items [E-852]. Enumerated outbound internal links: "our edit of refined occasion heels" -> /blog/elegant-heels/ and "minimalist beige and cream shoe styling" -> /blog/minimalist-chic-shoes/ [E-852]. Inbound internal links: 3, anchored "purple and red shoes for 2027", "bold purple and red shoe outfit ideas for 2027" and "purple-and-red combinations" [E-852]. Linkgraph records 0 errors and 0 warnings site-wide, so no orphan, anchor-overuse or inversion-depth problem involves this spoke [E-848]. The primary call to action is the guide itself — 25 balance-tipped pairings so neither colour overwhelms the other — and the outbound links route readers to adjacent guides rather than back to the hub, matching the H1 promise [E-848] [E-852].
 
 ## Gate 5 — Research-not-template
-NOT_TESTED — the this-niche fact(s) a template could not produce; could this page exist for a different niche by filling blanks? Trust-verification gap filled?
+PASS — this-niche specifics a blank-filling template could not produce: the Pinterest Predicts 2027 Royalberry framing with its recorded figures (royal purple outfits up 245% and purple-red outfits up 50%, Pinterest's global search changes as recorded in the content and Phase 2 receipt), undertone guidance (cherry red harmonises with purple while orange-leaning tomato red can jar; deep plum, royal purple and aubergine are safest with red, lilac suits lighter summery outfits), and items such as "Red Loafers + Purple Tailored Suit", "Purple Over-the-Knee Boots + Red Mini Dress" and the ordered five-pair capsule ending in purple suede ankle boots [E-852]. Could this page exist for another niche by filling blanks? The listicle shell could, but the content could not: the Royalberry trend data, colour-undertone rules and suede-care advice are specific to this pairing [E-852].
 
 ## Gate 6 — Depth match
-NOT_TESTED — counted words vs the Phase 2 band and the cause of any shortfall.
+PASS — counted bodyWords 2505 with 28 H2s and 25 numbered items [E-852]. Phase 2 recorded no competitor depth band for this query (no competitor word, idea or H2 count was observed, so no band was claimed rather than estimated); the 25-item format follows the plan rule matching the existing articles. Depth is therefore matched to the site's established guide format — 25 items, in line with sibling guides — with the absence of a measured competitor band stated plainly rather than filled in [E-852].
 
 ## Gate 7 — Fabrication and precision
-NOT_TESTED — cite the volatile_facts log: every quantitative and closed-set claim, each sourced / hedged / dropped.
+PASS — quantitative and closed-set claims, each sourced or hedged: the "25" item count is exact and matches the 25 numbered items counted [E-852]; the Predicts figures (royal purple outfits up 245%, purple-red outfits up 50%) are attributed in the intro to Pinterest Predicts 2027 as Pinterest's global search changes, not presented as this site's measurement or as US-only data; the year 2027 is the Predicts trend year in the preserved title; "under $50" is a budget ceiling for the entry pair, not a claimed product price [E-852]. Volatile_facts records 0 errors, with info-level non-owner notes on this page for the $50 price mentions and the 245%/50% statistics (no owner page declared), which are disclosed here rather than hidden [E-849] [E-852].
 
 ## Self-audit
-NOT_TESTED — method, network graph, heuristics used, falsifiable expected signal and check-date (copied into monitoring-watchlist.md).
+PASS — method: strict sk-check logs re-read for this page, Dec 12 content measurement checked against the page, and this receipt re-reviewed against the template headings [E-851] [E-852]. Network graph position: spoke under the homepage hub, 3 inbound and 2 outbound internal links [E-852]. Falsifiable expected signal, copied from the monitoring watchlist: page returns 200, canonical https://the-shoe-pairing-site.pages.dev/blog/purple-red-shoes/, exactly 1 H1; check-date 2026-12-19. If the page 404s, the canonical is missing/wrong, or there are 0/2+ H1s, the diagnosis was wrong and the rollback is to revert to the previous Pages deploy [E-852]. Image publication and H1/pin-title preservation are covered by the operator decision [E-845].
 
 ## Verdict
-Publishable: no — evidence not yet supplied.
+Publishable: yes — all seven gates pass for this page on pair/repeat originality, voice, linking, depth and sourced claims. Honest disclosure: both preserved-title findings touch this page — the structural-skeleton warning shared with zebra-print-flats, and the names_lint NAME-VOLATILE error for 2027 in its title "25 Purple & Red Shoe Outfits to Wear in 2027" — and the enforced release check will still flag both, because clearing them would require changing the published H1/pin title the operator preserved. Owner publication approval remains the owner's step.
