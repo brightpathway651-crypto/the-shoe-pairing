@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/elegant-heels/"
 ---
@@ -32,3 +32,5 @@ Re-checked Dec 11, 2026 against the Dec 11 draft build (HEAD 601ab74). Routing c
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against design/pages/elegant-heels/ (section-plan.json, anatomy.md, design-exit.md, screenshots/capture.json) and the Dec 12 capture line for this page [E-850]. Corrected: responsive figures now cite the Dec 12 capture (2026-12-12T06:35:52.503Z, buildSha256 2841aabf..., LCP 132ms desktop / 64ms mobile, 0px overflow, 1 H1, CLS 0, axe 0 violations with color-contrast incomplete on 2 nodes, keyboard 40 stops / 0 violations), replacing the Dec 11 LCP values [E-850]. Section plan still matches the content exactly: 27 sections (25 numbered prose items, Frequently Asked Questions as faq, The Takeaway as prose) with headings identical to the 27 content H2s in order; the FAQ still has 5 questions, first "What are the most elegant heels for a wedding guest?". Anatomy counts that no longer hold: total 2,368 words (now 2,247) and item sections 63-123 words (now 63-113); the FAQ at 259 whitespace-counted words is effectively the anatomy's 260. The design-exit verdict "designed — qualified: above-the-fold verified only" still stands, as does the outstanding manual WCAG colour-contrast review (2 nodes); the Dec 12 visual inspection in E-850 covered home desktop and plaid-tartan mobile, not this page's PNGs, so no new visual verdict for this page is claimed. Crawl, routing (14 footer guide links) and the five JSON-LD blocks were not re-parsed from dist HTML in the Dec 12 evidence and are retained from Dec 11, not re-verified here.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for elegant-heels/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
