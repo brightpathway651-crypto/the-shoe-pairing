@@ -965,6 +965,81 @@
    "path": "src/content/pages/the-shoe-pairing/en/purple-red-shoes.md",
    "evidence": "E-832",
    "reason": "Earlier draft written Dec 10, 2026 under the operator's direction, audited in Phase 4; imported for this acceptance sequence, not retyped."
+  },
+  {
+   "path": "src/content/pages/the-shoe-pairing/en/valentines-date-night-shoes.md",
+   "evidence": "E-853",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/valentines-date-night-shoes/section-plan.json",
+   "evidence": "E-853",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/valentines-date-night-shoes/screenshots/capture.json",
+   "evidence": "E-853",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/valentines-date-night-shoes/screenshots/desktop.png",
+   "evidence": "E-853",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/valentines-date-night-shoes/screenshots/mobile.png",
+   "evidence": "E-853",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "src/content/pages/the-shoe-pairing/en/galentines-day-outfit-shoes.md",
+   "evidence": "E-863",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/galentines-day-outfit-shoes/section-plan.json",
+   "evidence": "E-863",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/galentines-day-outfit-shoes/screenshots/capture.json",
+   "evidence": "E-863",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/galentines-day-outfit-shoes/screenshots/desktop.png",
+   "evidence": "E-863",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/galentines-day-outfit-shoes/screenshots/mobile.png",
+   "evidence": "E-863",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "src/content/pages/the-shoe-pairing/en/red-shoes-outfit-ideas.md",
+   "evidence": "E-873",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/red-shoes-outfit-ideas/section-plan.json",
+   "evidence": "E-873",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/red-shoes-outfit-ideas/screenshots/capture.json",
+   "evidence": "E-873",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/red-shoes-outfit-ideas/screenshots/desktop.png",
+   "evidence": "E-873",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
+  },
+  {
+   "path": "projects/the-shoe-pairing/runs/2026-12-07-initial/design/pages/red-shoes-outfit-ideas/screenshots/mobile.png",
+   "evidence": "E-873",
+   "reason": "Written/captured Dec 12, 2026 seasonal batch under operator direction before this acceptance sequence; audited in its phase, imported not retyped."
   }
  ]
 }
