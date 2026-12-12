@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/gorpcore-shoes/"
 ---
@@ -103,3 +103,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 for brief fidelity after the overlap rewrite: 27 of the brief's 28 H2s still match the content file word for word, and the one change is item 25, whose heading now reads "25. Gorpcore Shoes Under $50 With a Simple Black Outfit" instead of the "+ Simple Black Outfit" form listed above — corrected in the heading map. The page still carries 25 numbered items, the capsule, the five unchanged FAQ questions and the takeaway, at exactly 3000 body words [E-852]. Volume figures are corrected above: intro 88, items 2247 words averaging 90 at 72–103 each, capsule 95, FAQ 311, takeaway 50, heading lines 209 words (one more than before because of the item-25 wording), macro 74.9% and micro 544. The capsule handoff to boots-outfit-ideas and everyday-shoes stands with the new anchors recorded in the budget paragraph, image tokens remain 27 with pin B after item 8 and pin C in the takeaway, and SHOP THE LOOK remains absent. The "keep as imported, no rewrite" actions and the Dec 11 re-review figures are superseded by the authorised Dec 12 rewrite.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for gorpcore-shoes/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
