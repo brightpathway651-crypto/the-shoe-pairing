@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/"
 ---
@@ -34,3 +34,5 @@ Re-checked Dec 11, 2026 against the Dec 11 draft build (HEAD 601ab74). Structure
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against design/pages/home/ (section-plan.json, anatomy.md, design-exit.md, screenshots/capture.json) and the Dec 12 capture line for home [E-850]. Corrected: the responsive section now cites the Dec 12 capture (2026-12-12T06:35:44.959Z, buildSha256 37a91681..., desktop LCP 224ms, mobile LCP 68ms, 0px overflow and CLS 0 on both, axe 0 violations with color-contrast incomplete on 3 nodes, keyboard 40 stops / 0 violations), replacing the Dec 11 LCP and build hash [E-850]. Section plan still matches the content exactly: 2 sections, "Shoe guides" (cards) and "How to pick the right shoes" (steps), the same 2 H2s in the same order. Two anatomy/design-exit statements no longer hold and are not repeated as current in this receipt: the anatomy volume sequence (539 words; "Shoe guides" 351) predates the rewrite (now 518 body words, "Shoe guides" 330), its claim that the intro first sentence repeats the hero line is no longer true (the intro now opens "Start with the dress, jeans or occasion..."), and the design-exit Dec 11 claim of an 8-link nav on one row with no wrapping is superseded by the Dec 12 observation that brand text wraps to two lines and the nav wraps at 1440px [E-850]. The design-exit verdict "designed" and the manual WCAG colour-contrast review (3 nodes) still stand. Crawl, routing (14 guide links) and the four JSON-LD blocks were not re-parsed from dist HTML in the Dec 12 evidence, so those Dec 11 statements are retained, not re-verified here.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for home/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
