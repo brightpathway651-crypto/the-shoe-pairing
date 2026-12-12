@@ -1,7 +1,7 @@
 ---
 phase: 4
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/disclaimer/"
 ---
@@ -39,3 +39,5 @@ Re-checked Dec 11, 2026 against the current content file: 170 body words re-meas
 ## Re-review (Dec 12, 2026)
 
 Re-checked the current disclaimer.md after the Dec 12 overlap rewrite, which did not rewrite this utility page: the body still measures 170 words by this receipt's method, while [E-852] records bodyWords 174 by raw whitespace split after frontmatter — the difference is exactly the four "##" heading markers [E-852]. The four H2s ("General guidance, not professional advice", "No products sold, no affiliate links yet", "Pictures", "External links") match the section plan and the h2 count of 4 in [E-852], and the hero line recorded there ("General style guidance, no products sold, and no affiliate links yet.") is unchanged [E-852]. The only correction is the Dec 11 note's "15 articles", corrected to the 14 guides plus home. Claims re-verified against the current content set: the only external URL anywhere in the 19 content files is the Pinterest profile, so "This site links to Pinterest" and the no-control sentence still hold; no affiliate or shop link exists, so the conditional commission sentence remains a future commitment, not a current claim; the pictures sentence still matches the operator direction that images are made for the site. The 6 shared sequences with about and 1 with privacy-policy are unchanged because the utility pages were not rewritten. Whole-site content lint on Dec 12 is 0 errors with 7 warnings; no error touches this page.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for disclaimer/4 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
