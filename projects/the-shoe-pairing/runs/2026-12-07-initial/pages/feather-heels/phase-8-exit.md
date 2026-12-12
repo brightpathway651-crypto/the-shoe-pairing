@@ -1,7 +1,7 @@
 ---
 phase: 8
 scope: page
-status: draft
+status: complete
 date: 2026-12-12
 page: "/blog/feather-heels/"
 ---
@@ -35,3 +35,5 @@ Method: sk-check strict logs (overlap, voice_lint, linkgraph, volatile_facts, na
 ## Verdict
 Publishable: yes
 Honest disclosure: this page carries 2027 in its preserved title, which names_lint flags as NAME-VOLATILE; the enforced release check will still flag that (all seven Predicts titles) plus the purple-red/zebra structural-skeleton warning. Titles were preserved per operator instruction, so clearing those flags would require changing published H1/pin titles. Owner publication approval remains the owner's step, as do the owner-only steps recorded in the operator decision.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for feather-heels/8 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
