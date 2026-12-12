@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/minimalist-chic-shoes/"
 ---
@@ -66,3 +66,5 @@ Re-checked Dec 11, 2026 against the current content file: 2919 body words and 28
 ## Re-review (Dec 12, 2026)
 
 Re-checked the exact query against the current frontmatter and measurement: canonicalQuery is still "minimalist chic shoes", the hero is still "25 Minimalist Chic Shoes", and the page still carries 25 numbered items in 28 H2s, inside the measured 7–32 idea band, so the band and reader-need sanity check still hold [E-852]. Corrected only the draft size: 2741 body words after the Dec 12 rewrite, not the 2919 quoted from Dec 9 (the Dec 11 re-review below repeats 2919 as a dated Dec 11 measurement and is superseded on counts by this note). The capsule finding still holds — "The 5-Pair Minimalist Capsule" is present — and the page now links out with the varied anchors "our guide to everyday sneakers, flats and loafers" and "cooler-weather outfit ideas with boots and layers", with 7 inbound links [E-852]. The Dec 9 competitor observations and community-language phrases were not re-run and stand as dated observations; no per-query SERP or search volume is claimed.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for minimalist-chic-shoes/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
