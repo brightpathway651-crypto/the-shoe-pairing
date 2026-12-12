@@ -1,7 +1,7 @@
 ---
 phase: 6
 scope: site
-status: complete
+status: draft
 date: 2026-12-09
 ---
 # Phase 6 Exit — Entity and AEO
