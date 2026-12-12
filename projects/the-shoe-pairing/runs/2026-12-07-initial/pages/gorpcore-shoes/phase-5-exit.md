@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/gorpcore-shoes/"
 ---
@@ -31,3 +31,5 @@ Re-checked Dec 11, 2026 against the Dec 11 dist build from HEAD 601ab74 (dist sh
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the fresh capture: gorpcore-shoes was re-captured at 2026-12-12T06:36:26.183Z with build sha256 5c7eb9e2720006c0f2a8db3d7dc8b8ea4899013429fcca60a363d20fe38cad4a, desktop overflow 0px, H1 1, CLS 0, LCP 124ms and mobile overflow 0px, H1 1, CLS 0, LCP 60ms, axe 0 violations with 2 incomplete color-contrast nodes, keyboard 40 stops and 0 violations [E-850]; the Responsive section above is corrected to those figures, replacing the Dec 11 LCP values of 200/96ms. The section plan matches the rewritten content exactly — 28 sections, 27 prose plus the FAQ composition — including the changed item-25 heading "25. Gorpcore Shoes Under $50 With a Simple Black Outfit", and the capsule still links to boots-outfit-ideas and everyday-shoes. The design-exit verdict of designed still stands on the fresh metrics, qualifications unchanged: viewport-only captures, manual contrast review outstanding, and no new direct visual inspection of this page recorded in the Dec 12 capture. The anatomy volume line is stale — 3363 words, a 323-word FAQ and items at 92–115 words, where the article is now 3000 words with a 311-word FAQ and items at 72–103 — while its structure counts (25 items, capsule, 5-question FAQ) still hold. Crawl, structured-data and footer/nav claims remain as verified on the Dec 11 build; the Dec 12 capture confirms the title and single H1 but does not re-measure canonical, robots or JSON-LD.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for gorpcore-shoes/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
