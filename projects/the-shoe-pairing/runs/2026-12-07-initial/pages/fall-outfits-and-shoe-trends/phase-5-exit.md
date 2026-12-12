@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/fall-outfits-and-shoe-trends/"
 ---
@@ -32,3 +32,5 @@ Re-checked Dec 11, 2026 against the Dec 11 draft build (HEAD 601ab74). Routing c
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the fresh captures [E-850]: fall-outfits-and-shoe-trends captured 2026-12-12T06:35:59.964Z, desktop overflow 0px, 1 H1, CLS 0, LCP 124 ms; mobile overflow 0px, 1 H1, CLS 0, LCP 76 ms; axe 0 violations with color-contrast incomplete on 2 nodes; keyboard 40 stops, 0 violations — replacing the Dec 11 LCP figures (404/96 ms) in the Responsive section above, while the Dec 11 re-review paragraph stands as that day's record. Section-plan agreement verified directly: section-plan.json lists the same 31 headings as the content H2s, in written order, opening with "Why Shoes Decide Your Fall Outfits This Year" (30 prose + Frequently Asked Questions as faq). Design-exit verdict still reads "designed" with its above-the-fold-only qualification and its 31-content-H2 count still holds, though its screenshot lines still cite the Dec 11 capture; anatomy.md volume counts remain true after the rewrite (2,737 words, FAQ section 300 words, item sections 54–109 words). The structured-data first FAQ question and Article headline/date still match the content file; canonical, robots, sitemap and JSON-LD parsing were not re-derived from the Dec 12 build in this re-review and stand on the Dec 11 check. Site-wide Dec 12 context: draft build 20 pages and design-check PASS on 19 pages with 4 known gaps [E-850].
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for fall-outfits-and-shoe-trends/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
