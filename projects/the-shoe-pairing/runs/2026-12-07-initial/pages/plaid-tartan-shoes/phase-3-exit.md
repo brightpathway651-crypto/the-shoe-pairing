@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-11
 page: "/blog/plaid-tartan-shoes/"
 ---
@@ -103,3 +103,5 @@ Re-checked Dec 11, 2026 after the header-nav fix (commit 601ab74; navOrder now 1
 ## Re-review (Dec 12, 2026)
 
 Re-read the brief against the rewritten content file: structure still holds — 25 numbered items, capsule, 5-question FAQ and takeaway, 28 H2s in total, 27 image tokens, capsule handoff to /blog/boots-outfit-ideas/ and /blog/elegant-heels/ [E-852]. Three ordered H2s were reworded by the rewrite and are corrected above (item 4 now "Stiletto Heels in Red Tartan + Black Cocktail Dress", item 16 "Ballet Flats in Red Tartan + Black A-Line Skirt", item 25 "Plaid & Tartan Shoes Under $50, Styled Simply in Black"); the other 22 item headings, the capsule/FAQ/takeaway H2s and all 5 FAQ questions match the brief list exactly, and the H2-line word total rose from 251 to 253 on those rewordings. Corrected every Dec 11 word figure to the Dec 12 measurement: 2758 body words, intro 81, items 2027 (average 81, range 66–99), capsule 97, FAQ 243, takeaway 57, macro 73.5%, micro 478 words [E-852]. The depth band remains unmeasured and the 25-item depth still follows the plan format rule; the Dec 11 re-review figures are left as the dated Dec 11 record.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for plaid-tartan-shoes/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
