@@ -1,7 +1,7 @@
 ---
 phase: 2
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/elegant-heels/"
 ---
@@ -66,3 +66,5 @@ Re-checked Dec 11, 2026 against the then-current content file: 2368 body words a
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the rewritten elegant-heels.md [E-852]. Corrected: the measured draft size in the depth band and in the Dec 11 re-review, from 2368 to 2247 body words, with 27 H2s and 25 numbered items unchanged. What still holds: exact query "elegant heels for women" matches the frontmatter canonicalQuery and the E-852 canonicalQuery, and canonical queries remain unique per page [E-852]; the 7-32 numbered-idea band still places a 25-idea guide in the middle of the band; no capsule H2 exists in the current H2 list, so the capsule gap finding still matches the page; heel type and occasion are still named per item heading (office, wedding guest, evening, party, everyday polish). The niche-level competitor context and community-language phrases were not re-run Dec 12 and stand as Dec 4-9 observations; no per-query SERP, ranking, search-volume or competitor word-count claim is made for this query, as the receipt already states.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for elegant-heels/2 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
