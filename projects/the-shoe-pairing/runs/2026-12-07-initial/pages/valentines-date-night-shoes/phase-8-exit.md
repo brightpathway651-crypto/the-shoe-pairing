@@ -1,7 +1,7 @@
 ---
 phase: 8
 scope: page
-status: draft
+status: complete
 date: 2026-12-12
 page: "/blog/valentines-date-night-shoes/"
 ---
@@ -36,3 +36,4 @@ Method: local 6-word overlap check, fallback keyword validation with labelled ca
 Publishable: yes
 Honest disclosure: the two disclosed site-wide findings remain by design — the preserved H1 structural-skeleton warning touching purple-red-shoes and zebra-print-flats (not this page), and names_lint flagging "2027" in the 7 preserved Predicts titles (this page's title is year-free and adds no new finding). The enforced release check will still flag those site-wide; titles were preserved per operator instruction, so clearing those flags would require changing published H1/pin titles. Owner publication approval remains the owner's step, as do the owner-only steps; pins stay HELD until the Pinterest account is reactivated. [E-853] [E-858] [E-862]
 
+Re-review (Dec 12, 2026 seasonal batch): re-checked for valentines-date-night-shoes/8 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
