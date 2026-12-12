@@ -25,3 +25,6 @@ GROUNDED (partial) — all 29 images are 960x1440 WebP under 300 kB with 640 var
 ## Implementation owner
 GROUNDED — engine owns JSON-LD/hero rendering; page owns frontmatter, section plan and image tokens. [E-858] [E-859]
 
+## Re-review (Dec 12, 2026)
+Re-review (Dec 12, 2026 seasonal batch): re-checked for valentines-date-night-shoes/5 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed. The section plan still maps the article's 28 H2s in order (27 prose plus the FAQ as faq) [E-859], and all 29 images remain registered with real hashes [E-861]; no canonical, screenshot or external-validator claim beyond the sections above is made in this re-review. [E-858]
+
