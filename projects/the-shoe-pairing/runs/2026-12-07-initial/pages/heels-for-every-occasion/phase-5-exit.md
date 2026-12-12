@@ -1,7 +1,7 @@
 ---
 phase: 5
 scope: page
-status: complete
+status: draft
 date: 2026-12-09
 page: "/blog/heels-for-every-occasion/"
 ---
