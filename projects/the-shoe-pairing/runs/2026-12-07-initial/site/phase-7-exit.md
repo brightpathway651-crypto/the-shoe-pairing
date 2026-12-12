@@ -1,7 +1,7 @@
 ---
 phase: 7
 scope: site
-status: draft
+status: complete
 date: 2026-12-09
 ---
 # Phase 7 Exit — Freshness
@@ -30,3 +30,5 @@ Re-checked Dec 11, 2026 against the Dec 11 draft build (HEAD 601ab74) and the ex
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the post-rewrite content [E-852]. Corrected one measured figure: the fall guide's seasonal vocabulary (fall/autumn/winter/season, case-insensitive) now counts 93 matches, down from 95 before the Dec 12 overlap rewrite. The rest of the freshness picture is unchanged and was re-verified: the fall guide still lists 27 numbered items [E-852], still carries the H2 "Why Shoes Decide Your Fall Outfits This Year", and its pubDate is still 2026-12-05 while the other 6 original guides carry 2026-12-07. The 7 Predicts guides still carry 2027 in their titles with pubDate 2026-12-10 — purple-red, kitten-heels-with-tights, zebra, gorpcore, plaid, feather-heels and hotel-style-slippers each still list 25 numbered items [E-852] — so the statement that 2027 year wording does appear across the site, and that these guides are freshness-sensitive 2027 trend content, still holds; the preserved 2027 titles are a deliberate operator decision, not an oversight. The /about/ counts (25 outfit ideas, fall guide 27) still match the numbered-item counts in [E-852], so no about-page recheck is triggered. No new Pinterest Trends or Predicts data was collected in this re-review, so the material-change source and the proposed 2027-02-01 calendar recheck (owner Jaffar Khan Sehani, a proposal rather than a confirmed commitment) stand exactly as written. No other correction was needed.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for site/7 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
