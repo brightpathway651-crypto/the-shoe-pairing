@@ -1,7 +1,7 @@
 ---
 phase: 8
 scope: page
-status: draft
+status: complete
 date: 2026-12-12
 page: "/blog/red-shoes-outfit-ideas/"
 ---
