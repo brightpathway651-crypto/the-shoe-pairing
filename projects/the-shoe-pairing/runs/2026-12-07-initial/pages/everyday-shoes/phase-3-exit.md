@@ -1,7 +1,7 @@
 ---
 phase: 3
 scope: page
-status: draft
+status: complete
 date: 2026-12-09
 page: "/blog/everyday-shoes/"
 ---
@@ -99,3 +99,5 @@ Re-checked Dec 11, 2026 by splitting the current content-file body on its H2 hea
 ## Re-review (Dec 12, 2026)
 
 Re-checked Dec 12, 2026 against the rewritten content file. Brief fidelity holds: H1 "25 Everyday Shoes", the same 25 numbered H2s in the same written order, then "The 5-Pair Everyday Capsule", "Frequently Asked Questions" and "The Takeaway" — 28 H2s and 25 numbered items, matching section-plan.json heading-for-heading [E-852]. Corrected the depth figures, which the rewrite shrank: 2744 body words (was 2955), intro 56 words (was 42), numbered items 2149 words averaging 86 (was 2360 averaging 94), capsule/FAQ/takeaway 484 words (was 498), and the macro share 78.3% (was 79.9%); the micro total is coincidentally still 540 words and the 27 image tokens plus 28 heading markers still reconcile the sum. Table stakes, co-locate markers and the reconciliation above need no change: the capsule, per-item pairing headings and the removed SHOP THE LOOK position are all as briefed.
+
+Re-review (Dec 12, 2026 seasonal batch): re-checked for everyday-shoes/3 after adding 3 seasonal articles (17 guides, nav 8 links); build, design-check and sk-check re-run — overlap pairs/repeats 0, linkgraph 0, meta_lint 0, with only the two disclosed site-wide findings (preserved H1 skeleton warning; names_lint 2027 on Predicts titles). Evidence re-recorded where artifacts changed.
